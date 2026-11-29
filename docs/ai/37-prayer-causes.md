@@ -45,27 +45,11 @@ edita cuando cambia y se actualiza la fecha.
 
 Cambiar la lista = editar el array y `updatedOn`. Nada más.
 
-### Cauza săptămânii (`weekly`, desde el 29/11/2026)
-
-El pastor da a veces un texto para la semana sobre **una causa de la lista**.
-Va en `weekly` (archivo: no se borran las pasadas):
-
-```ts
-{ from: '2026-11-29', to: '2026-12-06', causeId: 'tineretul-bisericii',
-  lead: 'În această săptămână…', points: ['…', '…'], blessing: '…' }
-```
-
-- `PrayerCausesService.weekly()` (con `ClockService`) devuelve la vigente
-  —la última cuyo `from`–`to` incluye hoy— con el título de la causa; fuera
-  de fechas, `null` y no se ve nada.
-- `from`: el domingo en que se anuncia (así se ve ya ese día); `to`: el
-  domingo siguiente.
-- Texto: el del pastor, con diacríticos y ortografía corregidos («Duhul
-  Sfânt», «cu de-amănuntul»), un motivo por punto, sin cambiar la idea.
-- **Sólo en la web**: tarjeta encima del tablero (filete de oro arriba,
-  epígrafe «Cauza săptămânii · fechas», título, entrada, motivos con filete,
-  bendición en cursiva). La proyección no cambia: el texto no cabe en la
-  diapositiva sin bajar los nombres del mínimo.
+**Una «semana de rugăciune pentru …» NO va aquí**: es un anuncio
+(`35-announcements.md`, ids `mijlocire_*`), que sale en `/anunturi`, en la
+portada y en la consola / proyección, y caduca solo. Aquí sólo la lista
+vigente (29/11/2026: se puso por error como tarjeta en esta página y se
+retiró).
 
 ## Diseño
 
@@ -145,8 +129,8 @@ el 09/11 por lo de arriba.
 | Fichero | Papel |
 | --- | --- |
 | `core/prayer-causes.config.ts` | Tipos y lista |
-| `core/services/prayer-causes.service.ts` | `named` (con `longest` y `columns`), `general`, `weekly()`, fechas formateadas |
-| `features/prayer-causes/prayer-causes.component.ts` | Página `/cauze-de-rugaciune` (+ tarjeta de la cauza săptămânii) |
+| `core/services/prayer-causes.service.ts` | `named` (con `longest` y `columns`), `general`, fecha formateada |
+| `features/prayer-causes/prayer-causes.component.ts` | Página `/cauze-de-rugaciune` |
 | `features/prayer-causes/public/causes-board/` | Tablero (web + proyección) |
 | `features/stage/blocks/causes-block/` | Bloque del escenario |
 | `assets/i18n/{es,ro}.json → prayer_causes.*`, `nav.prayer_causes*`, `seo.prayer_causes.*` | Textos de interfaz |

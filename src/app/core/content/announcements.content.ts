@@ -368,6 +368,45 @@ export const ANNOUNCEMENTS: readonly Announcement[] = [
     expiresOn: '2026-11-28',
   },
   /*
+   * Segunda semana de intercesión por el tineret y sus líderes
+   * (29/11 → 05/12).
+   *
+   * Llegó con el mismo texto que la del 25/10 (`mijlocire_tineret`), así
+   * que se repite aquella redacción ya corregida, con una columna por
+   * destinatario y la de los líderes en `highlight`. El resumen no repite
+   * el título (regla del 23/11): sólo dice a quién se encomienda.
+   */
+  {
+    id: 'mijlocire_tineret_2',
+    title: 'Săptămână de rugăciune pentru tineretul bisericii',
+    lead: 'Îi aducem înaintea Domnului pe tinerii casei Domnului și pe liderii lor.',
+    sections: [
+      {
+        heading: 'Pentru tineri',
+        kind: 'list',
+        items: [
+          { label: 'Înțelepciune, putere și sănătate' },
+          { label: 'Să-i păzească de planurile celui rău' },
+          { label: 'Să-i îmbrace cu Duhul Sfânt' },
+          { label: 'Să fie folositori în lucrarea Domnului' },
+        ],
+      },
+      {
+        heading: 'Pentru liderii de tineret',
+        kind: 'list',
+        highlight: true,
+        items: [
+          { label: 'Înțelepciune și călăuzire' },
+          // U+2060 (word joiner) tras el guion: «de-amănuntul» no se parte en dos renglones.
+          { label: 'Să-i învețe cu de-⁠amănuntul calea Domnului' },
+        ],
+      },
+    ],
+    footnote: 'Domnul să binecuvânteze pe toți tinerii Bisericii Elim!',
+    publishedOn: '2026-11-29',
+    expiresOn: '2026-12-05',
+  },
+  /*
    * Lanzamiento de Proiectul Împreună en la web (`/impreuna`,
    * docs/ai/32-impreuna.md). Redactado por la IA a petición del usuario
    * (11/11/2026), no llegó como aviso en bruto: revisar el tono antes de

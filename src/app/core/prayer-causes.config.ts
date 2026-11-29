@@ -25,33 +25,11 @@ export interface PrayerCause {
   readonly people?: readonly string[];
 }
 
-/**
- * «Cauza săptămânii»: una de las causas de la lista, con el texto que el
- * pastor da para esa semana (lunes a domingo). Caduca sola: fuera de
- * `from`–`to` no se ve. La forma la da el dato: una frase de entrada, los
- * motivos (uno por punto) y, si la hay, la bendición final.
- */
-export interface WeeklyPrayerFocus {
-  /** `YYYY-MM-DD`, ambos incluidos. */
-  readonly from: string;
-  readonly to: string;
-  /** `id` de la causa de la lista que se destaca esa semana. */
-  readonly causeId: string;
-  /** Frase de entrada, sin repetir el título de la causa. */
-  readonly lead: string;
-  /** Motivos, una frase completa cada uno. */
-  readonly points: readonly string[];
-  /** Cierre («Domnul să binecuvânteze…»), opcional. */
-  readonly blessing?: string;
-}
-
 export interface PrayerCausesList {
   /** Última revisión de la lista (`YYYY-MM-DD`): se muestra como «actualizada el…». */
   readonly updatedOn: string;
   /** En el orden en que se leen. */
   readonly causes: readonly PrayerCause[];
-  /** Causas de la semana, de la más antigua a la más reciente (se quedan como archivo). */
-  readonly weekly?: readonly WeeklyPrayerFocus[];
 }
 
 export const PRAYER_CAUSES: PrayerCausesList = {
@@ -102,23 +80,6 @@ export const PRAYER_CAUSES: PrayerCausesList = {
       id: 'biserica-elim',
       title: 'Biserica Elim',
       intent: 'Revigorare spirituală',
-    },
-  ],
-  weekly: [
-    {
-      // Texto del pastor del 29/11/2026, corregido (diacríticos, «Duhul Sfânt»,
-      // «cu de-amănuntul»); la idea, intacta.
-      // Se anunció el domingo 29: visible desde ese día.
-      from: '2026-11-29',
-      to: '2026-12-06',
-      causeId: 'tineretul-bisericii',
-      lead: 'În această săptămână stăm înaintea Domnului în rugăciune pentru tineretul casei Domnului.',
-      points: [
-        'Dumnezeu să le dea multă înțelepciune, putere și sănătate.',
-        'Să îi păzească de planurile celui rău și să îi îmbrace cu Duhul Sfânt, ca să fie folositori în lucrarea Domnului.',
-        'Pentru liderii de tineret: înțelepciune și călăuzire, ca să îi poată învăța cu de-amănuntul calea Domnului.',
-      ],
-      blessing: 'Domnul să binecuvânteze pe toți tinerii Bisericii Elim!',
     },
   ],
 };
