@@ -48,6 +48,7 @@ import { FamilyPrayerService } from '../../core/services/family-prayer.service';
 import { ServiceCountdownService } from '../../core/services/service-countdown.service';
 import { Peer, PresentationSyncService, elapsedMs } from '../../core/services/presentation-sync.service';
 import { DisplayScreen, ProjectionWindowService } from '../../core/services/projection-window.service';
+import { APP_VERSION } from '../../../environments/version';
 import { BrandLogoComponent } from '../../shared/brand-logo/brand-logo.component';
 import { IconComponent } from '../../shared/icon/icon.component';
 import { SlideProgressDirective } from '../../shared/slide-progress/slide-progress.directive';
@@ -95,6 +96,14 @@ export class PresenterComponent implements OnInit {
   protected readonly announcements = inject(AnnouncementsService);
   protected readonly familyPrayer = inject(FamilyPrayerService);
   protected readonly language = inject(LanguageService);
+
+  /** Versión publicada (la misma del pie de la web): qué código corre en la consola. */
+  protected readonly appVersion = APP_VERSION;
+
+  /** Fecha de compilación en el idioma activo («29 nov. 2026, 08:28»). */
+  protected readonly builtAt = computed(() =>
+    new Date(APP_VERSION.builtAt).toLocaleString(this.language.current(), { dateStyle: 'medium', timeStyle: 'short' }),
+  );
   private readonly sanitizer = inject(DomSanitizer);
   private readonly zone = inject(NgZone);
   private readonly translate = inject(TranslateService);

@@ -229,6 +229,14 @@ ecran» → «Arată ora» (`PresentationDisplayService.showClock`, preferencia
 vista fija `solo` (ni, por tanto, en el PDF de las familias). Un `setInterval`
 de 1 s fuera de Angular, alineado con el cambio de segundo.
 
+## Versión en la consola (29/11/2026)
+
+Junto a «Proiecție», bajo el título de la barra: `v2.3.29` (+ si se compiló
+con cambios sin commitear), la misma de `APP_VERSION` que el pie de la web.
+Al pasar el ratón o enfocarla con el teclado, un panel propio (`.build`,
+no el `title` nativo: tardaba y no se veía) con compilación, revisión y fecha. Sirve para saber
+qué código corre en el ordenador del templo.
+
 ## Idioma de la consola y la proyección (10/10/2026)
 
 Selector `RO | ES` en la barra superior del panel, entre los chips de estado y

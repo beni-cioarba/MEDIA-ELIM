@@ -6,7 +6,31 @@
       <span class="bar__sep" aria-hidden="true"></span>
       <div class="bar__titles">
         <h1 class="bar__title">{{ 'presenter.title' | translate }}</h1>
-        <p class="bar__subtitle">{{ 'presenter.subtitle' | translate }}</p>
+        <p class="bar__subtitle">
+          {{ 'presenter.subtitle' | translate }}
+          <!-- La versión, como en el pie de la web («+» = con cambios sin
+               commitear). El detalle sale en un panel propio al pasar el
+               ratón o al enfocarla con el teclado (el `title` nativo tarda,
+               recorta y no se ve con teclado). -->
+          <span class="bar__version" tabindex="0" aria-describedby="console-build">
+            v{{ appVersion.release }}{{ appVersion.dirty ? '+' : '' }}
+            <span class="build" id="console-build" role="tooltip">
+              <span class="build__title">{{ 'footer.version' | translate }}</span>
+              <span class="build__row">
+                <span>{{ 'footer.build' | translate }}</span>
+                <b>{{ appVersion.build }}</b>
+              </span>
+              <span class="build__row">
+                <span>{{ 'footer.commit' | translate }}</span>
+                <b>{{ appVersion.commit }}{{ appVersion.dirty ? '+' : '' }}</b>
+              </span>
+              <span class="build__row">
+                <span>{{ 'footer.built_at' | translate }}</span>
+                <b>{{ builtAt() }}</b>
+              </span>
+            </span>
+          </span>
+        </p>
       </div>
     </div>
 
