@@ -1,7 +1,8 @@
-import { Injectable, inject } from '@angular/core';
+import { Injectable, computed, inject } from '@angular/core';
 import { TranslateService } from '@ngx-translate/core';
-import { PRAYER_CAUSES, PrayerCause } from '../prayer-causes.config';
-import { parseIsoDate } from '../util/iso-date';
+import { PRAYER_CAUSES, PrayerCause, WeeklyPrayerFocus } from '../prayer-causes.config';
+import { formatIsoRange, parseIsoDate, startOfDay, toIsoDate } from '../util/iso-date';
+import { ClockService } from './clock.service';
 
 /** Causa con personas, tal como viene de la lista. */
 type CauseWithPeople = PrayerCause & { readonly people: readonly string[] };
@@ -38,11 +39,13 @@ function namedCause(cause: CauseWithPeople): NamedPrayerCause {
  * que se lee —por nombre y por intención— para que la web y la proyección
  * pinten lo mismo con la misma jerarquía.
  *
- * No depende del reloj: la lista no caduca, se revisa a mano (`updatedOn`).
+ * La lista no caduca, se revisa a mano (`updatedOn`). Sólo la «cauza
+ * săptămânii» depende del reloj: se ve entre sus fechas y luego desaparece.
  */
 @Injectable({ providedIn: 'root' })
 export class PrayerCausesService {
   private readonly translate = inject(TranslateService);
+  private readonly clock = inject(ClockService);
 
   readonly list = PRAYER_CAUSES;
 
@@ -57,6 +60,21 @@ export class PrayerCausesService {
   );
 
   readonly hasCauses = PRAYER_CAUSES.causes.length > 0;
+
+  private readonly today = computed(() => toIsoDate(startOfDay(new Date(this.clock.now()))));
+
+  /** La causa de esta semana (con su título), o `null` fuera de fechas. */
+  readonly weekly = computed<(WeeklyPrayerFocus & { readonly title: string }) | null>(() => {
+    const today = this.today();
+    const focus = (PRAYER_CAUSES.weekly ?? []).filter((w) => w.from <= today && today <= w.to).at(-1);
+    const cause = focus && PRAYER_CAUSES.causes.find((c) => c.id === focus.causeId);
+    return focus && cause ? { ...focus, title: cause.title } : null;
+  });
+
+  /** «30 noiembrie – 6 decembrie 2026», localizado. */
+  formatWeek(focus: WeeklyPrayerFocus): string {
+    return formatIsoRange(this.lang(), focus.from, focus.to);
+  }
 
   /** «28 septembrie 2026», localizado. */
   formatUpdated(): string {

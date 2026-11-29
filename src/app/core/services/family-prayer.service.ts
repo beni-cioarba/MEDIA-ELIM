@@ -70,6 +70,8 @@ export interface PrayerFamilyView {
   readonly initials: string;
   readonly children: readonly string[];
   readonly message: readonly string[];
+  /** Lista de deseos detrás del mensaje (vacía si escribieron en párrafos). */
+  readonly wishes: readonly string[];
   readonly verse: PrayerVerse | null;
   readonly photo: PrayerPhotoView | null;
 }
@@ -280,6 +282,7 @@ function toFamilyView(
     initials: `${family.surname[0] ?? ''}${family.names[0] ?? ''}`.toUpperCase(),
     children: family.children ?? [],
     message: family.message ?? [],
+    wishes: family.wishes ?? [],
     verse: family.verse ?? null,
     photo,
   };

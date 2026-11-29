@@ -185,7 +185,7 @@ export class FamilyCardComponent {
   /** Mensaje largo: en proyección la foto cede ancho al texto (`.fcard--long`). */
   protected get longText(): boolean {
     const chars =
-      this.family.message.reduce((total, paragraph) => total + paragraph.length, 0) +
+      [...this.family.message, ...this.family.wishes].reduce((total, paragraph) => total + paragraph.length, 0) +
       (this.family.verse?.text.length ?? 0);
     return chars > LONG_TEXT_CHARS;
   }

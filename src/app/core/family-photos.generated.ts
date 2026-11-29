@@ -74,4 +74,9 @@ export const FAMILY_PHOTOS: Readonly<Record<string, FamilyPhotoManifestEntry>> =
   '2026-11-22/cristea-daniel-laura': { width: 1360, height: 1156, variants: [[480, 480], [960, 960], [1360, 1360]] },
   '2026-11-22/cristea-vasile-dina': { width: 640, height: 503, variants: [[480, 480], [640, 640]] },
   '2026-11-22/cucu-dumitru-ana': { width: 1200, height: 1600, variants: [[480, 360], [960, 720], [1600, 1200]] },
+  '2026-11-29/curtusan-alexandru-maria': { width: 929, height: 727, variants: [[480, 480], [929, 929]] },
+  '2026-11-29/cuth-adrian-anca': { width: 809, height: 1037, variants: [[480, 374], [960, 749], [1037, 809]] },
+  '2026-11-29/daniluc-oliviu-anca': { width: 1345, height: 1345, variants: [[480, 480], [960, 960], [1345, 1345]] },
+  '2026-11-29/deac-david-amelia': { width: 775, height: 1228, variants: [[480, 303], [960, 606], [1228, 775]] },
+  '2026-11-29/dobre-silviu-marilena': { width: 886, height: 842, variants: [[480, 480], [886, 886]] },
 };

@@ -165,6 +165,41 @@ app-family-card {
   color: var(--c-text);
 }
 
+// Deseos en lista («Dorința noastră este ca: – … – …»): la misma letra que
+// el mensaje, sangría francesa y un punto de oro como viñeta (el oro marca
+// la estructura, no compite con el texto). Entre puntos, menos aire que
+// entre párrafos: es una sola idea en partes.
+.fcard__wishes {
+  display: grid;
+  gap: var(--sp-2);
+  max-width: 62ch;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.fcard__wish {
+  --wish-lh: 1.55;
+  position: relative;
+  padding-left: 1.25em;
+  font-size: var(--fs-body-lg);
+  line-height: var(--wish-lh);
+  text-wrap: pretty;
+  color: var(--c-text);
+
+  // Centrado en la primera línea, sea cual sea el cuerpo.
+  &::before {
+    content: '';
+    position: absolute;
+    left: 0.15em;
+    top: calc(var(--wish-lh) * 0.5em - 0.19em);
+    width: 0.38em;
+    height: 0.38em;
+    border-radius: 50%;
+    background: var(--c-gold);
+  }
+}
+
 // Cita: serif (el único sitio junto al wordmark donde va Playfair) y la
 // referencia en versalitas. En la web conserva el filete de cita.
 .fcard__verse {
@@ -414,6 +449,7 @@ app-family-card {
     // foto), no desde donde empieza la línea, y junto a la foto dejaba 46 px:
     // todo el texto caía por debajo. La medida la acota la ficha menos la foto.
     .fcard__message,
+    .fcard__wishes,
     .fcard__verse-text,
     .fcard__prompt {
       max-width: none;
@@ -613,6 +649,22 @@ app-family-card {
     font-size: text-fit(var(--pj-fs-body));
     line-height: 1.42;
     color: rgba(255, 255, 255, 0.88);
+  }
+
+  // Deseos: la voz del mensaje, con el punto en oro suave.
+  .fcard__wishes {
+    gap: fit(calc(var(--pj-u) * 1.2));
+    max-width: 34em;
+  }
+
+  .fcard__wish {
+    --wish-lh: 1.36;
+    font-size: text-fit(var(--pj-fs-body));
+    color: rgba(255, 255, 255, 0.88);
+
+    &::before {
+      background: var(--c-gold-soft);
+    }
   }
 
   // Con mensaje, el versículo es el cierre: un escalón por debajo del

@@ -44,6 +44,12 @@ export interface PrayerFamily {
   readonly children?: readonly string[];
   /** Motivo de oración o mensaje, un párrafo por elemento. */
   readonly message?: readonly string[];
+  /**
+   * Deseos o motivos que la familia manda **como lista** («Dorința noastră
+   * este ca: – … – …»). Van detrás del mensaje, cuyo último párrafo los
+   * introduce. Un punto por elemento, tal como lo escriben.
+   */
+  readonly wishes?: readonly string[];
   readonly verse?: PrayerVerse;
   /**
    * Ajustes manuales de la foto. **Sólo para una foto que se sale de lo
@@ -813,6 +819,80 @@ export const FAMILY_PRAYER_WEEKS: readonly PrayerWeek[] = [
           'Mulțumim pentru încercări și mulțumim pentru dragostea, bunătatea și credincioșia Lui față de noi și copiii noștri.',
           'Dorința noastră este ca cei trei copii ai noștri, Adela, Lavinia și Ionuț, cu toți copiii lor, să fie mântuiți, însă și pentru noi, ca să ne putem duce mântuirea până la capăt.',
         ],
+      },
+    ],
+  },
+  {
+    number: 13,
+    presentedOn: '2026-11-29',
+    // Orden alfabético: Curtușan antes que Cuth («r» < «t»).
+    families: [
+      {
+        id: 'curtusan-alexandru-maria',
+        surname: 'Curtușan',
+        names: 'Alexandru și Maria',
+        children: ['Alex', 'Ruben'],
+        message: [
+          'Mulțumim Domnului pentru mila, îndurarea și pentru bunătatea Sa nespus de mare față de noi și casa noastră.',
+          'Dorința noastră este ca Domnul să umple casa noastră cu prezența Lui și Duhul Său să ne umple inimile de bucuria mântuirii.',
+        ],
+        // Sólo la referencia («Psalmul 20;7-8»); el pasaje va completo (Cornilescu).
+        verse: {
+          text: 'Unii se bizuie pe carele lor, alții pe caii lor, dar noi ne bizuim pe Numele Domnului, Dumnezeului nostru. Ei se îndoaie și cad, dar noi ne ridicăm și rămânem în picioare.',
+          reference: 'Psalmul 20:7-8',
+        },
+      },
+      {
+        id: 'cuth-adrian-anca',
+        surname: 'Cuth',
+        names: 'Adrian și Anca',
+        children: ['Mathias', 'Eunice'],
+        // Sólo la referencia; el pasaje va completo (Cornilescu).
+        verse: {
+          text: 'Îmi pusesem nădejdea în Domnul, și El S-a plecat spre mine, mi-a ascultat strigătele. M-a scos din groapa pieirii, din fundul mocirlei; mi-a pus picioarele pe stâncă și mi-a întărit pașii.',
+          reference: 'Psalmul 40:1-2',
+        },
+      },
+      {
+        id: 'daniluc-oliviu-anca',
+        surname: 'Daniluc',
+        names: 'Oliviu și Anca',
+        children: ['Emanuel', 'Ionatan', 'Iosua', 'Rut', 'Sefora', 'Abigail Salome', 'Sophia'],
+        // Lo mandaron como lista de deseos: la entrada y un punto por deseo.
+        message: ['Dorința noastră este ca:'],
+        wishes: [
+          'Domnul să facă să lumineze fața Lui peste noi!',
+          'Domnul să ne călăuzească în tot adevărul!',
+          'Domnul să fie necurmat înaintea ochilor noștri!',
+          'Domnul să ne facă niște buni ispravnici ai harului lui Dumnezeu!',
+        ],
+      },
+      {
+        id: 'deac-david-amelia',
+        surname: 'Deac',
+        names: 'David și Amelia',
+        message: [
+          'Îi mulțumim lui Dumnezeu că este cu noi și ne poartă de grijă. Îi suntem recunoscători pentru tot ce ne dă, știind că toate vin din mâna Lui. Dorința noastră este să rămânem lângă El și să continuăm împreună pe calea aceasta care duce în cer.',
+        ],
+        verse: {
+          text: 'Mulțumiți lui Dumnezeu pentru toate lucrurile, căci aceasta este voia lui Dumnezeu, în Hristos Isus, cu privire la voi.',
+          reference: '1 Tesaloniceni 5:18',
+        },
+      },
+      {
+        id: 'dobre-silviu-marilena',
+        surname: 'Dobre',
+        names: 'Silviu și Marilena',
+        children: ['Luis David', 'Irene Daniela', 'Amelia Maria'],
+        message: [
+          'Mulțumim Domnului că a lucrat în familia noastră și că ne-a trecut biruitori peste încercările vieții.',
+          'Dorim în continuare ca mâna Lui să păzească familia noastră, să ne ajute să-L slujim cu toată inima și să rămânem strâns uniți în dragostea Sa.',
+        ],
+        // Sólo la referencia («Isaia 12:2»); el versículo va completo (Cornilescu).
+        verse: {
+          text: 'Iată, Dumnezeu este izbăvirea mea, voi fi plin de încredere și nu mă voi teme de nimic; căci Domnul Dumnezeu este tăria mea și pricina laudelor mele, și El m-a mântuit.',
+          reference: 'Isaia 12:2',
+        },
       },
     ],
   },

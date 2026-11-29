@@ -73,16 +73,25 @@
             <p class="fcard__message">{{ paragraph }}</p>
           }
 
+          <!-- Deseos mandados como lista: el párrafo de arriba los introduce. -->
+          @if (family.wishes.length > 0) {
+            <ul class="fcard__wishes" role="list">
+              @for (wish of family.wishes; track $index) {
+                <li class="fcard__wish">{{ wish }}</li>
+              }
+            </ul>
+          }
+
           @if (family.verse; as verse) {
             <!-- Sin mensaje, el versículo ES el contenido: sube a cuerpo de texto. -->
-            <figure class="fcard__verse" [class.fcard__verse--solo]="family.message.length === 0">
+            <figure class="fcard__verse" [class.fcard__verse--solo]="family.message.length === 0 && family.wishes.length === 0">
               <blockquote class="fcard__verse-text">{{ verse.text }}</blockquote>
               <figcaption class="fcard__verse-ref">{{ verse.reference }}</figcaption>
             </figure>
           }
 
           <!-- Aún sin mensaje: una invitación a orar, no un hueco. -->
-          @if (family.message.length === 0 && !family.verse) {
+          @if (family.message.length === 0 && family.wishes.length === 0 && !family.verse) {
             <p class="fcard__prompt">{{ 'family_prayer.pray_prompt' | translate: { name: family.fullName } }}</p>
           }
 

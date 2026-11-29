@@ -122,7 +122,9 @@ saturar la página, y un índice como el de la confesión de fe.
 2. `src/app/core/family-prayer.config.ts` → nuevo `PrayerWeek`
    (`number`, `presentedOn`, `families`) **en el orden del resumen** (es el
    orden de las diapositivas). Por familia: `surname`, `names`, `children`,
-   `message` (un párrafo por elemento), `verse` `{ text, reference }` y
+   `message` (un párrafo por elemento), `wishes` (si mandan una **lista**:
+   «Dorința noastră este ca: – … – …»; la entrada va como último párrafo de
+   `message` y cada punto en `wishes`), `verse` `{ text, reference }` y
    `single: true` si es una persona sola. La foto no se declara: la aporta el
    manifiesto por `<domingo>/<id>`.
 3. Texto: en rumano tal como lo escribe la familia; **sólo** se corrigen
@@ -262,6 +264,12 @@ a ~480 px, ampliada. `sizes` sale de la maquetación (`FamilyCardComponent.sizes
     = encoge con `--fit` pero crece como mucho × 1,15; si el panel crece a
     1,4 el sobrante va a los espaciados, no a la letra (el mensaje no
     compite con el apellido).
+  - **Lista de deseos** (`wishes`, 29/11/2026, Daniluc): detrás del párrafo
+    que la introduce, a la misma letra que el mensaje, sangría francesa y un
+    punto de oro (web `--c-gold`, proyección `--c-gold-soft`) centrado en la
+    primera línea; entre puntos menos aire que entre párrafos. Antes iban
+    como párrafos sueltos y la entrada «…este ca:» quedaba colgando.
+    En la portada el extracto une la entrada y el primer deseo.
   - «Copiii:» atenuado y peso normal (como «Familia»); los nombres de los
     niños en blanco 600, `text-wrap: balance`. Entre etiqueta y nombres va
     `&ngsp;` (Angular borra el espacio entre dos elementos).

@@ -248,11 +248,16 @@ export class HomeComponent {
 
   /**
    * Motivo de oración en una frase para la tarjeta: el primer párrafo del
-   * mensaje o, si la familia sólo dejó un versículo, el versículo. La ficha
-   * completa está a un clic.
+   * mensaje o, si la familia sólo dejó un versículo, el versículo. Si el
+   * mensaje es sólo la entrada de una lista («Dorința noastră este ca:»),
+   * va con el primer deseo. La ficha completa está a un clic.
    */
   protected prayerExcerpt(family: PrayerFamilyView): string {
-    return family.message[0] ?? family.verse?.text ?? '';
+    const first = family.message[0];
+    if (first?.endsWith(':') && family.wishes.length > 0) {
+      return `${first} ${family.wishes[0]}`;
+    }
+    return first ?? family.wishes[0] ?? family.verse?.text ?? '';
   }
 
   /** Primeros ministerios a modo de aperitivo de la página de liderazgo. */
