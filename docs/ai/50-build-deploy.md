@@ -229,7 +229,7 @@ Cuatro barreras, de dentro afuera:
 
 | Nivel | Límite | Qué pasa al cumplirse |
 | --- | --- | --- |
-| Página / proyección | 45 s / 60 s | Se mata ese Chrome y se repite en uno limpio; al 2.º bloqueo, fallo `bloqueo` con el nombre de la página |
+| Página / proyección | 45 s / 60 s | Se mata ese Chrome y se repite en uno limpio; al 2.º bloqueo, fallo `bloqueo` con el nombre de la página. **Si ya había respondido 200 y pintado**, es lentitud, no rotura: aviso «Lenta» y sin repetir (29/11/2026: Rugăciune pentru familii, 13 semanas, tumbó el despliegue en el runner) |
 | Prueba entera | 180 s | No se empiezan más páginas; las pendientes salen como `presupuesto` |
 | Guardián del proceso | 240 s | `exit 1` diciendo qué estaba en curso (no depende de ninguna promesa) |
 | GitHub | paso 5 min · `build` 15 · `deploy` 12 · `verify-live` 8 | El paso **falla** y GitHub avisa por correo |

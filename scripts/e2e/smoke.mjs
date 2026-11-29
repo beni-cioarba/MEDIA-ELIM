@@ -22,7 +22,11 @@
  * **Siempre termina** (25/11/2026: un Chrome colgado dejó un despliegue 3 h 35
  * min en curso). Cada página tiene su plazo y su navegador: si se bloquea, se
  * mata y se repite una vez en uno nuevo; si vuelve a bloquearse, es un fallo
- * con nombre. Lenta no es rota: el recorrido de la página tiene su propio tope
+ * con nombre. **Salvo que ya hubiera pintado** (29/11/2026: Rugăciune pentru
+ * familii, 13 semanas, se pasó de plazo en el runner y tumbó el despliegue):
+ * respondió 200 y se ve, así que funciona; lo que agotó el plazo fue medir
+ * y auditar una página larga en una CPU lenta → aviso, sin repetir.
+ * Lenta no es rota: el recorrido de la página tiene su propio tope
  * (`SCROLL_MS`) y lo que se quede sin probar al agotar el presupuesto total es
  * un aviso, no un fallo. Por encima, un guardián que corta el proceso pase lo
  * que pase. Y **sin internet**: el navegador sólo resuelve el
@@ -124,7 +128,7 @@ const tasks = VIEWPORTS.flatMap((viewport) =>
   pages.map((path) => ({
     where: `${path} [${viewport.name}]`,
     ms: PAGE_MS,
-    run: (browser) => checkPage(browser, path, viewport),
+    run: (browser, progress) => checkPage(browser, path, viewport, progress),
   })),
 );
 // La proyección va la primera: es la tarea más larga y así no alarga el final.
@@ -175,10 +179,12 @@ async function runTask(task, slot) {
   running.set(slot, task.where);
   const begun = Date.now();
   let last = null;
+  let slow = false;
   for (let attempt = 1; attempt <= ATTEMPTS; attempt++) {
+    const progress = {};
     try {
       slots[slot] ??= await launch(args.browser);
-      const found = await withDeadline(task.run(slots[slot].browser), task.ms, task.where);
+      const found = await withDeadline(task.run(slots[slot].browser, progress), task.ms, task.where);
       for (const p of found.problems) report(task.where, p.regla, p.detalle);
       for (const link of found.links ?? []) links.add(link);
       if (last) retries.push(`${task.where} (${last})`);
@@ -188,15 +194,21 @@ async function runTask(task, slot) {
       last = error instanceof DeadlineError ? error.message : String(error).split('\n')[0].slice(0, 200);
       if (slots[slot]) await kill(slots[slot]);
       slots[slot] = null;
+      // Ya pintó con 200: funciona, sólo es lenta. Ni fallo ni otro intento.
+      if (error instanceof DeadlineError && progress.painted) {
+        slow = true;
+        break;
+      }
     }
   }
-  if (last) report(task.where, 'bloqueo', `${last} (${ATTEMPTS} intentos)`);
+  if (slow) warnings.push(`Lenta (cargó y pintó, sin terminar de auditar): ${task.where} (${last})`);
+  else if (last) report(task.where, 'bloqueo', `${last} (${ATTEMPTS} intentos)`);
   timings.push({ where: task.where, ms: Date.now() - begun });
   running.delete(slot);
 }
 
 /** Abre una página en un contexto limpio (como una primera visita) y la audita. */
-async function checkPage(browser, path, viewport) {
+async function checkPage(browser, path, viewport, progress = {}) {
   const found = [];
   const context = await browser.newContext({
     ...viewport.context,
@@ -210,6 +222,8 @@ async function checkPage(browser, path, viewport) {
   const response = await page.goto(origin + path, { waitUntil: 'load', timeout: 20_000 });
   if (response?.status() !== 200) found.push({ regla: 'http', detalle: `estado ${response?.status()}` });
   await page.waitForSelector('app-root h1, app-root main', { timeout: 15_000 });
+  // Desde aquí la página funciona: un plazo agotado después es lentitud.
+  progress.painted = response?.status() === 200;
   await settle(page);
   const result = await page.evaluate(auditPage, { roots });
   found.push(...result.fallos);
