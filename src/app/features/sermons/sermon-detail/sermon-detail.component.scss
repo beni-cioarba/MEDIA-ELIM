@@ -313,6 +313,157 @@
   color: var(--c-text);
 }
 
+// Cargo del invitado, junto a su nombre.
+.sd__role {
+  font-weight: 400;
+  color: var(--c-muted);
+
+  &::before {
+    content: '·';
+    margin-inline-end: var(--sp-2);
+  }
+}
+
+// «Partea 2 din 2» en la línea de arriba del título.
+.sd__part {
+  padding: 1px 8px;
+  border-radius: var(--r-pill);
+  background: var(--c-veil-strong);
+  color: var(--c-primary);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+}
+
+// Partes del directo, bajo el vídeo: la actual marcada.
+.sd__parts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-1) var(--sp-2);
+  margin: 0;
+  font-size: var(--fs-xs);
+  color: var(--c-muted);
+
+}
+
+.sd__parts-label {
+  font-weight: 600;
+}
+
+.sd__part-link {
+  padding: 2px 8px;
+  border: 1px solid var(--c-hairline-strong);
+  border-radius: var(--r-pill);
+  color: var(--c-primary);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+
+  &:hover {
+    border-color: var(--c-primary);
+  }
+
+  &.is-current {
+    border-color: var(--c-primary);
+    background: var(--c-primary);
+    color: var(--c-on-primary);
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+}
+
+// Título de bloque con una acción a la derecha («Copiază schița»).
+.sd__h2row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  margin: 0 0 var(--sp-4);
+  border-bottom: 1px solid var(--c-hairline);
+
+  .sd__h2 {
+    margin: 0;
+    border: 0;
+  }
+}
+
+.sd__mini {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 2rem;
+  margin-bottom: var(--sp-1);
+  padding: 0 var(--sp-3);
+  border: 0;
+  border-radius: var(--r-pill);
+  background: none;
+  color: var(--c-primary);
+  font: inherit;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  cursor: pointer;
+
+  app-icon {
+    color: var(--c-gold-deep);
+  }
+
+  &:hover {
+    background: var(--c-veil);
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+}
+
+// Enlace a este apartado: discreto (aparece entero al pasar o con foco;
+// en táctil, siempre a media opacidad).
+.sd__sec-link {
+  display: inline-grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  margin-inline-start: auto;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--c-muted);
+  font-size: 0.9rem;
+  cursor: pointer;
+  opacity: 0.55;
+
+  @include motion-safe {
+    transition: opacity var(--mo-fast) ease;
+  }
+
+  &:hover,
+  &:focus-visible,
+  &.is-done {
+    opacity: 1;
+    background: var(--c-veil);
+    color: var(--c-primary);
+  }
+
+  &.is-done {
+    color: var(--c-success-text);
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+}
+
+.sd__sec:hover .sd__sec-link {
+  opacity: 1;
+}
+
+.sd__person--guest:hover {
+  border-color: var(--c-hairline);
+  box-shadow: none;
+}
+
 .sd__avatar {
   --avatar-size: 1.75rem;
   border-radius: 50%;

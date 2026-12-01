@@ -52,7 +52,7 @@ const YT_ORIGIN = 'https://www.youtube-nocookie.com';
           (load)="listen()"
         ></iframe>
       } @else {
-        <button type="button" class="player__facade" (click)="seek(start())" [attr.aria-label]="('sermons.play' | translate) + ': ' + title()">
+        <button type="button" class="player__facade" (click)="seek(from() ?? start())" [attr.aria-label]="('sermons.play' | translate) + ': ' + title()">
           @if (cover()) {
             <!-- Portada propia (mensaje que no es el principal del programa):
                  la miniatura del vídeo es la de la predicación y confundiría. -->
@@ -73,7 +73,11 @@ const YT_ORIGIN = 'https://www.youtube-nocookie.com';
           <span class="player__cta">
             <span class="player__icon"><app-icon name="play" /></span>
             <span class="player__label">
-              <strong>{{ 'sermons.play' | translate }}</strong>
+              @if (from(); as f) {
+                <strong>{{ 'sermons.play_at' | translate: { time: clock(f) } }}</strong>
+              } @else {
+                <strong>{{ 'sermons.play' | translate }}</strong>
+              }
               <span>{{ clock(start()) }} – {{ clock(end()) }} · {{ 'sermons.minutes' | translate: { n: minutes() } }}</span>
             </span>
           </span>
@@ -84,6 +88,8 @@ const YT_ORIGIN = 'https://www.youtube-nocookie.com';
          sistema, que algunos navegadores bloquean (los de dentro de otras apps,
          el iPhone, la vista previa de escritorio). -->
     <div class="player__bar">
+      <!-- A la izquierda, lo que ponga la página (las partes de un directo partido). -->
+      <ng-content select="[playerBar]" />
       <button type="button" class="player__expand" (click)="expand()" [title]="'sermons.expand_title' | translate">
         <app-icon name="maximize" />{{ 'sermons.expand' | translate }}
       </button>
@@ -102,6 +108,8 @@ export class SermonPlayerComponent {
    * en los demás (îndemnuri) mostraría a otra persona y otro título.
    */
   readonly cover = input(false);
+  /** Arranque pedido por el enlace (`?t=`): la fachada dice «desde 1:36:16» y empieza ahí. */
+  readonly from = input<number | null>(null);
   /** Segundo actual del vídeo mientras suena. */
   readonly time = output<number>();
 

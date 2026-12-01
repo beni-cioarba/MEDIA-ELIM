@@ -19,5 +19,21 @@ export const SERMON_VIDEOS: Readonly<Record<string, SermonVideo>> = {
       "es": "Domina tu lengua"
     },
     "count": 3
+  },
+  "_yYfJLJifGU": {
+    "id": "2026-11-29-iertarea-care-aduce-putere",
+    "title": {
+      "ro": "Iertarea care aduce putere",
+      "es": "El perdón que da poder"
+    },
+    "count": 2
+  },
+  "LrXOuMtzRX8": {
+    "id": "2026-11-29-iertarea-care-aduce-putere",
+    "title": {
+      "ro": "Iertarea care aduce putere",
+      "es": "El perdón que da poder"
+    },
+    "count": 2
   }
 };

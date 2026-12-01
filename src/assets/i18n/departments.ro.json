@@ -50,7 +50,7 @@
         },
         "conferences": {
           "title": "Conferințe și seri speciale",
-          "text": "Întâlniri cu invitați, precum conferința «ANCORAT», cu mesaj și sesiuni de întrebări."
+          "text": "Întâlniri cu invitați, precum conferința „ANCORAT”, cu mesaj și sesiuni de întrebări."
         },
         "camp": {
           "title": "Tabere și ieșiri",
@@ -123,7 +123,7 @@
             },
             "heart": {
               "title": "O inimă din piese",
-              "text": "«Ești o piesă importantă pentru Dumnezeu»: la intrare, fiecare și-a colorat piesa lui."
+              "text": "„Ești o piesă importantă pentru Dumnezeu”: la intrare, fiecare și-a colorat piesa lui."
             },
             "table": {
               "title": "Masa de după",
@@ -154,7 +154,7 @@
                   },
                   "change": {
                     "label": "Defectele lui",
-                    "a": "«Lasă, că îl schimb eu.»",
+                    "a": "„Lasă, că îl schimb eu.”",
                     "b": "Nu ești centru de reabilitare. Ce n-au schimbat Dumnezeu, familia și biserica nu schimbi nici tu."
                   },
                   "escape": {
@@ -232,7 +232,7 @@
             },
             "close": {
               "title": "Lasă-L pe Dumnezeu să aibă ultimul cuvânt",
-              "text": "Tu nu știi cum va fi peste zece ani; Dumnezeu știe. Roagă-te cum s-a rugat el: «Doamne, alegerea asta e prea mare pentru mine. Implică-Te și, dacă trebuie, alege Tu în locul meu.»",
+              "text": "Tu nu știi cum va fi peste zece ani; Dumnezeu știe. Roagă-te cum s-a rugat el: „Doamne, alegerea asta e prea mare pentru mine. Implică-Te și, dacă trebuie, alege Tu în locul meu.”",
               "verse": "„Nu vă înjugați la un jug nepotrivit cu cei necredincioși. Căci ce legătură este între neprihănire și fărădelege? Sau cum poate sta împreună lumina cu întunericul?”",
               "ref": "2 Corinteni 6:14"
             }
@@ -240,11 +240,11 @@
         },
         "ancorat_2026": {
           "title": "ANCORAT · Conferința de tineret",
-          "lead": "Pe 26 septembrie sala s-a umplut de tineri pentru conferința «ANCORAT». Fratele Daniel Popa (Timișoara) a adus mesajul, iar seara a continuat cu întrebări și răspunsuri deschise.",
+          "lead": "Pe 26 septembrie sala s-a umplut de tineri pentru conferința „ANCORAT”. Fratele Daniel Popa (Timișoara) a adus mesajul, iar seara a continuat cu întrebări și răspunsuri deschise.",
           "points": {
             "message": {
               "title": "Mesajul",
-              "text": "«Lepădat sau ancorat?»: David și Goliat, două școli și trei oglinzi. Rezumatul, mai jos."
+              "text": "„Lepădat sau ancorat?”: David și Goliat, două școli și trei oglinzi. Rezumatul, mai jos."
             },
             "qa": {
               "title": "Întrebări și răspunsuri",
@@ -252,7 +252,7 @@
             },
             "wall": {
               "title": "Zidul ancorei",
-              "text": "«Dumnezeu este ancora mea atunci când…» — fiecare și-a scris răspunsul."
+              "text": "„Dumnezeu este ancora mea atunci când…” — fiecare și-a scris răspunsul."
             },
             "sunday": {
               "title": "Duminică, evanghelizare",
@@ -263,7 +263,7 @@
             "text": "„Nădejdea aceasta o avem ca o ancoră a sufletului, tare și neclintită.”",
             "ref": "Evrei 6:19"
           },
-          "caption": "Intrarea: zidul «Dumnezeu este ancora mea atunci când…»",
+          "caption": "Intrarea: zidul „Dumnezeu este ancora mea atunci când…”",
           "sermon": {
             "eyebrow": "Din predică",
             "passage": "1 Samuel 17:23–37",
@@ -280,7 +280,7 @@
                   "looks": {
                     "label": "Ce contează",
                     "a": "Statura, înfățișarea, eticheta. L-a impresionat chiar și pe Samuel.",
-                    "b": "Inima: «Omul se uită la ce izbește ochii, dar Domnul se uită la inimă.»"
+                    "b": "Inima: „Omul se uită la ce izbește ochii, dar Domnul se uită la inimă.”"
                   },
                   "invest": {
                     "label": "Pe ce se sprijină",
@@ -290,17 +290,17 @@
                   "battle": {
                     "label": "În fața lui Goliat",
                     "a": "Ședințe și antrenamente: 40 de zile de frică și nimeni nu iese la luptă.",
-                    "b": "Iese la luptă, deși toți îl văd «un copil»: vine să lupte, nu să discute."
+                    "b": "Iese la luptă, deși toți îl văd „un copil”: vine să lupte, nu să discute."
                   },
                   "words": {
                     "label": "Cu vorbele",
-                    "a": "Le cheltuiește pe batjocură: «Îți cunosc mândria…»",
+                    "a": "Le cheltuiește pe batjocură: „Îți cunosc mândria…”",
                     "b": "Puține cu fratele lui; multe în fața lui Goliat și în rugăciune."
                   },
                   "fall": {
                     "label": "Când greșește",
                     "a": "Nu recunoaște niciodată.",
-                    "b": "«Am păcătuit»: cere o inimă curată (Psalmul 51)."
+                    "b": "„Am păcătuit”: cere o inimă curată (Psalmul 51)."
                   },
                   "verdict": {
                     "label": "Ce spune Dumnezeu",
@@ -315,12 +315,12 @@
                 "items": {
                   "family": {
                     "title": "Oglinda familiei",
-                    "text": "«Noi te știm»: porecle, etichete, «du-te la oi». David nu s-a certat cu Eliab: s-a întors și a vorbit cu altul.",
+                    "text": "„Noi te știm”: porecle, etichete, „du-te la oi”. David nu s-a certat cu Eliab: s-a întors și a vorbit cu altul.",
                     "note": "O treci prin smerenie"
                   },
                   "others": {
                     "title": "Oglinda celor din jur",
-                    "text": "Saul: «Nu poți, ești un copil.» Omul ancorat nu se răzvrătește, dar nici nu renunță la ce i-a încredințat Dumnezeu.",
+                    "text": "Saul: „Nu poți, ești un copil.” Omul ancorat nu se răzvrătește, dar nici nu renunță la ce i-a încredințat Dumnezeu.",
                     "note": "Mergi după regulile Cuvântului"
                   },
                   "god": {
@@ -339,7 +339,7 @@
                   },
                   "invest": {
                     "title": "Lasă-L pe Dumnezeu să investească în tine",
-                    "text": "Lumea spune «investește în tine». Ce a pus Dumnezeu în tine este ca să-I onoreze Numele."
+                    "text": "Lumea spune „investește în tine”. Ce a pus Dumnezeu în tine este ca să-I onoreze Numele."
                   },
                   "energy": {
                     "title": "Păzește-ți energia și vorbele",
@@ -347,7 +347,7 @@
                   },
                   "hope": {
                     "title": "Fii un reper pentru ceilalți",
-                    "text": "«Nimeni să nu-și piardă nădejdea» (v. 32). Nădejdea e încrederea că Dumnezeu împlinește ce a promis."
+                    "text": "„Nimeni să nu-și piardă nădejdea” (v. 32). Nădejdea e încrederea că Dumnezeu împlinește ce a promis."
                   },
                   "glory": {
                     "title": "Lupta e a Domnului, și lauda tot a Lui",

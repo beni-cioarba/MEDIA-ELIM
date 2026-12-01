@@ -58,8 +58,11 @@ export function loadPrograms(dir = DATA_DIR) {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(p.date ?? '')) fail('date', 'formato YYYY-MM-DD');
     if (p.id && p.date && !p.id.startsWith(p.date)) fail('id', 'empieza por la fecha');
     if (!SERVICES.includes(p.service)) fail('service', `uno de ${SERVICES.join(', ')}`);
-    if (!/^[\w-]{11}$/.test(p.youtubeId ?? '')) fail('youtubeId', '11 caracteres');
-    if (!(p.durationS > 0)) fail('durationS', 'segundos del vídeo (> 0)');
+    if (!Array.isArray(p.videos) || !p.videos.length) fail('videos', 'al menos un vídeo ({ youtubeId, durationS })');
+    for (const [k, v] of (p.videos ?? []).entries()) {
+      if (!/^[\w-]{11}$/.test(v.youtubeId ?? '')) fail(`videos[${k}].youtubeId`, '11 caracteres');
+      if (!(v.durationS > 0)) fail(`videos[${k}].durationS`, 'segundos del vídeo (> 0)');
+    }
     if (!Array.isArray(p.messages) || !p.messages.length) fail('messages', 'al menos un mensaje');
 
     const ref = (path, code) => {
@@ -69,9 +72,16 @@ export function loadPrograms(dir = DATA_DIR) {
       const [from, to] = (verses ?? '').split('-').map(Number);
       if (to && to < from) fail(path, `«${code}»: el rango va al revés`);
     };
+    // Tipografía: ni caracteres de control (un reemplazo fallido dejó U+0001
+    // en lugar de las citas el 01/12/2026) ni comillas «» en rumano („…”).
+    const typo = (path, lang, s) => {
+      if (/[\u0000-\u0008\u000b-\u001f]/.test(s)) fail(`${path}.${lang}`, 'carácter de control en el texto');
+      if (lang === 'ro' && /[«»]/.test(s)) fail(`${path}.${lang}`, 'en rumano las comillas son „…”, no «…»');
+    };
     const text = (path, value) => {
       for (const lang of ['ro', 'es']) {
         if (typeof value?.[lang] !== 'string' || !value[lang].trim()) fail(`${path}.${lang}`, 'texto vacío');
+        else typo(path, lang, value[lang]);
       }
     };
     const list = (path, value, { optional = false } = {}) => {
@@ -80,7 +90,7 @@ export function loadPrograms(dir = DATA_DIR) {
         const items = value?.[lang];
         if (!Array.isArray(items) || !items.length || items.some((s) => typeof s !== 'string' || !s.trim())) {
           fail(`${path}.${lang}`, 'lista vacía o con textos vacíos');
-        }
+        } else items.forEach((s, i) => typo(`${path}[${i}]`, lang, s));
       }
       if (value?.ro?.length !== value?.es?.length) fail(path, `ro tiene ${value?.ro?.length} y es ${value?.es?.length}: deben coincidir`);
     };
@@ -97,7 +107,10 @@ export function loadPrograms(dir = DATA_DIR) {
         fail(`${at}.speaker.personId`, `«${m.speaker.personId}» no está en leadership.config.ts`);
       }
       if (!(m.startS >= 0 && m.endS > m.startS)) fail(`${at}.startS/endS`, 'startS < endS');
-      if (p.durationS && m.endS > p.durationS) fail(`${at}.endS`, `pasa del final del vídeo (${p.durationS} s)`);
+      const video = p.videos?.[m.video ?? 0];
+      if (!video) fail(`${at}.video`, `índice de una parte de \`videos\` (0–${(p.videos?.length ?? 1) - 1})`);
+      else if (m.endS > video.durationS) fail(`${at}.endS`, `pasa del final de su vídeo (${video.durationS} s)`);
+      if (m.speaker?.role) text(`${at}.speaker.role`, m.speaker.role);
       text(`${at}.title`, m.title);
       text(`${at}.bigIdea`, m.bigIdea);
       list(`${at}.summary`, m.summary);
@@ -144,6 +157,8 @@ export function loadPrograms(dir = DATA_DIR) {
 // ── Índice ────────────────────────────────────────────────────────────────
 
 const KIND_ORDER = { predica: 0, indemn: 1 };
+/** Mismo día, lo último primero: la seară va delante de la dimineața. */
+const SERVICE_ORDER = { seara: 0, special: 1, conferinta: 1, saptamana: 1, dimineata: 2 };
 
 /** Entradas de la lista: más recientes primero; en un programa, la predicación delante. */
 export function entriesOf(programs, profiles = new Set()) {
@@ -154,7 +169,8 @@ export function entriesOf(programs, profiles = new Set()) {
         programId: p.id,
         date: p.date,
         service: p.service,
-        youtubeId: p.youtubeId,
+        youtubeId: p.videos[m.video ?? 0].youtubeId,
+        part: p.videos.length > 1 ? { n: (m.video ?? 0) + 1, of: p.videos.length } : null,
         kind: m.kind,
         speaker: profiles.has(m.speaker.personId) ? { ...m.speaker, profile: true } : m.speaker,
         startS: m.startS,
@@ -165,7 +181,13 @@ export function entriesOf(programs, profiles = new Set()) {
         sections: m.outline.length,
       })),
     )
-    .sort((a, b) => b.date.localeCompare(a.date) || KIND_ORDER[a.kind] - KIND_ORDER[b.kind] || a.startS - b.startS);
+    .sort(
+      (a, b) =>
+        b.date.localeCompare(a.date) ||
+        SERVICE_ORDER[a.service] - SERVICE_ORDER[b.service] ||
+        KIND_ORDER[a.kind] - KIND_ORDER[b.kind] ||
+        a.startS - b.startS,
+    );
 }
 
 /** Ids con perfil propio (`/conducere/<id>`): el nombre del predicador enlaza a él. */
@@ -202,7 +224,11 @@ export function renderVideos(programs) {
   const videos = {};
   for (const p of [...programs].sort((a, b) => b.id.localeCompare(a.id))) {
     const main = p.messages.find((m) => m.kind === 'predica') ?? p.messages[0];
-    videos[p.youtubeId] = { id: `${p.date}-${main.slug}`, title: main.title, count: p.messages.length };
+    // Todas las partes llevan a los apuntes: la tarjeta del directo partido
+    // los encuentra por cualquiera de ellas.
+    for (const v of p.videos) {
+      videos[v.youtubeId] = { id: `${p.date}-${main.slug}`, title: main.title, count: p.messages.length };
+    }
   }
   return `// GENERADO por \`npm run predici:index\` (scripts/sermons.mjs). No editar a mano.
 // Vídeo de YouTube → sus apuntes en /predici (docs/ai/82-predici.md). Lo usan

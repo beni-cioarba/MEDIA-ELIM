@@ -13,8 +13,10 @@ import {
 import { DOCUMENT } from '@angular/common';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, RouterLink } from '@angular/router';
-import { TranslatePipe } from '@ngx-translate/core';
+import { TranslatePipe, TranslateService } from '@ngx-translate/core';
 import { map } from 'rxjs';
+import { writeToClipboard } from '../../../shared/copy-button/copy-button.component';
+import { sermonText } from '../sermon-text';
 import { bibleUrl, parseRef, refLabel } from '../../../core/bible/bible-refs';
 import { APP_PATHS } from '../../../core/navigation/app-paths';
 import { BreadcrumbTailService } from '../../../core/navigation/breadcrumb-tail.service';
@@ -116,6 +118,61 @@ export class SermonDetailComponent {
 
   protected readonly clock = formatClock;
 
+  // ── Enlace a un minuto (`?t=`) ────────────────────────────────────────
+  private readonly queryT = toSignal(
+    inject(ActivatedRoute).queryParamMap.pipe(map((q) => Number(q.get('t')) || null)),
+    { initialValue: null },
+  );
+  /** Segundo pedido por el enlace, si cae dentro del mensaje. */
+  protected readonly startAt = computed(() => {
+    const t = this.queryT();
+    const m = this.message();
+    return t !== null && t >= m.startS && t < m.endS ? Math.floor(t) : null;
+  });
+
+  // ── Partes del directo ────────────────────────────────────────────────
+  protected readonly videos = computed(() => this.data().program.videos);
+
+  // ── Copiar y compartir ────────────────────────────────────────────────
+  private readonly translate = inject(TranslateService);
+  /** Qué se acaba de copiar (`notes`, `outline` o el segundo de un apartado), para el «Copiat». */
+  protected readonly copied = signal<string | null>(null);
+  private copiedTimer: ReturnType<typeof setTimeout> | undefined;
+
+  /** Enlace a la página que arranca en el segundo `t`. */
+  protected linkAt(t: number): string {
+    return `${this.shareUrl()}?t=${Math.floor(t)}`;
+  }
+
+  /** Copia los apuntes, el esquema o el enlace a un apartado (`t`). */
+  protected async copy(what: 'notes' | 'outline' | number): Promise<void> {
+    const label = (key: string) => this.translate.instant(`sermons.${key}`) as string;
+    const text =
+      typeof what === 'number'
+        ? this.linkAt(what)
+        : sermonText(
+            this.message(),
+            {
+              lang: this.lang(),
+              when: `${this.date()} · ${label(`service.${this.entry().service}`)}`,
+              ref: (code) => this.refText(code),
+              labels: {
+                bigIdea: label('big_idea'),
+                summary: label('summary'),
+                outline: label('outline'),
+                takeaways: label('takeaways'),
+                questions: label('questions'),
+              },
+              url: this.shareUrl(),
+            },
+            what === 'outline',
+          );
+    if (!(await writeToClipboard(text))) return;
+    this.copied.set(String(what));
+    clearTimeout(this.copiedTimer);
+    this.copiedTimer = setTimeout(() => this.copied.set(null), 2200);
+  }
+
   constructor() {
     // Otro mensaje en la misma página (Angular la reutiliza): se olvida lo que
     // sonaba y el índice vuelve arriba.
@@ -134,6 +191,16 @@ export class SermonDetailComponent {
       seo.setOverride({ title: `${m.title[lang]} · ${m.speaker.name}`, description: m.bigIdea[lang] });
       breadcrumb.set(m.title[lang]);
     });
+    // Llegada por un enlace a un minuto: se lleva a la vista ese apartado.
+    effect(() => {
+      const t = this.startAt();
+      const view = this.document.defaultView;
+      if (t === null || !view) return;
+      const section = [...this.message().outline].reverse().find((s) => s.t <= t);
+      if (!section) return;
+      view.setTimeout(() => this.document.getElementById(`t-${section.t}`)?.scrollIntoView({ block: 'start' }), 60);
+    });
+
     // El apartado que suena, siempre a la vista dentro del índice (sólo se
     // desplaza la lista, nunca la página).
     effect(() => {

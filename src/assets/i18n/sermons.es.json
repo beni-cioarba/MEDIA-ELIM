@@ -62,6 +62,16 @@
     "speaker_indemn": "Quién dio la exhortación",
     "speaker_count": "{{n}} mensajes en la web",
     "speaker_count_one": "1 mensaje en la web",
-    "speaker_profile": "Ver perfil"
+    "speaker_profile": "Ver perfil",
+    "copy_notes": "Copiar apuntes",
+    "copy_notes_title": "Copiar los apuntes completos, listos para enviar (WhatsApp, correo)",
+    "copy_outline": "Copiar esquema",
+    "copy_outline_title": "Copiar solo el esquema, con los minutos",
+    "copy_link_at": "Copiar enlace desde {{time}}",
+    "copied": "Copiado",
+    "part": "Parte {{n}}",
+    "part_of": "Parte {{n}} de {{of}}",
+    "parts_label": "Partes:",
+    "guest": "Invitado"
   }
 }

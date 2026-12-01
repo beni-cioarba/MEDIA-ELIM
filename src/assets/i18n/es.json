@@ -565,7 +565,9 @@
     "copy": "Copiar",
     "copied": "Copiado",
     "close": "Cerrar",
-    "back_to_top": "Volver arriba"
+    "back_to_top": "Volver arriba",
+    "quote_open": "«",
+    "quote_close": "»"
   },
   "contact": {
     "eyebrow": "Estamos aquí para ti",

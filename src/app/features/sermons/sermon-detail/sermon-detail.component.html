@@ -12,6 +12,7 @@
         [end]="m.endS"
         [title]="l(m.title)"
         [cover]="!isMain()"
+        [from]="startAt()"
         (time)="now.set($event)"
       >
         <div playerCover class="cover" [class.cover--indemn]="e.kind === 'indemn'">
@@ -25,6 +26,23 @@
             {{ m.speaker.name }}
           </span>
         </div>
+        <!-- Directo partido: en qué parte está y acceso a todas (en la fila de «Mărește»). -->
+        @if (videos().length > 1) {
+          <p playerBar class="sd__parts">
+            <span class="sd__parts-label">{{ 'sermons.parts_label' | translate }}</span>
+            @for (v of videos(); track v.youtubeId; let i = $index) {
+              <a
+                class="sd__part-link"
+                [class.is-current]="v.youtubeId === e.youtubeId"
+                [attr.aria-current]="v.youtubeId === e.youtubeId ? 'true' : null"
+                [href]="'https://www.youtube.com/watch?v=' + v.youtubeId"
+                target="_blank"
+                rel="noopener"
+                >{{ 'sermons.part' | translate: { n: i + 1 } }} · {{ clock(v.durationS) }}</a
+              >
+            }
+          </p>
+        }
       </app-sermon-player>
 
       <nav class="sd__toc" [attr.aria-label]="'sermons.outline' | translate">
@@ -61,6 +79,9 @@
         <span class="sd__kind" [class.sd__kind--indemn]="e.kind === 'indemn'">{{ 'sermons.kind.' + e.kind | translate }}</span>
         <span>{{ 'sermons.service.' + e.service | translate }}</span>
         <span class="sd__date">{{ date() }}</span>
+        @if (e.part; as part) {
+          <span class="sd__part">{{ 'sermons.part_of' | translate: { n: part.n, of: part.of } }}</span>
+        }
       </p>
       <h1 class="sd__title">{{ l(m.title) }}</h1>
 
@@ -75,6 +96,9 @@
             <a [routerLink]="path">{{ m.speaker.name }}</a>
           } @else {
             {{ m.speaker.name }}
+          }
+          @if (m.speaker.role; as role) {
+            <span class="sd__role">{{ l(role) }}</span>
           }
         </li>
         <li class="sd__passages">
@@ -102,8 +126,13 @@
         <button type="button" class="sd__btn" (click)="print()" [title]="'sermons.print_title' | translate">
           <app-icon name="printer" />{{ 'sermons.print' | translate }}
         </button>
+        <button type="button" class="sd__btn" (click)="copy('notes')" [title]="'sermons.copy_notes_title' | translate">
+          <app-icon [name]="copied() === 'notes' ? 'check' : 'copy'" />{{ (copied() === 'notes' ? 'sermons.copied' : 'sermons.copy_notes') | translate }}
+        </button>
         <app-share-button class="sd__share" [url]="shareUrl()" [title]="l(m.title)" />
       </div>
+      <!-- Aviso para lectores de pantalla de lo que se acaba de copiar. -->
+      <p class="u-sr-only" aria-live="polite">{{ copied() ? ('sermons.copied' | translate) : '' }}</p>
     </header>
 
     <section class="sd__idea" aria-labelledby="sd-idea">
@@ -121,7 +150,12 @@
     </section>
 
     <section class="sd__block" aria-labelledby="sd-outline">
-      <h2 id="sd-outline" class="sd__h2">{{ 'sermons.outline' | translate }}</h2>
+      <div class="sd__h2row">
+        <h2 id="sd-outline" class="sd__h2">{{ 'sermons.outline' | translate }}</h2>
+        <button type="button" class="sd__mini" (click)="copy('outline')" [title]="'sermons.copy_outline_title' | translate">
+          <app-icon [name]="copied() === 'outline' ? 'check' : 'copy'" />{{ (copied() === 'outline' ? 'sermons.copied' : 'sermons.copy_outline') | translate }}
+        </button>
+      </div>
       <ol class="sd__outline">
         @for (s of m.outline; track s.t; let i = $index) {
           <li class="sd__sec" [class.is-active]="i === active()" [id]="'t-' + s.t">
@@ -150,6 +184,16 @@
                   }
                 </p>
               }
+                <button
+                  type="button"
+                  class="sd__sec-link"
+                  [class.is-done]="copied() === '' + s.t"
+                  (click)="copy(s.t)"
+                  [attr.aria-label]="('sermons.copy_link_at' | translate: { time: clock(s.t) }) + ' · ' + l(s.title)"
+                  [title]="'sermons.copy_link_at' | translate: { time: clock(s.t) }"
+                >
+                  <app-icon [name]="copied() === '' + s.t ? 'check' : 'link'" />
+                </button>
               </div>
               <ul class="sd__points">
                 @for (point of l(s.points); track $index; let p = $index) {
@@ -212,6 +256,21 @@
           </section>
         }
       </div>
+    }
+
+    @if (!speaker() && m.speaker.role) {
+      <!-- Invitado (sin perfil en la web): quién es, sin enlace. -->
+      <section class="sd__block" aria-labelledby="sd-speaker">
+        <h2 id="sd-speaker" class="sd__h2">{{ 'sermons.speaker_' + e.kind | translate }}</h2>
+        <div class="sd__person sd__person--guest">
+          <app-person-avatar class="sd__person-photo" slot="small" sizes="4rem" />
+          <span class="sd__person-main">
+            <strong>{{ m.speaker.name }}</strong>
+            <span class="sd__person-titles">{{ l(m.speaker.role!) }}</span>
+            <span class="sd__person-count">{{ 'sermons.guest' | translate }}</span>
+          </span>
+        </div>
+      </section>
     }
 
     @if (speaker(); as sp) {

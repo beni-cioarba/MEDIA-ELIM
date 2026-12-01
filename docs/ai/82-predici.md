@@ -84,6 +84,32 @@ recorre el canal por iniciativa propia.
   validador). Primer uso: el reel de la casa de Nepal (Pavel Șanta, 29/11/2026).
 - **Si hay duda de quién predica**, se pregunta al usuario antes de publicar.
 
+### Directo partido en varias partes (decidido el 01/12/2026)
+
+Si el directo se cortó y el canal tiene **varios vídeos del mismo culto**
+(mismo título; en la web salen unidos, `core/youtube-parts.ts`):
+
+1. `npm run predici:extract` **de cada parte** y leer todas: un mensaje puede
+   estar en cualquiera (en el culto de la mañana del 29/11 la parte 1 sólo
+   tenía la apertura y los dos mensajes estaban en la parte 2).
+2. Un **solo fichero** de programa con `videos` en orden de emisión
+   (`[{ youtubeId, durationS }, …]`; `durationS` sale de `meta.json`).
+3. Cada mensaje dice en qué parte está con `video` (índice; 0 por defecto) y
+   **sus tiempos son de ese vídeo**. El validador comprueba que caben en él.
+4. Si un mensaje empezara en una parte y siguiera en otra (el corte cae en
+   mitad de la predicación), se pone en la parte donde está casi entero y se
+   anota en la bitácora; no se parte la ficha en dos.
+
+En la web: «Partea 2 din 2» junto a la fecha, «Părți: Partea 1 · Partea 2»
+bajo el vídeo (la actual marcada) y «Partea 2» en la tarjeta de la lista.
+Todas las partes llevan a los apuntes desde las tarjetas de transmisiones.
+
+### Predicadores invitados
+
+Sin `personId`; con `speaker.role` en los dos idiomas («Păstor, Biserica
+Ebenezer din Castellón»). Se pinta junto al nombre y en una ficha «Invitat»
+al final, sin enlace. Si el invitado vuelve a predicar, se escribe igual.
+
 ### Portada de cada mensaje (decidido el 01/12/2026)
 
 La miniatura de un vídeo la diseña la iglesia **para el mensaje principal**
@@ -112,6 +138,28 @@ Las tarjetas de transmisiones (portada, Media, página de transmisiones)
 enlazan «Notițe» a la predicación cuando el vídeo está procesado
 (`core/sermons/sermon-videos.ts`, generado por `predici:index`). Nada que
 hacer a mano.
+
+### Revisión final (obligatoria en cada entrega)
+
+Nada se da por terminado sin esta vuelta, aunque `npm run check` pase:
+
+1. `npm run predici:check` y `npm run check` (incluye las reglas de
+   tipografía: ni caracteres de control ni «» en rumano).
+2. **Leer en el navegador** cada mensaje tocado, entero, en rumano y en
+   español: resumen, esquema, citas, aplicación, preguntas. Buscar en el
+   texto pintado caracteres raros (`/[\u0000-\u001f]/` en `innerText`).
+3. Probar cada control: reproducir y saltar a un apartado, «Mărește», copiar
+   notițe / schița / enlace (lo copiado, no sólo el «Copiat»), `?t=`.
+4. Lista: orden, filtros, tarjeta; transmisiones: «Notițe» y partes.
+5. Responsive a 320 · 375 · 768 · 1280 (sin desbordes ni solapes).
+6. **Tras cualquier script que reescriba datos** (reemplazos masivos), mirar
+   el resultado con un diff o una búsqueda: el «ok» del script no basta.
+   Causa del incidente del 01/12/2026: código Python con barras invertidas
+   (`'\\1'`, `\u0000`) pasado por un heredoc de bash perdió la barra y
+   escribió caracteres de control. Para texto o regex con `\`, usar las
+   herramientas de edición de ficheros, no scripts dentro de bash.
+7. Búsqueda final de caracteres de control en todo lo tocado (`src/app`,
+   `src/assets/i18n`, `scripts`, `docs`): debe dar cero.
 
 ## Arquitectura
 
@@ -168,7 +216,15 @@ YouTube, imprimir, compartir), idea central (oro, serif), resumen (prosa a
 título y pasajes en la misma línea, puntos), citas en rejilla, aplicación y
 preguntas en pareja, y «Tot în acest program». < 1024 px: una columna;
 cabecera, vídeo y notas; el vídeo **se queda fijo arriba sólo mientras suena**.
-**Imprimir** deja sólo las notas (apuntes en papel o PDF). Bajo el vídeo,
+**Imprimir** deja sólo las notas (apuntes en papel o PDF).
+**Copiar y compartir**: «Copiază notițele» (cabecera) copia los apuntes
+enteros como texto con formato de WhatsApp (`*negrita*`, viñetas, minutos y
+enlace; `sermon-text.ts`, con pruebas); «Copiază schița» (junto al título del
+esquema) copia sólo el esquema; el icono de enlace de cada apartado copia la
+URL con `?t=<segundo>`, que al abrirse lleva a ese apartado y deja el vídeo
+listo para arrancar ahí («Redă de la 1:50:02»). Cada copia confirma con
+«Copiat» (visible y anunciado a lectores de pantalla); «Distribuie» comparte
+el enlace de la página. Bajo el vídeo,
 **«Mărește»** lo abre en la galería (negro, a toda la ventana) **desde el
 segundo en que iba** y con el mismo final; el de la página se pausa. Existe
 porque la pantalla completa del sistema no está en todos los navegadores. Los
@@ -188,4 +244,5 @@ Una fila por programa. Si un mensaje queda pendiente de confirmar, se anota aqu�
 
 | Fecha | Programa | Vídeo | Mensajes | Notas |
 | --- | --- | --- | --- | --- |
+| 29/11/2026 | Slujbă de dimineață (fanfara Eben Ezer Castellón) | `_yYfJLJifGU` (parte 1, 17:41) + `LrXOuMtzRX8` (parte 2, 2:10:50) | Predică «Iertarea care aduce putere» (Nicu Micle, invitado, Matei 18:15-22, parte 2 1:17:31–2:06:30) · îndemn «Nu vă temeți» (Robert Maxim, invitado, Luca 2:8-11, parte 2 13:44–19:56) | Primer directo partido: la parte 1 sólo tiene la apertura (lectura de 1 Ioan 1:7-9 y oración), sin ficha. Nombres de familias, enfermos y difuntos citados de pasada, omitidos. **Incidente (01/12/2026):** al cambiar «» por „…” en rumano, el script dejó U+0001 en lugar de las citas en dos párrafos del resumen; se vio en la página. Restaurado a mano; el validador rechaza ahora caracteres de control y «» en rumano (con prueba), y la revisión final es obligatoria |
 | 29/11/2026 | Slujbă de seară | `tlwCPbza3gs` | Predică «Stăpânește-ți limba» (Pavel Negrușier, Iacov 3:1-10, 1:22:34–1:49:50) · îndemn «Înrădăcinați și zidiți în Hristos» (Pavel Șanta, Coloseni 2:6-7, 6:26–16:45) · îndemn «Lui Isus I s-a făcut milă» (Sebastian Bîrle, Matei 9:35-38, 31:59–42:30) | Piloto. El segundo îndemn lo anuncian como «fratele Sebi»: es Sebastian Bîrle (confirmado por el usuario el 01/12/2026). La causa de una familia mencionada en él se omitió (privacidad) |

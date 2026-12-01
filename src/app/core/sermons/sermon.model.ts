@@ -32,6 +32,8 @@ export interface SermonSpeaker {
   readonly personId?: string;
   /** Nombre tal cual se publica (también para invitados, que no tienen `personId`). */
   readonly name: string;
+  /** Invitados: quién es («Păstor, Biserica Ebenezer din Castellón»). Los de la casa lo sacan de su perfil. */
+  readonly role?: Localized;
   /** Sólo en el índice: tiene perfil `/conducere/<personId>` (lo calcula el script). */
   readonly profile?: true;
 }
@@ -73,6 +75,11 @@ export interface SermonQuote {
 export interface SermonMessage {
   /** Parte de la URL, en rumano sin diacríticos: `stapaneste-ti-limba`. */
   readonly slug: string;
+  /**
+   * En qué parte del programa está (índice de `videos`, 0 por defecto).
+   * `startS` / `endS` y los tiempos del esquema son **de ese vídeo**.
+   */
+  readonly video?: number;
   readonly kind: SermonKind;
   readonly speaker: SermonSpeaker;
   readonly startS: number;
@@ -92,14 +99,23 @@ export interface SermonMessage {
   readonly questions?: Localized<readonly string[]>;
 }
 
+/**
+ * Un vídeo del programa. Normalmente hay uno; si el directo se cortó, una
+ * entrada por parte, **en orden de emisión** (la 1 es la que empezó).
+ */
+export interface SermonVideo {
+  readonly youtubeId: string;
+  readonly durationS: number;
+}
+
 /** Un fichero de `data/`: un programa del canal. */
 export interface SermonProgram {
   /** `<fecha>-<slujba>`: el nombre del fichero. */
   readonly id: string;
   readonly date: string;
   readonly service: SermonService;
-  readonly youtubeId: string;
-  readonly durationS: number;
+  /** Las partes del directo (una si no se cortó). */
+  readonly videos: readonly SermonVideo[];
   /** Título del directo en YouTube, tal cual (referencia, no se pinta). */
   readonly sourceTitle: string;
   readonly messages: readonly SermonMessage[];
@@ -112,7 +128,10 @@ export interface SermonEntry {
   readonly programId: string;
   readonly date: string;
   readonly service: SermonService;
+  /** El vídeo donde está el mensaje (su parte, si el directo se cortó). */
   readonly youtubeId: string;
+  /** Directo partido: en qué parte está y cuántas hay (`null` si es un solo vídeo). */
+  readonly part: { readonly n: number; readonly of: number } | null;
   readonly kind: SermonKind;
   readonly speaker: SermonSpeaker;
   readonly startS: number;

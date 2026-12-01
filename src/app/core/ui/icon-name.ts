@@ -20,6 +20,7 @@ export type IconName =
   | 'send'
   | 'copy'
   | 'check'
+  | 'link'
   | 'gift'
   | 'credit-card'
   | 'share'

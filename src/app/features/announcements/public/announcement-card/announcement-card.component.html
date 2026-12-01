@@ -113,7 +113,8 @@
          marca y la Escritura. Se proyecta igual que el resto de la tarjeta. -->
     @if (isLastPart() && announcement.verse; as verse) {
       <figure class="announcement__verse">
-        <blockquote class="announcement__verse-text">«{{ verse.text }}»</blockquote>
+        <!-- El anuncio está siempre en rumano: comillas rumanas. -->
+        <blockquote class="announcement__verse-text">„{{ verse.text }}”</blockquote>
         <figcaption class="announcement__verse-ref">{{ verse.reference }}</figcaption>
       </figure>
     }

@@ -99,6 +99,9 @@
                   <div class="sl__body">
                     <p class="sl__meta-top">
                       <span class="sl__kind" [class.sl__kind--indemn]="e.kind === 'indemn'">{{ 'sermons.kind.' + e.kind | translate }}</span>
+                      @if (e.part; as part) {
+                        <span class="sl__part">{{ 'sermons.part' | translate: { n: part.n } }}</span>
+                      }
                       <span class="sl__clock">{{ clock(e.startS) }}</span>
                       @if (e.kind === 'indemn') {
                         <span>{{ 'sermons.minutes' | translate: { n: minutes(e) } }}</span>

@@ -2,8 +2,7 @@
   "id": "2026-11-29-seara",
   "date": "2026-11-29",
   "service": "seara",
-  "youtubeId": "tlwCPbza3gs",
-  "durationS": 6761,
+  "videos": [{ "youtubeId": "tlwCPbza3gs", "durationS": 6761 }],
   "sourceTitle": "Slujbă de Seară - Duminică 29 Noiembrie 2026",
   "messages": [
     {

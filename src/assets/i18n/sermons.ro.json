@@ -62,6 +62,16 @@
     "speaker_indemn": "Cine a adus îndemnul",
     "speaker_count": "{{n}} mesaje pe site",
     "speaker_count_one": "1 mesaj pe site",
-    "speaker_profile": "Vezi profilul"
+    "speaker_profile": "Vezi profilul",
+    "copy_notes": "Copiază notițele",
+    "copy_notes_title": "Copiază notițele întregi, gata de trimis (WhatsApp, e-mail)",
+    "copy_outline": "Copiază schița",
+    "copy_outline_title": "Copiază doar schița, cu minutele",
+    "copy_link_at": "Copiază linkul de la {{time}}",
+    "copied": "Copiat",
+    "part": "Partea {{n}}",
+    "part_of": "Partea {{n}} din {{of}}",
+    "parts_label": "Părți:",
+    "guest": "Invitat"
   }
 }

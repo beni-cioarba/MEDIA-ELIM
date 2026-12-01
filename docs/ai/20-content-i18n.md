@@ -441,6 +441,14 @@ vuelve a fusionar al cambiar de idioma). Referencia:
 
 ## Reglas de i18n
 
+- **Comillas según el idioma del texto** (01/12/2026): rumano `„…”`, español
+  `«…»`. Un texto rumano con «» es un error (se corrigieron 48 en los
+  paquetes `*.ro.json`). Las comillas que pone una **plantilla** alrededor de
+  un texto traducido salen de `common.quote_open` / `common.quote_close`
+  (versículo de la portada y de la barra de proyección), nunca escritas a
+  mano. Contenido que está siempre en rumano (anuncios) lleva `„…”` fijas.
+  En Predici lo exige el validador (`predici:check`). Los comentarios del
+  código están en español y usan «».
 - Idioma por defecto: **`ro`**. Soportados: `ro`, `es`. **No se detecta el
   idioma del navegador** (decisión del usuario, 18/10/2026: en España casi
   todos los navegadores están en español y la web salía en español). Sólo se

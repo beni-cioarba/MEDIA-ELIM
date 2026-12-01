@@ -1,0 +1,654 @@
+{
+  "id": "2026-11-29-dimineata",
+  "date": "2026-11-29",
+  "service": "dimineata",
+  "videos": [
+    {
+      "youtubeId": "_yYfJLJifGU",
+      "durationS": 1061
+    },
+    {
+      "youtubeId": "LrXOuMtzRX8",
+      "durationS": 7850
+    }
+  ],
+  "sourceTitle": "Slujbă de Dimineață (Fanfara Eben Ezer Castellón) - Duminică 29 Noiembrie 2026",
+  "messages": [
+    {
+      "slug": "iertarea-care-aduce-putere",
+      "kind": "predica",
+      "video": 1,
+      "speaker": {
+        "name": "Nicu Micle",
+        "role": {
+          "ro": "Păstor, Biserica Ebenezer din Castellón",
+          "es": "Pastor, Iglesia Ebenezer de Castellón"
+        }
+      },
+      "startS": 4651,
+      "endS": 7590,
+      "title": {
+        "ro": "Iertarea care aduce putere",
+        "es": "El perdón que da poder"
+      },
+      "passages": [
+        "MAT.18.15-22"
+      ],
+      "bigIdea": {
+        "ro": "Mulți credincioși au rămas fără putere pentru că poartă în inimă o iertare neterminată. Nu putem ierta cu adevărat cât stăm pe scaunul de judecător, cât nu-L iubim pe Hristos și nu ne recunoaștem starea. Iertarea adevărată vine de la Dumnezeu, se primește prin credință și începe cu o hotărâre: astăzi aleg să iert.",
+        "es": "Muchos creyentes se han quedado sin fuerzas porque llevan en el corazón un perdón sin terminar. No podemos perdonar de verdad mientras nos sentamos en la silla del juez, mientras no amamos a Cristo ni reconocemos nuestro estado. El perdón verdadero viene de Dios, se recibe por fe y empieza con una decisión: hoy elijo perdonar."
+      },
+      "summary": {
+        "ro": [
+          "Pornind de la Matei 18:15-22 („nu până la șapte ori, ci până la șaptezeci de ori câte șapte”), pastorul Nicu Micle, de la Biserica Ebenezer din Castellón, vorbește despre „iertarea care aduce putere”. Biserica așteaptă trâmbița lui Dumnezeu (1 Tesaloniceni 4:16-17) și trebuie să fie plină de putere, dar mulți sunt secătuiți: ca Efraim, „niște străini îi mănâncă puterea și el nu-și dă seama” (Osea 7:8-9). Din experiența lui de misiune, iertarea a adus eliberare, bucurie și chiar vindecare.",
+          "Primul punct: de ce nu putem ierta cu adevărat? Pentru că ne așezăm pe scaunul de judecător, pentru că nu-L iubim pe Hristos așa cum este (1 Ioan 4:7-11) și pentru că nu ne recunoaștem starea înaintea lui Dumnezeu (1 Ioan 3:10; Psalmul 130:4; Isaia 33:24). Fără iertare nu există bucurie, iar fără smerenie nu vedem valoarea pe care Dumnezeu a pus-o în celălalt, așa cum a văzut-o Isus în Zacheu.",
+          "Al doilea punct: iertarea este un act divin și vine de la Domnul (Daniel 9:9). Iertarea doar verbală, omenească, ne lasă răniți și mergem „din groapă în șanț” în loc de „din putere în putere” (Psalmul 84:7). Viața e scurtă: lucrurile se rezolvă astăzi, nu mâine.",
+          "Al treilea punct: iertarea cere credință și o hotărâre personală (Fapte 10:43; Romani 5:16), ca a lui Naaman, care a ascultat și a fost vindecat. Chemarea finală: hotărăște astăzi o iertare totală; atunci vin bucuria, lumina și puterea de a merge înainte."
+        ],
+        "es": [
+          "A partir de Mateo 18:15-22 («no te digo hasta siete, sino aun hasta setenta veces siete»), el pastor Nicu Micle, de la Iglesia Ebenezer de Castellón, habla del «perdón que da poder». La Iglesia espera la trompeta de Dios (1 Tesalonicenses 4:16-17) y debe estar llena de poder, pero muchos están agotados: como Efraín, «devoraron extraños su fuerza, y él no lo supo» (Oseas 7:8-9). En su experiencia misionera, el perdón trajo liberación, gozo e incluso sanidad.",
+          "Primer punto: ¿por qué no podemos perdonar de verdad? Porque nos sentamos en la silla del juez, porque no amamos a Cristo tal como es (1 Juan 4:7-11) y porque no reconocemos nuestro estado delante de Dios (1 Juan 3:10; Salmo 130:4; Isaías 33:24). Sin perdón no hay gozo, y sin humildad no vemos el valor que Dios puso en el otro, como Jesús lo vio en Zaqueo.",
+          "Segundo punto: el perdón es un acto divino y viene del Señor (Daniel 9:9). El perdón solo de palabra, humano, nos deja heridos y vamos «de hoyo en zanja» en lugar de «de poder en poder» (Salmo 84:7). La vida es corta: las cosas se resuelven hoy, no mañana.",
+          "Tercer punto: el perdón requiere fe y una decisión personal (Hechos 10:43; Romanos 5:16), como la de Naamán, que obedeció y fue sanado. Llamado final: decide hoy un perdón total; entonces llegan el gozo, la luz y la fuerza para seguir adelante."
+        ]
+      },
+      "outline": [
+        {
+          "t": 4651,
+          "title": {
+            "ro": "Lectura",
+            "es": "Lectura"
+          },
+          "refs": [
+            "MAT.18.15-22"
+          ],
+          "points": {
+            "ro": [
+              "„Dacă fratele tău a păcătuit împotriva ta, du-te și mustră-l între tine și el singur. Dacă te ascultă, ai câștigat pe fratele tău.”",
+              "„Doamne, de câte ori să iert pe fratele meu? Până la șapte ori?” „Eu nu-ți zic până la șapte ori, ci până la șaptezeci de ori câte șapte.”"
+            ],
+            "es": [
+              "«Si tu hermano peca contra ti, ve y repréndele estando tú y él solos; si te oyere, has ganado a tu hermano».",
+              "«Señor, ¿cuántas veces perdonaré a mi hermano? ¿Hasta siete?» «No te digo hasta siete, sino aun hasta setenta veces siete»."
+            ]
+          }
+        },
+        {
+          "t": 4792,
+          "title": {
+            "ro": "Va suna o altă trâmbiță",
+            "es": "Sonará otra trompeta"
+          },
+          "refs": [
+            "1TH.4.16-17"
+          ],
+          "points": {
+            "ro": [
+              "Salutări de la Biserica Ebenezer și mulțumiri pentru lauda celor două fanfare: Domnul a fost prezent.",
+              "Va veni ziua în care va suna trâmbița lui Dumnezeu și vom fi răpiți să-L întâmpinăm pe Domnul. Pentru ea trebuie să ne pregătim, și nu oricum."
+            ],
+            "es": [
+              "Saludos de la Iglesia Ebenezer y gratitud por la alabanza de las dos bandas: el Señor estuvo presente.",
+              "Llegará el día en que sonará la trompeta de Dios y seremos arrebatados para recibir al Señor. Hay que prepararse para él, y no de cualquier manera."
+            ]
+          }
+        },
+        {
+          "t": 4947,
+          "title": {
+            "ro": "Oameni fără putere",
+            "es": "Gente sin fuerzas"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Mulți strigă: „Doamne, ce să mai fac? Am apelat la oameni și sunt secătuit.”",
+              "Cei care poartă numele Domnului trebuie să fie plini de putere: nu doar ca să ducă Evanghelia, ci ca să trăiască o pocăință autentică, pentru că pașii lui Hristos se aud tot mai aproape."
+            ],
+            "es": [
+              "Muchos claman: «Señor, ¿qué más hago? He acudido a la gente y estoy agotado».",
+              "Quienes llevan el nombre del Señor deben estar llenos de poder: no solo para llevar el Evangelio, sino para vivir un arrepentimiento auténtico, porque los pasos de Cristo se oyen cada vez más cerca."
+            ]
+          }
+        },
+        {
+          "t": 5063,
+          "title": {
+            "ro": "Efraim, o turtă neîntoarsă",
+            "es": "Efraín, torta no volteada"
+          },
+          "refs": [
+            "HOS.7.8-9"
+          ],
+          "points": {
+            "ro": [
+              "„Efraim se amestecă printre popoare… Niște străini îi mănâncă puterea și el nu-și dă seama.”",
+              "Ne apropiem de final; cu tehnologia și resursele noastre, riscăm să nu mai apelăm la Dumnezeu."
+            ],
+            "es": [
+              "«Efraín se ha mezclado con los demás pueblos… Devoraron extraños su fuerza, y él no lo supo».",
+              "Nos acercamos al final; con nuestra tecnología y recursos, corremos el riesgo de dejar de acudir a Dios."
+            ]
+          }
+        },
+        {
+          "t": 5153,
+          "title": {
+            "ro": "Ce face iertarea",
+            "es": "Lo que hace el perdón"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "O tânără care striga în inima ei „Doamne, ce să fac?” și-a deschis inima într-o seară de predică despre iertare și Dumnezeu a eliberat-o.",
+              "O soră grav bolnavă a fost întrebată, înainte de rugăciune, pe cine nu iertase; după rugăciune, Dumnezeu s-a atins de ea.",
+              "Unii au trecut prea repede peste iertare, fără să rezolve: de aceea n-au putere și le lipsește bucuria."
+            ],
+            "es": [
+              "Una joven que clamaba en su corazón «Señor, ¿qué hago?» abrió su corazón una noche de predicación sobre el perdón, y Dios la liberó.",
+              "A una hermana muy enferma se le preguntó, antes de orar, a quién no había perdonado; después de la oración, Dios la tocó.",
+              "Algunos pasaron demasiado rápido por el perdón, sin resolver: por eso no tienen fuerzas y les falta el gozo."
+            ]
+          }
+        },
+        {
+          "t": 5423,
+          "title": {
+            "ro": "1 · Jos de pe scaunul de judecător",
+            "es": "1 · Bajar de la silla del juez"
+          },
+          "refs": [
+            "ROM.5.6"
+          ],
+          "points": {
+            "ro": [
+              "„De ce nu putem să iertăm cu adevărat?” Pentru că ne-am așezat pe scaunul de judecător; de acolo nu se iartă niciodată pe deplin.",
+              "Hristos n-a venit pe un scaun de judecător nici pe unul împărătesc, ci ca să ne învețe să ne iertăm.",
+              "„Pe când eram noi încă fără putere, Hristos a murit pentru cei nelegiuiți”: El a dezlegat neputința noastră."
+            ],
+            "es": [
+              "«¿Por qué no podemos perdonar de verdad?» Porque nos hemos sentado en la silla del juez; desde ahí nunca se perdona del todo.",
+              "Cristo no vino en una silla de juez ni de rey, sino para enseñarnos a perdonarnos.",
+              "«Cuando aún éramos débiles, Cristo murió por los impíos»: Él desató nuestra impotencia."
+            ]
+          }
+        },
+        {
+          "t": 5642,
+          "title": {
+            "ro": "Nu-L iubim pe Hristos cu adevărat",
+            "es": "No amamos de verdad a Cristo"
+          },
+          "refs": [
+            "1JN.4.7-11"
+          ],
+          "points": {
+            "ro": [
+              "„Preaiubiților, să ne iubim unii pe alții, căci dragostea este de la Dumnezeu.”",
+              "N-am meritat iertarea lui Hristos; motivația Lui a fost iubirea. Ca să iertăm cu adevărat, trebuie să-L iubim așa cum este.",
+              "Fără asta înotăm legați de mal: ani de pocăință pe loc."
+            ],
+            "es": [
+              "«Amados, amémonos unos a otros; porque el amor es de Dios».",
+              "No merecíamos el perdón de Cristo; su motivo fue el amor. Para perdonar de verdad hay que amarlo tal como es.",
+              "Sin eso nadamos atados a la orilla: años de vida cristiana sin avanzar."
+            ]
+          }
+        },
+        {
+          "t": 5813,
+          "title": {
+            "ro": "Iubirea și iertarea sunt personale",
+            "es": "Amar y perdonar es personal"
+          },
+          "refs": [
+            "ROM.8.35"
+          ],
+          "points": {
+            "ro": [
+              "„Învață să iubești ca să poți să ierți în totalitate.” Nu e vina celui de lângă tine: iubirea, iertarea și drumul spre cer sunt acțiuni personale.",
+              "Nimic nu ne poate despărți de dragostea lui Hristos, decât o inimă care n-a învățat să iubească și să ierte."
+            ],
+            "es": [
+              "«Aprende a amar para poder perdonar del todo». No es culpa del que tienes al lado: amar, perdonar y caminar al cielo son actos personales.",
+              "Nada puede separarnos del amor de Cristo, salvo un corazón que no ha aprendido a amar y a perdonar."
+            ]
+          }
+        },
+        {
+          "t": 5872,
+          "title": {
+            "ro": "Recunoaște-ți starea",
+            "es": "Reconoce tu estado"
+          },
+          "refs": [
+            "1JN.3.10",
+            "PSA.130.4",
+            "ISA.33.24"
+          ],
+          "points": {
+            "ro": [
+              "„Oricine nu trăiește în neprihănire nu este de la Dumnezeu.” Să nu ne mai jucăm de-a pocăința și de-a iertarea.",
+              "„La Tine este iertare, ca să fii de temut.”",
+              "Ca să primim iertarea, trebuie să ne recunoaștem starea, inclusiv locurile ascunse ale inimii pe care nu le-am spus nimănui."
+            ],
+            "es": [
+              "«Todo aquel que no hace justicia no es de Dios». Dejemos de jugar a arrepentirnos y a perdonar.",
+              "«En ti hay perdón, para que seas reverenciado».",
+              "Para recibir el perdón hay que reconocer nuestro estado, también los rincones ocultos del corazón que nunca hemos contado."
+            ]
+          }
+        },
+        {
+          "t": 6035,
+          "title": {
+            "ro": "Fără iertare, fără bucurie",
+            "es": "Sin perdón no hay gozo"
+          },
+          "refs": [
+            "ROM.5.5"
+          ],
+          "points": {
+            "ro": [
+              "Dragostea a fost turnată în inimile noastre prin Duhul Sfânt; după ea vine bucuria.",
+              "„Dacă nu este o iertare reală, adevărată, nu este nici bucurie.”",
+              "Fără smerenie nu putem ierta: vedem doar greșelile celuilalt, nu valoarea pe care Dumnezeu a pus-o în el."
+            ],
+            "es": [
+              "El amor ha sido derramado en nuestros corazones por el Espíritu Santo; tras él viene el gozo.",
+              "«Si no hay un perdón real, verdadero, tampoco hay gozo».",
+              "Sin humildad no podemos perdonar: solo vemos los errores del otro, no el valor que Dios puso en él."
+            ]
+          }
+        },
+        {
+          "t": 6147,
+          "title": {
+            "ro": "Zacheu: valoarea din om",
+            "es": "Zaqueo: el valor de la persona"
+          },
+          "refs": [
+            "LUK.19.1-10",
+            "MAT.18.20"
+          ],
+          "points": {
+            "ro": [
+              "Toți îl vedeau pe Zacheu ca pe un trădător; doar Isus a văzut în el valoarea unui suflet: „Astăzi a intrat mântuirea în casa aceasta.”",
+              "„Acolo unde sunt doi sau trei adunați în Numele Meu, sunt și Eu în mijlocul lor.” Iertarea cere milă și umilință; abia atunci vine puterea lui Dumnezeu."
+            ],
+            "es": [
+              "Todos veían a Zaqueo como un traidor; solo Jesús vio en él el valor de un alma: «Hoy ha venido la salvación a esta casa».",
+              "«Donde están dos o tres congregados en mi nombre, allí estoy yo en medio de ellos». El perdón pide misericordia y humildad; solo entonces llega el poder de Dios."
+            ]
+          }
+        },
+        {
+          "t": 6302,
+          "title": {
+            "ro": "Fără iertare nu ajunge nimeni în cer",
+            "es": "Sin perdón nadie llega al cielo"
+          },
+          "refs": [
+            "COL.3.13"
+          ],
+          "points": {
+            "ro": [
+              "În cer vor ajunge oameni cu tot felul de situații, dar o condiție e pentru toți: iertarea.",
+              "„Îngăduiți-vă unii pe alții și, dacă unul are pricină să se plângă de altul, iertați-vă unul pe altul”, nu „scoateți armele”."
+            ],
+            "es": [
+              "Al cielo llegarán personas con toda clase de situaciones, pero hay una condición para todos: el perdón.",
+              "«Soportándoos unos a otros, y perdonándoos unos a otros si alguno tuviere queja contra otro», no «sacad las armas»."
+            ]
+          }
+        },
+        {
+          "t": 6437,
+          "title": {
+            "ro": "Pentru generația tânără",
+            "es": "Para la nueva generación"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Vremurile vor fi tot mai grele; dacă tinerii Îl vor căuta pe Domnul, va fi bine de ei.",
+              "Dumnezeu a împlinit promisiunea de a scoate din România oameni care să vestească Evanghelia în toată lumea: are un plan și cu generația care vine.",
+              "„Tineri dragi, învățați să iertați ca să aveți putere și să rămâneți în picioare.”"
+            ],
+            "es": [
+              "Los tiempos serán cada vez más difíciles; si los jóvenes buscan al Señor, les irá bien.",
+              "Dios cumplió la promesa de sacar de Rumanía personas que anuncien el Evangelio en todo el mundo: también tiene un plan con la generación que viene.",
+              "«Queridos jóvenes, aprended a perdonar para tener fuerzas y seguir en pie»."
+            ]
+          }
+        },
+        {
+          "t": 6602,
+          "title": {
+            "ro": "2 · Iertarea este un act divin",
+            "es": "2 · El perdón es un acto divino"
+          },
+          "refs": [
+            "DAN.9.9"
+          ],
+          "points": {
+            "ro": [
+              "„La Domnul Dumnezeul nostru este îndurarea și iertarea.” Toate păcatele noastre lovesc în Dumnezeu; iertarea vine de la El, nu de la oameni.",
+              "La botez am ales să fim ca El, să trăim și să vorbim ca El. De aceea trebuie să citim Scriptura, chiar dacă ne strică planurile."
+            ],
+            "es": [
+              "«De Jehová nuestro Dios es el tener misericordia y el perdonar». Todos nuestros pecados golpean a Dios; el perdón viene de Él, no de los hombres.",
+              "En el bautismo elegimos ser como Él, vivir y hablar como Él. Por eso hay que leer la Escritura, aunque nos desbarate los planes."
+            ]
+          }
+        },
+        {
+          "t": 6808,
+          "title": {
+            "ro": "Iertare verbală sau iertare divină",
+            "es": "Perdón de palabra o perdón divino"
+          },
+          "refs": [
+            "PSA.84.7",
+            "MRK.1.4"
+          ],
+          "points": {
+            "ro": [
+              "Iertarea omenească spune „te iert, du-te cu Domnul” și te ocolește; iertarea divină restaurează, pentru că și pentru celălalt a murit Hristos.",
+              "Fără ea nu mergem „din putere în putere”, ci „din groapă în șanț”.",
+              "„Rezolvă-ți ce ai de rezolvat și vei avea putere suficientă.” Botezul pocăinței este „spre iertarea păcatelor”: temelia vieții de credință."
+            ],
+            "es": [
+              "El perdón humano dice «te perdono, vete con Dios» y te esquiva; el perdón divino restaura, porque Cristo murió también por el otro.",
+              "Sin él no vamos «de poder en poder», sino «de hoyo en zanja».",
+              "«Resuelve lo que tienes que resolver y tendrás fuerza suficiente». El bautismo de arrepentimiento es «para perdón de pecados»: el fundamento de la vida de fe."
+            ]
+          }
+        },
+        {
+          "t": 7003,
+          "title": {
+            "ro": "Nu mâine, astăzi",
+            "es": "No mañana: hoy"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Din propria familie: plecări neașteptate, după o duminică obișnuită la biserică.",
+              "„Ce te face să crezi că mâine vei mai avea o zi să-ți rezolvi problemele?” Trebuie să fim pregătiți cu toții, nu mâine, astăzi."
+            ],
+            "es": [
+              "De su propia familia: partidas inesperadas, tras un domingo normal en la iglesia.",
+              "«¿Qué te hace pensar que mañana tendrás otro día para resolver tus problemas?» Todos debemos estar preparados, no mañana: hoy."
+            ]
+          }
+        },
+        {
+          "t": 7150,
+          "title": {
+            "ro": "3 · Iertarea cere credință și hotărâre",
+            "es": "3 · El perdón pide fe y decisión"
+          },
+          "refs": [
+            "ACT.10.43",
+            "ROM.5.16",
+            "2KI.5.1-14"
+          ],
+          "points": {
+            "ro": [
+              "„Oricine crede în El capătă prin Numele Lui iertarea păcatelor.” E nevoie de credință ca să ierți.",
+              "Darul fără plată „a adus o hotărâre de iertare”. „Sunteți hotărâți să iertați sau nu? E o hotărâre personală.”",
+              "Naaman s-a supărat, dar a ascultat, s-a scăldat de șapte ori în Iordan și s-a vindecat: când Dumnezeu se atinge de om, hotărârea vine."
+            ],
+            "es": [
+              "«Todos los que en él creyeren recibirán perdón de pecados por su nombre». Hace falta fe para perdonar.",
+              "El don gratuito «vino a causa de muchas transgresiones para justificación». «¿Estáis decididos a perdonar o no? Es una decisión personal».",
+              "Naamán se enojó, pero obedeció, se zambulló siete veces en el Jordán y quedó sano: cuando Dios toca a la persona, la decisión llega."
+            ]
+          }
+        },
+        {
+          "t": 7333,
+          "title": {
+            "ro": "„Astăzi aleg să iert”",
+            "es": "«Hoy elijo perdonar»"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "O soră nu mai putea dormi din cauza unei supărări în familie. Sfatul primit: să spună „Astăzi aleg, hotărăsc s-o iert pentru tot ce mi-a făcut și pentru tot ce-mi va face.” În noaptea aceea a dormit bine.",
+              "Hotărăște o iertare totală: vin bucuria, lumina și puterea de a merge înainte, cu ochii doar spre Dumnezeu."
+            ],
+            "es": [
+              "Una hermana no podía dormir por un conflicto familiar. El consejo que recibió: decir «Hoy elijo, decido perdonarla por todo lo que me hizo y por todo lo que me hará». Esa noche durmió bien.",
+              "Decide un perdón total: llegan el gozo, la luz y la fuerza para seguir adelante, con los ojos puestos solo en Dios."
+            ]
+          }
+        },
+        {
+          "t": 7481,
+          "title": {
+            "ro": "Chemare și rugăciune",
+            "es": "Llamado y oración"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Spune-I lui Dumnezeu necazul tău; nu mai fugi de el.",
+              "Iartă trecutul, frații, copiii, soțul sau soția, slujitorii, și stai liber înaintea lui Dumnezeu."
+            ],
+            "es": [
+              "Cuéntale a Dios tu problema; deja de huir de él.",
+              "Perdona el pasado, a los hermanos, a los hijos, al cónyuge, a los siervos, y quédate libre delante de Dios."
+            ]
+          }
+        }
+      ],
+      "quotes": [
+        {
+          "t": 5471,
+          "ro": "Un om care se așează pe scaunul de judecător nu va putea ierta niciodată pe deplin.",
+          "es": "Quien se sienta en la silla del juez nunca podrá perdonar del todo."
+        },
+        {
+          "t": 5813,
+          "ro": "Învață să iubești ca să poți să ierți în totalitate.",
+          "es": "Aprende a amar para poder perdonar del todo."
+        },
+        {
+          "t": 6055,
+          "ro": "Dacă nu este o iertare reală, adevărată, nu este nici bucurie.",
+          "es": "Si no hay un perdón real, verdadero, tampoco hay gozo."
+        },
+        {
+          "t": 6612,
+          "ro": "Iertarea este un act divin și vine de la Domnul.",
+          "es": "El perdón es un acto divino y viene del Señor."
+        }
+      ],
+      "takeaways": {
+        "ro": [
+          "Coboară de pe scaunul de judecător: nu mai cântări ce merită celălalt.",
+          "Caută valoarea pe care Dumnezeu a pus-o în omul care te-a rănit.",
+          "Nu te opri la „te iert” din vorbă: cere-I lui Dumnezeu iertarea Lui pentru celălalt.",
+          "Nu amâna: ce ai de rezolvat, rezolvă astăzi.",
+          "Spune cu voce tare: „Astăzi aleg să iert.”"
+        ],
+        "es": [
+          "Baja de la silla del juez: deja de pesar lo que el otro merece.",
+          "Busca el valor que Dios puso en la persona que te hirió.",
+          "No te quedes en un «te perdono» de palabra: pide a Dios su perdón para el otro.",
+          "No lo dejes para mañana: lo que tengas que resolver, resuélvelo hoy.",
+          "Di en voz alta: «Hoy elijo perdonar»."
+        ]
+      },
+      "questions": {
+        "ro": [
+          "Pe cine țin încă pe „scaunul de judecată” din inima mea?",
+          "Am iertat cu adevărat sau doar din vorbă?",
+          "Ce valoare a pus Dumnezeu în omul pe care îmi vine greu să-l iert?",
+          "Ce lucru trebuie să rezolv astăzi, nu mâine?"
+        ],
+        "es": [
+          "¿A quién sigo teniendo en la «silla del juicio» de mi corazón?",
+          "¿He perdonado de verdad o solo de palabra?",
+          "¿Qué valor puso Dios en la persona a la que me cuesta perdonar?",
+          "¿Qué debo resolver hoy, y no mañana?"
+        ]
+      }
+    },
+    {
+      "slug": "nu-va-temeti",
+      "kind": "indemn",
+      "video": 1,
+      "speaker": {
+        "name": "Robert Maxim",
+        "role": {
+          "ro": "Biserica Ebenezer din Castellón",
+          "es": "Iglesia Ebenezer de Castellón"
+        }
+      },
+      "startS": 824,
+      "endS": 1196,
+      "title": {
+        "ro": "Nu vă temeți",
+        "es": "No temáis"
+      },
+      "passages": [
+        "LUK.2.8-11"
+      ],
+      "bigIdea": {
+        "ro": "Vestea bună a nașterii lui Isus este și astăzi „nu vă temeți”: nu e nimic prea mult pentru Domnul, iar în casa Lui tot se mai poate face ceva, chiar și pentru copiii care s-au îndepărtat.",
+        "es": "La buena noticia del nacimiento de Jesús sigue siendo hoy «no temáis»: nada es demasiado para el Señor, y en su casa todavía se puede hacer algo, incluso por los hijos que se han alejado."
+      },
+      "summary": {
+        "ro": [
+          "Îndemn la rugăciune adus de fratele Robert Maxim, de la Biserica Ebenezer din Castellón, la vizita fanfarei. Pornind de la vestea îngerilor către păstori (Luca 2:8-11), spune că Isus este în mijlocul nostru și că nu e nimic prea mult pentru El: un diagnostic, un copil neascultător, o familie în criză. Din Psalmul 84, „ferice de cei ce locuiesc în casa Ta”: în casa Domnului tot se mai poate face ceva. Încheie chemând biserica să se roage stăruitor pentru copiii care nu mai sunt în biserică."
+        ],
+        "es": [
+          "Exhortación a la oración del hermano Robert Maxim, de la Iglesia Ebenezer de Castellón, en la visita de la banda. A partir del anuncio de los ángeles a los pastores (Lucas 2:8-11), dice que Jesús está en medio de nosotros y que nada es demasiado para Él: un diagnóstico, un hijo desobediente, una familia en crisis. Del Salmo 84, «bienaventurados los que habitan en tu casa»: en la casa del Señor todavía se puede hacer algo. Termina llamando a la iglesia a orar con insistencia por los hijos que ya no están en la iglesia."
+        ]
+      },
+      "outline": [
+        {
+          "t": 824,
+          "title": {
+            "ro": "Salutări de la Castellón",
+            "es": "Saludos desde Castellón"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Mulțumiri pentru primire și dirijorilor care au organizat ziua: vizita răspunde celei din primăvară la Castellón.",
+              "A doua întâlnire a celor două biserici, poate nu ultima."
+            ],
+            "es": [
+              "Gratitud por la acogida y a los directores que organizaron el día: la visita devuelve la de primavera a Castellón.",
+              "El segundo encuentro de las dos iglesias, quizá no el último."
+            ]
+          }
+        },
+        {
+          "t": 907,
+          "title": {
+            "ro": "Lectura",
+            "es": "Lectura"
+          },
+          "refs": [
+            "LUK.2.8-11"
+          ],
+          "points": {
+            "ro": [
+              "„Nu vă temeți, căci vă aduc o veste bună… Astăzi… vi S-a născut un Mântuitor, care este Hristos, Domnul.”"
+            ],
+            "es": [
+              "«No temáis; porque he aquí os doy nuevas de gran gozo… que os ha nacido hoy… un Salvador, que es Cristo el Señor»."
+            ]
+          }
+        },
+        {
+          "t": 958,
+          "title": {
+            "ro": "Vestea bună: nu vă temeți",
+            "es": "La buena noticia: no temáis"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Isus, născut acum două mii de ani, este în mijlocul nostru.",
+              "Avem necazuri care ne scapă de sub control: o veste de la medic, un copil neascultător, o familie în dificultate. Mesajul rămâne: nu vă temeți."
+            ],
+            "es": [
+              "Jesús, nacido hace dos mil años, está en medio de nosotros.",
+              "Tenemos problemas que se nos escapan: una noticia del médico, un hijo desobediente, una familia en dificultades. El mensaje sigue siendo: no temáis."
+            ]
+          }
+        },
+        {
+          "t": 1009,
+          "title": {
+            "ro": "Nimic nu e prea mult pentru Isus",
+            "es": "Nada es demasiado para Jesús"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Nu e prea mult pentru El să-ți aducă copilul înapoi în biserică, să-ți vindece boala, să-ți asculte necazul, să-ți rezolve problema din familie."
+            ],
+            "es": [
+              "No es demasiado para Él traer a tu hijo de vuelta a la iglesia, sanar tu enfermedad, escuchar tu angustia, resolver el problema de tu familia."
+            ]
+          }
+        },
+        {
+          "t": 1049,
+          "title": {
+            "ro": "În casa Domnului tot se mai poate",
+            "es": "En la casa del Señor aún se puede"
+          },
+          "refs": [
+            "PSA.84.2-4"
+          ],
+          "points": {
+            "ro": [
+              "„Sufletul meu suspină și tânjește de dor după curțile Domnului… Ferice de cei ce locuiesc în Casa Ta.”",
+              "Aplicația lui: când la medic „nu se mai poate face nimic”, în casa Domnului tot se mai poate face ceva."
+            ],
+            "es": [
+              "«Anhela mi alma y aun ardientemente desea los atrios de Jehová… Bienaventurados los que habitan en tu casa».",
+              "Su aplicación: cuando en el médico «ya no se puede hacer nada», en la casa del Señor todavía se puede hacer algo."
+            ]
+          }
+        },
+        {
+          "t": 1140,
+          "title": {
+            "ro": "Rugăciune pentru copiii plecați",
+            "es": "Oración por los hijos alejados"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Mulți tineri laudă azi în fanfare, dar unii părinți plâng pentru copiii care nu mai sunt în biserică. Biserica se ridică să se roage fierbinte ca Domnul să-i aducă înapoi."
+            ],
+            "es": [
+              "Muchos jóvenes alaban hoy en las bandas, pero algunos padres lloran por hijos que ya no están en la iglesia. La iglesia se pone en pie para orar con fervor para que el Señor los traiga de vuelta."
+            ]
+          }
+        }
+      ],
+      "quotes": [
+        {
+          "t": 1009,
+          "ro": "Nu este prea mult pentru Domnul Isus să-ți vindece boala.",
+          "es": "No es demasiado para el Señor Jesús sanar tu enfermedad."
+        },
+        {
+          "t": 1113,
+          "ro": "Tot se mai poate face ceva în acest loc.",
+          "es": "Todavía se puede hacer algo en este lugar."
+        }
+      ]
+    }
+  ]
+}

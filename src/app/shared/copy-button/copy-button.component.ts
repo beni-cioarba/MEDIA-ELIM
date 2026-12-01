@@ -111,7 +111,8 @@ export class CopyButtonComponent {
   }
 }
 
-async function writeToClipboard(text: string): Promise<boolean> {
+/** Copia texto al portapapeles (con respaldo para http://). La usan también otros controles de copiar. */
+export async function writeToClipboard(text: string): Promise<boolean> {
   try {
     if (navigator.clipboard?.writeText) {
       await navigator.clipboard.writeText(text);

@@ -565,7 +565,9 @@
     "copy": "Copiază",
     "copied": "Copiat",
     "close": "Închide",
-    "back_to_top": "Înapoi sus"
+    "back_to_top": "Înapoi sus",
+    "quote_open": "„",
+    "quote_close": "”"
   },
   "contact": {
     "eyebrow": "Suntem aici pentru tine",

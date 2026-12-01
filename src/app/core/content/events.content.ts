@@ -127,6 +127,30 @@ export const UPCOMING_EVENTS: readonly UpcomingEvent[] = [
     worshipLead: '',
   },
   {
+    // Primer domingo: sustituye al generado `auto_duminica_1000` para poner
+    // el predicador (manda el manual a la misma fecha y hora).
+    id: 'cina_domnului_2026_12_06',
+    date: '2026-12-06',
+    time: '10:00',
+    title: 'Cina Domnului',
+    description: '',
+    verse: '',
+    preacher: 'Grigore Tomoiagă',
+    worshipLead: '',
+  },
+  {
+    // Ídem para `auto_duminica_1800`.
+    id: 'seara_tineret_2026_12_06',
+    departments: ['youth'],
+    date: '2026-12-06',
+    time: '18:00',
+    title: 'Seară de tineret',
+    description: '',
+    verse: '',
+    preacher: 'David Pintilei',
+    worshipLead: '',
+  },
+  {
     // Cartel en español (el que se reparte) — pendiente de guardarlo en
     // `assets/posters/concert-colinde-copii-2026.webp` + `npm run posters`.
     id: 'concert_colinde_copii_2026_12_19',
@@ -136,6 +160,17 @@ export const UPCOMING_EVENTS: readonly UpcomingEvent[] = [
     description:
       'Cu mare bucurie vă invităm să sărbătorim împreună nașterea Domnului Isus Hristos. Prin vocile copiilor vom vesti cu bucurie Nașterea Domnului Isus. Vă așteptăm cu drag!',
     verse: '„Căci un Copil ni S-a născut, un Fiu ni S-a dat.” (Isaia 9:6)',
+    preacher: '',
+    worshipLead: '',
+  },
+  {
+    // Duminică seara: sustituye al culto de las 18:00 de ese día.
+    id: 'concert_colinde_2026_12_20',
+    date: '2026-12-20',
+    time: '18:00',
+    title: 'Concert de colinde',
+    description: '',
+    verse: '',
     preacher: '',
     worshipLead: '',
   },
