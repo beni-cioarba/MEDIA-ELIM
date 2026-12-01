@@ -59,7 +59,10 @@
     "watch_now": "Vezi acum",
     "live_now": "ÎN DIRECT",
     "live_label": "Transmitem în direct acum",
-    "empty": "Vom adăuga curând noi transmisiuni."
+    "empty": "Vom adăuga curând noi transmisiuni.",
+    "parts": "{{n}} părți",
+    "part": "Partea {{n}}",
+    "notes": "Notițe"
   },
   "presentation": {
     "enter": "Prezintă",
@@ -693,7 +696,9 @@
     "dept_choir_desc": "Cântări care poartă Cuvântul la inimă",
     "dept_missions_desc": "Evanghelia dincolo de Arganda",
     "dept_relief_desc": "Sprijin pentru cei aflați în nevoie",
-    "dept_evangelism_desc": "Vestea bună, spusă cu dragoste"
+    "dept_evangelism_desc": "Vestea bună, spusă cu dragoste",
+    "sermons": "Predici",
+    "sermons_desc": "Notițe și video din fiecare predică"
   },
   "nav_hub": {
     "today": "Astăzi",
@@ -853,6 +858,10 @@
     "legal": {
       "title": "Informații legale și confidențialitate",
       "description": "Cine răspunde de site-ul Bisericii Elim Arganda, ce date ajung la noi și ce servicii externe folosește."
+    },
+    "sermons": {
+      "title": "Predici",
+      "description": "Predicile Bisericii Elim Arganda cu notițe: ideea centrală, schița cu minutele din video, pasajele biblice și întrebări pentru reflecție."
     }
   },
   "home": {
@@ -1140,8 +1149,11 @@
       "video": "Video",
       "audio": "Audio",
       "text": "Text",
-      "file": "Fișier"
-    }
+      "file": "Fișier",
+      "embed": "Video extern"
+    },
+    "error_embed": "Video-ul nu se poate afișa aici.",
+    "open_original": "Deschide pe platforma originală"
   },
   "departments": {
     "meets": "Ne întâlnim",

@@ -1,7 +1,8 @@
 import { HttpClient } from '@angular/common/http';
-import { Injectable, inject, signal } from '@angular/core';
+import { Injectable, computed, inject, signal } from '@angular/core';
 import { Observable, catchError, filter, of, shareReplay, timer, map } from 'rxjs';
 import { switchMap, tap } from 'rxjs/operators';
+import { groupStreamParts } from './youtube-parts';
 import { CHURCH_CONFIG } from './church.config';
 import { LoggerService } from './services/logger.service';
 import { injectIsBrowser } from './util/platform';
@@ -123,6 +124,8 @@ export class YouTubeService {
 
   readonly liveStream = signal<YouTubeVideo | null>(null);
   readonly recentStreams = signal<YouTubeVideo[]>([]);
+  /** Las mismas, con los directos partidos unidos en uno (`core/youtube-parts.ts`). */
+  readonly recentGroups = computed(() => groupStreamParts(this.recentStreams()));
 
   /**
    * true en cuanto el sondeo directo de "en directo" ha respondido al menos
@@ -490,7 +493,8 @@ export class YouTubeService {
     const params = new URLSearchParams({
       part: 'snippet',
       playlistId: uploadsPlaylistId,
-      maxResults: '5',
+      // Doce (misma cuota que cinco): los directos partidos se unen después.
+      maxResults: '12',
       key: this.config.youtubeApiKey,
     });
 

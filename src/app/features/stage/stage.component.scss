@@ -600,6 +600,16 @@ app-stage {
 
   &__item { min-width: 0; position: relative; }
 
+  // Directo partido: dos cantos asomando por detrás de la miniatura (nada
+  // encima: la miniatura la diseña la iglesia).
+  &__link--parts &__thumb {
+    margin-block-start: 8px;
+    box-shadow:
+      0 -9px 0 -5px rgb(26 54 93 / 0.45),
+      0 -18px 0 -10px rgb(26 54 93 / 0.2),
+      0 4px 14px rgba(26, 54, 93, 0.18);
+  }
+
   &__share {
     position: absolute;
     top: 0.35rem;

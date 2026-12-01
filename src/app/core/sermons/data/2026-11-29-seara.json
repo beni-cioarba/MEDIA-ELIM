@@ -1,0 +1,539 @@
+{
+  "id": "2026-11-29-seara",
+  "date": "2026-11-29",
+  "service": "seara",
+  "youtubeId": "tlwCPbza3gs",
+  "durationS": 6761,
+  "sourceTitle": "Slujbă de Seară - Duminică 29 Noiembrie 2026",
+  "messages": [
+    {
+      "slug": "stapaneste-ti-limba",
+      "kind": "predica",
+      "speaker": { "personId": "pavel-negrusier", "name": "Pavel Negrușier" },
+      "startS": 4954,
+      "endS": 6590,
+      "title": { "ro": "Stăpânește-ți limba", "es": "Domina tu lengua" },
+      "passages": ["JAS.3.1-10"],
+      "bigIdea": {
+        "ro": "Limba e un mădular mic, dar cârmuiește toată viața, ca frâul calul și cârma corabia. Ca s-o stăpânești: veghează asupra pornirilor tale, ai grijă cu cine te aduni și schimbă-ți vocabularul. Unde n-ai reușit, vino la Dumnezeu cu cuvinte de pocăință și cere-I să-ți păzească gura.",
+        "es": "La lengua es un miembro pequeño, pero gobierna toda la vida, como el freno al caballo y el timón al barco. Para dominarla: vigila tus impulsos, cuida con quién te juntas y cambia tu vocabulario. Donde no lo has logrado, ven a Dios con palabras de arrepentimiento y pídele que guarde tu boca."
+      },
+      "summary": {
+        "ro": [
+          "Pornind de la Iacov 3:1-10, predica arată că mesajul lui Iacov, scris celor douăsprezece seminții, este și pentru Biserica de azi (1 Petru 2:9) și se rezumă în două cuvinte: „stăpânește-ți limba”. Nu suntem ce arătăm duminica, ci ce vorbim de luni până duminică: și lui Petru i s-a spus că „vorba te dă de gol”.",
+          "Cuvântul e un dar al lui Dumnezeu, făcut ca să comunicăm ca El. Dar spunem 25.000–30.000 de cuvinte pe zi: în fiecare zi scriem o carte și, într-o săptămână, un roman. Ne-ar face cinste sau rușine dacă ar fi citit în public? Suntem o epistolă vie, citită de toți.",
+          "Iacov folosește trei imagini (calul și frâul, corabia și cârma, focul și pădurea), iar predica dă trei adevăruri ca să ne stăpânim limba: (1) veghează asupra pornirilor tale (Psalmul 39:1-2; exemplul lui David cu Șimei și sfârșitul lui Șimei); (2) nu te așeza la masa batjocoritorilor (Psalmul 1:1; 1 Timotei 6:4-5); (3) schimbă-ți vocabularul (Psalmul 49:3; Psalmul 139:4).",
+          "Soluția pentru cine n-a reușit: cuvinte de pocăință (Osea 14:2) și rugăciunea lui David: „Pune, Doamne, o strajă înaintea gurii mele” (Psalmul 141:3). Dumnezeu poate să ierte și poate să dea putere pentru săptămâna care vine."
+        ],
+        "es": [
+          "Partiendo de Santiago 3:1-10, la predicación muestra que el mensaje de Santiago, escrito a las doce tribus, también es para la Iglesia de hoy (1 Pedro 2:9) y se resume en dos palabras: «domina tu lengua». No somos lo que aparentamos el domingo, sino lo que hablamos de lunes a domingo: también a Pedro le dijeron que «tu manera de hablar te descubre».",
+          "La palabra es un don de Dios, hecho para que nos comuniquemos como Él. Pero decimos entre 25.000 y 30.000 palabras al día: cada día escribimos un libro y, en una semana, una novela. ¿Nos honraría o nos avergonzaría si se leyera en público? Somos una carta viva, leída por todos.",
+          "Santiago usa tres imágenes (el caballo y el freno, el barco y el timón, el fuego y el bosque), y la predicación da tres verdades para dominar la lengua: (1) vigila tus impulsos (Salmo 39:1-2; el ejemplo de David con Simei y el final de Simei); (2) no te sientes en la mesa de los escarnecedores (Salmo 1:1; 1 Timoteo 6:4-5); (3) cambia tu vocabulario (Salmo 49:3; Salmo 139:4).",
+          "La solución para quien no lo ha logrado: palabras de arrepentimiento (Oseas 14:2) y la oración de David: «Pon guarda a mi boca, oh Jehová» (Salmo 141:3). Dios puede perdonar y puede dar fuerzas para la semana que viene."
+        ]
+      },
+      "outline": [
+        {
+          "t": 4954,
+          "title": { "ro": "Lectura", "es": "Lectura" },
+          "refs": ["JAS.3.1-10"],
+          "points": {
+            "ro": [
+              "„Toți greșim în multe feluri. Dacă nu greșește cineva în vorbire, este un om desăvârșit.”",
+              "Frâul, cârma și focul: un lucru mic care stăpânește sau distruge ceva mare.",
+              "„Din aceeași gură iese și binecuvântarea și blestemul. Nu trebuie să fie așa, frații mei.”"
+            ],
+            "es": [
+              "«Todos ofendemos muchas veces. Si alguno no ofende en palabra, este es varón perfecto».",
+              "El freno, el timón y el fuego: algo pequeño que gobierna o destruye algo grande.",
+              "«De una misma boca proceden bendición y maldición. Hermanos míos, esto no debe ser así»."
+            ]
+          }
+        },
+        {
+          "t": 5084,
+          "title": { "ro": "Un mesaj și pentru Biserica de azi", "es": "Un mensaje también para la Iglesia de hoy" },
+          "refs": ["JAS.1.1", "1PE.2.9"],
+          "points": {
+            "ro": [
+              "Iacov scrie „celor douăsprezece seminții care sunt împrăștiate”.",
+              "Petru numește Biserica „seminție aleasă, preoție împărătească, neam sfânt”: cuvintele lui Iacov sunt pentru Biserica din mileniul trei."
+            ],
+            "es": [
+              "Santiago escribe «a las doce tribus que están en la dispersión».",
+              "Pedro llama a la Iglesia «linaje escogido, real sacerdocio, nación santa»: las palabras de Santiago son para la Iglesia del tercer milenio."
+            ]
+          }
+        },
+        {
+          "t": 5170,
+          "title": { "ro": "Mesajul în două cuvinte", "es": "El mensaje en dos palabras" },
+          "refs": ["MAT.26.73", "JAS.3.10"],
+          "points": {
+            "ro": [
+              "Clar, concis, pe înțelesul tuturor: „stăpânește-ți limba”.",
+              "Lui Petru, în curtea marelui preot, i s-a spus: „vorba te dă de gol”.",
+              "Nu suntem ce arătăm duminica, ci ce vorbim de luni până duminică: la muncă, în discuții, în dispute. Oamenii de afară ne cunosc după vorbe."
+            ],
+            "es": [
+              "Claro, breve, al alcance de todos: «domina tu lengua».",
+              "A Pedro, en el patio del sumo sacerdote, le dijeron: «tu manera de hablar te descubre».",
+              "No somos lo que aparentamos el domingo, sino lo que hablamos de lunes a domingo: en el trabajo, en las conversaciones, en las discusiones. Los de fuera nos conocen por lo que decimos."
+            ]
+          }
+        },
+        {
+          "t": 5285,
+          "title": { "ro": "Cuvântul, un dar al lui Dumnezeu", "es": "La palabra, un don de Dios" },
+          "refs": ["GEN.1.26", "EPH.5.19", "LUK.24.17"],
+          "points": {
+            "ro": [
+              "Am putea comunica și prin gesturi, dar Dumnezeu ne-a dat cuvântul: Tatăl, Fiul și Duhul Sfânt au zis „să facem om după chipul nostru”, ca să vorbim ca El.",
+              "Două feluri de a vorbi „între voi”: cu psalmi, cântări și cântări duhovnicești (Efeseni 5:19) sau „ce vorbe sunt acestea?” (Luca 24:17).",
+              "Iacov 3 nu face anatomia limbii: este un instructaj despre cum s-o folosim."
+            ],
+            "es": [
+              "Podríamos comunicarnos con gestos, pero Dios nos dio la palabra: el Padre, el Hijo y el Espíritu Santo dijeron «hagamos al hombre a nuestra imagen», para que hablemos como Él.",
+              "Dos maneras de hablar «entre vosotros»: con salmos, himnos y cánticos espirituales (Efesios 5:19) o «¿qué pláticas son estas?» (Lucas 24:17).",
+              "Santiago 3 no hace la anatomía de la lengua: es una instrucción sobre cómo usarla."
+            ]
+          }
+        },
+        {
+          "t": 5461,
+          "title": { "ro": "În fiecare zi scrii o carte", "es": "Cada día escribes un libro" },
+          "refs": ["ECC.1.8", "2CO.3.2"],
+          "points": {
+            "ro": [
+              "„Ochiul nu se mai satură privind și urechea nu obosește auzind”: gura spune tot ce vede și aude.",
+              "Unii oameni vorbesc 25.000–30.000 de cuvinte pe zi. În fiecare zi scrii o carte, al cărei autor ești tu; într-o săptămână, un roman.",
+              "Ne-ar face cinste sau rușine dacă epistola noastră ar fi citită în public? Suntem „o epistolă vie, citită de toți oamenii”.",
+              "Să zidim cuvinte de mulțumire, de încurajare și de edificare, ca să ne asemănăm tot mai mult cu Hristos."
+            ],
+            "es": [
+              "«Nunca se sacia el ojo de ver, ni el oído de oír»: la boca dice todo lo que ve y oye.",
+              "Hay personas que dicen entre 25.000 y 30.000 palabras al día. Cada día escribes un libro, y su autor eres tú; en una semana, una novela.",
+              "¿Nos honraría o nos avergonzaría que nuestra carta se leyera en público? Somos «carta viva, conocida y leída por todos los hombres».",
+              "Que nuestras palabras edifiquen: gratitud, ánimo y edificación, para parecernos cada vez más a Cristo."
+            ]
+          }
+        },
+        {
+          "t": 5607,
+          "title": { "ro": "Trei imagini, același mesaj", "es": "Tres imágenes, un mismo mensaje" },
+          "refs": ["JAS.3.3-6"],
+          "points": {
+            "ro": [
+              "Calul și frâul, corabia și cârma, focul și pădurea.",
+              "Toate spun același lucru: stăpânește-ți limba. Urmează trei adevăruri despre cum."
+            ],
+            "es": [
+              "El caballo y el freno, el barco y el timón, el fuego y el bosque.",
+              "Las tres dicen lo mismo: domina tu lengua. Siguen tres verdades sobre cómo hacerlo."
+            ]
+          }
+        },
+        {
+          "t": 5652,
+          "title": { "ro": "1 · Veghează asupra pornirilor tale", "es": "1 · Vigila tus impulsos" },
+          "refs": ["PSA.39.1-2", "JAS.3.2"],
+          "points": {
+            "ro": [
+              "„Voi veghea asupra căilor mele, ca să nu păcătuiesc cu limba mea; îmi voi pune o zăbală în gură.”",
+              "Toți greșim; diferența dintre unul și altul este că unul veghează mai mult și altul își dă frâu liber.",
+              "Temperamentele diferă: unul ascultă, altul sare imediat. „Pune mâna la gură.”"
+            ],
+            "es": [
+              "«Atenderé a mis caminos, para no pecar con mi lengua; guardaré mi boca con freno».",
+              "Todos fallamos; la diferencia es que uno vela más y otro se suelta las riendas.",
+              "Los temperamentos son distintos: uno escucha, otro salta enseguida. «Ponte la mano en la boca»."
+            ]
+          }
+        },
+        {
+          "t": 5776,
+          "title": { "ro": "David și Șimei", "es": "David y Simei" },
+          "refs": ["2SA.16.5-13", "1KI.2.36-46"],
+          "points": {
+            "ro": [
+              "Șimei îl blestemă pe David și aruncă cu pietre; Abișai vrea să-i taie capul. David, care avea putere asupra lui, „și-a văzut de drum”.",
+              "Provocarea pentru noi: ce i-ai face cuiva care te vorbește de rău, dacă ai avea putere asupra lui?",
+              "Sfârșitul lui Șimei: Solomon îi spune „Domnul a întors răutatea ta asupra capului tău”. Cuvintele pe care le rostim au efect în timp: zidesc, ca la David, sau se întorc împotriva noastră, ca la Șimei."
+            ],
+            "es": [
+              "Simei maldice a David y le tira piedras; Abisai quiere cortarle la cabeza. David, que tenía poder sobre él, «siguió su camino».",
+              "El reto para nosotros: ¿qué harías con alguien que habla mal de ti, si tuvieras poder sobre él?",
+              "El final de Simei: Salomón le dice «Jehová ha hecho volver el mal sobre tu cabeza». Las palabras que decimos tienen efecto con el tiempo: edifican, como en David, o se vuelven contra nosotros, como en Simei."
+            ]
+          }
+        },
+        {
+          "t": 6072,
+          "title": { "ro": "Exemplul lui Iov", "es": "El ejemplo de Job" },
+          "refs": ["JOB.31.30", "PSA.39.2"],
+          "points": {
+            "ro": [
+              "„Eu, care n-am dat voie limbii mele să păcătuiască.”",
+              "Pune frâu la gură. „Am stat mut, în tăcere.” Dumnezeu să ne dea o inimă înțeleaptă."
+            ],
+            "es": [
+              "«Ni aun entregué al pecado mi lengua».",
+              "Pon freno a tu boca. «Enmudecí con silencio». Que Dios nos dé un corazón sabio."
+            ]
+          }
+        },
+        {
+          "t": 6143,
+          "title": { "ro": "2 · Ai grijă cu cine te aduni", "es": "2 · Cuida con quién te juntas" },
+          "refs": ["PSA.1.1", "1TI.6.4-5", "PSA.16.3"],
+          "points": {
+            "ro": [
+              "„Ferice de omul care nu se așază pe scaunul celor batjocoritori”: la masa unde se vorbește despre toată lumea, nu te așeza.",
+              "Pavel descrie acești oameni: „boala cercetărilor fără rost și a certurilor de cuvinte, din care se nasc pizma, certurile, clevetirile, bănuielile rele”.",
+              "Nu orice discuție trebuie purtată. Nu orice provocare merită un răspuns. Nu orice om trebuie convins.",
+              "Altă masă: „sfinții care sunt în țară, oamenii evlavioși, sunt toată plăcerea mea”. Acolo se vorbește despre Dumnezeu, și pleci întărit."
+            ],
+            "es": [
+              "«Bienaventurado el varón que no se ha sentado en silla de escarnecedores»: en la mesa donde se habla de todo el mundo, no te sientes.",
+              "Pablo describe a esas personas: «delira acerca de cuestiones y contiendas de palabras, de las cuales nacen envidias, pleitos, blasfemias, malas sospechas».",
+              "No toda conversación hay que tenerla. No toda provocación merece respuesta. No a todo el mundo hay que convencerlo.",
+              "Otra mesa: «para los santos que están en la tierra, y para los íntegros, es toda mi complacencia». Allí se habla de Dios, y uno sale fortalecido."
+            ]
+          }
+        },
+        {
+          "t": 6341,
+          "title": { "ro": "3 · Schimbă-ți vocabularul", "es": "3 · Cambia tu vocabulario" },
+          "refs": ["PSA.49.3", "PSA.139.4"],
+          "points": {
+            "ro": [
+              "„Gura mea va vorbi cuvinte înțelepte și inima mea are gânduri pline de judecată.”",
+              "„Nu-mi ajunge cuvântul pe limbă și Tu, Doamne, îl și cunoști.” Fiecare cuvânt e cunoscut de Dumnezeu și va conta în ziua judecății."
+            ],
+            "es": [
+              "«Mi boca hablará sabiduría, y el pensamiento de mi corazón inteligencia».",
+              "«Pues aún no está la palabra en mi lengua, y he aquí, oh Jehová, tú la sabes toda». Cada palabra la conoce Dios y contará en el día del juicio."
+            ]
+          }
+        },
+        {
+          "t": 6408,
+          "title": { "ro": "Ce e de făcut", "es": "Qué hacer" },
+          "refs": ["HOS.14.2", "PSA.141.2-3"],
+          "points": {
+            "ro": [
+              "„Aduceți cu voi cuvinte de căință și întoarceți-vă la Domnul”: spune-I deschis unde ai căzut cu gura.",
+              "Roagă-te ca David: „Pune, Doamne, o strajă înaintea gurii mele și păzește ușa buzelor mele.”",
+              "Motivația rugăciunii: Dumnezeu poate să ierte și poate să dea putere."
+            ],
+            "es": [
+              "«Llevad con vosotros palabras de súplica, y volved a Jehová»: dile con franqueza dónde has caído con la boca.",
+              "Ora como David: «Pon guarda a mi boca, oh Jehová; guarda la puerta de mis labios».",
+              "El motivo de la oración: Dios puede perdonar y puede dar fuerzas."
+            ]
+          }
+        },
+        {
+          "t": 6526,
+          "title": { "ro": "Încheiere și rugăciune", "es": "Conclusión y oración" },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Nu știm ce confruntări vor veni săptămâna aceasta; Dumnezeu știe.",
+              "Fii atent la pornirile tale. Ai grijă cu cine te aduni. Schimbă-ți vocabularul.",
+              "Dacă recunoști prin pocăință că ești slab, El pune putere în tine pentru o viață de biruință."
+            ],
+            "es": [
+              "No sabemos qué enfrentamientos vendrán esta semana; Dios sí lo sabe.",
+              "Vigila tus impulsos. Cuida con quién te juntas. Cambia tu vocabulario.",
+              "Si reconoces con arrepentimiento que eres débil, Él pone fuerza en ti para una vida de victoria."
+            ]
+          }
+        }
+      ],
+      "quotes": [
+        {
+          "t": 5180,
+          "ro": "Într-o frază scurtă, două cuvinte: stăpânește-ți limba.",
+          "es": "En una frase corta, dos palabras: domina tu lengua."
+        },
+        {
+          "t": 5228,
+          "ro": "Suntem ceea ce vorbim de luni până duminică.",
+          "es": "Somos lo que hablamos de lunes a domingo."
+        },
+        {
+          "t": 5537,
+          "ro": "În fiecare zi scrii o carte prin cuvintele tale, în care autor ești tu.",
+          "es": "Cada día escribes un libro con tus palabras, y el autor eres tú."
+        },
+        {
+          "t": 6234,
+          "ro": "Nu orice discuție trebuie purtată. Nu orice provocare merită un răspuns.",
+          "es": "No toda conversación hay que tenerla. No toda provocación merece respuesta."
+        }
+      ],
+      "takeaways": {
+        "ro": [
+          "Înainte să răspunzi la o provocare, oprește-te: „pune mâna la gură”.",
+          "Gândește-te ce „carte” ai scris săptămâna aceasta: ce ar citi alții în ea?",
+          "Alege mesele la care te așezi: unde se vorbește de rău, pleacă.",
+          "Înlocuiește bârfa și cuvintele aspre cu mulțumire, încurajare și zidire.",
+          "Unde ai căzut, adu cuvinte de pocăință și roagă-te zilnic Psalmul 141:3."
+        ],
+        "es": [
+          "Antes de responder a una provocación, detente: «ponte la mano en la boca».",
+          "Piensa qué «libro» has escrito esta semana: ¿qué leerían otros en él?",
+          "Elige las mesas en las que te sientas: donde se habla mal, márchate.",
+          "Sustituye el chisme y las palabras duras por gratitud, ánimo y edificación.",
+          "Donde has caído, trae palabras de arrepentimiento y ora cada día el Salmo 141:3."
+        ]
+      },
+      "questions": {
+        "ro": [
+          "În ce situații îmi scapă cel mai ușor limba: la muncă, acasă, în discuții?",
+          "Cum aș fi reacționat eu în locul lui David în fața lui Șimei?",
+          "Există o „masă” la care ar trebui să nu mă mai așez?",
+          "Ce cuvinte ar trebui să dispară din vocabularul meu și cu ce le înlocuiesc?"
+        ],
+        "es": [
+          "¿En qué situaciones se me escapa la lengua con más facilidad: en el trabajo, en casa, en las discusiones?",
+          "¿Cómo habría reaccionado yo en el lugar de David ante Simei?",
+          "¿Hay alguna «mesa» en la que debería dejar de sentarme?",
+          "¿Qué palabras deberían desaparecer de mi vocabulario y por cuáles las cambio?"
+        ]
+      }
+    },
+    {
+      "slug": "inradacinati-in-hristos",
+      "kind": "indemn",
+      "speaker": { "personId": "pavel-santa", "name": "Pavel Șanta" },
+      "startS": 386,
+      "endS": 1005,
+      "title": { "ro": "Înrădăcinați și zidiți în Hristos", "es": "Arraigados y sobreedificados en Cristo" },
+      "passages": ["COL.2.6-7"],
+      "bigIdea": {
+        "ro": "Lumea se schimbă tot mai repede și ne împinge ca un val. Rămâne în picioare cine e înrădăcinat în Cuvânt: statornic în direcție, nu încremenit pe loc.",
+        "es": "El mundo cambia cada vez más rápido y nos empuja como una ola. Sigue en pie quien está arraigado en la Palabra: firme en la dirección, no estancado."
+      },
+      "summary": {
+        "ro": [
+          "Îndemn din Coloseni 2:6-7: vremurile se schimbă cu o viteză fără precedent, dar, ca o casă care nu s-a mișcat sub valul unui tsunami, putem rămâne statornici dacă suntem înrădăcinați în Cuvânt. Ce am primit ne responsabilizează: să citim, să studiem, să nu ne amestecăm cu lumea mai mult decât îngăduie Cuvântul. Statornicia nu înseamnă stagnare: mergem „din putere în putere”, iar Dumnezeu se uită la direcție, nu la viteză."
+        ],
+        "es": [
+          "Exhortación de Colosenses 2:6-7: los tiempos cambian a una velocidad sin precedentes, pero, como una casa que no se movió bajo la ola de un tsunami, podemos permanecer firmes si estamos arraigados en la Palabra. Lo que hemos recibido nos responsabiliza: leer, estudiar y no mezclarnos con el mundo más de lo que la Palabra permite. Firmeza no es estancamiento: vamos «de poder en poder», y Dios mira la dirección, no la velocidad."
+        ]
+      },
+      "outline": [
+        {
+          "t": 386,
+          "title": { "ro": "Lectura", "es": "Lectura" },
+          "refs": ["COL.2.6-7"],
+          "points": {
+            "ro": ["„După cum ați primit pe Hristos Isus, Domnul, așa să și umblați în El, fiind înrădăcinați și zidiți în El.”"],
+            "es": ["«Por tanto, de la manera que habéis recibido al Señor Jesucristo, andad en él; arraigados y sobreedificados en él»."]
+          }
+        },
+        {
+          "t": 435,
+          "title": { "ro": "Vremuri care se schimbă repede", "es": "Tiempos que cambian deprisa" },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Timp de mii de ani lucrurile s-au făcut la fel; în ultima sută de ani totul se schimbă tot mai repede.",
+              "Casa care n-a fost mișcată de valul din Nepal: rugăciunea noastră să fie statornicia."
+            ],
+            "es": [
+              "Durante miles de años las cosas se hicieron igual; en los últimos cien años todo cambia cada vez más deprisa.",
+              "La casa que la ola de Nepal no movió: que nuestra oración sea la firmeza."
+            ]
+          },
+          "media": [
+            {
+              "url": "https://www.facebook.com/reel/1383276349942447",
+              "point": 1,
+              "label": { "ro": "Casa care a rămas în picioare sub val", "es": "La casa que siguió en pie bajo la ola" },
+              "format": "vertical"
+            }
+          ]
+        },
+        {
+          "t": 541,
+          "title": { "ro": "Ce am primit ne responsabilizează", "es": "Lo recibido nos responsabiliza" },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Dacă nu citim Cuvântul, cum vom fi înrădăcinați în el? Dacă vrăjmașul l-a înșelat pe Adam, ne poate înșela și pe noi.",
+              "Suntem tentați să ne uităm la alții; răspunsul e să stăm în Cuvânt: să-l citim, să-l studiem, să rămânem în el."
+            ],
+            "es": [
+              "Si no leemos la Palabra, ¿cómo vamos a estar arraigados en ella? Si el enemigo engañó a Adán, también puede engañarnos a nosotros.",
+              "Tendemos a mirar a otros; la respuesta es permanecer en la Palabra: leerla, estudiarla, quedarnos en ella."
+            ]
+          }
+        },
+        {
+          "t": 662,
+          "title": { "ro": "Integrare, dar nu dincolo de Cuvânt", "es": "Integración, pero no más allá de la Palabra" },
+          "refs": ["HOS.7.8", "EST.3.8", "REV.3.2-3"],
+          "points": {
+            "ro": [
+              "Efraim „se amestecă printre popoare”. Ne integrăm, învățăm limba, nu deranjăm; dar integrarea să nu meargă mai departe decât Cuvântul.",
+              "„Un popor care are alte legi”: dacă oamenii ne văd diferiți, ne întreabă de ce, și avem ocazia să le spunem.",
+              "Sardes: „Veghează și întărește ce rămâne… Adu-ți aminte cum ai primit și auzit.”"
+            ],
+            "es": [
+              "Efraín «se ha mezclado con los demás pueblos». Nos integramos, aprendemos el idioma, no molestamos; pero que la integración no vaya más allá de la Palabra.",
+              "«Un pueblo cuyas leyes son diferentes»: si nos ven distintos, nos preguntan por qué, y tenemos ocasión de contarlo.",
+              "Sardis: «Sé vigilante y afirma las otras cosas que están para morir… Acuérdate de lo que has recibido y oído»."
+            ]
+          }
+        },
+        {
+          "t": 782,
+          "title": { "ro": "Mai multe mijloace, aceeași nevoie", "es": "Más medios, la misma necesidad" },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Azi avem mai multe mijloace decât părinții noștri, chiar inteligența artificială; dar Cuvântul a fost descoperit prin Duhul Sfânt.",
+              "Să cerem descoperire de la Domnul, nu doar să-l privim cu ochii firești. Dumnezeu e bun, dar e gelos."
+            ],
+            "es": [
+              "Hoy tenemos más medios que nuestros padres, incluso la inteligencia artificial; pero la Palabra fue revelada por el Espíritu Santo.",
+              "Pidamos revelación al Señor, no la miremos solo con ojos naturales. Dios es bueno, pero es celoso."
+            ]
+          }
+        },
+        {
+          "t": 900,
+          "title": { "ro": "Statornic în direcție", "es": "Firme en la dirección" },
+          "refs": ["PSA.84.7"],
+          "points": {
+            "ro": [
+              "Statornicia nu înseamnă să rămâi ancorat în trecut: mergem „din putere în putere”.",
+              "„Pe calea Domnului, Dumnezeu nu-ți măsoară viteza, se uită la direcția în care mergi.”",
+              "Ne ajută obiceiurile pe care le adoptăm la creșterea spirituală? Rugăciune: „Doamne, ține-ne statornici.”"
+            ],
+            "es": [
+              "Ser firme no es quedarse anclado en el pasado: vamos «de poder en poder».",
+              "«En el camino del Señor, Dios no te mide la velocidad, mira la dirección en la que vas».",
+              "¿Nos ayudan las costumbres que adoptamos a crecer espiritualmente? Oración: «Señor, mantennos firmes»."
+            ]
+          }
+        }
+      ],
+      "quotes": [
+        {
+          "t": 956,
+          "ro": "Pe calea Domnului, Dumnezeu nu-ți măsoară viteza, se uită la direcția în care mergi.",
+          "es": "En el camino del Señor, Dios no te mide la velocidad, mira la dirección en la que vas."
+        }
+      ]
+    },
+    {
+      "slug": "lui-isus-i-s-a-facut-mila",
+      "kind": "indemn",
+      "speaker": { "personId": "sebastian-birle", "name": "Sebastian Bîrle" },
+      "startS": 1919,
+      "endS": 2550,
+      "title": { "ro": "Lui Isus I s-a făcut milă", "es": "Jesús tuvo compasión" },
+      "passages": ["MAT.9.35-38", "MAT.10.1"],
+      "bigIdea": {
+        "ro": "Tot ce avem, chiar și în necazuri, este mila lui Dumnezeu. Avem un Mare Preot care are milă de slăbiciunile noastre, iar El ne cheamă să arătăm și noi milă.",
+        "es": "Todo lo que tenemos, incluso en medio de las pruebas, es misericordia de Dios. Tenemos un Sumo Sacerdote que se compadece de nuestras debilidades, y Él nos llama a mostrar también misericordia."
+      },
+      "summary": {
+        "ro": [
+          "Îndemn la rugăciune din Matei 9:35-38: lui Isus I s-a făcut milă de gloate. Vizitele, cântarea, botezul și chiar faptul că suntem în casa lui Dumnezeu sunt mila Lui. Și în necazuri, care la unii vin unul după altul, se poate vedea mila lui Dumnezeu, pentru că sufletul valorează mai mult decât orice. Mila Lui nu atârnă de cine vrea, ci de Dumnezeu (Romani 9:15-16), dar ne cheamă s-o arătăm și noi „celor mai neînsemnați frați” (Matei 25:34-40). Avem un Mare Preot care are milă de noi (Evrei 4:14-16). Urmează rugăciunea pentru cauzele bisericii, pentru Spania și pentru familiile săptămânii."
+        ],
+        "es": [
+          "Exhortación a la oración de Mateo 9:35-38: Jesús tuvo compasión de las multitudes. Las visitas, el canto, el bautismo e incluso estar en la casa de Dios son su misericordia. También en las pruebas, que a algunos les llegan una tras otra, se ve la misericordia de Dios, porque el alma vale más que todo. Su misericordia no depende del que quiere, sino de Dios (Romanos 9:15-16), pero nos llama a mostrarla también «a los más pequeños» (Mateo 25:34-40). Tenemos un Sumo Sacerdote que se compadece de nosotros (Hebreos 4:14-16). Sigue la oración por las causas de la iglesia, por España y por las familias de la semana."
+        ]
+      },
+      "outline": [
+        {
+          "t": 1919,
+          "title": { "ro": "Lectura", "es": "Lectura" },
+          "refs": ["MAT.9.35-38", "MAT.10.1"],
+          "points": {
+            "ro": ["„Când a văzut gloatele, I s-a făcut milă de ele… Mare este secerișul, dar puțini sunt lucrătorii.”"],
+            "es": ["«Y al ver las multitudes, tuvo compasión de ellas… A la verdad la mies es mucha, mas los obreros pocos»."]
+          }
+        },
+        {
+          "t": 2040,
+          "title": { "ro": "Totul este mila lui Dumnezeu", "es": "Todo es misericordia de Dios" },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Fanfara în vizită, frații veniți la botez: și acestea sunt mila lui Dumnezeu.",
+              "„Ca niște oi fără păstor”: la unii necazurile vin unul după altul."
+            ],
+            "es": [
+              "La banda de visita, los hermanos que vinieron al bautismo: también eso es misericordia de Dios.",
+              "«Como ovejas que no tienen pastor»: a algunos las pruebas les llegan una tras otra."
+            ]
+          }
+        },
+        {
+          "t": 2160,
+          "title": { "ro": "Mila Lui și în încercări", "es": "Su misericordia también en las pruebas" },
+          "refs": ["JHN.9.3", "ROM.9.15-16"],
+          "points": {
+            "ro": [
+              "Sufletul valorează mai mult decât un trup sănătos și o viață fără probleme.",
+              "Orbul din naștere: „ca să se arate în el lucrările lui Dumnezeu”.",
+              "„Nu atârnă nici de cine vrea, nici de cine aleargă, ci de Dumnezeu, care are milă.” Din opt miliarde de oameni, ne-a arătat milă: suntem privilegiați."
+            ],
+            "es": [
+              "El alma vale más que un cuerpo sano y una vida sin problemas.",
+              "El ciego de nacimiento: «para que las obras de Dios se manifiesten en él».",
+              "«No depende del que quiere, ni del que corre, sino de Dios que tiene misericordia». De ocho mil millones de personas, nos mostró misericordia: somos privilegiados."
+            ]
+          }
+        },
+        {
+          "t": 2294,
+          "title": { "ro": "„Veniți, binecuvântații Tatălui Meu”", "es": "«Venid, benditos de mi Padre»" },
+          "refs": ["MAT.25.34-40", "MAT.6.12"],
+          "points": {
+            "ro": [
+              "Cel mai frumos cuvânt pe care vrem să-l auzim: „Veniți”.",
+              "Cum iertarea este condiționată („cum iertăm și noi”), și mila poate fi: ce faci „unuia dintre acești foarte neînsemnați frați”, I-ai făcut Lui.",
+              "Când te rogi pentru fratele tău în suferință, ai părtășie cu Isus."
+            ],
+            "es": [
+              "La palabra más hermosa que queremos oír: «Venid».",
+              "Como el perdón está condicionado («como también nosotros perdonamos»), también puede estarlo la misericordia: lo que haces «a uno de estos mis hermanos más pequeños», a Él se lo haces.",
+              "Cuando oras por tu hermano que sufre, tienes comunión con Jesús."
+            ]
+          }
+        },
+        {
+          "t": 2425,
+          "title": { "ro": "Un Mare Preot care are milă", "es": "Un Sumo Sacerdote que se compadece" },
+          "refs": ["HEB.4.14-16", "2PE.2.8"],
+          "points": {
+            "ro": [
+              "„Nu avem un mare preot care să n-aibă milă de slăbiciunile noastre.” Mai este puțin și vine Domnul.",
+              "Lot, binecuvântat în toate, „își chinuia sufletul” în Sodoma: toate bogățiile lumii nu valorează cât sufletul."
+            ],
+            "es": [
+              "«No tenemos un sumo sacerdote que no pueda compadecerse de nuestras debilidades». Falta poco y viene el Señor.",
+              "Lot, bendecido en todo, «afligía cada día su alma justa» en Sodoma: todas las riquezas del mundo no valen lo que un alma."
+            ]
+          }
+        },
+        {
+          "t": 2516,
+          "title": { "ro": "Rugăciune", "es": "Oración" },
+          "refs": [],
+          "points": {
+            "ro": ["Pentru frații în suferință, pentru Spania și pentru familiile săptămânii."],
+            "es": ["Por los hermanos que sufren, por España y por las familias de la semana."]
+          }
+        }
+      ]
+    }
+  ]
+}

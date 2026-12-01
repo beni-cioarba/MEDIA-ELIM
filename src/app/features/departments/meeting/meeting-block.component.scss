@@ -417,3 +417,20 @@
     display: none;
   }
 }
+
+// Nombre de quien trae el tema → su perfil (docs/ai/83-person-links.md).
+.person-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--c-hairline-strong);
+  text-underline-offset: 3px;
+
+  &:hover {
+    color: var(--c-primary);
+    text-decoration-color: currentColor;
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+}

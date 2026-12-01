@@ -127,6 +127,19 @@ export const UPCOMING_EVENTS: readonly UpcomingEvent[] = [
     worshipLead: '',
   },
   {
+    // Cartel en español (el que se reparte) — pendiente de guardarlo en
+    // `assets/posters/concert-colinde-copii-2026.webp` + `npm run posters`.
+    id: 'concert_colinde_copii_2026_12_19',
+    date: '2026-12-19',
+    time: '19:00',
+    title: 'Concert de colinde pentru copii',
+    description:
+      'Cu mare bucurie vă invităm să sărbătorim împreună nașterea Domnului Isus Hristos. Prin vocile copiilor vom vesti cu bucurie Nașterea Domnului Isus. Vă așteptăm cu drag!',
+    verse: '„Căci un Copil ni S-a născut, un Fiu ni S-a dat.” (Isaia 9:6)',
+    preacher: '',
+    worshipLead: '',
+  },
+  {
     id: 'aniversare_25_2026_10_18',
     poster: 'assets/posters/aniversare-25-ani-2026.webp',
     date: '2026-10-18',

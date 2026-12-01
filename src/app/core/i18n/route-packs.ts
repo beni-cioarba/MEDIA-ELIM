@@ -43,6 +43,8 @@ const LOADERS = {
     lang === 'es' ? import('../../../assets/i18n/donate.es.json') : import('../../../assets/i18n/donate.ro.json'),
   baptisms: (lang: string) =>
     lang === 'es' ? import('../../../assets/i18n/baptisms.es.json') : import('../../../assets/i18n/baptisms.ro.json'),
+  sermons: (lang: string) =>
+    lang === 'es' ? import('../../../assets/i18n/sermons.es.json') : import('../../../assets/i18n/sermons.ro.json'),
   // La página, la sección de Invitați y la franja de la portada (al llegar a ella).
   faq: (lang: string) =>
     lang === 'es' ? import('../../../assets/i18n/faq.es.json') : import('../../../assets/i18n/faq.ro.json'),

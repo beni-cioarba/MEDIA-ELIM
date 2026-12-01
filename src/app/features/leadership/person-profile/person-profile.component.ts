@@ -2,9 +2,13 @@ import { ChangeDetectionStrategy, Component, DestroyRef, computed, effect, injec
 import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { map } from 'rxjs';
+import { parseRef, refLabel } from '../../../core/bible/bible-refs';
+import { PersonActivity, hasActivity, personActivity } from '../../../core/people/person-activity';
+import { SermonEntry, durationMinutes } from '../../../core/sermons/sermon.model';
+import { toIsoDate } from '../../../core/util/iso-date';
 import { TranslatePipe, TranslateService } from '@ngx-translate/core';
 import { CHURCH_CONFIG } from '../../../core/church.config';
-import { APP_PATHS } from '../../../core/navigation/app-paths';
+import { APP_PATHS, departmentPath } from '../../../core/navigation/app-paths';
 import { BreadcrumbTailService } from '../../../core/navigation/breadcrumb-tail.service';
 import { SeoService } from '../../../core/seo/seo.service';
 import { LanguageService } from '../../../core/services/language.service';
@@ -25,7 +29,7 @@ import { IconComponent } from '../../../shared/icon/icon.component';
 import { PROFILE_CARDS, PersonCard, cardOf, photoDocument, servicePostings } from '../public/leadership.view';
 import { ViewerDocument } from '../../../shared/viewer/core/viewer-document.model';
 import { ViewableDirective } from '../../../shared/viewer/viewable.directive';
-import { PersonAvatarComponent } from '../person-avatar/person-avatar.component';
+import { PersonAvatarComponent } from '../public/person-avatar.component';
 
 /** Puestos de una persona en un área, para la columna «Unde slujește». */
 interface AreaPostings {
@@ -154,6 +158,38 @@ export class PersonProfileComponent {
 
   /** Índice del organigrama (los departamentos enlazan a él con `?q=`). */
   protected readonly index = `/${APP_PATHS.leadership}`;
+
+  // ── Lo suyo en la web (docs/ai/83-person-links.md) ──────────────────
+  protected readonly lang = this.language.current;
+  protected readonly activity = computed<PersonActivity | null>(() => {
+    const a = personActivity(this.id());
+    return hasActivity(a) ? a : null;
+  });
+  protected readonly sermonsIndex = `/${APP_PATHS.sermons}`;
+  protected readonly youthPath = departmentPath('youth');
+  protected readonly today = toIsoDate(new Date());
+
+  protected sermonLink(id: string): string[] {
+    return ['/', APP_PATHS.sermons, id];
+  }
+
+  protected shortDate(iso: string): string {
+    const [y, m, d] = iso.split('-').map(Number);
+    return new Intl.DateTimeFormat(this.lang() === 'es' ? 'es-ES' : 'ro-RO', {
+      day: 'numeric',
+      month: 'short',
+      year: 'numeric',
+      timeZone: 'UTC',
+    }).format(new Date(Date.UTC(y, m - 1, d)));
+  }
+
+  protected passages(codes: readonly string[]): string {
+    return codes.map((c) => refLabel(parseRef(c), this.lang())).join('; ');
+  }
+
+  protected minutes(e: SermonEntry): number {
+    return durationMinutes(e.startS, e.endS);
+  }
 
   constructor() {
     // Pestaña, tarjeta de enlace y migaja con el nombre de la persona (y su

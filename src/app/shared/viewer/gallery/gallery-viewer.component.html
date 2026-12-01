@@ -38,7 +38,7 @@
     class="mv__stage"
     [class.mv__stage--zoomed]="zoomed()"
     [class.mv__stage--doc]="kind() === 'pdf'"
-    [class.mv__stage--video]="kind() === 'video'"
+    [class.mv__stage--video]="kind() === 'video' || kind() === 'embed'"
     (wheel)="onWheel($event)"
     (dblclick)="onDoubleClick($event)"
     (pointerdown)="onPointerDown($event)"
@@ -58,6 +58,9 @@
           </a>
         </div>
       }
+    } @else if (kind() === 'embed') {
+      <!-- Vídeo de YouTube o Facebook: su reproductor oficial (no se descarga). -->
+      <app-embed-engine class="mv__embed" [document]="item()" (openTab)="openOriginal()" />
     } @else if (kind() === 'video') {
       <!-- Vídeo: el reproductor del navegador, entero (contain). Arranca solo
            al abrirlo o al llegar a él; con la autorreproducción de la galería
@@ -204,10 +207,12 @@
         </button>
         <span class="mv__sep" aria-hidden="true"></span>
       }
-      <a class="mv__btn" [href]="item().src" [attr.download]="downloadName()"
-         [attr.aria-label]="'viewer.download' | translate" [title]="'viewer.download' | translate">
-        <app-icon name="download" />
-      </a>
+      @if (kind() !== 'embed') {
+        <a class="mv__btn" [href]="item().src" [attr.download]="downloadName()"
+           [attr.aria-label]="'viewer.download' | translate" [title]="'viewer.download' | translate">
+          <app-icon name="download" />
+        </a>
+      }
       <a class="mv__btn" [href]="item().src" target="_blank" rel="noopener"
          [attr.aria-label]="'viewer.open_new' | translate" [title]="'viewer.open_new' | translate">
         <app-icon name="external" />

@@ -21,6 +21,7 @@ import { PRESENTER_ROUTES } from './features/presenter/presenter.routes';
 import { STAGE_ROUTES } from './features/stage/stage.routes';
 import { STYLEGUIDE_ROUTES } from './features/styleguide/styleguide.routes';
 import { TALENT_CONTEST_ROUTES } from './features/talent-contest/talent-contest.routes';
+import { SERMONS_ROUTES } from './features/sermons/sermons.routes';
 import { MainLayoutComponent } from './layout/main-layout/main-layout.component';
 
 /**
@@ -57,6 +58,7 @@ const MODULES: readonly ModuleRoutes[] = [
   DONATE_ROUTES,
   LEGAL_ROUTES,
   STYLEGUIDE_ROUTES,
+  SERMONS_ROUTES,
 ];
 
 /**

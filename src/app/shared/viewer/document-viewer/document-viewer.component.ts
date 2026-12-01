@@ -15,6 +15,7 @@ import { IconComponent } from '../../icon/icon.component';
 import { CATEGORIES, resolveCategory } from '../core/document-category';
 import { DocumentSourceService } from '../core/document-source.service';
 import { ViewerDocument, displayName } from '../core/viewer-document.model';
+import { EmbedEngineComponent } from '../engines/embed-engine.component';
 import { ImageEngineComponent } from '../engines/image-engine.component';
 import { MediaEngineComponent } from '../engines/media-engine.component';
 import { PdfEngineComponent } from '../engines/pdf-engine.component';
@@ -48,6 +49,7 @@ import { ZOOM_MAX, ZOOM_MIN, ZOOM_STEP, clampZoom } from '../core/zoom';
     PdfEngineComponent,
     MediaEngineComponent,
     TextEngineComponent,
+    EmbedEngineComponent,
     UnsupportedEngineComponent,
   ],
   templateUrl: './document-viewer.component.html',

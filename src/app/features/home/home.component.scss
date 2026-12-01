@@ -907,6 +907,70 @@
   white-space: nowrap;
 }
 
+/* --- Directo partido ---------------------------------------------------
+   Nada encima de la miniatura (la diseña la iglesia: una etiqueta tapaba su
+   texto). Las partes se insinúan con dos cantos de tarjeta asomando por
+   detrás, como una pila; cuáles son lo dicen las pastillas de debajo. */
+/* La sombra no la recorta el `overflow` del propio marco: el zoom sigue dentro. */
+/* Dos cantos de 4 px, más estrechos cada vez (sombra con extensión negativa:
+   asoma sólo por arriba), en navy de marca: se leen en claro y en oscuro. */
+.airing--parts .airing__frame {
+  margin-block-start: 8px;
+  box-shadow:
+    0 -9px 0 -5px rgb(26 54 93 / 0.45),
+    0 -18px 0 -10px rgb(26 54 93 / 0.2);
+}
+
+/* --- Filas alineadas entre tarjetas (subgrid) ----------------------------
+   Cada tarjeta ocupa cinco filas de la rejilla —miniatura, tipo, título,
+   fecha, pastillas— y las comparte con sus vecinas: un tipo de dos líneas
+   («Slujbă de dimineață (Fanfara…)») baja la fila entera, no sólo su
+   tarjeta, y títulos y pastillas quedan a la misma altura en las cinco. */
+@media (min-width: 720px) {
+  /* El hueco entre filas de la lista caería también entre las filas de
+     dentro de cada tarjeta (las comparten): se quita y la separación entre
+     tarjetas que bajan de línea la pone el `padding` de cada una. */
+  .airings__list {
+    row-gap: 0;
+  }
+
+  .airings__list > li {
+    display: grid;
+    grid-row: span 5;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+    min-width: 0;
+    padding-block-end: clamp(0.75rem, 1.6vw, 1.25rem);
+  }
+
+  .airing {
+    display: grid;
+    grid-row: span 4;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+    align-content: start;
+  }
+
+  .airing__kind:empty {
+    margin: 0;
+  }
+
+  /* Con las filas compartidas ya no hace falta reservar la línea de la
+     fecha: si ninguna de la fila la trae, la fila mide cero. */
+  .airing__meta,
+  .airing__title {
+    min-height: 0;
+  }
+
+  .airing__meta:empty {
+    margin: 0;
+  }
+
+  .airing__extra {
+    align-self: start;
+  }
+}
+
 /* Por debajo de `lg` cinco en fila dejarían fotogramas de 130 px. Se pasa a
    envolver con un mínimo de 11 rem, que mantiene la miniatura legible. */
 @media (max-width: 1023.98px) {
@@ -934,11 +998,13 @@
     gap: 0.65rem;
   }
 
+  /* Texto arriba (no centrado): las pastillas de partes / apuntes van debajo
+     y así caen pegadas a la ficha, no a un hueco del alto de la miniatura. */
   .airing {
     display: grid;
     grid-template-columns: 8.5rem minmax(0, 1fr);
-    gap: 0.75rem;
-    align-items: center;
+    column-gap: 0.75rem;
+    align-items: start;
   }
 
   /* El botón de reproducción sobra: en táctil no hay «apuntar», así que no
@@ -971,6 +1037,11 @@
   .airing__meta {
     min-height: 0;
     white-space: normal;
+  }
+
+  /* Bajo la columna de texto, no bajo la miniatura. */
+  .airing__extra {
+    margin-inline-start: calc(8.5rem + 0.75rem);
   }
 
   /* La cabecera se parte: a 320 px el título ocupa dos líneas y el «ver

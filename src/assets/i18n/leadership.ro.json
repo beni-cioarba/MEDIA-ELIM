@@ -102,7 +102,17 @@
       "fact_ministries_one": "slujire",
       "fact_ministries_other": "slujiri",
       "fact_areas_one": "arie",
-      "fact_areas_other": "arii"
+      "fact_areas_other": "arii",
+      "activity": "Pe site",
+      "act_sermons": "Predici și îndemnuri",
+      "act_sermons_all": "Vezi-le în Predici",
+      "act_topics": "Teme la tineret",
+      "kind_predica": "Predică",
+      "kind_indemn": "Îndemn",
+      "upcoming": "Urmează",
+      "youth": "Tineret",
+      "fact_sermons_one": "mesaj",
+      "fact_sermons_other": "mesaje"
     }
   }
 }

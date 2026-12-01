@@ -252,6 +252,14 @@
 }
 
 /* Botón de reproducir: cristal navy con triángulo, visible sin tapar. */
+// Directo partido: dos cantos asomando por detrás (nada encima de la miniatura).
+.stream--parts .stream__frame {
+  margin-block-start: 8px;
+  box-shadow:
+    0 -9px 0 -5px rgb(26 54 93 / 0.45),
+    0 -18px 0 -10px rgb(26 54 93 / 0.2);
+}
+
 .stream__play {
   position: absolute;
   right: 0.5rem;

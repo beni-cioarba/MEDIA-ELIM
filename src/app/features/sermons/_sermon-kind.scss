@@ -1,0 +1,40 @@
+@use 'ds' as *;
+
+/*
+ * Tipo de mensaje — la misma marca en toda la sección (lista, cabecera,
+ * «Tot în acest program»). Se distingue por **relleno**, no sólo por la
+ * palabra: la predicación, navy lleno (el mensaje principal); el îndemn,
+ * contorno sobre velo (secundario). Contraste del texto ≥ 7:1 en los dos.
+ */
+@mixin kind-badge {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  padding: 2px 7px;
+  border: 1px solid var(--c-primary);
+  border-radius: var(--r-xs);
+  background: var(--c-primary);
+  color: var(--c-on-primary);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+@mixin kind-badge-indemn {
+  border-color: var(--c-hairline-strong);
+  background: var(--c-veil);
+  color: var(--c-primary);
+}
+
+/** Filete vertical a la izquierda de una fila (`::before`), del color del tipo. */
+@mixin kind-rail($indemn: false) {
+  content: '';
+  position: absolute;
+  inset-block: 10px;
+  inset-inline-start: 0;
+  width: 3px;
+  border-radius: 0 3px 3px 0;
+  background: if($indemn, var(--c-hairline-strong), var(--c-primary));
+}

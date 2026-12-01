@@ -17,15 +17,18 @@ export interface CategoryDescriptor {
   readonly print: boolean;
   /** Ajuste de línea (motores de texto). */
   readonly wrap: boolean;
+  /** Se puede descargar (no: un vídeo de otra plataforma, que sólo se enlaza). */
+  readonly download: boolean;
 }
 
 export const CATEGORIES: Readonly<Record<DocumentCategory, CategoryDescriptor>> = {
-  image: { icon: 'image', tone: '#7c3aed', labelKey: 'doc_viewer.types.image', zoom: true, rotate: true, print: true, wrap: false },
-  pdf: { icon: 'file-text', tone: '#dc2626', labelKey: 'doc_viewer.types.pdf', zoom: true, rotate: true, print: true, wrap: false },
-  video: { icon: 'film', tone: '#0891b2', labelKey: 'doc_viewer.types.video', zoom: false, rotate: false, print: false, wrap: false },
-  audio: { icon: 'music', tone: '#0891b2', labelKey: 'doc_viewer.types.audio', zoom: false, rotate: false, print: false, wrap: false },
-  text: { icon: 'file-text', tone: '#475569', labelKey: 'doc_viewer.types.text', zoom: false, rotate: false, print: false, wrap: true },
-  unsupported: { icon: 'file', tone: '#64748b', labelKey: 'doc_viewer.types.file', zoom: false, rotate: false, print: false, wrap: false },
+  image: { icon: 'image', tone: '#7c3aed', labelKey: 'doc_viewer.types.image', zoom: true, rotate: true, print: true, wrap: false, download: true },
+  pdf: { icon: 'file-text', tone: '#dc2626', labelKey: 'doc_viewer.types.pdf', zoom: true, rotate: true, print: true, wrap: false, download: true },
+  video: { icon: 'film', tone: '#0891b2', labelKey: 'doc_viewer.types.video', zoom: false, rotate: false, print: false, wrap: false, download: true },
+  audio: { icon: 'music', tone: '#0891b2', labelKey: 'doc_viewer.types.audio', zoom: false, rotate: false, print: false, wrap: false, download: true },
+  text: { icon: 'file-text', tone: '#475569', labelKey: 'doc_viewer.types.text', zoom: false, rotate: false, print: false, wrap: true, download: true },
+  embed: { icon: 'play', tone: '#1877f2', labelKey: 'doc_viewer.types.embed', zoom: false, rotate: false, print: false, wrap: false, download: false },
+  unsupported: { icon: 'file', tone: '#64748b', labelKey: 'doc_viewer.types.file', zoom: false, rotate: false, print: false, wrap: false, download: true },
 };
 
 const BY_EXTENSION: Readonly<Record<string, DocumentCategory>> = {

@@ -1,5 +1,6 @@
 import { ChangeDetectionStrategy, Component, computed, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { StreamExtrasComponent } from '../../../shared/stream-extras/stream-extras.component';
 import { TranslatePipe } from '@ngx-translate/core';
 import { CHURCH_CONFIG } from '../../../core/church.config';
 import { blockPath } from '../../../core/navigation/app-paths';
@@ -23,7 +24,7 @@ const STREAMS = 4;
 @Component({
   selector: 'app-media-spotlight',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [RouterLink, TranslatePipe, HubSectionComponent],
+  imports: [RouterLink, TranslatePipe, HubSectionComponent, StreamExtrasComponent],
   template: `
     @if (albums.length > 0) {
       <app-hub-section titleKey="nav.gallery" [link]="galleryPath">
@@ -51,6 +52,7 @@ const STREAMS = 4;
             <li>
               <a
                 class="stream"
+                [class.stream--parts]="video.parts.length > 1"
                 [href]="video.url"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -66,10 +68,12 @@ const STREAMS = 4;
                     decoding="async"
                   />
                   <span class="stream__play" aria-hidden="true"></span>
+
                 </span>
                 <span class="stream__title">{{ video.title }}</span>
                 <span class="stream__date">{{ formatDate(video.publishedAt) }}</span>
               </a>
+              <app-stream-extras [group]="video" />
             </li>
           }
         </ul>
@@ -83,7 +87,7 @@ export class MediaSpotlightComponent {
   private readonly language = inject(LanguageService);
 
   protected readonly albums = inject(CHURCH_CONFIG).mediaEvents;
-  protected readonly streams = computed(() => this.youtube.recentStreams().slice(0, STREAMS));
+  protected readonly streams = computed(() => this.youtube.recentGroups().slice(0, STREAMS));
 
   protected readonly galleryPath = blockPath('gallery');
   protected readonly streamsPath = blockPath('streams');

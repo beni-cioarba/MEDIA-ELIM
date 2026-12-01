@@ -59,7 +59,10 @@
     "watch_now": "Ver ahora",
     "live_now": "EN DIRECTO",
     "live_label": "Estamos transmitiendo en directo",
-    "empty": "Pronto añadiremos nuevas transmisiones."
+    "empty": "Pronto añadiremos nuevas transmisiones.",
+    "parts": "{{n}} partes",
+    "part": "Parte {{n}}",
+    "notes": "Apuntes"
   },
   "presentation": {
     "enter": "Presentar",
@@ -693,7 +696,9 @@
     "dept_choir_desc": "Cantos que llevan la Palabra al corazón",
     "dept_missions_desc": "El evangelio más allá de Arganda",
     "dept_relief_desc": "Apoyo para quienes pasan necesidad",
-    "dept_evangelism_desc": "La buena noticia, contada con amor"
+    "dept_evangelism_desc": "La buena noticia, contada con amor",
+    "sermons": "Predicaciones",
+    "sermons_desc": "Apuntes y vídeo de cada predicación"
   },
   "nav_hub": {
     "today": "Hoy",
@@ -853,6 +858,10 @@
     "legal": {
       "title": "Información legal y privacidad",
       "description": "Quién responde de la web de la Iglesia Elim Arganda, qué datos nos llegan y qué servicios externos utiliza."
+    },
+    "sermons": {
+      "title": "Predicaciones",
+      "description": "Las predicaciones de la Iglesia Elim Arganda con apuntes: idea central, esquema con los minutos del vídeo, pasajes bíblicos y preguntas para reflexionar."
     }
   },
   "home": {
@@ -1140,8 +1149,11 @@
       "video": "Vídeo",
       "audio": "Audio",
       "text": "Texto",
-      "file": "Fichero"
-    }
+      "file": "Fichero",
+      "embed": "Vídeo externo"
+    },
+    "error_embed": "El vídeo no se puede mostrar aquí.",
+    "open_original": "Abrir en la plataforma original"
   },
   "departments": {
     "meets": "Nos reunimos",

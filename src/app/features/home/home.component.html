@@ -450,6 +450,7 @@
           <li>
             <a
               class="airing"
+              [class.airing--parts]="emision.parts"
               [href]="emision.url"
               target="_blank"
               rel="noopener noreferrer"
@@ -469,14 +470,16 @@
                 </span>
               </span>
 
-              @if (emision.tipo) {
-                <span class="airing__kind">{{ emision.tipo }}</span>
-              }
+              <!-- Siempre presente (vacía si no hay tipo): la tarjeta reparte sus
+                   filas con las vecinas (subgrid) y no puede faltar ninguna. -->
+              <span class="airing__kind">{{ emision.tipo }}</span>
               <span class="airing__title">{{ emision.titulo }}</span>
               <!-- Siempre presente aunque venga vacía: es lo que mantiene los
                    cinco pies de tarjeta a la misma altura. -->
               <span class="airing__meta">{{ emision.meta }}</span>
             </a>
+            <!-- Partes de un directo partido y apuntes de la predicación. -->
+            <app-stream-extras class="airing__extra" [group]="emision.group" />
           </li>
         }
       </ul>

@@ -1,0 +1,158 @@
+import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@angular/core';
+import { TranslateService } from '@ngx-translate/core';
+import { ActivatedRoute, RouterLink } from '@angular/router';
+import { TranslatePipe } from '@ngx-translate/core';
+import { BIBLE_BOOK_ORDER, bookName, isNewTestament, parseRef, refLabel } from '../../core/bible/bible-refs';
+import { APP_PATHS } from '../../core/navigation/app-paths';
+import { LanguageService } from '../../core/services/language.service';
+import { SermonEntry, SermonKind, durationMinutes, formatClock } from '../../core/sermons/sermon.model';
+import { SERMON_ENTRIES } from '../../core/sermons/sermons.index';
+import { FilterOption, FilterSelectComponent } from '../../shared/filter-select/filter-select.component';
+import { IconComponent } from '../../shared/icon/icon.component';
+import { dateParts, formatSermonDate } from './sermons.format';
+
+/** Mensajes del mismo programa (un culto), en el orden del índice. */
+interface ProgramGroup {
+  readonly programId: string;
+  readonly date: string;
+  readonly service: SermonEntry['service'];
+  readonly entries: readonly SermonEntry[];
+}
+
+type Facet = 'kind' | 'speaker' | 'book' | 'query';
+
+/** Quita diacríticos y mayúsculas: «Stăpânește» se encuentra escribiendo «stapaneste». */
+const fold = (text: string): string =>
+  text
+    .normalize('NFD')
+    .replace(/\p{M}/gu, '')
+    .toLowerCase();
+
+/**
+ * Predici — `/predici`.
+ *
+ * Una fila por **culto** (fecha en columna fija a la izquierda) y, dentro, la
+ * predicación en grande y los îndemnuri en compacto. Los filtros salen de los
+ * datos y sólo aparecen cuando separan algo (con un único predicador no hay
+ * selector de predicador). Diseño: `docs/ai/82-predici.md`.
+ */
+@Component({
+  selector: 'app-sermons',
+  changeDetection: ChangeDetectionStrategy.OnPush,
+  imports: [TranslatePipe, RouterLink, IconComponent, FilterSelectComponent],
+  templateUrl: './sermons.component.html',
+  styleUrl: './sermons.component.scss',
+})
+export class SermonsComponent {
+  protected readonly lang = inject(LanguageService).current;
+  protected readonly base = `/${APP_PATHS.sermons}`;
+  protected readonly clock = formatClock;
+
+  protected readonly query = signal('');
+  protected readonly kind = signal<SermonKind | null>(null);
+  protected readonly speaker = signal('');
+  protected readonly book = signal('');
+
+  constructor() {
+    // `/predici?predicator=<personId>`: llega desde el perfil, ya filtrada.
+    const id = inject(ActivatedRoute).snapshot.queryParamMap.get('predicator');
+    const name = id && SERMON_ENTRIES.find((e) => e.speaker.personId === id)?.speaker.name;
+    if (name) this.speaker.set(name);
+  }
+
+  protected readonly total = SERMON_ENTRIES.length;
+  protected readonly kinds = (['predica', 'indemn'] as const).filter((k) => SERMON_ENTRIES.some((e) => e.kind === k));
+  private readonly translate = inject(TranslateService);
+
+  /** ¿Pasa `e` todos los filtros salvo `except`? (los recuentos de un filtro no dependen de sí mismo). */
+  private matches(e: SermonEntry, except?: Facet): boolean {
+    if (except !== 'kind' && this.kind() && e.kind !== this.kind()) return false;
+    if (except !== 'speaker' && this.speaker() && e.speaker.name !== this.speaker()) return false;
+    if (except !== 'book' && this.book() && !e.passages.some((p) => parseRef(p).book === this.book())) return false;
+    const q = except === 'query' ? '' : fold(this.query().trim());
+    if (!q) return true;
+    const lang = this.lang();
+    const haystack = fold(
+      [e.title.ro, e.title.es, e.bigIdea[lang], e.speaker.name, ...e.passages.map((p) => refLabel(parseRef(p), lang))].join(' '),
+    );
+    return q.split(/\s+/).every((word) => haystack.includes(word));
+  }
+
+  /** Mensajes que deja cada filtro con los demás aplicados (el número de «todos»). */
+  protected facetTotal(facet: Facet): number {
+    return SERMON_ENTRIES.filter((e) => this.matches(e, facet)).length;
+  }
+
+  /** Predicadores, por nombre, con cuántos mensajes quedan de cada uno. */
+  protected readonly speakerOptions = computed<readonly FilterOption[]>(() => {
+    const names = [...new Set(SERMON_ENTRIES.map((e) => e.speaker.name))].sort((a, b) => a.localeCompare(b));
+    const pool = SERMON_ENTRIES.filter((e) => this.matches(e, 'speaker'));
+    return names.map((name) => ({ value: name, label: name, count: pool.filter((e) => e.speaker.name === name).length }));
+  });
+
+  /** Libros en el orden del canon, agrupados por Testamento, con su recuento. */
+  protected readonly bookOptions = computed<readonly FilterOption[]>(() => {
+    const lang = this.lang();
+    const pool = SERMON_ENTRIES.filter((e) => this.matches(e, 'book'));
+    const used = new Set(SERMON_ENTRIES.flatMap((e) => e.passages.map((p) => parseRef(p).book)));
+    const old = this.translate.instant('sermons.old_testament') as string;
+    const nt = this.translate.instant('sermons.new_testament') as string;
+    return BIBLE_BOOK_ORDER.filter((b) => used.has(b)).map((code) => ({
+      value: code,
+      label: bookName(code, lang),
+      group: isNewTestament(code) ? nt : old,
+      count: pool.filter((e) => e.passages.some((p) => parseRef(p).book === code)).length,
+    }));
+  });
+
+  protected readonly filtered = computed(() => SERMON_ENTRIES.filter((e) => this.matches(e)));
+
+  protected readonly groups = computed<readonly ProgramGroup[]>(() => {
+    const groups: { programId: string; date: string; service: SermonEntry['service']; entries: SermonEntry[] }[] = [];
+    for (const e of this.filtered()) {
+      const last = groups.at(-1);
+      if (last?.programId === e.programId) last.entries.push(e);
+      else groups.push({ programId: e.programId, date: e.date, service: e.service, entries: [e] });
+    }
+    return groups;
+  });
+
+  protected readonly filtering = computed(() => !!(this.query() || this.kind() || this.speaker() || this.book()));
+
+  protected clear(): void {
+    this.query.set('');
+    this.kind.set(null);
+    this.speaker.set('');
+    this.book.set('');
+  }
+
+  protected parts(iso: string) {
+    return dateParts(iso, this.lang());
+  }
+
+  protected longDate(iso: string): string {
+    return formatSermonDate(iso, this.lang());
+  }
+
+  protected passages(e: SermonEntry): string {
+    return e.passages.map((p) => refLabel(parseRef(p), this.lang())).join('; ');
+  }
+
+  protected minutes(e: SermonEntry): number {
+    return durationMinutes(e.startS, e.endS);
+  }
+
+  protected thumb(e: SermonEntry, fallback = false): string {
+    return `https://i.ytimg.com/vi/${e.youtubeId}/${fallback ? 'mqdefault' : 'hq720'}.jpg`;
+  }
+
+  protected thumbError(event: Event, e: SermonEntry): void {
+    const img = event.target as HTMLImageElement;
+    const fallback = this.thumb(e, true);
+    if (img.src !== fallback) img.src = fallback;
+  }
+
+  protected value(event: Event): string {
+    return (event.target as HTMLInputElement).value;
+  }
+}

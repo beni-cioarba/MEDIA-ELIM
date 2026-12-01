@@ -1,0 +1,947 @@
+@use 'ds' as *;
+@use '../sermon-kind' as kind;
+
+/*
+ * Predică — dos columnas en escritorio: medios fijos (vídeo + índice) y notas.
+ *
+ * Medidas (decididas el 01/12/2026, docs/ai/82-predici.md):
+ *  · Columna de medios: 40 % del contenido, entre 340 y 600 px. A 1440 px el
+ *    vídeo mide 560 × 315 y el índice cabe entero debajo sin desplazar.
+ *  · Notas: el resto, con la prosa a 68 ch como máximo; las listas a ancho
+ *    completo de su columna.
+ *  · Ritmo vertical de 8 px. Los bloques se separan 32 px; dentro, 8–12.
+ */
+
+:host {
+  display: block;
+  --sd-media-w: clamp(340px, 40%, 600px);
+  --sd-gap: clamp(1.5rem, 3vw, 3rem);
+  --sd-top: calc(var(--nav-height) + var(--sp-4));
+  --sd-stamp-w: 5.25rem;
+}
+
+.sd {
+  @include container;
+  padding-block: var(--sp-4) var(--sp-12);
+  display: grid;
+  grid-template-areas: 'head' 'media' 'notes';
+
+  @include from('lg') {
+    grid-template-columns: var(--sd-media-w) minmax(0, 1fr);
+    grid-template-areas: 'media notes';
+    column-gap: var(--sd-gap);
+    padding-block-start: var(--sp-6);
+  }
+}
+
+// En una columna, la cabecera va antes del vídeo (se sabe qué se va a ver);
+// en dos, dentro de las notas. `display: contents` deja que la cabecera
+// ocupe su propia área sin duplicar el marcado.
+.sd__notes {
+  grid-area: notes;
+  min-width: 0;
+
+  @include until('lg') {
+    display: contents;
+  }
+}
+
+.sd__head {
+  grid-area: head;
+
+  @include from('lg') {
+    margin-block-end: var(--sp-8);
+  }
+}
+
+.sd__notes > :not(.sd__head) {
+  @include until('lg') {
+    grid-column: 1;
+  }
+}
+
+// ── Medios ───────────────────────────────────────────────────────────────
+
+.sd__media {
+  grid-area: media;
+  min-width: 0;
+
+  @include until('lg') {
+    margin-block: var(--sp-5) var(--sp-6);
+  }
+
+  // Móvil: el vídeo se queda arriba sólo mientras suena (sin ocupar pantalla antes).
+  @include until('lg') {
+    &.sd__media--playing {
+      position: sticky;
+      top: var(--nav-height);
+      z-index: 2;
+      margin-inline: calc(-1 * var(--page-gutter));
+      padding: var(--sp-2) var(--page-gutter);
+      background: var(--c-bg);
+      box-shadow: 0 1px 0 var(--c-hairline);
+    }
+  }
+}
+
+.sd__sticky {
+  @include from('lg') {
+    position: sticky;
+    top: var(--sd-top);
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-4);
+    max-height: calc(100svh - var(--sd-top) - var(--sp-4));
+  }
+}
+
+.sd__toc {
+  display: none;
+
+  @include from('lg') {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    border: 1px solid var(--c-hairline);
+    border-radius: var(--r-lg);
+    background: var(--c-surface);
+  }
+}
+
+.sd__toc-title {
+  margin: 0;
+  padding: var(--sp-3) var(--sp-4) var(--sp-2);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--c-muted);
+}
+
+.sd__toc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0 var(--sp-2) var(--sp-2);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.sd__toc-row {
+  display: grid;
+  grid-template-columns: 4.25rem minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: var(--sp-2);
+  width: 100%;
+  min-height: 2.25rem;
+  padding: var(--sp-2);
+  border: 0;
+  border-radius: var(--r-md);
+  background: none;
+  color: var(--c-text);
+  font: inherit;
+  font-size: var(--fs-sm);
+  line-height: 1.3;
+  text-align: start;
+  cursor: pointer;
+
+  &:hover {
+    background: var(--c-veil);
+  }
+
+  &:focus-visible {
+    @include focus-ring(0);
+  }
+
+  &.is-active {
+    background: var(--c-gold-tint);
+    font-weight: 600;
+  }
+}
+
+.sd__toc-time {
+  color: var(--c-gold-deep);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.sd__now {
+  padding: 1px 6px;
+  border-radius: var(--r-pill);
+  background: var(--c-gold);
+  color: var(--c-on-gold);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+// Portada propia del reproductor (mensajes que no son el principal del
+// programa): la marca de la iglesia, no la miniatura de otro mensaje. Se
+// proyecta dentro del botón del reproductor; el velo y el «Pornește» de
+// abajo los pone él.
+.cover {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 1.25rem 1.5rem 4.25rem;
+  background:
+    radial-gradient(120% 90% at 100% 0%, rgb(212 175 55 / 0.22), transparent 55%),
+    linear-gradient(135deg, var(--c-primary-deep), var(--c-primary-darkest));
+  color: #fff;
+  text-align: start;
+}
+
+.cover__kind {
+  align-self: flex-start;
+  padding: 2px 8px;
+  border: 1px solid rgb(255 255 255 / 0.45);
+  border-radius: var(--r-xs);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.cover__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 0.9rem + 1.4vw, 1.75rem);
+  font-weight: 800;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+.cover__ref {
+  font-size: var(--fs-sm);
+  color: var(--c-gold-soft);
+  font-weight: 600;
+}
+
+.cover__who {
+  position: absolute;
+  top: 1rem;
+  right: 1.25rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+
+.cover__photo {
+  --avatar-size: 2.5rem;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid rgb(255 255 255 / 0.6);
+}
+
+// ── Cabecera ─────────────────────────────────────────────────────────────
+
+.sd__eyebrow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-1) var(--sp-3);
+  margin: 0 0 var(--sp-2);
+  font-size: var(--fs-sm);
+  color: var(--c-muted);
+
+  > span:not(.sd__kind) + span::before {
+    content: '·';
+    margin-inline-end: var(--sp-3);
+    color: var(--c-faint);
+  }
+}
+
+.sd__kind {
+  @include kind.kind-badge;
+
+  &--indemn {
+    @include kind.kind-badge-indemn;
+  }
+}
+
+.sd__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 1.2rem + 2vw, 2.75rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: var(--c-primary);
+  text-wrap: balance;
+}
+
+.sd__facts {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2) var(--sp-5);
+  margin: var(--sp-4) 0 0;
+  padding: 0;
+  font-size: var(--fs-body);
+
+  li {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0 var(--sp-2);
+  }
+
+  app-icon {
+    color: var(--c-gold-deep);
+    font-size: 1.05em;
+  }
+
+  a {
+    color: var(--c-primary);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: var(--c-hairline-strong);
+    text-underline-offset: 3px;
+
+    &:hover {
+      text-decoration-color: currentColor;
+    }
+  }
+}
+
+.sd__speaker {
+  font-weight: 600;
+  color: var(--c-text);
+}
+
+.sd__avatar {
+  --avatar-size: 1.75rem;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+// Ficha del predicador: foto, nombre, cargos y acceso al perfil.
+.sd__person {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--sp-4);
+  padding: var(--sp-3) var(--sp-4);
+  border: 1px solid var(--c-hairline);
+  border-radius: var(--r-lg);
+  background: var(--c-surface);
+  color: var(--c-text);
+  text-decoration: none;
+
+  &:hover {
+    border-color: var(--c-hairline-strong);
+    box-shadow: var(--e-1);
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+
+  @include until('xs') {
+    grid-template-columns: auto minmax(0, 1fr);
+
+    .sd__person-go {
+      grid-column: 1 / -1;
+    }
+  }
+}
+
+.sd__person-photo {
+  --avatar-size: 4rem;
+  border-radius: var(--r-md);
+  overflow: hidden;
+}
+
+.sd__person-main {
+  display: grid;
+  gap: 2px;
+
+  strong {
+    font-family: var(--font-display);
+    font-size: var(--fs-section);
+    color: var(--c-primary);
+  }
+}
+
+.sd__person-titles {
+  font-size: var(--fs-sm);
+  color: var(--c-text);
+}
+
+.sd__person-count {
+  font-size: var(--fs-xs);
+  color: var(--c-muted);
+}
+
+.sd__person-go {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--c-primary);
+  white-space: nowrap;
+}
+
+.sd__time {
+  color: var(--c-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.sd__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2);
+  margin-top: var(--sp-4);
+}
+
+.sd__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-height: 2.5rem;
+  padding: 0 var(--sp-4);
+  border: 1px solid var(--c-hairline-strong);
+  border-radius: var(--r-pill);
+  background: var(--c-surface);
+  color: var(--c-primary);
+  font: inherit;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+
+  &:hover {
+    background: var(--c-veil);
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+}
+
+// ── Notas ────────────────────────────────────────────────────────────────
+
+.sd__idea {
+  position: relative;
+  padding: var(--sp-5) var(--sp-6);
+  border-radius: var(--r-lg);
+  background: var(--c-gold-tint);
+  border-inline-start: 4px solid var(--c-gold);
+
+  p {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: clamp(1.125rem, 1rem + 0.45vw, 1.3rem);
+    line-height: 1.5;
+    color: var(--c-text);
+  }
+}
+
+.sd__label {
+  margin: 0 0 var(--sp-2);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--c-gold-deep);
+}
+
+.sd__block {
+  margin-top: var(--sp-8);
+}
+
+.sd__h2 {
+  margin: 0 0 var(--sp-4);
+  padding-bottom: var(--sp-2);
+  border-bottom: 1px solid var(--c-hairline);
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  font-weight: 700;
+  color: var(--c-primary);
+}
+
+.sd__prose {
+  max-width: var(--w-prose);
+
+  p {
+    margin: 0 0 var(--sp-3);
+    font-size: var(--fs-body-lg);
+    line-height: 1.65;
+  }
+}
+
+// Esquema: línea de tiempo. El minuto a la izquierda (columna fija, se lee
+// de arriba abajo como un índice) y el contenido a la derecha.
+.sd__outline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: relative;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: var(--sp-4);
+    bottom: var(--sp-4);
+    left: calc(var(--sd-stamp-w) / 2);
+    width: 1px;
+    background: var(--c-hairline-strong);
+
+    @include until('xs') {
+      content: none;
+    }
+  }
+}
+
+.sd__sec {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--sd-stamp-w) minmax(0, 1fr);
+  gap: var(--sp-4);
+  padding: var(--sp-3) 0;
+  scroll-margin-top: var(--sd-top);
+
+  & + & {
+    border-top: 1px dashed var(--c-hairline);
+  }
+
+  &.is-active .sd__stamp {
+    background: var(--c-gold);
+    border-color: var(--c-gold);
+    color: var(--c-on-gold);
+  }
+
+  &.is-active .sd__h3 {
+    color: var(--c-gold-deep);
+  }
+
+  @include until('xs') {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-2);
+  }
+}
+
+.sd__stamp {
+  position: relative;
+  align-self: start;
+  justify-self: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-width: 100%;
+  min-height: 2rem;
+  padding: 0 var(--sp-2);
+  border: 1px solid var(--c-hairline-strong);
+  border-radius: var(--r-pill);
+  background: var(--c-surface);
+  color: var(--c-primary);
+  font: inherit;
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+
+  app-icon {
+    font-size: 0.75rem;
+    color: var(--c-gold-deep);
+  }
+
+  &:hover {
+    border-color: var(--c-gold);
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+
+  @include until('xs') {
+    justify-self: start;
+    min-width: 0;
+  }
+
+  &--inline {
+    min-width: 0;
+    min-height: 1.75rem;
+    font-size: var(--fs-xs);
+  }
+}
+
+.sd__sec.is-active .sd__stamp app-icon {
+  color: inherit;
+}
+
+// Título y pasajes en una línea (bajan a la siguiente sólo si no caben).
+.sd__sec-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-1) var(--sp-3);
+  margin: 0.2rem 0 var(--sp-2);
+}
+
+.sd__h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--fs-section);
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--c-primary);
+}
+
+.sd__refs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-1) var(--sp-2);
+  margin: 0;
+}
+
+.sd__chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.75rem;
+  padding: 0 var(--sp-2);
+  border-radius: var(--r-sm);
+  background: var(--c-veil);
+  color: var(--c-primary);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  text-decoration: none;
+
+  &:hover {
+    background: var(--c-veil-strong);
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+}
+
+.sd__points {
+  margin: 0;
+  padding-inline-start: 1.1rem;
+  max-width: var(--w-prose);
+
+  li {
+    margin-block: var(--sp-1);
+    line-height: 1.6;
+
+    &::marker {
+      color: var(--c-gold-deep);
+    }
+  }
+}
+
+// Referencia en vídeo: discreta, al final del punto (no compite con el texto).
+.sd__clip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-inline-start: var(--sp-2);
+  padding: 0 6px;
+  min-height: 1.5rem;
+  border: 0;
+  border-radius: var(--r-sm);
+  background: none;
+  color: var(--c-muted);
+  font: inherit;
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  line-height: 1;
+  vertical-align: 1px;
+  white-space: nowrap;
+  cursor: pointer;
+
+  app-icon {
+    font-size: 0.625rem;
+    color: var(--c-gold-deep);
+  }
+
+  &:hover {
+    background: var(--c-veil);
+    color: var(--c-primary);
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+}
+
+.sd__quotes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+  gap: var(--sp-3);
+}
+
+.sd__quote {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  margin: 0;
+  padding: var(--sp-4);
+  border: 1px solid var(--c-hairline);
+  border-radius: var(--r-lg);
+  background: var(--c-surface);
+
+  blockquote {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: 1.0625rem;
+    line-height: 1.45;
+    color: var(--c-text);
+
+    &::before {
+      content: '„';
+      color: var(--c-gold-deep);
+    }
+
+    &::after {
+      content: '”';
+      color: var(--c-gold-deep);
+    }
+  }
+}
+
+.sd[lang='es'] .sd__quote blockquote {
+  &::before {
+    content: '«';
+  }
+
+  &::after {
+    content: '»';
+  }
+}
+
+.sd__pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: var(--sp-4);
+  margin-top: var(--sp-8);
+
+  .sd__block {
+    margin-top: 0;
+  }
+}
+
+.sd__card {
+  padding: var(--sp-5);
+  border: 1px solid var(--c-hairline);
+  border-radius: var(--r-lg);
+  background: var(--c-surface);
+
+  .sd__h2 {
+    font-size: var(--fs-section);
+  }
+}
+
+.sd__checks,
+.sd__numbered {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: item;
+
+  li {
+    position: relative;
+    padding-inline-start: 2rem;
+    margin-block: var(--sp-3);
+    line-height: 1.55;
+  }
+
+  li::before {
+    position: absolute;
+    left: 0;
+    top: 0.1em;
+    display: grid;
+    place-items: center;
+    width: 1.375rem;
+    height: 1.375rem;
+    border-radius: 50%;
+    font-size: 0.75rem;
+    font-weight: 700;
+  }
+}
+
+.sd__checks li::before {
+  content: '✓';
+  background: var(--c-gold-tint);
+  color: var(--c-gold-deep);
+}
+
+.sd__numbered li {
+  counter-increment: item;
+
+  &::before {
+    content: counter(item);
+    background: var(--c-primary);
+    color: var(--c-on-primary);
+  }
+}
+
+.sd__siblings {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--c-hairline);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  background: var(--c-surface);
+
+  li + li {
+    border-top: 1px solid var(--c-hairline);
+  }
+}
+
+.sd__sibling {
+  position: relative;
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: var(--sp-3);
+  padding: var(--sp-3) var(--sp-4);
+  color: var(--c-text);
+  text-decoration: none;
+
+  &:hover {
+    background: var(--c-veil);
+  }
+
+  &:focus-visible {
+    @include focus-ring(-2px);
+  }
+
+  // El tipo también en el borde: se distingue sin leer.
+  &::before {
+    @include kind.kind-rail;
+  }
+
+  &--indemn::before {
+    @include kind.kind-rail(true);
+  }
+
+  strong {
+    display: block;
+    color: var(--c-primary);
+    font-weight: 700;
+  }
+
+  app-icon {
+    color: var(--c-faint);
+  }
+}
+
+.sd__sibling-time,
+.sd__sibling-min {
+  font-size: var(--fs-sm);
+  font-variant-numeric: tabular-nums;
+  color: var(--c-muted);
+}
+
+.sd__sibling-time {
+  color: var(--c-gold-deep);
+  font-weight: 600;
+}
+
+.sd__sibling-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  margin-bottom: 3px;
+  font-size: var(--fs-xs);
+  color: var(--c-muted);
+
+  .sd__kind {
+    padding: 1px 6px;
+    font-size: 0.6875rem;
+  }
+}
+
+.sd__foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3) var(--sp-6);
+  margin-top: var(--sp-10);
+  padding-top: var(--sp-4);
+  border-top: 1px solid var(--c-hairline);
+  font-size: var(--fs-sm);
+  color: var(--c-muted);
+
+  p {
+    margin: 0;
+    max-width: 60ch;
+  }
+}
+
+.sd__back {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  color: var(--c-primary);
+  font-weight: 600;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+// ── Impresión: sólo las notas, en una columna ───────────────────────────
+
+@media print {
+  .sd {
+    display: block;
+    padding: 0;
+  }
+
+  .sd__media,
+  .sd__actions,
+  .sd__clip,
+  .sd__person,
+  .sd__stamp app-icon,
+  .sd__more,
+  .sd__back {
+    display: none !important;
+  }
+
+  .sd__notes {
+    display: block;
+  }
+
+  .sd__title {
+    font-size: 22pt;
+  }
+
+  .sd__idea,
+  .sd__card,
+  .sd__quote {
+    break-inside: avoid;
+    background: none;
+    border: 1px solid #ccc;
+  }
+
+  .sd__sec {
+    break-inside: avoid;
+    padding-block: 4pt;
+  }
+
+  .sd__stamp {
+    border: 0;
+    padding: 0;
+    color: #555;
+  }
+
+  .sd__chip {
+    background: none;
+    padding: 0;
+    text-decoration: none;
+  }
+}

@@ -359,6 +359,16 @@ export function dataPages({ texts, today }) {
     }
   }
 
+  // Predici: cada mensaje, indexable (contenido público y lo que más se buscará).
+  const { SERMON_ENTRIES } = loadTsModule('src/app/core/sermons/sermons.index.ts');
+  for (const sermon of SERMON_ENTRIES) {
+    pages.push({
+      path: `predici/${sermon.id}`,
+      title: `${sermon.title.ro} · ${sermon.speaker.name}`,
+      description: clip(sermon.bigIdea.ro),
+    });
+  }
+
   const { FAMILY_PRAYER_WEEKS } = loadTsModule('src/app/core/family-prayer.config.ts');
   for (const week of FAMILY_PRAYER_WEEKS) {
     pages.push({

@@ -119,6 +119,8 @@ Rutas actuales:
 | `'impreuna'`        | `ImpreunaComponent`    | Proiectul Împreună: hoy (`/impreuna/ziua/:day` = un día, mismo chunk) — `32-impreuna.md` |
 | `'impreuna/plan'`   | `ImpreunaPlanComponent` | Plan completo por meses (`?luna=N`) |
 | `'impreuna/tipar'`  | `ImpreunaPrintComponent` | Hoja A4 de un mes (fuera del shell, noindex) |
+| `'predici'`         | `SermonsComponent`     | Predici: lista por culto con filtros — `82-predici.md` |
+| `'predici/:id'`     | `SermonDetailComponent` | Un mensaje (`<fecha>-<slug>`): vídeo, índice de minutos y apuntes; datos por `resolve` |
 | `'contact'`         | `ContactComponent`     | Formulario `mailto:`, datos y mapa |
 | `'doneaza'`         | `DonateComponent`      | Donativos y datos bancarios    |
 | `legal`             | `LegalComponent`       | Información legal y privacidad (enlace en el pie) |

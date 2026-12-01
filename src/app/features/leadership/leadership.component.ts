@@ -33,7 +33,7 @@ import {
 } from './public/leadership.view';
 import { ViewableDirective } from '../../shared/viewer/viewable.directive';
 import { ViewerDocument } from '../../shared/viewer/core/viewer-document.model';
-import { PersonAvatarComponent } from './person-avatar/person-avatar.component';
+import { PersonAvatarComponent } from './public/person-avatar.component';
 import { IconComponent } from '../../shared/icon/icon.component';
 
 /** Vista del directorio: por departamentos (índice) o por personas (tarjetas). */

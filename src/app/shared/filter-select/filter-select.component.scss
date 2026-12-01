@@ -1,0 +1,275 @@
+@use 'ds' as *;
+
+/*
+ * Filtro con panel propio. Medidas:
+ *  · Disparador: 40 px de alto (el del buscador de al lado), píldora.
+ *  · Panel: ≥ ancho del disparador, 240–320 px, alto máx. 360 px (≈ 9 filas
+ *    con su buscador); filas de 36 px; recuento en columna derecha alineada.
+ */
+
+:host {
+  display: inline-block;
+  min-width: 0;
+}
+
+.fs {
+  position: relative;
+  display: inline-flex;
+  align-items: stretch;
+  max-width: 100%;
+  height: 2.5rem;
+  border: 1px solid var(--c-hairline-strong);
+  border-radius: var(--r-pill);
+  background: var(--c-surface);
+
+  @include motion-safe {
+    transition:
+      border-color var(--mo-fast) ease,
+      background-color var(--mo-fast) ease;
+  }
+
+  &:hover {
+    border-color: var(--c-primary-soft);
+  }
+
+  // Con un valor elegido: se nota de lejos que la lista está filtrada.
+  &--set {
+    border-color: var(--c-primary);
+    background: var(--c-primary);
+    color: var(--c-on-primary);
+  }
+}
+
+.fs__trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-width: 0;
+  padding: 0 var(--sp-3) 0 var(--sp-4);
+  border: 0;
+  border-radius: inherit;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  cursor: pointer;
+
+  .fs--set & {
+    padding-inline-end: var(--sp-1);
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+}
+
+.fs__icon {
+  flex: none;
+  color: var(--c-gold-deep);
+
+  .fs--set & {
+    color: var(--c-gold-soft);
+  }
+}
+
+.fs__text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fs__chevron {
+  flex: none;
+  color: var(--c-muted);
+
+  @include motion-safe {
+    transition: transform var(--mo-fast) ease;
+  }
+
+  &.is-open {
+    transform: rotate(180deg);
+  }
+}
+
+.fs__clear {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  margin-inline-end: 3px;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: inherit;
+  font-size: 0.875rem;
+  cursor: pointer;
+
+  &:hover {
+    background: rgb(255 255 255 / 0.16);
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+}
+
+// ── Panel (vive en el overlay; los estilos lo siguen por el encapsulado) ──
+
+.fs__panel {
+  display: flex;
+  flex-direction: column;
+  min-width: 15rem;
+  max-width: min(20rem, calc(100vw - 2rem));
+  max-height: min(22.5rem, 60vh);
+  overflow: hidden;
+  border: 1px solid var(--c-hairline);
+  border-radius: var(--r-lg);
+  background: var(--c-bg-2);
+  box-shadow: var(--e-3);
+  color: var(--c-text);
+
+  @include motion-safe {
+    animation: fs-in var(--mo-fast) var(--ea-out, ease-out);
+  }
+}
+
+@keyframes fs-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
+.fs__search {
+  position: relative;
+  flex: none;
+  padding: var(--sp-2);
+  border-bottom: 1px solid var(--c-hairline);
+
+  app-icon {
+    position: absolute;
+    left: calc(var(--sp-2) + var(--sp-3));
+    top: 50%;
+    translate: 0 -50%;
+    color: var(--c-muted);
+    pointer-events: none;
+  }
+
+  input {
+    width: 100%;
+    height: 2.25rem;
+    padding: 0 var(--sp-3) 0 2.25rem;
+    border: 1px solid var(--c-hairline);
+    border-radius: var(--r-md);
+    background: var(--c-bg);
+    color: var(--c-text);
+    font: inherit;
+    font-size: var(--fs-sm);
+
+    &:focus-visible {
+      @include focus-ring(0);
+    }
+  }
+}
+
+.fs__list {
+  margin: 0;
+  padding: var(--sp-1);
+  list-style: none;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+
+  &:focus-visible {
+    outline: none;
+  }
+}
+
+.fs__group {
+  padding: var(--sp-3) var(--sp-3) var(--sp-1);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--c-muted);
+}
+
+.fs__option {
+  display: grid;
+  grid-template-columns: 1rem minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--sp-2);
+  min-height: 2.25rem;
+  padding: 0 var(--sp-3) 0 var(--sp-2);
+  border-radius: var(--r-md);
+  font-size: var(--fs-sm);
+  cursor: pointer;
+  user-select: none;
+
+  &:hover {
+    background: var(--c-veil);
+  }
+
+  // Foco de teclado (el CDK mueve el foco real a la opción).
+  &:focus-visible,
+  &.cdk-option-active {
+    outline: none;
+    background: var(--c-veil-strong);
+    box-shadow: inset 0 0 0 2px var(--c-focus);
+  }
+
+  &[aria-selected='true'] {
+    font-weight: 700;
+    color: var(--c-primary);
+  }
+
+  &--all {
+    margin-bottom: var(--sp-1);
+  }
+}
+
+// «Todos» separado del resto por un filete, sin rótulo.
+.fs__option--all + .fs__option,
+.fs__option--all + .fs__group {
+  border-top: 1px solid var(--c-hairline);
+}
+
+.fs__option--all + .fs__option {
+  margin-top: var(--sp-1);
+  border-radius: 0 0 var(--r-md) var(--r-md);
+}
+
+.fs__check {
+  font-size: 0.875rem;
+  color: var(--c-gold-deep);
+  visibility: hidden;
+
+  [aria-selected='true'] > & {
+    visibility: visible;
+  }
+}
+
+.fs__label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fs__count {
+  min-width: 1.5rem;
+  padding: 1px 6px;
+  border-radius: var(--r-pill);
+  background: var(--c-veil);
+  color: var(--c-muted);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+.fs__empty {
+  padding: var(--sp-4) var(--sp-3);
+  font-size: var(--fs-sm);
+  color: var(--c-muted);
+  text-align: center;
+}

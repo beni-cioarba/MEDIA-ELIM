@@ -1,8 +1,11 @@
 import { ChangeDetectionStrategy, Component, computed, inject, input, signal } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { TranslatePipe, TranslateService } from '@ngx-translate/core';
 import { CHURCH_CONFIG } from '../../../core/church.config';
 import { DepartmentMonthly, DepartmentWeekly } from '../../../core/departments.config';
 import { PEOPLE_INDEX } from '../../../core/leadership.config';
+import { hasProfile } from '../../../core/leadership-profiles.config';
+import { personLink } from '../../leadership/public/leadership.view';
 import { MeetingTopic } from '../../../core/meeting-programs.config';
 import { DepartmentId } from '../../../core/navigation/app-paths';
 import { CalendarService } from '../../../core/services/calendar.service';
@@ -28,11 +31,14 @@ const AGENDA_SHOWN = 4;
 /** Tema listo para pintar, con quién lo trae ya resuelto (organigrama o invitado). */
 interface TopicView extends MeetingTopic {
   readonly by: string | null;
+  /** Perfil de quien lo trae, si es de la casa (`docs/ai/83-person-links.md`). */
+  readonly byLink: string[] | null;
 }
 
 const toView = (t: MeetingTopic): TopicView => ({
   ...t,
   by: (t.speaker && PEOPLE_INDEX.get(t.speaker)?.name) || t.guest || null,
+  byLink: t.speaker && hasProfile(t.speaker) ? personLink(t.speaker) : null,
 });
 
 /** Lo que el bloque necesita de una reunión fija, sea semanal o mensual. */
@@ -66,7 +72,7 @@ interface MeetingView {
 @Component({
   selector: 'app-meeting-block',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [TranslatePipe, IconComponent, DateTicketComponent],
+  imports: [TranslatePipe, IconComponent, DateTicketComponent, RouterLink],
   templateUrl: './meeting-block.component.html',
   styleUrl: './meeting-block.component.scss',
 })

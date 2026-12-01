@@ -87,6 +87,7 @@ export const APP_PATHS = {
    */
   guests: 'invitati',
   guestsQr: 'qr',
+  sermons: 'predici',
 } as const;
 
 export type AppPathKey = keyof typeof APP_PATHS;

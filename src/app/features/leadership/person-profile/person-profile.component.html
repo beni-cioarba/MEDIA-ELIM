@@ -33,14 +33,25 @@
 
       <!-- Cifras en una línea: cuánto sirve, dónde, desde cuándo y comité. -->
       <ul class="facts" role="list">
-        <li>
-          <strong>{{ card().serviceCount }}</strong>
-          {{ (card().serviceCount === 1 ? 'leadership.profile.fact_ministries_one' : 'leadership.profile.fact_ministries_other') | translate }}
-        </li>
-        <li>
-          <strong>{{ areas().length }}</strong>
-          {{ (areas().length === 1 ? 'leadership.profile.fact_areas_one' : 'leadership.profile.fact_areas_other') | translate }}
-        </li>
+        <!-- Sólo cifras que dicen algo: «0 slujiri · 0 arii» no informa. -->
+        @if (card().serviceCount) {
+          <li>
+            <strong>{{ card().serviceCount }}</strong>
+            {{ (card().serviceCount === 1 ? 'leadership.profile.fact_ministries_one' : 'leadership.profile.fact_ministries_other') | translate }}
+          </li>
+        }
+        @if (areas().length) {
+          <li>
+            <strong>{{ areas().length }}</strong>
+            {{ (areas().length === 1 ? 'leadership.profile.fact_areas_one' : 'leadership.profile.fact_areas_other') | translate }}
+          </li>
+        }
+        @if (activity()?.sermons?.length; as n) {
+          <li>
+            <strong>{{ n }}</strong>
+            {{ (n === 1 ? 'leadership.profile.fact_sermons_one' : 'leadership.profile.fact_sermons_other') | translate }}
+          </li>
+        }
         @if (story()?.since; as since) {
           <li>
             {{ 'leadership.profile.fact_since' | translate }}
@@ -168,6 +179,73 @@
       }
     </aside>
   </div>
+
+  <!-- ================= Lo suyo en la web =================
+       Todo lo que la web tiene de esta persona (`personActivity`): sus
+       predicaciones y los temas que trae a tineret. Cada fila lleva a su
+       página. Sin nada, no se pinta. -->
+  @if (activity(); as a) {
+    <section class="activity" aria-labelledby="activity-title">
+      <h2 class="activity__title" id="activity-title">{{ 'leadership.profile.activity' | translate }}</h2>
+      <div class="activity__grid">
+        @if (a.sermons.length) {
+          <section class="panel" aria-labelledby="act-sermons">
+            <h3 class="panel__title" id="act-sermons">
+              {{ 'leadership.profile.act_sermons' | translate }}
+              <span class="activity__count">{{ a.sermons.length }}</span>
+            </h3>
+            <ul class="act-list" role="list">
+              @for (e of a.sermons; track e.id) {
+                <li>
+                  <a class="act" [routerLink]="sermonLink(e.id)">
+                    <span class="act__date">{{ shortDate(e.date) }}</span>
+                    <span class="act__main">
+                      <span class="act__meta">
+                        <span class="act__kind" [class.act__kind--indemn]="e.kind === 'indemn'">{{ 'leadership.profile.kind_' + e.kind | translate }}</span>
+                        {{ passages(e.passages) }} · {{ minutes(e) }} min
+                      </span>
+                      <span class="act__title">{{ e.title[lang()] }}</span>
+                    </span>
+                    <app-icon class="act__go" name="chevron-right" />
+                  </a>
+                </li>
+              }
+            </ul>
+            <a class="activity__more" [routerLink]="sermonsIndex" [queryParams]="{ predicator: card().id }">
+              {{ 'leadership.profile.act_sermons_all' | translate }} <app-icon name="arrow-right" />
+            </a>
+          </section>
+        }
+        @if (a.youthTopics.length) {
+          <section class="panel" aria-labelledby="act-topics">
+            <h3 class="panel__title" id="act-topics">
+              {{ 'leadership.profile.act_topics' | translate }}
+              <span class="activity__count">{{ a.youthTopics.length }}</span>
+            </h3>
+            <ul class="act-list" role="list">
+              @for (t of a.youthTopics; track t.date) {
+                <li>
+                  <a class="act" [routerLink]="youthPath" fragment="agenda-friday">
+                    <span class="act__date">{{ shortDate(t.date) }}</span>
+                    <span class="act__main">
+                      <span class="act__meta">
+                        @if (t.date >= today) {
+                          <span class="act__kind act__kind--next">{{ 'leadership.profile.upcoming' | translate }}</span>
+                        }
+                        {{ t.series ?? ('leadership.profile.youth' | translate) }}
+                      </span>
+                      <span class="act__title">{{ t.title }}</span>
+                    </span>
+                    <app-icon class="act__go" name="chevron-right" />
+                  </a>
+                </li>
+              }
+            </ul>
+          </section>
+        }
+      </div>
+    </section>
+  }
 
   <!-- ================= Anterior / siguiente =================
        Sólo entre perfiles habilitados. Con dos, sólo «siguiente» (a la

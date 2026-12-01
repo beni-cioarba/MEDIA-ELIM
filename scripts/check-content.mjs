@@ -195,6 +195,22 @@ for (const id of Object.keys(PERSON_PROFILES)) {
   if (!PEOPLE_INDEX.has(id)) error('PERSON_PROFILES', `«${id}» no existe en leadership.config.ts`);
 }
 
+// Vínculos de personas (docs/ai/83-person-links.md): quien tiene contenido
+// suyo en la web (predica, trae un tema de tineret) tiene perfil, para que su
+// nombre lleve a algún sitio y el perfil reúna lo suyo.
+const { YOUTH_FRIDAY_PROGRAM } = loadTsModule('src/app/core/meeting-programs.config.ts');
+const { SERMON_ENTRIES } = loadTsModule('src/app/core/sermons/sermons.index.ts');
+const linked = [
+  ...YOUTH_FRIDAY_PROGRAM.filter((t) => t.speaker).map((t) => [t.speaker, `tema de tineret ${t.date}`]),
+  ...SERMON_ENTRIES.filter((e) => e.speaker.personId).map((e) => [e.speaker.personId, `predica ${e.id}`]),
+];
+for (const [id, where] of linked) {
+  if (!PEOPLE_INDEX.has(id)) error('vínculos', `«${id}» (${where}) no existe en leadership.config.ts`);
+  else if (!Object.hasOwn(PERSON_PROFILES, id)) {
+    error('vínculos', `«${id}» tiene contenido (${where}) pero no perfil: añade '${id}': null a PERSON_PROFILES`);
+  }
+}
+
 const { LEGAL_INFO } = loadTsModule('src/app/core/legal.config.ts');
 date('LEGAL_INFO.updatedOn', LEGAL_INFO.updatedOn);
 

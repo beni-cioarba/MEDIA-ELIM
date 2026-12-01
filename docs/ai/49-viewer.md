@@ -117,6 +117,32 @@ también sus controles nativos, el arrastre para desplazarse choca con la barra
 de tiempo, y son 720 p (ampliados se ven borrosos). Ahora `mv__stage--video`
 pone cursor normal y los atajos de zoom sólo actúan con imagen.
 
+## Vídeo de otra plataforma: `embed` (01/12/2026)
+
+`category: 'embed'` + `embed: embedUrl(urlDelVídeo)` + `aspect` (9/16 reel,
+16/9 por defecto). `src` es la página original: «abrir en pestaña» lleva allí y
+**no hay botón de descarga** (`CATEGORIES.embed.download = false`; capacidad
+nueva `download` en el catálogo). `embedUrl()` sólo acepta Facebook y YouTube
+(`viewer-document.model.ts`) y el motor (`embed-engine.component.ts`) vuelve a
+filtrar el origen del iframe. El reproductor de Facebook no se adapta solo: el
+motor mide el marco cuando el visor ya tiene tamaño (`ResizeObserver`, una vez)
+y le pasa `width`/`height`. Mientras carga se ve un indicador detrás del iframe.
+Primer uso: `media` de Predici (`82-predici.md`).
+
+**También en la galería** (`kind() === 'embed'`, mismo motor): fondo negro, toda
+la ventana, sin descarga, «abrir en pestaña» a la página original, y el botón de
+pantalla completa del sistema donde el navegador la permite. No autoavanza (la
+plataforma no avisa de que el vídeo terminó). `embedUrl(url, { start, end })`
+entiende `watch?v=`, `youtu.be/`, `shorts/`, `live/`, `embed/` y el `t=` del
+enlace (`90`, `1m30s`, `1h2m3s`); `embedAspect()` (reel y short, 9:16) y
+`embedThumb()` (miniatura de YouTube). Pruebas: `viewer-document.model.spec.ts`.
+
+**Pantalla completa**: la del sistema la bloquean algunos navegadores (los de
+dentro de otras apps, el iPhone fuera de `<video>`, la vista previa del
+escritorio de Claude: `requestFullscreen()` ni resuelve ni falla). Por eso lo
+que tiene vídeo ofrece además «ver en grande» con la galería, que no depende
+de ella.
+
 ## Galería: la foto siempre entera (09/10/2026)
 
 `.mv__img` ocupa el escenario entero (`position: absolute; inset: 0`) con

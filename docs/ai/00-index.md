@@ -38,6 +38,8 @@ src/app/
     bible-reading.config.ts GENERADO por scripts/import-bible-plan.py desde el Excel del plan de lectura
     family-prayer.config.ts ⭐ Familias por las que se ora cada semana (una entrada por domingo)
     prayer-causes.config.ts ⭐ Cauzele Bisericii Elim: lista vigente de causas de oración
+    people/                 Vínculos de personas: `person-activity.ts` reúne lo de cada una para su perfil — `83-person-links.md`
+    sermons/                ⭐ Predici: un JSON por programa (`data/`), modelo y el índice generado — `82-predici.md`
     impreuna/               ⭐ Proiectul Împreună: plan generado (`data/`), lógica pura, servicio — `32-impreuna.md`
     bible/                  Motor bíblico de toda la web: libros, pasajes (+ textos en rumano), bible.com/audio, app Biblia, versículos — `32-impreuna.md` «Citirea zilei»
     push/                   Web push por temas (OneSignal bajo demanda; hoy la amintire de Împreună) — `32-impreuna.md` § 7
@@ -93,6 +95,7 @@ src/app/
     home/                   Portada pública (hero, avisos, «Când ne întâlnim» + semana de lectura `bible-week/`, eventos, Împreună `impreuna-teaser/`, bienvenida…)
     nav-hub/                Portada de sección de cada grupo (`/biserica`, `/program`, `/multimedia`)
     about/                  Quiénes somos (historia, pilares, credo, 1ª visita)
+    sermons/                ⭐ Predici: lista `/predici` y página por mensaje con vídeo e índice de minutos — `82-predici.md`
     impreuna/               ⭐ Proiectul Împreună: hoy/día, plan por meses, hoja A4 (`/impreuna/tipar`) — `32-impreuna.md`
     guests/                 ⭐ Invitați: bienvenida fuera del menú (`/invitati`) + hoja del QR (`/invitati/qr`) — `33-guests.md`
     faq/                    ⭐ Întrebări frecvente: página + `public/` (lista desplegable y franja de la portada) — `80-faq.md`
@@ -136,6 +139,9 @@ src/push/onesignal/           Service worker de OneSignal (ámbito propio `/push
 | «Añade / retira un anuncio (anunț)»                 | `docs/ai/35-announcements.md` → `core/content/announcements.content.ts` |
 | «Proiectul Împreună» · «lectura / vídeo del día del Cult» · «plan 2027» · «proyectar la semana del proyecto» | `docs/ai/32-impreuna.md` → `npm run impreuna:sync` (vídeos; lo hace cada deploy) · `-- --plan --year <año>` (edición nueva) · diapositiva `impreuna` (apagada por defecto desde el 15/11/2026; se enciende en el panel) · tema del ayuno del primer jueves → `IMPREUNA_FASTING_THEMES` · **aviso de las 08:00** (activar OneSignal, probar, `dry-run`) → § 7 |
 | «Página para los que vienen por primera vez» · «QR de bienvenida» · «imprimir el QR» | `docs/ai/33-guests.md` → `/invitati`, `/invitati/qr`, `core/guests.config.ts` |
+| «Añade la predicación de este programa» · «predica / îndemn de tal culto» | `docs/ai/82-predici.md` → `npm run predici:extract -- <url>` + `core/sermons/data/<fecha>-<slujba>.json` + `npm run predici:index` |
+| «Vincula a esta persona» · «que su perfil muestre lo suyo» · «el nombre no enlaza» | `docs/ai/83-person-links.md` → `PersonId` en la fuente + `PERSON_PROFILES` + `core/people/person-activity.ts` |
+| «Un directo salió partido en dos» | Nada que hacer: se unen solos por título (`core/youtube-parts.ts`) — `docs/ai/50-build-deploy.md` → «Datos de YouTube» |
 | «Añade / cambia una pregunta frecuente»             | `docs/ai/80-faq.md` → `core/faq.config.ts` + `assets/i18n/faq.{ro,es}.json` |
 | «Añade un evento / bautizo / conferencia»           | `core/content/events.content.ts` (+ `npm run posters` si lleva cartel) |
 | «Nuevo botez» · «candidatos al bautismo» · «fotos / directo de un botez» | `docs/ai/34-baptisms.md` → `core/baptisms.config.ts` + `scripts/import-baptism-photos.mjs` |

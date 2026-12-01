@@ -360,6 +360,19 @@ publica `youtube.json` en la rama `youtube-data`. `YouTubeService` combina:
 
 Secretos: `YOUTUBE_API_KEY`, `YOUTUBE_CHANNEL_ID` en GitHub Secrets.
 
+
+**Directos partidos (01/12/2026).** Si una emisión se corta, YouTube deja
+varios vídeos con el mismo título. `core/youtube-parts.ts`
+(`groupStreamParts`, `YouTubeService.recentGroups`) los une: **una** tarjeta
+con «2 părți» sobre la miniatura y debajo «Partea 1 · Partea 2», cada una a su
+vídeo (`shared/stream-extras`, que pone también «Notițe» si el programa está
+en Predici). Mismo título sin contar espacios ni saltos de línea = mismo culto
+(el título lleva la fecha); orden por emisión. La tarjeta enlaza a la parte 1
+pero lleva la **miniatura de la última parte** (la que la iglesia completa con
+título y pasaje; la primera suele quedarse con la portada genérica). Se piden **12** vídeos (antes
+5; misma cuota) para que, unidos, sigan llenando las cinco de la portada.
+Pruebas: `youtube-parts.spec.ts`.
+
 ## Aviso diario de Proiectul Împreună — `.github/workflows/impreuna-push.yml`
 
 Web push con OneSignal a las 08:00 de España a quien activó la «Amintire

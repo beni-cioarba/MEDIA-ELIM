@@ -81,6 +81,8 @@ salvo que el usuario lo pida expresamente en esa tarea.
 | `docs/ai/38-talent-contest.md`| **Talantul în Negoț**: concurso bíblico para participantes (fases, categorías, examen); receta de nueva edición |
 | `docs/ai/39-departments.md`  | **Departamente**: portada, página por departamento (datos + módulos), app de la masa de tineret (ADM-TINERET) |
 | `docs/ai/36-family-prayer.md`| **Rugăciune pentru familii**: semana por fecha, añadir una semana (script de fotos), diseño de resumen y fichas |
+| `docs/ai/82-predici.md`      | **Predici**: «añade la predicación de este programa» (sólo los que indique el usuario): transcripción con `npm run predici:extract`, localizar inicio y final, redactar el JSON del programa (protocolo editorial), validar con `predici:index`; bitácora de programas procesados |
+| `docs/ai/83-person-links.md` | **Vínculos de personas**: toda persona con contenido en la web tiene perfil que lo reúne (predici, temas de tineret…); nombrar por `PersonId`; receta para una fuente nueva; bitácora |
 | `docs/ai/40-styling.md`      | SCSS del escenario, responsive, encapsulación              |
 | `docs/ai/45-design-system.md`| Tokens, tema, Angular Material, iconos, tipografía         |
 | `docs/ai/47-design-language.md` | **Lenguaje visual**: superficies (web / consola / proyección), decisiones y catálogo `ui-*`. Referencia viva: `/stil` |

@@ -46,6 +46,7 @@
           <li class="streams__item">
             <a
               class="streams__link"
+              [class.streams__link--parts]="v.parts.length > 1"
               [href]="v.url"
               target="_blank"
               rel="noopener noreferrer"
@@ -63,6 +64,9 @@
               <span class="streams__caption">{{ v.title }}</span>
             </a>
             <app-share-button class="streams__share" [url]="v.url" [title]="v.title" />
+            @if (!presentation.isFullscreen()) {
+              <app-stream-extras class="streams__extras" [group]="v" />
+            }
           </li>
         }
       </ul>

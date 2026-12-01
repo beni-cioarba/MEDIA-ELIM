@@ -67,6 +67,12 @@ export const PERSON_PROFILES: Partial<Record<PersonId, PersonStory | null>> = {
   'pavel-negrusier': null,
   'grigore-tomoiaga': null,
   'gabriel-daniel-cifor': null,
+  // Tienen contenido vinculado en la web (predici, temas de tineret): toda
+  // persona con algo suyo publicado tiene perfil donde se reúne
+  // (`docs/ai/83-person-links.md`; lo exige `npm run check:content`).
+  'pavel-santa': null,
+  'sebastian-birle': null,
+  'samuel-bogdan': null,
 };
 
 /** ¿Tiene página propia? */

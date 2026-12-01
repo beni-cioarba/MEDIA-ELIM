@@ -19,6 +19,7 @@ import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
 import { TranslatePipe } from '@ngx-translate/core';
 import { LanguageService } from '../../../core/services/language.service';
 import { IconComponent } from '../../icon/icon.component';
+import { EmbedEngineComponent } from '../engines/embed-engine.component';
 import { resolveCategory } from '../core/document-category';
 import { ViewerDocument, displayName } from '../core/viewer-document.model';
 
@@ -65,7 +66,7 @@ type Gesture =
 @Component({
   selector: 'app-gallery-viewer',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [TranslatePipe, IconComponent],
+  imports: [TranslatePipe, IconComponent, EmbedEngineComponent],
   templateUrl: './gallery-viewer.component.html',
   styleUrl: './gallery-viewer.component.scss',
 })
@@ -95,9 +96,9 @@ export class GalleryViewerComponent {
    * Qué se pinta: PDF, vídeo (reproductor nativo, sin zoom ni gestos) o
    * imagen. Una galería puede mezclar fotos y vídeos (crónicas de tineret).
    */
-  protected readonly kind = computed<'pdf' | 'video' | 'image'>(() => {
+  protected readonly kind = computed<'pdf' | 'video' | 'embed' | 'image'>(() => {
     const category = resolveCategory(this.item());
-    return category === 'pdf' ? 'pdf' : category === 'video' ? 'video' : 'image';
+    return category === 'pdf' || category === 'video' || category === 'embed' ? category : 'image';
   });
   /** Título del elemento (pie de foto y barra). */
   protected readonly title = computed(() => this.item().name ?? null);
@@ -159,7 +160,8 @@ export class GalleryViewerComponent {
    * final: la galería espera en él hasta que se pase a mano.
    */
   protected readonly playing = computed(
-    () => this.autoplay() && this.multiple() && this.scale() === 1 && this.kind() !== 'pdf',
+    // El PDF y el vídeo de otra plataforma no avisan de que terminan: se pasa a mano.
+    () => this.autoplay() && this.multiple() && this.scale() === 1 && this.kind() !== 'pdf' && this.kind() !== 'embed',
   );
 
   /** Plazo fijo: imagen ya pintada, o cualquier elemento que no se pudo cargar. */
@@ -265,6 +267,11 @@ export class GalleryViewerComponent {
 
   protected next(): void {
     this.go(this.index() + 1);
+  }
+
+  /** Vídeo de otra plataforma que no se pudo incrustar: a su página. */
+  protected openOriginal(): void {
+    this.document.defaultView?.open(this.item().src, '_blank', 'noopener');
   }
 
   protected prev(): void {

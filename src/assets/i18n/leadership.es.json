@@ -102,7 +102,17 @@
       "fact_ministries_one": "servicio",
       "fact_ministries_other": "servicios",
       "fact_areas_one": "área",
-      "fact_areas_other": "áreas"
+      "fact_areas_other": "áreas",
+      "activity": "En la web",
+      "act_sermons": "Predicaciones y exhortaciones",
+      "act_sermons_all": "Verlas en Predicaciones",
+      "act_topics": "Temas en tineret",
+      "kind_predica": "Predicación",
+      "kind_indemn": "Exhortación",
+      "upcoming": "Próximo",
+      "youth": "Tineret",
+      "fact_sermons_one": "mensaje",
+      "fact_sermons_other": "mensajes"
     }
   }
 }

@@ -89,7 +89,7 @@ escritorio): tres bloques — conducerea **por personas** (cada una una vez,
 avatar + todos sus `titles`; el pastor destacado), comité en tira de
 avatares y **directorio** de las siete áreas en paneles en columnas con
 buscador (persona o departamento, sin distinguir diacríticos). El avatar
-(`features/leadership/person-avatar`) pinta la foto si la hay (`cover`,
+(`features/leadership/public/person-avatar.component.ts`) pinta la foto si la hay (`cover`,
 circular) y, si no, las iniciales sobre un tono de marca estable por nombre:
 las fotos pueden llegar de una en una.
 

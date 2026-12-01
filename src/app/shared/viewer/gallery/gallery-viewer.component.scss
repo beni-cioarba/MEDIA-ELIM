@@ -207,6 +207,15 @@ a {
   background: #000;
 }
 
+// Vídeo de otra plataforma: el motor ocupa el escenario y encaja el
+// reproductor a su proporción (reel 9:16, vídeo 16:9). Deja pasar el toque
+// (el escenario bloquea gestos para el zoom de las fotos).
+.mv__embed {
+  position: absolute;
+  inset: 0;
+  touch-action: auto;
+}
+
 .mv__img {
   // La caja ocupa el escenario entero y la foto se encaja dentro
   // (`contain`): entera siempre, sea vertical o apaisada (09/10/2026).

@@ -70,10 +70,12 @@
               [attr.aria-label]="'doc_viewer.info' | translate" [title]="'doc_viewer.info' | translate">
         <app-icon name="info" />
       </button>
-      <button type="button" class="dv__btn" (click)="download()"
-              [attr.aria-label]="'doc_viewer.download' | translate" [title]="'doc_viewer.download' | translate">
-        <app-icon name="download" />
-      </button>
+      @if (caps().download) {
+        <button type="button" class="dv__btn" (click)="download()"
+                [attr.aria-label]="'doc_viewer.download' | translate" [title]="'doc_viewer.download' | translate">
+          <app-icon name="download" />
+        </button>
+      }
       @if (caps().print) {
         <button type="button" class="dv__btn dv__btn--secondary" (click)="print()"
                 [attr.aria-label]="'doc_viewer.print' | translate" [title]="'doc_viewer.print' | translate">
@@ -123,6 +125,9 @@
         }
         @case ('text') {
           <app-text-engine [document]="document()" [wrap]="wrap()" />
+        }
+        @case ('embed') {
+          <app-embed-engine [document]="document()" (openTab)="openTab()" />
         }
         @default {
           <app-unsupported-engine [name]="name()" [icon]="caps().icon" (download)="download()" (openTab)="openTab()" />

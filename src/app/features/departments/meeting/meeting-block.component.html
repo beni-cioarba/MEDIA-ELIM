@@ -27,7 +27,11 @@
           </p>
           <p class="topic__title">{{ s.title }}</p>
           @if (s.by) {
-            <p class="topic__by">{{ 'departments.program.by' | translate: { name: s.by } }}</p>
+            @if (s.byLink) {
+              <p class="topic__by"><a class="person-link" [routerLink]="s.byLink">{{ 'departments.program.by' | translate: { name: s.by } }}</a></p>
+            } @else {
+              <p class="topic__by">{{ 'departments.program.by' | translate: { name: s.by } }}</p>
+            }
           }
         </div>
       }
@@ -87,7 +91,11 @@
               @if (t.by || t.time) {
                 <span class="row__meta">
                   @if (t.by) {
-                    <span class="row__by"><app-icon name="mic-vocal" />{{ t.by }}</span>
+                    @if (t.byLink) {
+                      <a class="row__by person-link" [routerLink]="t.byLink"><app-icon name="mic-vocal" />{{ t.by }}</a>
+                    } @else {
+                      <span class="row__by"><app-icon name="mic-vocal" />{{ t.by }}</span>
+                    }
                   }
                   @if (t.time) {
                     <span class="row__time">

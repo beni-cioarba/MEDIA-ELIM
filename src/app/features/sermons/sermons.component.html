@@ -1,0 +1,134 @@
+<div class="sl">
+  <header class="sl__head">
+    <div class="sl__intro">
+      <p class="sl__eyebrow">{{ 'sermons.eyebrow' | translate }}</p>
+      <h1 class="sl__title">{{ 'sermons.title' | translate }}</h1>
+      <p class="sl__lead">{{ 'sermons.lead' | translate }}</p>
+    </div>
+    <p class="sl__count" aria-live="polite">{{ (filtered().length === 1 ? 'sermons.count_one' : 'sermons.count') | translate: { n: filtered().length } }}</p>
+  </header>
+
+  <div class="sl__tools" role="search">
+    <label class="sl__search">
+      <span class="u-sr-only">{{ 'sermons.search_label' | translate }}</span>
+      <app-icon name="search" />
+      <input
+        type="search"
+        [value]="query()"
+        (input)="query.set(value($event))"
+        [placeholder]="'sermons.search_placeholder' | translate"
+        autocomplete="off"
+        enterkeyhint="search"
+      />
+    </label>
+
+    @if (kinds.length > 1) {
+      <div class="sl__seg" role="group" [attr.aria-label]="'sermons.kind_filter' | translate">
+        <button type="button" [attr.aria-pressed]="kind() === null" (click)="kind.set(null)">{{ 'sermons.all' | translate }}</button>
+        @for (k of kinds; track k) {
+          <button type="button" [attr.aria-pressed]="kind() === k" (click)="kind.set(k)">
+            {{ 'sermons.kind_plural.' + k | translate }}
+          </button>
+        }
+      </div>
+    }
+
+    @if (speakerOptions().length > 1) {
+      <app-filter-select
+        [(value)]="speaker"
+        [options]="speakerOptions()"
+        icon="mic-vocal"
+        [label]="'sermons.filter_speaker' | translate"
+        [allLabel]="'sermons.speaker_all' | translate"
+        [allCount]="facetTotal('speaker')"
+        [searchPlaceholder]="'sermons.filter_search' | translate"
+        [emptyLabel]="'sermons.filter_empty' | translate"
+        [clearLabel]="'sermons.filter_clear' | translate"
+      />
+    }
+
+    @if (bookOptions().length > 1) {
+      <app-filter-select
+        [(value)]="book"
+        [options]="bookOptions()"
+        icon="book-open"
+        [label]="'sermons.filter_book' | translate"
+        [allLabel]="'sermons.book_all' | translate"
+        [allCount]="facetTotal('book')"
+        [searchPlaceholder]="'sermons.filter_search' | translate"
+        [emptyLabel]="'sermons.filter_empty' | translate"
+        [clearLabel]="'sermons.filter_clear' | translate"
+      />
+    }
+  </div>
+
+  @if (groups().length) {
+    <ol class="sl__programs">
+      @for (g of groups(); track g.programId) {
+        @let d = parts(g.date);
+        <li class="sl__program">
+          <div class="sl__date" aria-hidden="true">
+            <span class="sl__day">{{ d.day }}</span>
+            <span class="sl__month">{{ d.month }}</span>
+            <span class="sl__year">{{ d.year }}</span>
+          </div>
+          <div class="sl__program-body">
+            <h2 class="sl__program-title">
+              <span class="sl__program-date">{{ longDate(g.date) }}</span>
+              <span class="sl__program-service">{{ 'sermons.service.' + g.service | translate }}</span>
+            </h2>
+            <ul class="sl__cards">
+              @for (e of g.entries; track e.id) {
+                <li class="sl__card" [class.sl__card--main]="e.kind === 'predica'">
+                  @if (e.kind === 'predica') {
+                    <div class="sl__thumb">
+                      <img
+                        [src]="thumb(e)"
+                        (error)="thumbError($event, e)"
+                        alt=""
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="sl__duration">
+                        <app-icon name="play" />{{ 'sermons.minutes' | translate: { n: minutes(e) } }}
+                      </span>
+                    </div>
+                  }
+                  <div class="sl__body">
+                    <p class="sl__meta-top">
+                      <span class="sl__kind" [class.sl__kind--indemn]="e.kind === 'indemn'">{{ 'sermons.kind.' + e.kind | translate }}</span>
+                      <span class="sl__clock">{{ clock(e.startS) }}</span>
+                      @if (e.kind === 'indemn') {
+                        <span>{{ 'sermons.minutes' | translate: { n: minutes(e) } }}</span>
+                      }
+                    </p>
+                    <h3 class="sl__card-title">
+                      <a [routerLink]="[base, e.id]" class="sl__link">{{ e.title[lang()] }}</a>
+                    </h3>
+                    <p class="sl__idea">{{ e.bigIdea[lang()] }}</p>
+                    <p class="sl__meta">
+                      <span><app-icon name="mic-vocal" />{{ e.speaker.name }}</span>
+                      <span><app-icon name="book-open" />{{ passages(e) }}</span>
+                      @if (e.kind === 'predica') {
+                        <span class="sl__points">{{ 'sermons.points' | translate: { n: e.sections } }}</span>
+                      }
+                    </p>
+                  </div>
+                </li>
+              }
+            </ul>
+          </div>
+        </li>
+      }
+    </ol>
+  } @else {
+    <div class="sl__empty">
+      <p>{{ 'sermons.empty' | translate }}</p>
+      @if (filtering()) {
+        <button type="button" class="sl__clear" (click)="clear()">{{ 'sermons.clear' | translate }}</button>
+      }
+    </div>
+  }
+</div>

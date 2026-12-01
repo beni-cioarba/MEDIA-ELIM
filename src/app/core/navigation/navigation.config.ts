@@ -214,6 +214,13 @@ export const MAIN_NAV: readonly NavItem[] = [
         icon: 'play',
       },
       {
+        id: 'sermons',
+        labelKey: 'nav.sermons',
+        descriptionKey: 'nav.sermons_desc',
+        path: `/${APP_PATHS.sermons}`,
+        icon: 'mic-vocal',
+      },
+      {
         id: 'gallery',
         labelKey: 'nav.gallery',
         descriptionKey: 'nav.gallery_desc',

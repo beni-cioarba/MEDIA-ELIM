@@ -69,11 +69,14 @@ async function updateYouTubeData() {
   try {
     const uploadsPlaylistId = CHANNEL_ID.replace(/^UC/, 'UU');
 
-    // 1. Vídeos recientes (últimos 6) vía /playlistItems → 1 unidad de cuota.
-    //    Reutilizamos sus IDs tanto para "recientes" como para detectar el directo.
-    const recentUrl = `https://www.googleapis.com/youtube/v3/playlistItems?part=snippet,contentDetails&playlistId=${uploadsPlaylistId}&maxResults=6&key=${API_KEY}`;
+    // 1. Vídeos recientes (últimos 12) vía /playlistItems → 1 unidad de cuota
+    //    (se cobra la llamada, no los vídeos). Doce y no cinco: un directo que
+    //    se corta deja dos o tres vídeos con el mismo título, que la web une en
+    //    una tarjeta (`core/youtube-parts.ts`); con cinco, la fila de la
+    //    portada se quedaba en tres. Los IDs sirven también para el directo.
+    const recentUrl = `https://www.googleapis.com/youtube/v3/playlistItems?part=snippet,contentDetails&playlistId=${uploadsPlaylistId}&maxResults=12&key=${API_KEY}`;
     const recentResponse = await fetchJSON(recentUrl);
-    const recentStreams = mapItems(recentResponse).slice(0, 5);
+    const recentStreams = mapItems(recentResponse).slice(0, 12);
 
     // 2. Detección FIABLE del directo. En vez de search?eventType=live (que
     //    tiene mucha latencia de indexado y fallaba al iniciar la emisión),

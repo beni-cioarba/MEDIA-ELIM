@@ -12,6 +12,8 @@ import { LanguageService } from '../../core/services/language.service';
 import { ScheduleService } from '../../core/services/schedule.service';
 import { YouTubeService } from '../../core/youtube.service';
 import { youtubeThumb, youtubeThumbFallback } from '../../core/youtube-thumb';
+import type { StreamGroup } from '../../core/youtube-parts';
+import { StreamExtrasComponent } from '../../shared/stream-extras/stream-extras.component';
 import { partirTitulo } from '../../core/youtube-title';
 import { CardCarouselComponent } from '../../shared/card-carousel/card-carousel.component';
 import { HeroCarouselComponent } from '../../shared/hero-carousel/hero-carousel.component';
@@ -75,6 +77,10 @@ interface BroadcastCard {
   readonly tipo: string;
   readonly titulo: string;
   readonly meta: string;
+  /** Número de partes si el directo se partió (0 = entero). */
+  readonly parts: number;
+  /** El grupo, para sus partes y apuntes (`app-stream-extras`). */
+  readonly group: StreamGroup;
 }
 
 /** Una línea de la agenda comprimida que llevan las tarjetas de datos. */
@@ -178,6 +184,7 @@ interface HeroNext {
         FaqTeaserComponent,
         BibleWeekComponent,
         WeekScheduleComponent,
+        StreamExtrasComponent,
     ],
     templateUrl: './home.component.html',
     styleUrl: './home.component.scss'
@@ -461,15 +468,18 @@ export class HomeComponent {
    * sección, a un clic.
    */
   protected readonly broadcasts = computed<readonly BroadcastCard[]>(() =>
-    this.youtube.recentStreams().slice(0, MAX_EMISIONES).map((video) => {
-      const partes = partirTitulo(video.title);
+    // Un directo partido en dos es **una** tarjeta con sus partes (`core/youtube-parts.ts`).
+    this.youtube.recentGroups().slice(0, MAX_EMISIONES).map((group) => {
+      const partes = partirTitulo(group.title);
       return {
-        id: video.id,
-        url: video.url,
-        thumb: youtubeThumb(video.thumbnail),
+        id: group.id,
+        url: group.url,
+        thumb: youtubeThumb(group.thumbnail),
         tipo: partes.tipo,
         titulo: partes.titulo,
         meta: partes.meta,
+        parts: group.parts.length > 1 ? group.parts.length : 0,
+        group,
       } satisfies BroadcastCard;
     }),
   );

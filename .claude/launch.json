@@ -14,6 +14,18 @@
       "autoPort": false
     },
     {
+      "name": "web-4312",
+      "runtimeExecutable": "C:/workspace/.tools/node24/node.exe",
+      "runtimeArgs": [
+        "node_modules/@angular/cli/bin/ng.js",
+        "serve",
+        "--port",
+        "4312"
+      ],
+      "port": 4312,
+      "autoPort": false
+    },
+    {
       "name": "elim25-revizuire",
       "runtimeExecutable": "python",
       "runtimeArgs": [

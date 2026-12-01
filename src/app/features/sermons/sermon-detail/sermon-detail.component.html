@@ -1,0 +1,267 @@
+@let m = message();
+@let e = entry();
+<article class="sd" [attr.lang]="lang()">
+  <!-- Columna de medios: vídeo + índice. Fija en escritorio. -->
+  <aside class="sd__media" [class.sd__media--playing]="now() !== null">
+    <div class="sd__sticky">
+      <app-sermon-player
+        id="sermon-player"
+        class="sd__player"
+        [youtubeId]="e.youtubeId"
+        [start]="m.startS"
+        [end]="m.endS"
+        [title]="l(m.title)"
+        [cover]="!isMain()"
+        (time)="now.set($event)"
+      >
+        <div playerCover class="cover" [class.cover--indemn]="e.kind === 'indemn'">
+          <span class="cover__kind">{{ 'sermons.kind.' + e.kind | translate }}</span>
+          <span class="cover__title">{{ l(m.title) }}</span>
+          <span class="cover__ref">{{ passageText() }}</span>
+          <span class="cover__who">
+            @if (speaker(); as sp) {
+              <app-person-avatar class="cover__photo" slot="tiny" [photo]="sp.photo" sizes="2.5rem" />
+            }
+            {{ m.speaker.name }}
+          </span>
+        </div>
+      </app-sermon-player>
+
+      <nav class="sd__toc" [attr.aria-label]="'sermons.outline' | translate">
+        <h2 class="sd__toc-title">{{ 'sermons.outline' | translate }}</h2>
+        <ol class="sd__toc-list" #tocList>
+          @for (s of m.outline; track s.t; let i = $index) {
+            <li>
+              <button
+                type="button"
+                class="sd__toc-row"
+                [attr.data-i]="i"
+                [class.is-active]="i === active()"
+                [attr.aria-current]="i === active() ? 'true' : null"
+                [attr.aria-label]="('sermons.play_at' | translate: { time: clock(s.t) }) + ' · ' + l(s.title)"
+                (click)="seek(s.t)"
+              >
+                <span class="sd__toc-time">{{ clock(s.t) }}</span>
+                <span class="sd__toc-label">{{ l(s.title) }}</span>
+                @if (i === active()) {
+                  <span class="sd__now">{{ 'sermons.now' | translate }}</span>
+                }
+              </button>
+          </li>
+          }
+        </ol>
+      </nav>
+    </div>
+  </aside>
+
+  <!-- Columna de notas. -->
+  <div class="sd__notes">
+    <header class="sd__head">
+      <p class="sd__eyebrow">
+        <span class="sd__kind" [class.sd__kind--indemn]="e.kind === 'indemn'">{{ 'sermons.kind.' + e.kind | translate }}</span>
+        <span>{{ 'sermons.service.' + e.service | translate }}</span>
+        <span class="sd__date">{{ date() }}</span>
+      </p>
+      <h1 class="sd__title">{{ l(m.title) }}</h1>
+
+      <ul class="sd__facts">
+        <li class="sd__speaker">
+          @if (speaker(); as sp) {
+            <app-person-avatar class="sd__avatar" slot="tiny" [photo]="sp.photo" sizes="1.75rem" />
+          } @else {
+            <app-icon name="mic-vocal" />
+          }
+          @if (speakerPath(); as path) {
+            <a [routerLink]="path">{{ m.speaker.name }}</a>
+          } @else {
+            {{ m.speaker.name }}
+          }
+        </li>
+        <li class="sd__passages">
+            <app-icon name="book-open" />
+            @for (code of m.passages; track code; let last = $last) {
+              <a
+                class="sd__ref-link"
+                [href]="refUrl(code)"
+                target="_blank"
+                rel="noopener"
+                [attr.aria-label]="'sermons.read_passage' | translate: { ref: refText(code) }"
+                >{{ refText(code) }}</a
+              >{{ last ? '' : ';' }}
+            }
+        </li>
+        <li class="sd__time">
+            <app-icon name="clock" />{{ clock(m.startS) }}–{{ clock(m.endS) }} · {{ 'sermons.minutes' | translate: { n: minutes() } }}
+        </li>
+      </ul>
+
+      <div class="sd__actions">
+        <a class="sd__btn" [href]="youtube()" target="_blank" rel="noopener" [title]="'sermons.youtube_title' | translate">
+          <app-icon name="external" />{{ 'sermons.youtube' | translate }}
+        </a>
+        <button type="button" class="sd__btn" (click)="print()" [title]="'sermons.print_title' | translate">
+          <app-icon name="printer" />{{ 'sermons.print' | translate }}
+        </button>
+        <app-share-button class="sd__share" [url]="shareUrl()" [title]="l(m.title)" />
+      </div>
+    </header>
+
+    <section class="sd__idea" aria-labelledby="sd-idea">
+      <h2 id="sd-idea" class="sd__label">{{ 'sermons.big_idea' | translate }}</h2>
+      <p>{{ l(m.bigIdea) }}</p>
+    </section>
+
+    <section class="sd__block" aria-labelledby="sd-summary">
+      <h2 id="sd-summary" class="sd__h2">{{ 'sermons.summary' | translate }}</h2>
+      <div class="sd__prose">
+        @for (p of l(m.summary); track $index) {
+          <p>{{ p }}</p>
+        }
+      </div>
+    </section>
+
+    <section class="sd__block" aria-labelledby="sd-outline">
+      <h2 id="sd-outline" class="sd__h2">{{ 'sermons.outline' | translate }}</h2>
+      <ol class="sd__outline">
+        @for (s of m.outline; track s.t; let i = $index) {
+          <li class="sd__sec" [class.is-active]="i === active()" [id]="'t-' + s.t">
+            <button
+              type="button"
+              class="sd__stamp"
+              (click)="seek(s.t)"
+              [attr.aria-label]="'sermons.play_at' | translate: { time: clock(s.t) }"
+            >
+              <app-icon name="play" />{{ clock(s.t) }}
+            </button>
+            <div class="sd__sec-body">
+              <div class="sd__sec-head">
+              <h3 class="sd__h3">{{ l(s.title) }}</h3>
+              @if (s.refs.length) {
+                <p class="sd__refs">
+                  @for (code of s.refs; track code) {
+                    <a
+                      class="sd__chip"
+                      [href]="refUrl(code)"
+                      target="_blank"
+                      rel="noopener"
+                      [attr.aria-label]="'sermons.read_passage' | translate: { ref: refText(code) }"
+                      >{{ refText(code) }}</a
+                    >
+                  }
+                </p>
+              }
+              </div>
+              <ul class="sd__points">
+                @for (point of l(s.points); track $index; let p = $index) {
+                  <li>
+                    {{ point }}
+                    @for (media of s.media ?? []; track media.url) {
+                      @if (media.point === p) {
+                        <button type="button" class="sd__clip" (click)="openMedia(media)" [title]="l(media.label)">
+                          <app-icon name="play" />{{ 'sermons.clip' | translate }} · {{ platform(media.url) }}
+                        </button>
+                      }
+                    }
+                  </li>
+                }
+              </ul>
+            </div>
+        </li>
+        }
+      </ol>
+    </section>
+
+    @if (m.quotes?.length) {
+      <section class="sd__block" aria-labelledby="sd-quotes">
+        <h2 id="sd-quotes" class="sd__h2">{{ 'sermons.quotes' | translate }}</h2>
+        <div class="sd__quotes">
+          @for (q of m.quotes; track q.t) {
+            <figure class="sd__quote">
+              <blockquote>{{ lang() === 'es' ? q.es : q.ro }}</blockquote>
+              <figcaption>
+                <button type="button" class="sd__stamp sd__stamp--inline" (click)="seek(q.t)" [attr.aria-label]="'sermons.play_at' | translate: { time: clock(q.t) }">
+                  <app-icon name="play" />{{ clock(q.t) }}
+                </button>
+              </figcaption>
+            </figure>
+          }
+        </div>
+      </section>
+    }
+
+    @if (m.takeaways || m.questions) {
+      <div class="sd__pair">
+        @if (m.takeaways; as takeaways) {
+          <section class="sd__block sd__card" aria-labelledby="sd-takeaways">
+            <h2 id="sd-takeaways" class="sd__h2">{{ 'sermons.takeaways' | translate }}</h2>
+            <ul class="sd__checks">
+              @for (item of l(takeaways); track $index) {
+                <li>{{ item }}</li>
+              }
+            </ul>
+          </section>
+        }
+        @if (m.questions; as questions) {
+          <section class="sd__block sd__card" aria-labelledby="sd-questions">
+            <h2 id="sd-questions" class="sd__h2">{{ 'sermons.questions' | translate }}</h2>
+            <ol class="sd__numbered">
+              @for (item of l(questions); track $index) {
+                <li>{{ item }}</li>
+              }
+            </ol>
+          </section>
+        }
+      </div>
+    }
+
+    @if (speaker(); as sp) {
+      <section class="sd__block" aria-labelledby="sd-speaker">
+        <h2 id="sd-speaker" class="sd__h2">{{ 'sermons.speaker_' + e.kind | translate }}</h2>
+        <a class="sd__person" [routerLink]="sp.link">
+          <app-person-avatar class="sd__person-photo" slot="small" [photo]="sp.photo" sizes="4rem" />
+          <span class="sd__person-main">
+            <strong>{{ sp.name }}</strong>
+            @if (sp.titles.length) {
+              <span class="sd__person-titles">
+                @for (t of sp.titles; track t; let last = $last) {
+                  {{ 'leadership.titles.' + t | translate }}{{ last ? '' : ' · ' }}
+                }
+              </span>
+            }
+            <span class="sd__person-count">{{ (speakerCount() === 1 ? 'sermons.speaker_count_one' : 'sermons.speaker_count') | translate: { n: speakerCount() } }}</span>
+          </span>
+          <span class="sd__person-go">{{ 'sermons.speaker_profile' | translate }} <app-icon name="chevron-right" /></span>
+        </a>
+      </section>
+    }
+
+    @if (data().siblings.length) {
+      <section class="sd__block sd__more" aria-labelledby="sd-more">
+        <h2 id="sd-more" class="sd__h2">{{ 'sermons.same_program' | translate }}</h2>
+        <ul class="sd__siblings">
+          @for (s of data().siblings; track s.id) {
+            <li>
+              <a class="sd__sibling" [class.sd__sibling--indemn]="s.kind === 'indemn'" [routerLink]="[listPath, s.id]">
+                <span class="sd__sibling-time">{{ clock(s.startS) }}</span>
+                <span class="sd__sibling-main">
+                  <span class="sd__sibling-meta">
+                    <span class="sd__kind" [class.sd__kind--indemn]="s.kind === 'indemn'">{{ 'sermons.kind.' + s.kind | translate }}</span>
+                    {{ s.speaker.name }}
+                  </span>
+                  <strong>{{ l(s.title) }}</strong>
+                </span>
+                <span class="sd__sibling-min">{{ 'sermons.minutes' | translate: { n: entryMinutes(s) } }}</span>
+                <app-icon name="chevron-right" />
+              </a>
+          </li>
+          }
+        </ul>
+      </section>
+    }
+
+    <footer class="sd__foot">
+      <p>{{ 'sermons.source_note' | translate }}</p>
+      <a [routerLink]="listPath" class="sd__back"><app-icon name="arrow-left" />{{ 'sermons.back' | translate }}</a>
+    </footer>
+  </div>
+</article>

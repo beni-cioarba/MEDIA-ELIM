@@ -57,3 +57,6 @@ Thumbs.db
 # Calendario de suscripción («Abonează-te»): lo genera desde church.config.ts
 # scripts/generate-events-calendar.mjs en prestart, prebuild y el deploy.
 /src/assets/calendars/elim-events.ics
+
+# Transcripciones de predici (npm run predici:extract): material de trabajo, no se publica
+/.cache

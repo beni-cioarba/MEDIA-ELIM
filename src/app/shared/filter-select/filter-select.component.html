@@ -1,0 +1,89 @@
+<div class="fs" [class.fs--set]="selected()">
+  <button
+    #trigger
+    type="button"
+    class="fs__trigger"
+    cdkOverlayOrigin
+    #origin="cdkOverlayOrigin"
+    aria-haspopup="listbox"
+    [attr.aria-expanded]="open()"
+    [attr.aria-label]="label() + ': ' + (selected()?.label ?? allLabel())"
+    (click)="toggle()"
+  >
+    @if (icon(); as name) {
+      <app-icon class="fs__icon" [name]="name" />
+    }
+    <span class="fs__text">{{ selected()?.label ?? allLabel() }}</span>
+    @if (!selected()) {
+      <app-icon class="fs__chevron" [class.is-open]="open()" name="chevron-down" />
+    }
+  </button>
+  @if (selected()) {
+    <button type="button" class="fs__clear" (click)="clear($event)" [attr.aria-label]="clearLabel() + ': ' + label()">
+      <app-icon name="close" />
+    </button>
+  }
+</div>
+
+<ng-template
+  cdkConnectedOverlay
+  [cdkConnectedOverlayOrigin]="origin"
+  [cdkConnectedOverlayOpen]="open()"
+  [cdkConnectedOverlayPositions]="positions"
+  [cdkConnectedOverlayMinWidth]="width()"
+  [cdkConnectedOverlayHasBackdrop]="true"
+  cdkConnectedOverlayBackdropClass="cdk-overlay-transparent-backdrop"
+  (attach)="attached()"
+  (backdropClick)="close()"
+  (overlayKeydown)="$event.key === 'Escape' && close()"
+  (detach)="open.set(false)"
+>
+  <div class="fs__panel">
+    @if (searchable()) {
+      <div class="fs__search">
+        <app-icon name="search" />
+        <input
+          #search
+          type="search"
+          [value]="query()"
+          (input)="query.set($any($event.target).value)"
+          (keydown.arrowdown)="toList($event)"
+          [placeholder]="searchPlaceholder()"
+          [attr.aria-label]="searchPlaceholder()"
+          autocomplete="off"
+        />
+      </div>
+    }
+    <ul
+      class="fs__list"
+      cdkListbox
+      [cdkListboxValue]="listValue()"
+      (cdkListboxValueChange)="pick($event.value)"
+      [attr.aria-label]="label()"
+    >
+      <li class="fs__option fs__option--all" [cdkOption]="''">
+        <app-icon class="fs__check" name="check" />
+        <span class="fs__label">{{ allLabel() }}</span>
+        @if (allCount() !== null) {
+          <span class="fs__count">{{ allCount() }}</span>
+        }
+      </li>
+      @for (group of groups(); track group.label) {
+        @if (group.label) {
+          <li class="fs__group" role="presentation">{{ group.label }}</li>
+        }
+        @for (option of group.options; track option.value) {
+          <li class="fs__option" [cdkOption]="option.value" [cdkOptionTypeaheadLabel]="option.label">
+            <app-icon class="fs__check" name="check" />
+            <span class="fs__label">{{ option.label }}</span>
+            @if (option.count !== undefined) {
+              <span class="fs__count">{{ option.count }}</span>
+            }
+          </li>
+        }
+      } @empty {
+        <li class="fs__empty" role="presentation">{{ emptyLabel() }}</li>
+      }
+    </ul>
+  </div>
+</ng-template>

@@ -4,6 +4,7 @@ import { YouTubeService } from '../../../../core/youtube.service';
 import { youtubeThumb, youtubeThumbFallback } from '../../../../core/youtube-thumb';
 import { PresentationService } from '../../../../core/presentation.service';
 import { ShareButtonComponent } from '../../../../shared/share-button/share-button.component';
+import { StreamExtrasComponent } from '../../../../shared/stream-extras/stream-extras.component';
 
 /**
  * Emisiones que caben proyectadas con miniatura y título legibles desde el
@@ -20,7 +21,7 @@ const PROJECTED_STREAMS = 3;
  */
 @Component({
     selector: 'app-streams-block',
-    imports: [TranslatePipe, ShareButtonComponent],
+    imports: [TranslatePipe, ShareButtonComponent, StreamExtrasComponent],
     changeDetection: ChangeDetectionStrategy.OnPush,
     templateUrl: './streams-block.component.html',
     styles: [':host { display: contents; }']
@@ -34,11 +35,11 @@ export class StreamsBlockComponent {
    */
   protected readonly thumb = youtubeThumb;
   protected readonly onThumbError = youtubeThumbFallback;
-  private readonly presentation = inject(PresentationService);
+  protected readonly presentation = inject(PresentationService);
 
   /** En la web pública se listan todas; en proyección, sólo las que se leen bien. */
   protected readonly visibleStreams = computed(() => {
-    const recent = this.youtube.recentStreams();
+    const recent = this.youtube.recentGroups();
     return this.presentation.isFullscreen() ? recent.slice(0, PROJECTED_STREAMS) : recent;
   });
 }

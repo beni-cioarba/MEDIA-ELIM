@@ -18,6 +18,7 @@ const BUNDLES = [
   'baptisms.{lang}.json',
   'search.{lang}.json',
   'faq.{lang}.json',
+  'sermons.{lang}.json',
 ];
 
 const flatten = (obj, prefix = '') =>

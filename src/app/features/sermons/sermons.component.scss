@@ -1,0 +1,429 @@
+@use 'ds' as *;
+@use 'sermon-kind' as kind;
+
+/*
+ * Predici — lista. Un culto por fila: la fecha en una columna fija (se
+ * recorre el archivo con la vista, como un índice) y sus mensajes a la
+ * derecha. La predicación lleva miniatura; los îndemnuri, no (compactos,
+ * de dos en dos cuando caben). Toda la tarjeta es clicable (`::after` del
+ * enlace del título), sin anidar enlaces.
+ */
+
+:host {
+  display: block;
+  --sl-date-w: 4.5rem;
+}
+
+.sl {
+  @include container;
+  padding-block: var(--sp-6) var(--sp-12);
+}
+
+// ── Cabecera compacta ────────────────────────────────────────────────────
+
+.sl__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--sp-2) var(--sp-6);
+  padding-bottom: var(--sp-5);
+  border-bottom: 1px solid var(--c-hairline);
+}
+
+.sl__intro {
+  max-width: 62ch;
+}
+
+.sl__eyebrow {
+  margin: 0 0 var(--sp-1);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--c-gold-deep);
+}
+
+.sl__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.875rem, 1.3rem + 2vw, 2.75rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--c-primary);
+}
+
+.sl__lead {
+  margin: var(--sp-2) 0 0;
+  font-size: var(--fs-body-lg);
+  line-height: 1.5;
+  color: var(--c-muted);
+}
+
+.sl__count {
+  margin: 0;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--c-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+// ── Herramientas ─────────────────────────────────────────────────────────
+
+.sl__tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2) var(--sp-3);
+  padding-block: var(--sp-4);
+}
+
+.sl__search {
+  position: relative;
+  flex: 1 1 18rem;
+  max-width: 28rem;
+
+  app-icon {
+    position: absolute;
+    left: var(--sp-3);
+    top: 50%;
+    translate: 0 -50%;
+    color: var(--c-muted);
+    pointer-events: none;
+  }
+
+  input {
+    width: 100%;
+    height: 2.5rem;
+    padding: 0 var(--sp-3) 0 2.25rem;
+    border: 1px solid var(--c-hairline-strong);
+    border-radius: var(--r-pill);
+    background: var(--c-surface);
+    color: var(--c-text);
+    font: inherit;
+    font-size: var(--fs-body);
+
+    &::placeholder {
+      color: var(--c-faint);
+    }
+
+    &:focus-visible {
+      @include focus-ring(0);
+      border-color: var(--c-primary);
+    }
+  }
+}
+
+.sl__seg {
+  display: inline-flex;
+  padding: 3px;
+  border-radius: var(--r-pill);
+  background: var(--c-veil);
+
+  button {
+    min-height: 2.125rem;
+    padding: 0 var(--sp-4);
+    border: 0;
+    border-radius: var(--r-pill);
+    background: none;
+    color: var(--c-muted);
+    font: inherit;
+    font-size: var(--fs-sm);
+    font-weight: 600;
+    cursor: pointer;
+
+    &[aria-pressed='true'] {
+      background: var(--c-surface);
+      color: var(--c-primary);
+      box-shadow: var(--e-1);
+    }
+
+    &:focus-visible {
+      @include focus-ring(0);
+    }
+  }
+}
+
+// ── Cultos ───────────────────────────────────────────────────────────────
+
+.sl__programs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sl__program {
+  display: grid;
+  grid-template-columns: var(--sl-date-w) minmax(0, 1fr);
+  gap: var(--sp-4) var(--sp-6);
+  padding-block: var(--sp-5);
+
+  & + & {
+    border-top: 1px solid var(--c-hairline);
+  }
+
+  @include until('sm') {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+// Fecha: tipo de calendario, se lee de un vistazo bajando por la lista.
+.sl__date {
+  position: sticky;
+  top: calc(var(--nav-height) + var(--sp-4));
+  align-self: start;
+  display: grid;
+  justify-items: center;
+  padding: var(--sp-2) 0;
+  border-radius: var(--r-lg);
+  background: var(--c-primary);
+  color: var(--c-on-primary);
+  line-height: 1;
+
+  @include until('sm') {
+    display: none;
+  }
+}
+
+.sl__day {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 800;
+}
+
+.sl__month {
+  margin-top: 4px;
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--c-gold-soft);
+}
+
+.sl__year {
+  margin-top: 4px;
+  font-size: 0.6875rem;
+  opacity: 0.75;
+}
+
+.sl__program-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 var(--sp-3);
+  margin: 0 0 var(--sp-3);
+  font-size: var(--fs-body);
+  font-weight: 700;
+  color: var(--c-text);
+}
+
+.sl__program-service {
+  font-weight: 500;
+  color: var(--c-muted);
+}
+
+.sl__cards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
+  gap: var(--sp-3);
+}
+
+.sl__card {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  border: 1px solid var(--c-hairline);
+  border-radius: var(--r-lg);
+  background: var(--c-surface);
+  overflow: hidden;
+
+  @include motion-safe {
+    transition:
+      border-color var(--mo-fast) ease,
+      box-shadow var(--mo-fast) ease;
+  }
+
+  &:hover {
+    border-color: var(--c-hairline-strong);
+    box-shadow: var(--e-2);
+  }
+
+  &:focus-within {
+    @include focus-ring;
+  }
+
+  // La predicación ocupa la fila entera: miniatura a la izquierda.
+  &--main {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(14rem, 2fr) minmax(0, 3fr);
+
+    @include until('sm') {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+}
+
+.sl__thumb {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: var(--c-primary-darkest);
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  @include from('sm') {
+    aspect-ratio: auto;
+    min-height: 100%;
+  }
+}
+
+.sl__duration {
+  position: absolute;
+  right: var(--sp-2);
+  bottom: var(--sp-2);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: var(--r-sm);
+  background: rgb(10 25 47 / 0.85);
+  color: #fff;
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+
+  app-icon {
+    font-size: 0.7rem;
+  }
+}
+
+.sl__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  min-width: 0;
+  padding: var(--sp-4) var(--sp-5);
+
+  .sl__card--main & {
+    padding: var(--sp-5) var(--sp-6);
+  }
+}
+
+.sl__meta-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2);
+  margin: 0;
+  font-size: var(--fs-xs);
+  color: var(--c-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.sl__kind {
+  @include kind.kind-badge;
+
+  &--indemn {
+    @include kind.kind-badge-indemn;
+  }
+}
+
+.sl__clock {
+  color: var(--c-gold-deep);
+  font-weight: 700;
+}
+
+.sl__card-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--fs-section);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--c-primary);
+
+  .sl__card--main & {
+    font-size: clamp(1.375rem, 1.1rem + 1vw, 1.75rem);
+    font-weight: 800;
+    letter-spacing: -0.01em;
+  }
+}
+
+.sl__link {
+  color: inherit;
+  text-decoration: none;
+
+  // Toda la tarjeta es el enlace.
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+  }
+
+  &:focus-visible {
+    outline: none;
+  }
+}
+
+.sl__idea {
+  margin: 0;
+  color: var(--c-text);
+  line-height: 1.55;
+  @include line-clamp(2);
+
+  .sl__card--main & {
+    font-size: var(--fs-body-lg);
+    @include line-clamp(3);
+  }
+}
+
+.sl__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-1) var(--sp-4);
+  margin: auto 0 0;
+  padding-top: var(--sp-1);
+  font-size: var(--fs-sm);
+  color: var(--c-muted);
+
+  span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  app-icon {
+    color: var(--c-gold-deep);
+  }
+}
+
+.sl__empty {
+  padding: var(--sp-12) 0;
+  text-align: center;
+  color: var(--c-muted);
+}
+
+.sl__clear {
+  margin-top: var(--sp-3);
+  min-height: 2.5rem;
+  padding: 0 var(--sp-5);
+  border: 1px solid var(--c-hairline-strong);
+  border-radius: var(--r-pill);
+  background: var(--c-surface);
+  color: var(--c-primary);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+}
