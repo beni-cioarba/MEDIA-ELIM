@@ -147,13 +147,13 @@ export const UPCOMING_EVENTS: readonly UpcomingEvent[] = [
     title: 'Seară de tineret',
     description: '',
     verse: '',
-    preacher: 'David Pintilei',
+    preacher: 'Daniel Gabriel Cifor',
     worshipLead: '',
   },
   {
-    // Cartel en español (el que se reparte) — pendiente de guardarlo en
-    // `assets/posters/concert-colinde-copii-2026.webp` + `npm run posters`.
+    // Cartel en español: es el que se reparte por el barrio.
     id: 'concert_colinde_copii_2026_12_19',
+    poster: 'assets/posters/concert-colinde-copii-2026.webp',
     date: '2026-12-19',
     time: '19:00',
     title: 'Concert de colinde pentru copii',
