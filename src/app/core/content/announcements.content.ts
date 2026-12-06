@@ -407,6 +407,39 @@ export const ANNOUNCEMENTS: readonly Announcement[] = [
     expiresOn: '2026-12-05',
   },
   /*
+   * Semana de intercesión por el pastor de la iglesia (06/12 → 12/12).
+   *
+   * Erratas del original: espacios dobles y antes de coma, «si»→«și»,
+   * cedillas (ş) en lugar de comas (ș) en el versículo. Las peticiones,
+   * que venían en prosa y repetían «călăuzire», van en una lista de líneas
+   * cortas; la bendición sobre él y su familia, al pie. El versículo, cortado
+   * con «…» por el límite de una línea.
+   */
+  {
+    id: 'mijlocire_pastor',
+    title: 'Săptămână de rugăciune pentru pastorul bisericii',
+    lead: 'Îl aducem înaintea Domnului pe fratele Pavel Negrusier.',
+    sections: [
+      {
+        heading: 'Ce cerem pentru el',
+        kind: 'list',
+        items: [
+          { label: 'Lumină și călăuzire în tot ce face' },
+          { label: 'Să-l îmbrace cu putere de sus' },
+          { label: 'Ungerea Domnului mereu peste el' },
+          { label: 'Multă sănătate' },
+        ],
+      },
+    ],
+    footnote: 'Domnul să-l binecuvânteze pe el și familia lui!',
+    verse: {
+      text: 'Vă voi da păstori după inima Mea…',
+      reference: 'Ieremia 3:15',
+    },
+    publishedOn: '2026-12-06',
+    expiresOn: '2026-12-12',
+  },
+  /*
    * Lanzamiento de Proiectul Împreună en la web (`/impreuna`,
    * docs/ai/32-impreuna.md). Redactado por la IA a petición del usuario
    * (11/11/2026), no llegó como aviso en bruto: revisar el tono antes de

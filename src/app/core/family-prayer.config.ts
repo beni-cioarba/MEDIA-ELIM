@@ -896,4 +896,46 @@ export const FAMILY_PRAYER_WEEKS: readonly PrayerWeek[] = [
       },
     ],
   },
+  {
+    number: 14,
+    presentedOn: '2026-12-06',
+    // Sólo tres familias esta semana. Orden alfabético: Drăgan, Dulcă, Dumea.
+    families: [
+      {
+        id: 'dragan-simion-simona',
+        surname: 'Drăgan',
+        names: 'Simion și Simona',
+        children: ['Abel', 'Avraam'],
+        message: [
+          'Mulțumim lui Dumnezeu pentru tot ceea ce a făcut în viața noastră și cu familia noastră.',
+          'Ne dorim ca Domnul să-și pună amprenta peste casa noastră, să pună în fiecare dintre noi mai multă pasiune pentru El și înțelepciunea Lui să lucreze în inimile noastre și să ne apropie mai mult de El.',
+        ],
+      },
+      {
+        id: 'dulca-beniamin-adina',
+        surname: 'Dulcă',
+        names: 'Beniamin și Adina',
+        children: ['Daniel', 'David', 'Gabriel'],
+        message: [
+          'Îi mulțumim lui Dumnezeu pentru bunătatea, credincioșia și dragostea Sa față de familia noastră. Domnul să ne dea putere să-L căutăm din toată inima și să împlinim voia Lui.',
+        ],
+        verse: {
+          text: 'Dar bunătatea Domnului ține în veci pentru cei ce se tem de El, și îndurarea Lui, pentru copiii copiilor lor, pentru cei ce păzesc legământul Lui și își aduc aminte de poruncile Lui, ca să le împlinească.',
+          reference: 'Psalmul 103:17-18',
+        },
+      },
+      {
+        id: 'dumea-emil-andrea',
+        surname: 'Dumea',
+        names: 'Emil și Andrea',
+        message: [
+          'Încredințăm familia noastră în mâinile lui Dumnezeu și Îi mulțumim pentru purtarea Sa de grijă, atât în binecuvântări, cât și în încercări.',
+        ],
+        verse: {
+          text: 'Nu te teme, căci Eu sunt cu tine; nu te uita cu îngrijorare, căci Eu sunt Dumnezeul tău; Eu te întăresc, tot Eu îți vin în ajutor, Eu te sprijin cu dreapta Mea biruitoare.',
+          reference: 'Isaia 41:10',
+        },
+      },
+    ],
+  },
 ];

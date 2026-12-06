@@ -79,4 +79,7 @@ export const FAMILY_PHOTOS: Readonly<Record<string, FamilyPhotoManifestEntry>> =
   '2026-11-29/daniluc-oliviu-anca': { width: 1345, height: 1345, variants: [[480, 480], [960, 960], [1345, 1345]] },
   '2026-11-29/deac-david-amelia': { width: 775, height: 1228, variants: [[480, 303], [960, 606], [1228, 775]] },
   '2026-11-29/dobre-silviu-marilena': { width: 886, height: 842, variants: [[480, 480], [886, 886]] },
+  '2026-12-06/dragan-simion-simona': { width: 630, height: 545, variants: [[480, 480], [630, 630]] },
+  '2026-12-06/dulca-beniamin-adina': { width: 845, height: 1039, variants: [[480, 390], [960, 781], [1039, 845]] },
+  '2026-12-06/dumea-emil-andrea': { width: 862, height: 1168, variants: [[480, 354], [960, 708], [1168, 862]] },
 };
