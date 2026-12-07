@@ -29,6 +29,7 @@ import {
   SermonMedia,
   durationMinutes,
   formatClock,
+  speakerInitials,
   youtubeAt,
 } from '../../../core/sermons/sermon.model';
 import { IconComponent } from '../../../shared/icon/icon.component';
@@ -117,6 +118,7 @@ export class SermonDetailComponent {
   protected readonly shareUrl = computed(() => `${PUBLIC_URL}${APP_PATHS.sermons}/${this.entry().id}`);
 
   protected readonly clock = formatClock;
+  protected readonly initials = speakerInitials;
 
   // ── Enlace a un minuto (`?t=`) ────────────────────────────────────────
   private readonly queryT = toSignal(

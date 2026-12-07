@@ -464,6 +464,10 @@
   box-shadow: none;
 }
 
+.sd__monogram {
+  @include kind.speaker-monogram(1.75rem);
+}
+
 .sd__avatar {
   --avatar-size: 1.75rem;
   border-radius: 50%;

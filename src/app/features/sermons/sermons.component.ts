@@ -5,7 +5,7 @@ import { TranslatePipe } from '@ngx-translate/core';
 import { BIBLE_BOOK_ORDER, bookName, isNewTestament, parseRef, refLabel } from '../../core/bible/bible-refs';
 import { APP_PATHS } from '../../core/navigation/app-paths';
 import { LanguageService } from '../../core/services/language.service';
-import { SermonEntry, SermonKind, durationMinutes, formatClock } from '../../core/sermons/sermon.model';
+import { SermonEntry, SermonKind, durationMinutes, formatClock, speakerInitials } from '../../core/sermons/sermon.model';
 import { SERMON_ENTRIES } from '../../core/sermons/sermons.index';
 import { FilterOption, FilterSelectComponent } from '../../shared/filter-select/filter-select.component';
 import { IconComponent } from '../../shared/icon/icon.component';
@@ -47,6 +47,7 @@ export class SermonsComponent {
   protected readonly lang = inject(LanguageService).current;
   protected readonly base = `/${APP_PATHS.sermons}`;
   protected readonly clock = formatClock;
+  protected readonly initials = speakerInitials;
 
   protected readonly query = signal('');
   protected readonly kind = signal<SermonKind | null>(null);

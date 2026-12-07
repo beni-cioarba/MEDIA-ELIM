@@ -90,7 +90,7 @@
           @if (speaker(); as sp) {
             <app-person-avatar class="sd__avatar" slot="tiny" [photo]="sp.photo" sizes="1.75rem" />
           } @else {
-            <app-icon name="mic-vocal" />
+            <span class="sd__monogram" aria-hidden="true">{{ initials(m.speaker.name) }}</span>
           }
           @if (speakerPath(); as path) {
             <a [routerLink]="path">{{ m.speaker.name }}</a>

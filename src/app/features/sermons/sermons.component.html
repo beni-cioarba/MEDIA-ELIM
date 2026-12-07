@@ -112,7 +112,7 @@
                     </h3>
                     <p class="sl__idea">{{ e.bigIdea[lang()] }}</p>
                     <p class="sl__meta">
-                      <span><app-icon name="mic-vocal" />{{ e.speaker.name }}</span>
+                      <span class="sl__speaker"><span class="sl__monogram" aria-hidden="true">{{ initials(e.speaker.name) }}</span>{{ e.speaker.name }}</span>
                       <span><app-icon name="book-open" />{{ passages(e) }}</span>
                       @if (e.kind === 'predica') {
                         <span class="sl__points">{{ 'sermons.points' | translate: { n: e.sections } }}</span>

@@ -28,6 +28,28 @@
   color: var(--c-primary);
 }
 
+/**
+ * Monograma de quien predica cuando no hay foto: las iniciales en una
+ * pastilla del mismo lenguaje que la marca del îndemn (contorno fino sobre
+ * velo, navy, versalitas). Sustituye al icono: un nombre propio no necesita
+ * dibujo, y así la fila no compite en color con la marca de tipo.
+ */
+@mixin speaker-monogram($size: 1.5rem) {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: $size;
+  height: $size;
+  border: 1px solid var(--c-hairline-strong);
+  border-radius: var(--r-xs);
+  background: var(--c-veil);
+  color: var(--c-primary);
+  font-size: calc(#{$size} * 0.4);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.04em;
+}
+
 /** Filete vertical a la izquierda de una fila (`::before`), del color del tipo. */
 @mixin kind-rail($indemn: false) {
   content: '';

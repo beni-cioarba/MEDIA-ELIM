@@ -1,0 +1,577 @@
+{
+  "id": "2026-11-22-conferinta",
+  "date": "2026-11-22",
+  "service": "conferinta",
+  "videos": [
+    {
+      "youtubeId": "tPfhGtGMVwk",
+      "durationS": 2434
+    },
+    {
+      "youtubeId": "7_H6nV93s1w",
+      "durationS": 4962
+    }
+  ],
+  "sourceTitle": "Conferinta de familii (Sesiunea III) - 22 Noiembrie 2026",
+  "messages": [
+    {
+      "slug": "ce-poate-face-dumnezeu-cu-familia-ta",
+      "kind": "predica",
+      "video": 1,
+      "speaker": {
+        "name": "Marian Condrat",
+        "role": {
+          "ro": "Păstor, Revive City Church (SUA)",
+          "es": "Pastor, Revive City Church (EE. UU.)"
+        }
+      },
+      "startS": 1208,
+      "endS": 4800,
+      "title": {
+        "ro": "Ce poate face Dumnezeu cu familia ta?",
+        "es": "¿Qué puede hacer Dios con tu familia?"
+      },
+      "passages": [
+        "COL.3.17"
+      ],
+      "bigIdea": {
+        "ro": "Nu contează cât de mică pare familia ta: lăsată în mâna lui Dumnezeu, El vrea să facă din ea mai mult decât îți închipui. O familie care răspândește chipul lui Dumnezeu, scapă de blestem, devine centru de ucenicie, biserică, loc deschis tuturor și primește promisiunea Duhului Sfânt.",
+        "es": "No importa lo pequeña que parezca tu familia: puesta en las manos de Dios, Él quiere hacer con ella más de lo que imaginas. Una familia que extiende la imagen de Dios, se libra de la maldición, se convierte en centro de discipulado, en iglesia, en lugar abierto a todos y recibe la promesa del Espíritu Santo."
+      },
+      "summary": {
+        "ro": [
+          "În ultima seară a conferinței „Familia dincolo de aparențe”, Marian Condrat ridică „etalonul familiei un pic mai sus”. Ca Ghedeon, care se socotea cel mai mic din casa tatălui său, dintr-o familie săracă, putem crede că familia noastră n-are talente, bani sau poziție; dar dacă ne lăsăm în mâna lui Dumnezeu, El poate face lucruri mari cu noi, cu soțul sau soția și cu copiii.",
+          "Familia trebuie să fie intenționată: o decizie de a zidi, nu de a dărâma. Adevărata credință și adevărata pocăință nu se văd la biserică, ci acasă: în felul cum ne purtăm unii cu alții, cu copiii, cu banii, cu Scriptura și cu rugăciunea. De aceea, predicatorul cere să nu mai ascundem starea adevărată a familiei jucând un teatru pentru cei din afară, și lasă o întrebare: viața omului de lângă mine este mai bună datorită felului în care îl iubesc?",
+          "Pornind de la Coloseni 3:17 („orice faceți, cu cuvântul sau cu fapta, să faceți totul în Numele Domnului Isus”), arată ce vrea Dumnezeu să facă cu familia: să răspândească chipul Lui, ca prima familie, iar oamenii să citească în noi „a cincea Evanghelie”; să scape familia de blestem, întorcând inima părinților spre copii (Maleahi 4:6; Luca 1:17); să facă din casă un centru de ucenicie și de încurajare, ca Aquila și Priscila cu Apolo, o pistă de pe care copiii să decoleze.",
+          "Mai mult: familia să fie o biserică (Romani 16:5; 1 Corinteni 16:19), un loc plin de har, de onoare și de Cuvânt, ca a lui Corneliu; o casă în slujba tuturor, ca a lui Ștefana (1 Corinteni 16:15); și un loc unde se împlinește promisiunea Duhului Sfânt, care este „pentru voi, pentru copiii voștri” (Fapte 2:39). Înainte de a trezi o biserică, Dumnezeu vrea să trezească o familie. Încheie cu o rugăciune pentru tinerii bisericii și cu o chemare: Dumnezeu vrea să facă mai mult cu tine decât crezi."
+        ],
+        "es": [
+          "En la última noche de la conferencia «La familia más allá de las apariencias», Marian Condrat sube «el listón de la familia un poco más alto». Como Gedeón, que se tenía por el menor de la casa de su padre, de una familia pobre, podemos pensar que nuestra familia no tiene talentos, dinero ni posición; pero si nos dejamos en las manos de Dios, Él puede hacer grandes cosas con nosotros, con el esposo o la esposa y con los hijos.",
+          "La familia tiene que ser intencionada: una decisión de edificar, no de derribar. La verdadera fe y el verdadero arrepentimiento no se ven en la iglesia, sino en casa: en cómo nos tratamos, con los hijos, con el dinero, con la Escritura y con la oración. Por eso el predicador pide que no escondamos el verdadero estado de la familia representando un teatro para los de fuera, y deja una pregunta: ¿la vida de la persona que tengo al lado es mejor por la manera en que la amo?",
+          "A partir de Colosenses 3:17 («todo lo que hacéis, sea de palabra o de hecho, hacedlo todo en el nombre del Señor Jesús»), muestra lo que Dios quiere hacer con la familia: extender Su imagen, como la primera familia, y que la gente lea en nosotros «el quinto Evangelio»; librar a la familia de la maldición, volviendo el corazón de los padres hacia los hijos (Malaquías 4:6; Lucas 1:17); hacer de la casa un centro de discipulado y de ánimo, como Aquila y Priscila con Apolos, una pista desde la que los hijos despeguen.",
+          "Y más: que la familia sea una iglesia (Romanos 16:5; 1 Corintios 16:19), un lugar lleno de gracia, de honra y de Palabra, como la de Cornelio; una casa al servicio de todos, como la de Estéfanas (1 Corintios 16:15); y un lugar donde se cumple la promesa del Espíritu Santo, que es «para vosotros y para vuestros hijos» (Hechos 2:39). Antes de avivar una iglesia, Dios quiere avivar una familia. Termina con una oración por los jóvenes de la iglesia y un llamado: Dios quiere hacer contigo más de lo que crees."
+        ]
+      },
+      "outline": [
+        {
+          "t": 1208,
+          "title": {
+            "ro": "Familia mică a lui Ghedeon",
+            "es": "La familia pequeña de Gedeón"
+          },
+          "refs": [
+            "JDG.6.12-15"
+          ],
+          "points": {
+            "ro": [
+              "Ultima seară a conferinței: după probleme și relații, privim familia dintr-un unghi mai spiritual.",
+              "Ghedeon se socotea cel mai mic din casa tatălui său, iar familia lui, cea mai săracă din Manase; Dumnezeu i-a arătat ce poate face cu el.",
+              "Poate crezi că familia ta n-are talente, bani sau poziție. Lăsată în mâna lui Dumnezeu, El poate face lucruri mari: „Dumnezeu are har pentru orice familie.”",
+              "O mulțumire bisericii pentru rugăciunile făcute pentru un copil din familia lui, bolnav, declarat acum sănătos: în familia lui Hristos nu suntem niciodată singuri."
+            ],
+            "es": [
+              "Última noche de la conferencia: después de los problemas y las relaciones, miramos la familia desde un ángulo más espiritual.",
+              "Gedeón se tenía por el menor de la casa de su padre, y su familia, la más pobre de Manasés; Dios le mostró lo que podía hacer con él.",
+              "Quizá pienses que tu familia no tiene talentos, dinero ni posición. Puesta en las manos de Dios, Él puede hacer grandes cosas: «Dios tiene gracia para cualquier familia».",
+              "Un agradecimiento a la iglesia por sus oraciones por un niño de su familia, enfermo y ahora declarado sano: en la familia de Cristo nunca estamos solos."
+            ]
+          }
+        },
+        {
+          "t": 1405,
+          "title": {
+            "ro": "O familie intenționată",
+            "es": "Una familia intencionada"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Sesiunea I a tratat „problemele care ne fac probleme”; sesiunea a II-a, cum să creștem calitatea căsniciei, cu o rețetă simplă care funcționează dacă o aplici.",
+              "Familia trebuie să fie intenționată: să ai toată intenția s-o faci să funcționeze; să nu pleci niciodată pesimist în construirea ei.",
+              "E o alegere: să zidești, nu să dărâmi; să oferi sprijin, să-ți asumi responsabilitatea și un angajament pe termen lung, toată viața."
+            ],
+            "es": [
+              "La sesión I trató «los problemas que nos dan problemas»; la II, cómo mejorar la calidad del matrimonio, con una receta sencilla que funciona si se aplica.",
+              "La familia tiene que ser intencionada: tener toda la intención de que funcione; no empezar nunca con pesimismo a construirla.",
+              "Es una elección: edificar, no derribar; dar apoyo, asumir la responsabilidad y un compromiso a largo plazo, para toda la vida."
+            ]
+          }
+        },
+        {
+          "t": 1579,
+          "title": {
+            "ro": "Pocăința se vede acasă",
+            "es": "El arrepentimiento se ve en casa"
+          },
+          "refs": [
+            "MAT.5.14"
+          ],
+          "points": {
+            "ro": [
+              "Adevărata credință nu se trăiește la biserică, ci în felul cum ne purtăm acasă: cu soțul, cu copiii, cu banii, cu Scriptura, cu rugăciunea.",
+              "Hristos este lumina bisericii, iar noi suntem „lumina lumii”: strălucirea credinței se vede dincolo de zidurile bisericii, la școală, la lucru, în afaceri, în ce discutăm.",
+              "„Viața pe care o cauți se ascunde în disciplina pe care o eviți” (Epictet): bucuria în familie este rodul unei discipline spirituale. Dacă nu semeni nimic, nu aștepta să culegi."
+            ],
+            "es": [
+              "La verdadera fe no se vive en la iglesia, sino en cómo nos comportamos en casa: con el cónyuge, con los hijos, con el dinero, con la Escritura, con la oración.",
+              "Cristo es la luz de la iglesia y nosotros somos «la luz del mundo»: el brillo de la fe se ve más allá de los muros de la iglesia, en la escuela, en el trabajo, en los negocios, en lo que hablamos.",
+              "«La vida que buscas se esconde en la disciplina que evitas» (Epicteto): la alegría en la familia es el fruto de una disciplina espiritual. Si no siembras nada, no esperes cosechar."
+            ]
+          }
+        },
+        {
+          "t": 1746,
+          "title": {
+            "ro": "Fără teatru în familie",
+            "es": "Sin teatro en la familia"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Nu mai ascunde starea adevărată a familiei tale jucând un teatru pentru cei din afară; uneori venim la biserică mai „pocăiți” decât suntem acasă.",
+              "Dacă vrei iubire, iubește; dacă vrei pace și armonie, fă-le. Pacea în familie nu se obține doar prin rugăciune: Dumnezeu are pace de mult cu soția ta; tu trebuie s-o cauți.",
+              "Întrebarea pe care și-o pune predicatorul: viața omului de lângă mine este mai bună datorită felului în care îl iubesc? A iubi nu înseamnă doar bani sau lucruri, ci să fii lângă el cu inima, cu mintea și cu credința."
+            ],
+            "es": [
+              "No escondas el verdadero estado de tu familia representando un teatro para los de fuera; a veces venimos a la iglesia más «arrepentidos» de lo que somos en casa.",
+              "Si quieres amor, ama; si quieres paz y armonía, constrúyelas. La paz en la familia no se consigue solo orando: Dios está en paz con tu esposa desde hace tiempo; eres tú quien tiene que buscarla.",
+              "La pregunta que se hace el predicador: ¿la vida de la persona que tengo al lado es mejor por la manera en que la amo? Amar no es solo dar dinero o cosas, sino estar a su lado con el corazón, la mente y la fe."
+            ]
+          }
+        },
+        {
+          "t": 2008,
+          "title": {
+            "ro": "Totul în Numele Domnului",
+            "es": "Todo en el nombre del Señor"
+          },
+          "refs": [
+            "COL.3.17"
+          ],
+          "points": {
+            "ro": [
+              "„Și orice faceți, cu cuvântul sau cu fapta, să faceți totul în Numele Domnului Isus și mulțumiți, prin El, lui Dumnezeu Tatăl.”",
+              "Cuvintele acestea sunt în primul rând pentru familie. Nu un vocabular, haine și comportament de acasă și altele de biserică: Dumnezeu este implicat în viața noastră peste tot.",
+              "Nici în vacanță nu-ți iei vacanță de la relația cu Dumnezeu."
+            ],
+            "es": [
+              "«Y todo lo que hacéis, sea de palabra o de hecho, hacedlo todo en el nombre del Señor Jesús, dando gracias a Dios Padre por medio de él».",
+              "Estas palabras son en primer lugar para la familia. No un vocabulario, una ropa y un comportamiento de casa y otros de iglesia: Dios está implicado en nuestra vida en todas partes.",
+              "Ni en vacaciones se toma uno vacaciones de la relación con Dios."
+            ]
+          }
+        },
+        {
+          "t": 2092,
+          "title": {
+            "ro": "1 · Răspândește chipul lui Dumnezeu",
+            "es": "1 · Extiende la imagen de Dios"
+          },
+          "refs": [
+            "GEN.1.27-28",
+            "MAT.28.19"
+          ],
+          "points": {
+            "ro": [
+              "Prima familie, creată după chipul lui Dumnezeu, a primit porunca: „Creșteți, înmulțiți-vă, umpleți pământul”. Trebuia să ducă chipul Lui până la marginile pământului.",
+              "A face ucenici înseamnă a-l învăța pe om să trăiască, să se roage și să citească Biblia ca tine. Ucenicia începe în familie: cei mai buni evangheliști pentru copii sunt mama și tata.",
+              "Înaintașii au dus Evanghelia prin ploaie, închisori și amenzi; predicatorul a venit la Domnul datorită exemplului a doi bătrâni care l-au primit în casa lor când era adolescent.",
+              "Oamenii din jur, pe lângă cele patru Evanghelii, vor s-o citească pe a cincea: viața noastră. Ca cel care nu știa să citească: „Am să mă uit la voi și am să văd dacă e adevărată.”",
+              "Să poți spune: Hristos iubește, rabdă și slujește ca mine. Nu e nevoie de amvon sau de o poziție; viața ta vorbește mai mult decât multe predici."
+            ],
+            "es": [
+              "La primera familia, creada a imagen de Dios, recibió el mandato: «Fructificad y multiplicaos; llenad la tierra». Tenía que llevar Su imagen hasta los confines de la tierra.",
+              "Hacer discípulos es enseñar a alguien a vivir, a orar y a leer la Biblia como tú. El discipulado empieza en la familia: los mejores evangelistas de los hijos son la madre y el padre.",
+              "Los que nos precedieron llevaron el Evangelio bajo la lluvia, en cárceles y con multas; el predicador llegó al Señor por el ejemplo de dos ancianos que lo recibían en su casa cuando era adolescente.",
+              "La gente de alrededor, además de los cuatro Evangelios, quiere leer el quinto: nuestra vida. Como el anciano que no sabía leer: «Os miraré a vosotros y veré si es verdad».",
+              "Poder decir: Cristo ama, soporta y sirve como yo. No hace falta un púlpito ni un cargo; tu vida habla más que muchas predicaciones."
+            ]
+          }
+        },
+        {
+          "t": 2662,
+          "title": {
+            "ro": "2 · Scapă familia de blestem",
+            "es": "2 · Libra a la familia de la maldición"
+          },
+          "refs": [
+            "MAL.4.6",
+            "LUK.1.17"
+          ],
+          "points": {
+            "ro": [
+              "„El va întoarce inima părinților spre copii și inima copiilor spre părinții lor, ca nu cumva, la venirea Mea, să lovesc țara cu blestem.”",
+              "Blestemul vine acolo unde între părinți și copii nu e armonie. Faceți-vă timp să ascultați suspinul și frustrarea copiilor, pe care uneori le spun fără cuvinte.",
+              "Copilul care voia să-și „cumpere” o jumătate de oră din timpul tatălui. Copiii nu sunt o cruce: sunt cei mai buni copii pe care ți i-a dat Dumnezeu, iar voi sunteți cei mai buni părinți pentru ei.",
+              "Cereți-vă iertare de la copii când greșiți: autoritatea nu scade, ci crește. Turma are datoria să crească mieii, nu să-i dea la lupi."
+            ],
+            "es": [
+              "«Él hará volver el corazón de los padres hacia los hijos, y el corazón de los hijos hacia los padres, no sea que yo venga y hiera la tierra con maldición».",
+              "La maldición llega donde no hay armonía entre padres e hijos. Haced tiempo para escuchar el suspiro y la frustración de los hijos, que a veces expresan sin palabras.",
+              "El niño que quería «comprar» media hora del tiempo de su padre. Los hijos no son una cruz: son los mejores hijos que Dios te ha dado, y vosotros sois los mejores padres para ellos.",
+              "Pedid perdón a los hijos cuando os equivocáis: la autoridad no baja, sube. El rebaño tiene la tarea de criar a los corderos, no de dárselos a los lobos."
+            ]
+          }
+        },
+        {
+          "t": 3130,
+          "title": {
+            "ro": "3 · Un centru de ucenicie",
+            "es": "3 · Un centro de discipulado"
+          },
+          "refs": [
+            "ACT.18.24-28",
+            "ACT.21.9"
+          ],
+          "points": {
+            "ro": [
+              "Aquila și Priscila l-au luat pe Apolo acasă și i-au explicat Cuvântul; apoi el a predicat în multe locuri. Prin mâna ta poate trece un tânăr care va avea un impact mult mai mare decât al tău.",
+              "Deschide Scriptura la masă cu copiii și cu prietenii lor; fii gata să răspunzi la întrebările lor grele.",
+              "Ce dar vezi în copiii tăi? Studiile nu sunt rele, dar caută chemarea lor. Cele patru fiice ale lui Filip prooroceau, pentru că în casa lui era o atmosferă spirituală.",
+              "Încurajați-i, nu-i înjosiți: credința vine în urma auzirii, mai ales a ce spun mama și tata. Cuvintele părinților conturează destinul copilului; nu le tăiați aripile.",
+              "Fă din familia ta o pistă de pe care copilul să decoleze, cât mai sus și mai aproape de Dumnezeu."
+            ],
+            "es": [
+              "Aquila y Priscila llevaron a Apolos a su casa y le explicaron la Palabra; después él predicó en muchos lugares. Por tus manos puede pasar un joven que tendrá un impacto mucho mayor que el tuyo.",
+              "Abre la Escritura en la mesa con tus hijos y con sus amigos; prepárate para responder a sus preguntas difíciles.",
+              "¿Qué don ves en tus hijos? Los estudios no son malos, pero busca su llamado. Las cuatro hijas de Felipe profetizaban, porque en su casa había un ambiente espiritual.",
+              "Animadlos, no los humilléis: la fe viene por el oír, sobre todo lo que dicen la madre y el padre. Las palabras de los padres dan forma al destino del hijo; no les cortéis las alas.",
+              "Haz de tu familia una pista desde la que tu hijo despegue, lo más alto y lo más cerca de Dios posible."
+            ]
+          }
+        },
+        {
+          "t": 3713,
+          "title": {
+            "ro": "4 · Familia ta, o biserică",
+            "es": "4 · Tu familia, una iglesia"
+          },
+          "refs": [
+            "ROM.16.5",
+            "1CO.16.19"
+          ],
+          "points": {
+            "ro": [
+              "„Spuneți sănătate și Bisericii care se adună în casa lor.” Cât timp casa ta este o biserică, porțile Locuinței morților nu o vor birui.",
+              "Acasă să se roage, să se citească Scriptura, să fie părtășie și experiențe cu Dumnezeu.",
+              "Implicați copiii în lista de rugăciune a familiei, cu data în care ați început să vă rugați pentru fiecare cauză: când vine răspunsul, au o experiență personală cu Dumnezeu."
+            ],
+            "es": [
+              "«Saludad también a la iglesia de su casa». Mientras tu casa sea una iglesia, las puertas del Hades no prevalecerán contra ella.",
+              "Que en casa se ore, se lea la Escritura y haya comunión y experiencias con Dios.",
+              "Implicad a los hijos en la lista de oración de la familia, con la fecha en que empezasteis a orar por cada petición: cuando llegue la respuesta, tendrán una experiencia personal con Dios."
+            ]
+          }
+        },
+        {
+          "t": 3892,
+          "title": {
+            "ro": "5 · Casa lui Corneliu",
+            "es": "5 · La casa de Cornelio"
+          },
+          "refs": [
+            "ACT.10.1-2",
+            "ACT.10.44-46"
+          ],
+          "points": {
+            "ro": [
+              "Dumnezeu vrea să facă din familia ta un loc plin de har, de onoare și de Cuvânt.",
+              "Corneliu era evlavios, temător de Dumnezeu și făcea bine; Dumnezeu i-a onorat viața trimițându-l pe Petru, iar toți cei din casă au fost umpluți cu Duhul Sfânt.",
+              "Trezirea n-o producem noi, o produce Dumnezeu; dar felul în care ne rugăm și trăim Îl face să intervină. Este o umblare în perseverență."
+            ],
+            "es": [
+              "Dios quiere hacer de tu familia un lugar lleno de gracia, de honra y de Palabra.",
+              "Cornelio era piadoso, temeroso de Dios y hacía el bien; Dios honró su vida enviándole a Pedro, y todos los de la casa fueron llenos del Espíritu Santo.",
+              "El avivamiento no lo producimos nosotros, lo produce Dios; pero la manera en que oramos y vivimos le hace intervenir. Es un caminar con perseverancia."
+            ]
+          }
+        },
+        {
+          "t": 3983,
+          "title": {
+            "ro": "6 · O casă în slujba tuturor",
+            "es": "6 · Una casa al servicio de todos"
+          },
+          "refs": [
+            "1CO.16.15",
+            "HEB.13.2"
+          ],
+          "points": {
+            "ro": [
+              "Casa lui Ștefana „s-a pus cu totul în slujba sfinților”: era hotel, restaurant și loc de odihnă pentru toți.",
+              "„Să nu dați uitării primirea de oaspeți, căci unii, prin ea, au găzduit, fără să știe, pe îngeri.”",
+              "Cu cât avem mai mult, cu atât ne deschidem mai greu ușile. Dumnezeu vrea ca toți să simtă în casa ta prezența, iubirea și ospitalitatea Lui."
+            ],
+            "es": [
+              "De la familia de Estéfanas dice Pablo que «se han dedicado al servicio de los santos»: su casa era hotel, restaurante y lugar de descanso para todos.",
+              "«No os olvidéis de la hospitalidad, porque por ella algunos, sin saberlo, hospedaron ángeles».",
+              "Cuanto más tenemos, más nos cuesta abrir la puerta. Dios quiere que todos sientan en tu casa Su presencia, Su amor y Su hospitalidad."
+            ]
+          }
+        },
+        {
+          "t": 4163,
+          "title": {
+            "ro": "7 · Promisiunea e pentru familie",
+            "es": "7 · La promesa es para la familia"
+          },
+          "refs": [
+            "ACT.2.39"
+          ],
+          "points": {
+            "ro": [
+              "„Căci făgăduința aceasta este pentru voi, pentru copiii voștri și pentru toți cei ce sunt departe acum, în oricât de mare număr îi va chema Domnul Dumnezeul nostru.”",
+              "Promisiunea Duhului Sfânt este în primul rând pentru o familie, nu pentru o denominație. Înainte de a trezi o biserică, Dumnezeu vrea să trezească o familie.",
+              "Starea spirituală a bisericii se măsoară cu starea fiecărei familii. Copiii nu experimentează botezul cu Duhul Sfânt pentru că nu văd lucrarea Lui în noi.",
+              "Ora de rugăciune a devenit „oră de predicuțe” pentru că nu ne mai putem ruga; când fiecare familie va fi plină de Duhul, biserica se va ruga cu adevărat."
+            ],
+            "es": [
+              "«Porque para vosotros es la promesa, y para vuestros hijos, y para todos los que están lejos; para cuantos el Señor nuestro Dios llamare».",
+              "La promesa del Espíritu Santo es en primer lugar para una familia, no para una denominación. Antes de avivar una iglesia, Dios quiere avivar una familia.",
+              "El estado espiritual de la iglesia se mide por el de cada familia. Los hijos no experimentan el bautismo con el Espíritu Santo porque no ven Su obra en nosotros.",
+              "La hora de oración se ha convertido en una «hora de predicaciones cortas» porque ya no sabemos orar; cuando cada familia esté llena del Espíritu, la iglesia orará de verdad."
+            ]
+          }
+        },
+        {
+          "t": 4502,
+          "title": {
+            "ro": "Mai mult decât crezi",
+            "es": "Más de lo que crees"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Dumnezeu nu vrea doar să rezolve problemele familiei, ci să se folosească de ea pentru slava Lui și pentru mântuirea altora.",
+              "Privește-ți mâinile: simple, bătătorite, poate slabe. Unse de Duhul Sfânt, pot aduce mângâiere, ajutor și vindecare.",
+              "Rugăciune pentru tinerii bisericii, ca Dumnezeu să le descopere darul și să le dea îndrăzneală; cei mai în vârstă să-i încurajeze.",
+              "Chemare în față pentru cine vrea să schimbe direcția familiei: Dumnezeu vrea să facă mai mult cu tine decât crezi."
+            ],
+            "es": [
+              "Dios no solo quiere resolver los problemas de la familia, sino usarla para Su gloria y para la salvación de otros.",
+              "Mira tus manos: sencillas, encallecidas, quizá débiles. Ungidas por el Espíritu Santo, pueden traer consuelo, ayuda y sanidad.",
+              "Oración por los jóvenes de la iglesia, para que Dios les descubra su don y les dé valentía; que los mayores los animen.",
+              "Llamado al frente para quien quiera cambiar el rumbo de su familia: Dios quiere hacer contigo más de lo que crees."
+            ]
+          }
+        }
+      ],
+      "quotes": [
+        {
+          "t": 1588,
+          "ro": "Felul cum vă purtați acasă unul cu celălalt, felul cum vă purtați cu copiii, felul cum chivernisiți banii… arată adevărata pocăință a dumneavoastră, nu la biserică.",
+          "es": "La manera en que os tratáis en casa unos a otros, la manera en que tratáis a los hijos, la manera en que administráis el dinero… muestra vuestro verdadero arrepentimiento, no la iglesia."
+        },
+        {
+          "t": 1913,
+          "ro": "Viața omului de lângă tine este ea mai bună datorită felului în care îți iubești partenerul de viață?",
+          "es": "¿Es mejor la vida de la persona que tienes al lado gracias a la manera en que amas a tu pareja?"
+        },
+        {
+          "t": 2506,
+          "ro": "Oamenii din jurul nostru, din toate cele patru Evanghelii, vor să citească pe a cincea.",
+          "es": "La gente que nos rodea, además de los cuatro Evangelios, quiere leer el quinto."
+        },
+        {
+          "t": 2866,
+          "ro": "Oameni buni, copiii nu-s cruce.",
+          "es": "Hermanos, los hijos no son una cruz."
+        },
+        {
+          "t": 4255,
+          "ro": "Înainte ca Dumnezeu să aducă o trezire spirituală într-o biserică, El vrea să aducă trezire spirituală într-o familie.",
+          "es": "Antes de traer un avivamiento a una iglesia, Dios quiere traer un avivamiento a una familia."
+        }
+      ],
+      "takeaways": {
+        "ro": [
+          "Pune-ți întrebarea predicatorului: viața soțului sau a soției mele este mai bună datorită felului în care o iubesc?",
+          "Fă din masă un loc al Scripturii: citiți împreună și răspundeți la întrebările copiilor.",
+          "Începeți o listă de rugăciune a familiei, cu data fiecărei cauze, și implicați copiii.",
+          "Încurajează-ți copiii cu cuvinte bune și cere-le iertare când greșești.",
+          "Deschide ușa casei tale: invită pe cineva la masă în săptămâna aceasta."
+        ],
+        "es": [
+          "Hazte la pregunta del predicador: ¿la vida de mi esposo o de mi esposa es mejor por la manera en que la amo?",
+          "Haz de la mesa un lugar de la Escritura: leed juntos y responded a las preguntas de los hijos.",
+          "Empezad una lista de oración de la familia, con la fecha de cada petición, e implicad a los hijos.",
+          "Anima a tus hijos con buenas palabras y pídeles perdón cuando te equivoques.",
+          "Abre la puerta de tu casa: invita a alguien a comer esta semana."
+        ]
+      },
+      "questions": {
+        "ro": [
+          "Ce ar citi cineva din afară în „a cincea Evanghelie” a familiei tale?",
+          "Există diferențe între cum te porți la biserică și cum te porți acasă? Care?",
+          "Ce dar și ce chemare vezi în copiii tăi și cum îi poți încuraja spre ele?",
+          "Ce ar însemna, concret, ca familia ta să fie „o biserică”?",
+          "Când ai deschis ultima dată ușa casei pentru cineva care avea nevoie?"
+        ],
+        "es": [
+          "¿Qué leería alguien de fuera en el «quinto Evangelio» de tu familia?",
+          "¿Hay diferencias entre cómo te comportas en la iglesia y cómo lo haces en casa? ¿Cuáles?",
+          "¿Qué don y qué llamado ves en tus hijos y cómo puedes animarlos hacia ellos?",
+          "¿Qué significaría, en concreto, que tu familia sea «una iglesia»?",
+          "¿Cuándo abriste por última vez la puerta de tu casa a alguien que lo necesitaba?"
+        ]
+      }
+    },
+    {
+      "slug": "pace-in-casele-noastre",
+      "kind": "indemn",
+      "video": 0,
+      "speaker": {
+        "name": "Dorin Anucuța",
+        "role": {
+          "ro": "Prezbiter, Biserica Muntele Sionului din Ávila",
+          "es": "Presbítero, Iglesia Monte de Sion de Ávila"
+        }
+      },
+      "startS": 1890,
+      "endS": 2434,
+      "title": {
+        "ro": "Pace în casele noastre",
+        "es": "Paz en nuestros hogares"
+      },
+      "passages": [
+        "EXO.14.13-14"
+      ],
+      "bigIdea": {
+        "ro": "Este o vreme a cercetării, în care ne putem apropia de Domnul. Avem un Dumnezeu viu care ascultă rugăciunea: să-I cerem pace în familiile noastre, chiar și în mijlocul furtunii, și să alergăm la El, ca Ezechia, nu la oameni.",
+        "es": "Es un tiempo de visitación, en el que podemos acercarnos al Señor. Tenemos un Dios vivo que escucha la oración: pidámosle paz en nuestras familias, incluso en medio de la tormenta, y acudamos a Él, como Ezequías, no a los hombres."
+      },
+      "summary": {
+        "ro": [
+          "Îndemn la rugăciune în seara a treia a conferinței de familie. Fratele Dorin Anucuța, prezbiter la Biserica Muntele Sionului din Ávila, pornește de la plânsul lui Isus asupra Ierusalimului, care n-a cunoscut vremea cercetării: este o vreme pentru fiecare lucru, ca pentru cele zece fecioare care puteau aduna untdelemn în vase. Și seara aceasta este o vreme a harului și a cercetării.",
+          "Îndeamnă biserica să se roage pentru cauze fără necredință și fără nepăsare, pentru că Dumnezeul nostru e viu și ascultă rugăciunea. Tema fiind familia, cere să ne rugăm pentru pace în case: sunt lucruri care aduc pacea și lucruri care o iau, iar pe acestea Domnul, dar și noi, le putem îndepărta.",
+          "Pacea se vede în furtună. La Marea Roșie, cu marea în față și dușmanii în spate, Moise a spus: „Domnul Se va lupta pentru voi, dar voi stați liniștiți.” Iar Ezechia, când a aflat că va muri, s-a întors cu fața la perete și s-a rugat Domnului, nu a alergat la oameni. Îndemnul se încheie cu chemarea la rugăciune pentru cauzele bisericii."
+        ],
+        "es": [
+          "Exhortación a la oración en la tercera noche de la conferencia de familia. El hermano Dorin Anucuța, presbítero de la Iglesia Monte de Sion de Ávila, parte del llanto de Jesús sobre Jerusalén, que no conoció el tiempo de su visitación: hay un tiempo para cada cosa, como para las diez vírgenes, que podían juntar aceite en sus vasijas. También esta noche es un tiempo de gracia y de visitación.",
+          "Anima a la iglesia a orar por las peticiones sin incredulidad ni indiferencia, porque nuestro Dios está vivo y escucha la oración. Como el tema es la familia, pide orar por la paz en los hogares: hay cosas que traen la paz y cosas que la quitan, y estas el Señor, y también nosotros, podemos apartarlas.",
+          "La paz se ve en la tormenta. En el mar Rojo, con el mar delante y los enemigos detrás, Moisés dijo: «Jehová peleará por vosotros, y vosotros estaréis tranquilos». Y Ezequías, al saber que iba a morir, volvió el rostro a la pared y oró al Señor, sin acudir a los hombres. La exhortación termina con el llamado a orar por las peticiones de la iglesia."
+        ]
+      },
+      "outline": [
+        {
+          "t": 1890,
+          "title": {
+            "ro": "Vremea cercetării",
+            "es": "El tiempo de la visitación"
+          },
+          "refs": [
+            "LUK.19.41-44",
+            "ECC.3.1",
+            "MAT.25.1-13"
+          ],
+          "points": {
+            "ro": [
+              "Este un har să fim împreună în Casa Domnului: o zi a harului și a cercetării vieții noastre în lumina Cuvântului.",
+              "Isus a plâns asupra Ierusalimului, care n-a cunoscut vremea când a fost cercetat.",
+              "Fiecare lucru are vremea lui: cele zece fecioare au avut o vreme în care puteau aduna untdelemn. Acum este vremea noastră să ne apropiem de Domnul."
+            ],
+            "es": [
+              "Es una gracia estar juntos en la casa del Señor: un día de gracia y de examinar nuestra vida a la luz de la Palabra.",
+              "Jesús lloró sobre Jerusalén, que no conoció el tiempo de su visitación.",
+              "Todo tiene su tiempo: las diez vírgenes tuvieron un tiempo para juntar aceite. Ahora es nuestro tiempo de acercarnos al Señor."
+            ]
+          }
+        },
+        {
+          "t": 2035,
+          "title": {
+            "ro": "Un Dumnezeu care ascultă",
+            "es": "Un Dios que escucha"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Avem multe motive să ne rugăm, să cerem și să mulțumim.",
+              "De obicei ne rugăm pentru cauze la sfârșit; de data aceasta, primul îndemn este pentru ele.",
+              "Să nu rămânem într-un duh de necredință sau de nepăsare: Dumnezeul nostru e viu, are putere și este prezent prin Duhul Sfânt."
+            ],
+            "es": [
+              "Tenemos muchos motivos para orar, para pedir y para dar gracias.",
+              "Solemos orar por las peticiones al final; esta vez, la primera exhortación es para ellas.",
+              "No nos quedemos en un espíritu de incredulidad o de indiferencia: nuestro Dios está vivo, tiene poder y está presente por el Espíritu Santo."
+            ]
+          }
+        },
+        {
+          "t": 2146,
+          "title": {
+            "ro": "Pace în familii",
+            "es": "Paz en las familias"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Să ne rugăm ca Domnul să lase pace în familiile noastre: vin vremuri în care cel rău se luptă și e nevoie de pace, răbdare, putere și credință.",
+              "Sunt lucruri care aduc pacea și lucruri care o iau. Pe acestea le cunoaștem: Domnul, dar și noi, le putem îndepărta.",
+              "„Doamne, dă-mi putere să înlătur acele lucruri care aduc divergențe.”"
+            ],
+            "es": [
+              "Oremos para que el Señor deje paz en nuestras familias: llegan tiempos en que el maligno lucha y hace falta paz, paciencia, fuerza y fe.",
+              "Hay cosas que traen la paz y cosas que la quitan. Estas las conocemos: el Señor, y también nosotros, podemos apartarlas.",
+              "«Señor, dame fuerzas para quitar las cosas que traen división»."
+            ]
+          }
+        },
+        {
+          "t": 2252,
+          "title": {
+            "ro": "Pace în mijlocul furtunii",
+            "es": "Paz en medio de la tormenta"
+          },
+          "refs": [
+            "EXO.14.13-14"
+          ],
+          "points": {
+            "ro": [
+              "E ușor să ai pace când e cer senin; mai greu când vin problemele, necazurile și valurile.",
+              "La Marea Roșie, cu marea în față și vrăjmașii în spate: „Domnul Se va lupta pentru voi, dar voi stați liniștiți.”",
+              "Poți sta liniștit când ai credință în Dumnezeu, și când e bine, și când e mai puțin bine."
+            ],
+            "es": [
+              "Es fácil tener paz cuando el cielo está despejado; más difícil cuando llegan los problemas, las aflicciones y las olas.",
+              "En el mar Rojo, con el mar delante y los enemigos detrás: «Jehová peleará por vosotros, y vosotros estaréis tranquilos».",
+              "Puedes estar tranquilo cuando tienes fe en Dios, tanto cuando todo va bien como cuando no tanto."
+            ]
+          }
+        },
+        {
+          "t": 2355,
+          "title": {
+            "ro": "Ezechia aleargă la Domnul",
+            "es": "Ezequías acude al Señor"
+          },
+          "refs": [
+            "2KI.20.1-5"
+          ],
+          "points": {
+            "ro": [
+              "Când Isaia i-a spus că va muri, Ezechia s-a întors cu fața la perete și și-a îndreptat glasul către Domnul, nu către oameni sau sfătuitori.",
+              "Chemare la rugăciune pentru cauzele aduse înaintea bisericii."
+            ],
+            "es": [
+              "Cuando Isaías le dijo que iba a morir, Ezequías volvió el rostro a la pared y elevó su voz al Señor, no a los hombres ni a los consejeros.",
+              "Llamado a orar por las peticiones presentadas a la iglesia."
+            ]
+          }
+        }
+      ],
+      "quotes": [
+        {
+          "t": 2098,
+          "ro": "Avem un Dumnezeu mare care ascultă rugăciunea.",
+          "es": "Tenemos un Dios grande que escucha la oración."
+        },
+        {
+          "t": 2252,
+          "ro": "Să ai pace în mijlocul furtunii.",
+          "es": "Tener paz en medio de la tormenta."
+        }
+      ]
+    }
+  ]
+}

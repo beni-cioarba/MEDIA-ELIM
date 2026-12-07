@@ -12,6 +12,22 @@ export interface SermonVideo {
 }
 
 export const SERMON_VIDEOS: Readonly<Record<string, SermonVideo>> = {
+  "pImgCR2jkUI": {
+    "id": "2026-12-06-fara-filtru",
+    "title": {
+      "ro": "Fără filtru: cum se vede Evanghelia prin tine?",
+      "es": "Sin filtro: ¿cómo se ve el Evangelio a través de ti?"
+    },
+    "count": 3
+  },
+  "Cgn8nMoICtw": {
+    "id": "2026-12-06-gata-de-plecare",
+    "title": {
+      "ro": "Gata de plecare",
+      "es": "Listos para partir"
+    },
+    "count": 3
+  },
   "tlwCPbza3gs": {
     "id": "2026-11-29-stapaneste-ti-limba",
     "title": {
@@ -35,5 +51,45 @@ export const SERMON_VIDEOS: Readonly<Record<string, SermonVideo>> = {
       "es": "El perdón que da poder"
     },
     "count": 2
+  },
+  "fjkcbDouGoQ": {
+    "id": "2026-11-22-de-ce-sa-fii-sigur-de-mantuirea-ta",
+    "title": {
+      "ro": "De ce să fii sigur de mântuirea ta?",
+      "es": "¿Por qué estar seguro de tu salvación?"
+    },
+    "count": 2
+  },
+  "tPfhGtGMVwk": {
+    "id": "2026-11-22-ce-poate-face-dumnezeu-cu-familia-ta",
+    "title": {
+      "ro": "Ce poate face Dumnezeu cu familia ta?",
+      "es": "¿Qué puede hacer Dios con tu familia?"
+    },
+    "count": 2
+  },
+  "7_H6nV93s1w": {
+    "id": "2026-11-22-ce-poate-face-dumnezeu-cu-familia-ta",
+    "title": {
+      "ro": "Ce poate face Dumnezeu cu familia ta?",
+      "es": "¿Qué puede hacer Dios con tu familia?"
+    },
+    "count": 2
+  },
+  "rDMSjqNxZl0": {
+    "id": "2026-11-15-lupta-spirituala",
+    "title": {
+      "ro": "Lupta spirituală",
+      "es": "La lucha espiritual"
+    },
+    "count": 3
+  },
+  "P5R4OdK8J4A": {
+    "id": "2026-11-15-legat-de-satan-dezlegat-de-hristos",
+    "title": {
+      "ro": "Legat de Satan și dezlegat de Hristos",
+      "es": "Atado por Satanás y desatado por Cristo"
+    },
+    "count": 3
   }
 };

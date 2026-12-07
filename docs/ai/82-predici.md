@@ -9,6 +9,10 @@
 **Regla de oro: sólo se procesan los programas que el usuario indique.** No se
 recorre el canal por iniciativa propia.
 
+**Panel de seguimiento: `82-predici-seguimiento.md`.** Léelo antes de empezar
+(qué está pedido, en qué paso va cada vídeo, qué queda) y actualízalo al
+terminar cada paso, para que otra sesión pueda seguir.
+
 ## Receta: «añade la predicación de este programa»
 
 1. **Extraer la transcripción** (necesita `yt-dlp`, ya instalado con winget;
@@ -63,6 +67,13 @@ recorre el canal por iniciativa propia.
   coincide casi siempre; si no, la de Cornilescu).
 - **Citas bíblicas en los puntos**: texto de Cornilescu en rumano y RVR 1960
   en español, entre comillas „…” (ro) y «…» (es).
+- **Citas bíblicas: comprobadas, nunca de memoria** (07/12/2026: una auditoría encontró
+  ~70 diferencias de redacción y dos de fondo —RVR Jer 18:12 dice «ídolos», no «ideas»; «da al vostru
+  să fie da» es Iacov 5:12, no Matei 5:37—). Cada texto entre „…” o «…» se contrasta con bible.com
+  (Cornilescu `191/VDC`, RVR `149/RVR1960`): en una pestaña de bible.com, `fetch` del capítulo y
+  `[data-usfm="LIB.C.V"]`. Las referencias que el predicador dice mal («Luca 13:35» por 12:35) se
+  corrigen a la buena; los errores de contenido suyos no se reescriben: se atribuyen («spune
+  predicatorul») o se ajustan al texto bíblico, y se anotan en el panel.
 - **`quotes`**: frases literales del predicador, limpias de muletillas
   («ăăă», repeticiones). Con el segundo exacto (`grep` en `transcript.txt`).
 - **Esquema**: un apartado por movimiento de la predicación (lectura,
@@ -205,6 +216,12 @@ fija a la izquierda (72 px, `sticky`) y, a la derecha, la predicación a lo
 ancho con su miniatura 16:9 (2 : 3 con el texto) y los îndemnuri compactos
 sin miniatura, en rejilla `auto-fill minmax(22rem, 1fr)`. Toda la tarjeta es
 el enlace.
+
+**Quien predica, sin foto** (decidido el 07/12/2026, el usuario rechazó el icono
+de micrófono dorado: «poco serio»): monograma con las iniciales (nombre y último
+apellido, `speakerInitials`) en una pastilla del mismo lenguaje que la marca
+del îndemn (mixin `speaker-monogram` de `_sermon-kind.scss`): en la tarjeta de
+la lista y en la cabecera del mensaje cuando no hay perfil con foto.
 
 **Página del mensaje**: ≥ 1024 px, dos columnas: medios a la izquierda
 (`clamp(340px, 40 %, 600px)`, fija) con el vídeo y el **índice de minutos**

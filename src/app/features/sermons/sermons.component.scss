@@ -410,6 +410,15 @@
   }
 }
 
+.sl__speaker {
+  color: var(--c-text);
+  font-weight: 600;
+}
+
+.sl__monogram {
+  @include kind.speaker-monogram(1.375rem);
+}
+
 .sl__empty {
   padding: var(--sp-12) 0;
   text-align: center;

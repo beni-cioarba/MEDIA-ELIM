@@ -165,6 +165,10 @@ const PEOPLE = [
   { id: 'vlad-valean', name: 'Vlad Vălean' },
   { id: 'david-dulca', name: 'David Dulcă' },
   { id: 'samuel-apalaghiei', name: 'Samuel Apalaghiei' },
+  // Traen îndemnuri en Predici (culto del 15/11/2026); sin cargo ni
+  // departamento conocidos. Nombres como los anuncia quien preside.
+  { id: 'andrei-creta', name: 'Andrei Creța' },
+  { id: 'daniel-riza', name: 'Daniel Riza' },
 ] as const satisfies readonly Person[];
 
 /** Unión derivada del registro: referenciar a alguien inexistente no compila. */

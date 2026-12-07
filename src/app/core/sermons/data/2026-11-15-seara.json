@@ -1,0 +1,576 @@
+{
+  "id": "2026-11-15-seara",
+  "date": "2026-11-15",
+  "service": "seara",
+  "videos": [
+    {
+      "youtubeId": "rDMSjqNxZl0",
+      "durationS": 7358
+    }
+  ],
+  "sourceTitle": "Slujbă de Seară  - Duminică 15 Noiembrie 2026",
+  "messages": [
+    {
+      "slug": "lupta-spirituala",
+      "kind": "predica",
+      "speaker": {
+        "personId": "samuel-bogdan",
+        "name": "Samuel Bogdan"
+      },
+      "startS": 5388,
+      "endS": 7298,
+      "title": {
+        "ro": "Lupta spirituală",
+        "es": "La lucha espiritual"
+      },
+      "passages": [
+        "EPH.6.10-18"
+      ],
+      "bigIdea": {
+        "ro": "Fiecare copil al lui Dumnezeu, la orice vârstă, duce în fiecare zi o luptă nevăzută. Puterea vine de la Domnul, dar responsabilitatea de a ne îmbrăca cu toată armura este a noastră. Lupta se dă în minte, durează toată viața, iar finalul ei este biruința: Cel ce este în noi este mai mare decât cel ce este în lume.",
+        "es": "Cada hijo de Dios, a cualquier edad, libra cada día una lucha invisible. La fuerza viene del Señor, pero la responsabilidad de vestirnos con toda la armadura es nuestra. La batalla se da en la mente, dura toda la vida, y su final es la victoria: mayor es el que está en nosotros que el que está en el mundo."
+      },
+      "summary": {
+        "ro": [
+          "Pornind de la Efeseni 6:10-18, Samuel Bogdan amintește că Dumnezeu a fost bun cu biserica Elim în anul acesta și vorbește despre lupta credinciosului. În lume sunt multe lupte, pentru putere, faimă sau bani, dar credinciosul trebuie să aibă una singură, cea bună: o luptă nevăzută, de fiecare zi, care îi privește pe toți, de la copii la bătrâni. Diavolul încearcă să ne descurajeze și să ne țină indiferenți.",
+          "Primul lucru: „întăriți-vă în Domnul și în puterea tăriei Lui”. Puterea nu vine de la noi, de la relații sau înțelepciunea noastră: prin propriile puteri vom primi bătaie. Este puterea care L-a înviat pe Hristos. Al doilea: natura luptei este spirituală, așa că și armura este spirituală și trebuie îmbrăcată dinainte, pentru că diavolul dă târcoale ca un leu.",
+          "Dumnezeu pune la dispoziție toate resursele, dar datoria de a ne îmbrăca este a noastră: nu putem rămâne relaxați spunând că Dumnezeu ne păzește, iar apoi să ne întrebăm de ce am căzut. Armura are cingătoarea adevărului, platoșa neprihănirii (predicatorul amintește că, după cum se spune, soldații romani o purtau doar în față: nu fugeau de inamic), râvna Evangheliei, scutul credinței, coiful mântuirii, sabia Duhului (Cuvântul, cu care Isus l-a biruit pe ispititor) și rugăciunea.",
+          "Războiul credinciosului durează toată viața, până ne întâlnim cu Domnul; dar diavolul are doar puterea pe care i-o îngăduie Dumnezeu. Lupta se dă în minte: înnoirea minții (Romani 12:2) și gândurile curate (Filipeni 4:8). Finalul luptei este biruința celor ce sunt ai lui Dumnezeu (1 Ioan 4:4). Chemare: să ne cercetăm ce piese ne lipsesc din armură."
+        ],
+        "es": [
+          "A partir de Efesios 6:10-18, Samuel Bogdan recuerda que Dios ha sido bueno con la iglesia Elim este año y habla de la lucha del creyente. En el mundo hay muchas luchas, por poder, fama o dinero, pero el creyente debe tener una sola, la buena: una lucha invisible, de cada día, que afecta a todos, de los niños a los mayores. El diablo intenta desanimarnos y mantenernos indiferentes.",
+          "Lo primero: «fortaleceos en el Señor, y en el poder de su fuerza». La fuerza no viene de nosotros, de nuestros contactos ni de nuestra sabiduría: con nuestras propias fuerzas saldremos derrotados. Es el poder que resucitó a Cristo. Lo segundo: la naturaleza de la lucha es espiritual, así que la armadura también lo es y hay que ponérsela de antemano, porque el diablo anda alrededor como un león.",
+          "Dios pone a disposición todos los recursos, pero el deber de vestirnos es nuestro: no podemos quedarnos tranquilos diciendo que Dios nos guarda y luego preguntarnos por qué hemos caído. La armadura tiene el cinto de la verdad, la coraza de justicia (el predicador recuerda que, según se dice, los soldados romanos la llevaban solo delante: no huían del enemigo), el apresto del Evangelio, el escudo de la fe, el yelmo de la salvación, la espada del Espíritu (la Palabra, con la que Jesús venció al tentador) y la oración.",
+          "La guerra del creyente dura toda la vida, hasta que nos encontremos con el Señor; pero el diablo solo tiene el poder que Dios le permite. La batalla se da en la mente: la renovación del entendimiento (Romanos 12:2) y los pensamientos limpios (Filipenses 4:8). El final de la lucha es la victoria de los que son de Dios (1 Juan 4:4). Llamado: examinar qué piezas nos faltan de la armadura."
+        ]
+      },
+      "outline": [
+        {
+          "t": 5388,
+          "title": {
+            "ro": "Lectura",
+            "es": "Lectura"
+          },
+          "refs": [
+            "EPH.6.10-18"
+          ],
+          "points": {
+            "ro": [
+              "„Încolo, fraților, întăriți-vă în Domnul și în puterea tăriei Lui. Îmbrăcați-vă cu toată armătura lui Dumnezeu, ca să puteți ține piept împotriva uneltirilor diavolului.”",
+              "„Căci noi n-avem de luptat împotriva cărnii și sângelui, ci împotriva căpeteniilor, împotriva domniilor, împotriva stăpânitorilor întunericului acestui veac, împotriva duhurilor răutății care sunt în locurile cerești.”"
+            ],
+            "es": [
+              "«Por lo demás, hermanos míos, fortaleceos en el Señor, y en el poder de su fuerza. Vestíos de toda la armadura de Dios, para que podáis estar firmes contra las asechanzas del diablo».",
+              "«Porque no tenemos lucha contra sangre y carne, sino contra principados, contra potestades, contra los gobernadores de las tinieblas de este siglo, contra huestes espirituales de maldad en las regiones celestes»."
+            ]
+          }
+        },
+        {
+          "t": 5490,
+          "title": {
+            "ro": "O singură luptă, cea bună",
+            "es": "Una sola lucha, la buena"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Spre final de an ne analizăm, iar până aici Dumnezeu a fost bun cu biserica Elim.",
+              "În lume sunt multe lupte: pentru putere, faimă, bani sau influență, chiar și în casă sau în biserică.",
+              "Credinciosul trebuie să aibă o singură luptă, cea bună: o luptă spirituală, de fiecare zi, nu doar la sfârșit de săptămână."
+            ],
+            "es": [
+              "Al final del año hacemos balance, y hasta aquí Dios ha sido bueno con la iglesia Elim.",
+              "En el mundo hay muchas luchas: por el poder, la fama, el dinero o la influencia, incluso en casa o en la iglesia.",
+              "El creyente debe tener una sola lucha, la buena: una lucha espiritual, de cada día, no solo el fin de semana."
+            ]
+          }
+        },
+        {
+          "t": 5731,
+          "title": {
+            "ro": "O luptă nevăzută, pentru toți",
+            "es": "Una lucha invisible, para todos"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Nu luptăm cu ceva ce se vede: lupta este spirituală și îi privește pe toți copiii lui Dumnezeu.",
+              "Nicio vârstă nu e scutită: nici cei de 20 de ani, nici cei de 70.",
+              "Diavolul încearcă să descurajeze credinciosul, să-l depărteze de Dumnezeu și să-l țină indiferent: „Frate, e greu, nu mai avem putere.”"
+            ],
+            "es": [
+              "No luchamos contra algo que se ve: la lucha es espiritual y afecta a todos los hijos de Dios.",
+              "Ninguna edad está exenta: ni los de 20 años, ni los de 70.",
+              "El diablo intenta desanimar al creyente, apartarlo de Dios y mantenerlo indiferente: «Hermano, es difícil, ya no tenemos fuerzas»."
+            ]
+          }
+        },
+        {
+          "t": 5852,
+          "title": {
+            "ro": "1 · Puterea vine de la Domnul",
+            "es": "1 · La fuerza viene del Señor"
+          },
+          "refs": [
+            "EPH.6.10",
+            "EPH.1.19-20"
+          ],
+          "points": {
+            "ro": [
+              "„Întăriți-vă în Domnul și în puterea tăriei Lui”: noi nu avem putere de la noi.",
+              "Dacă ne bazăm pe înțelepciunea, relațiile sau „pilele” noastre și ne credem mai tari decât alții, vom cădea: prin propriile puteri vom primi bătaie.",
+              "Puterea care L-a înviat pe Hristos din morți locuiește în noi. Din luptă ieșim biruitori sau biruiți; și oameni mari din Biblie au căzut din mândrie."
+            ],
+            "es": [
+              "«Fortaleceos en el Señor, y en el poder de su fuerza»: la fuerza no la tenemos por nosotros mismos.",
+              "Si confiamos en nuestra sabiduría, nuestros contactos o nuestros «enchufes» y nos creemos más fuertes que otros, caeremos: con nuestras propias fuerzas saldremos derrotados.",
+              "El poder que resucitó a Cristo de los muertos habita en nosotros. De la lucha se sale vencedor o vencido; también grandes hombres de la Biblia cayeron por orgullo."
+            ]
+          }
+        },
+        {
+          "t": 6108,
+          "title": {
+            "ro": "2 · Natura luptei",
+            "es": "2 · La naturaleza de la lucha"
+          },
+          "refs": [
+            "1PE.5.8"
+          ],
+          "points": {
+            "ro": [
+              "Lupta este a sufletului și a minții, așa că și resursele sunt spirituale: armura se îmbracă pe dinăuntru.",
+              "Pavel spune de două ori „îmbrăcați-vă”, „luați”: trebuie să fim echipați dinainte, ca ostașul de la graniță, nu în momentul atacului.",
+              "Diavolul „dă târcoale ca un leu care răcnește”: leul pândește întâi, iar animalul care nu e atent e pierdut."
+            ],
+            "es": [
+              "La lucha es del alma y de la mente, así que los recursos también son espirituales: la armadura se viste por dentro.",
+              "Pablo dice dos veces «vestíos», «tomad»: hay que estar equipados de antemano, como el soldado en la frontera, no en el momento del ataque.",
+              "El diablo «como león rugiente, anda alrededor»: el león primero acecha, y el animal que no está alerta está perdido."
+            ]
+          }
+        },
+        {
+          "t": 6350,
+          "title": {
+            "ro": "Datoria de a ne îmbrăca",
+            "es": "El deber de vestirnos"
+          },
+          "refs": [
+            "EPH.6.11"
+          ],
+          "points": {
+            "ro": [
+              "Nu e suficient să spui „L-am primit pe Domnul, stau liniștit”: fiecare mântuit are o responsabilitate.",
+              "Dumnezeu pune la dispoziție toate resursele, dar pe copilul mic îl îmbrăcăm noi; cei maturi în Hristos trebuie să se îmbrace singuri.",
+              "Nu este o mustrare, ci o cercetare: să nu așteptăm să cădem ca să întrebăm „Doamne, de ce am căzut, dacă vin la biserică?”"
+            ],
+            "es": [
+              "No basta con decir «he aceptado al Señor, estoy tranquilo»: cada salvado tiene una responsabilidad.",
+              "Dios pone a disposición todos los recursos, pero al niño pequeño lo vestimos nosotros; los maduros en Cristo tienen que vestirse solos.",
+              "No es una reprensión, sino un examen: no esperemos a caer para preguntar «Señor, ¿por qué he caído, si vengo a la iglesia?»."
+            ]
+          }
+        },
+        {
+          "t": 6511,
+          "title": {
+            "ro": "Piesele armurii",
+            "es": "Las piezas de la armadura"
+          },
+          "refs": [
+            "EPH.6.14-17"
+          ],
+          "points": {
+            "ro": [
+              "Cingătoarea adevărului: atitudinea față de adevăr. Platoșa neprihănirii: după cum spune predicatorul, soldații romani o purtau doar în față, pentru că era o rușine să întorci spatele inamicului; nici noi nu fugim.",
+              "Râvna Evangheliei păcii, scutul credinței și coiful mântuirii.",
+              "Studiați acasă armura și cercetați ce piese vă lipsesc: pentru biruință trebuie toate, nu una sau două."
+            ],
+            "es": [
+              "El cinto de la verdad: la actitud ante la verdad. La coraza de justicia: según cuenta el predicador, los soldados romanos la llevaban solo delante, porque dar la espalda al enemigo era una vergüenza; tampoco nosotros huimos.",
+              "El apresto del evangelio de la paz, el escudo de la fe y el yelmo de la salvación.",
+              "Estudiad en casa la armadura y examinad qué piezas os faltan: para vencer hacen falta todas, no una o dos."
+            ]
+          }
+        },
+        {
+          "t": 6630,
+          "title": {
+            "ro": "Sabia Duhului și rugăciunea",
+            "es": "La espada del Espíritu y la oración"
+          },
+          "refs": [
+            "EPH.6.17-18",
+            "MAT.4.1-11"
+          ],
+          "points": {
+            "ro": [
+              "Ultimele două ne amintesc de sursa puterii: sabia Duhului, care este Cuvântul lui Dumnezeu, și rugăciunea „în toată vremea”.",
+              "Când a fost ispitit, Isus l-a biruit pe diavol cu Cuvântul. Avem Scriptura întreagă: ce mai așteptăm?",
+              "Rugăciunea arată că suntem dependenți de Dumnezeu. Vrei biruință? Citește și roagă-te."
+            ],
+            "es": [
+              "Las dos últimas nos recuerdan la fuente de la fuerza: la espada del Espíritu, que es la Palabra de Dios, y la oración «en todo tiempo».",
+              "Cuando fue tentado, Jesús venció al diablo con la Palabra. Tenemos la Escritura entera: ¿a qué esperamos?",
+              "La oración muestra que dependemos de Dios. ¿Quieres la victoria? Lee y ora."
+            ]
+          }
+        },
+        {
+          "t": 6810,
+          "title": {
+            "ro": "Un război pe viață",
+            "es": "Una guerra de por vida"
+          },
+          "refs": [
+            "EPH.6.13"
+          ],
+          "points": {
+            "ro": [
+              "Războaiele lumii au început și sfârșit; războiul credinciosului durează toată viața, până ne întâlnim cu Domnul. Până atunci, „spor la luptă”.",
+              "Diavolul are putere, dar doar cât îi îngăduie Dumnezeu; puterea lui Dumnezeu este mai mare decât a întunericului.",
+              "Cine a fost biruit poate spune: „Doamne, dă-mi putere, Tu ai toată puterea.”"
+            ],
+            "es": [
+              "Las guerras del mundo empezaron y terminaron; la guerra del creyente dura toda la vida, hasta que nos encontremos con el Señor. Hasta entonces, «ánimo en la lucha».",
+              "El diablo tiene poder, pero solo el que Dios le permite; el poder de Dios es mayor que el de las tinieblas.",
+              "Quien ha sido vencido puede decir: «Señor, dame fuerzas, tú tienes todo el poder»."
+            ]
+          }
+        },
+        {
+          "t": 6930,
+          "title": {
+            "ro": "Bătălia pentru minte",
+            "es": "La batalla por la mente"
+          },
+          "refs": [
+            "ROM.12.2",
+            "PHP.4.8",
+            "2CO.10.5"
+          ],
+          "points": {
+            "ro": [
+              "Lupta se dă la nivelul minții: să avem grijă la gândurile noastre.",
+              "„Să nu vă potriviți chipului veacului acestuia, ci să vă prefaceți prin înnoirea minții voastre.”",
+              "„Tot ce este adevărat, tot ce este vrednic de cinste… aceea să vă însuflețească.” Dacă cel rău câștigă în minte, toată viața e afectată; gândurile să fie roabe ascultării de Hristos."
+            ],
+            "es": [
+              "La lucha se da en la mente: cuidemos nuestros pensamientos.",
+              "«No os conforméis a este siglo, sino transformaos por medio de la renovación de vuestro entendimiento».",
+              "«Todo lo que es verdadero, todo lo honesto… en esto pensad». Si el maligno gana en la mente, toda la vida se ve afectada; que los pensamientos se sujeten a la obediencia a Cristo."
+            ]
+          }
+        },
+        {
+          "t": 7052,
+          "title": {
+            "ro": "Finalul luptei: biruința",
+            "es": "El final de la lucha: la victoria"
+          },
+          "refs": [
+            "1JN.4.4"
+          ],
+          "points": {
+            "ro": [
+              "Diavolul încearcă să ne convingă că el e mai tare și că nu avem scăpare.",
+              "„Voi, copilașilor, sunteți din Dumnezeu și i-ați biruit, pentru că Cel ce este în voi este mai mare decât cel ce este în lume.”",
+              "Biruința a fost deja câștigată la Calvar. Rugăciune de cercetare: ce ne lipsește din armură și cum putem fi responsabili în luptă."
+            ],
+            "es": [
+              "El diablo intenta convencernos de que él es más fuerte y de que no tenemos escapatoria.",
+              "«Hijitos, vosotros sois de Dios, y los habéis vencido; porque mayor es el que está en vosotros, que el que está en el mundo».",
+              "La victoria ya se ganó en el Calvario. Oración de examen: qué nos falta de la armadura y cómo ser responsables en la lucha."
+            ]
+          }
+        }
+      ],
+      "quotes": [
+        {
+          "t": 5971,
+          "ro": "Prin propriile noastre puteri vom primi bătaie.",
+          "es": "Con nuestras propias fuerzas saldremos derrotados."
+        },
+        {
+          "t": 6839,
+          "ro": "Știți când se termină războiul credinciosului? Atunci când ne întâlnim cu Domnul nostru Isus Hristos. Până atunci, spor la luptă.",
+          "es": "¿Sabéis cuándo termina la guerra del creyente? Cuando nos encontremos con nuestro Señor Jesucristo. Hasta entonces, ánimo en la lucha."
+        },
+        {
+          "t": 6873,
+          "ro": "Diavolul are putere, dar doar cât i-o lasă Dumnezeu.",
+          "es": "El diablo tiene poder, pero solo el que Dios le deja."
+        },
+        {
+          "t": 7005,
+          "ro": "Bătălia este pentru mintea omului.",
+          "es": "La batalla es por la mente del ser humano."
+        }
+      ],
+      "takeaways": {
+        "ro": [
+          "Citește Efeseni 6:10-18 săptămâna aceasta și notează ce piesă din armură îți lipsește.",
+          "Începe ziua cerându-I lui Dumnezeu putere, nu bazându-te pe tine.",
+          "Când vine ispita, răspunde ca Isus: cu un verset.",
+          "Păzește-ți mintea: alege ce citești, vezi și asculți.",
+          "Nu aștepta atacul ca să te pregătești: roagă-te și citește în fiecare zi."
+        ],
+        "es": [
+          "Lee Efesios 6:10-18 esta semana y anota qué pieza de la armadura te falta.",
+          "Empieza el día pidiendo fuerzas a Dios, sin apoyarte en ti mismo.",
+          "Cuando llegue la tentación, responde como Jesús: con un versículo.",
+          "Guarda tu mente: elige lo que lees, ves y escuchas.",
+          "No esperes al ataque para prepararte: ora y lee cada día."
+        ]
+      },
+      "questions": {
+        "ro": [
+          "În ce situații te bazezi pe propriile puteri în loc de puterea lui Dumnezeu?",
+          "Ce piesă din armura lui Dumnezeu îți lipsește cel mai mult acum?",
+          "Cum te pregătești dinainte pentru ispită, nu doar în momentul ei?",
+          "Ce gânduri lași să „se cuibărească” în mintea ta?",
+          "Ce înseamnă pentru tine că biruința a fost deja câștigată la cruce?"
+        ],
+        "es": [
+          "¿En qué situaciones te apoyas en tus fuerzas en lugar de en el poder de Dios?",
+          "¿Qué pieza de la armadura de Dios te falta más ahora?",
+          "¿Cómo te preparas de antemano para la tentación, y no solo en el momento?",
+          "¿Qué pensamientos dejas que «aniden» en tu mente?",
+          "¿Qué significa para ti que la victoria ya se ganó en la cruz?"
+        ]
+      }
+    },
+    {
+      "slug": "eu-sunt-domnul",
+      "kind": "indemn",
+      "speaker": {
+        "personId": "david-pintilei",
+        "name": "David Pintilei"
+      },
+      "startS": 1206,
+      "endS": 1543,
+      "title": {
+        "ro": "Eu sunt Domnul",
+        "es": "Yo soy Jehová"
+      },
+      "passages": [
+        "ISA.43.11-13"
+      ],
+      "bigIdea": {
+        "ro": "Dumnezeu este singurul Mântuitor, Cel care a lucrat în trecut și rămâne lângă noi și acum, în mijlocul furtunii. Când lucrează El, nimeni nu-L poate împiedica; de aceea ne rugăm să nu ne pierdem nădejdea în prezent.",
+        "es": "Dios es el único Salvador, el que obró en el pasado y sigue a nuestro lado ahora, en medio de la tormenta. Cuando Él obra, nadie puede impedírselo; por eso oramos para no perder la esperanza en el presente."
+      },
+      "summary": {
+        "ro": [
+          "Îndemn la rugăciune. David Pintilei citește Isaia 43:11-13. Israel trecea printr-o vreme grea, iar popoarele din jur se închinau la idoli care nu vedeau, nu auzeau și nu puteau face nimic; Dumnezeu le redă speranța: „Eu, Eu sunt Domnul, și afară de Mine nu este niciun Mântuitor.”",
+          "Dumnezeu nu le cere să creadă orbește, ci le amintește ce a făcut: „Eu am vestit, am mântuit, am prorocit.” Și noi uităm minunile trecutului când apare o problemă în prezent; e greu să rămânem ancorați în El chiar în furtună. Dar Dumnezeul lui Avraam rămâne Dumnezeu și în 2026, iar când lucrează El, cine se poate împotrivi? Îndemnul se încheie cu rugăciunea pentru pace și nădejde."
+        ],
+        "es": [
+          "Exhortación a la oración. David Pintilei lee Isaías 43:11-13. Israel pasaba por un tiempo difícil, y los pueblos de alrededor adoraban ídolos que no veían, no oían y no podían hacer nada; Dios les devuelve la esperanza: «Yo, yo Jehová, y fuera de mí no hay quien salve».",
+          "Dios no les pide que crean a ciegas, sino que les recuerda lo que ha hecho: «Yo anuncié, y salvé, e hice oír». También nosotros olvidamos los milagros del pasado cuando surge un problema en el presente; cuesta seguir anclados en Él en plena tormenta. Pero el Dios de Abraham sigue siendo Dios en 2026, y cuando Él obra, ¿quién lo estorbará? La exhortación termina con la oración por la paz y la esperanza."
+        ]
+      },
+      "outline": [
+        {
+          "t": 1206,
+          "title": {
+            "ro": "Lectura",
+            "es": "Lectura"
+          },
+          "refs": [
+            "ISA.43.11-13"
+          ],
+          "points": {
+            "ro": [
+              "„Eu, Eu sunt Domnul, și afară de Mine nu este niciun Mântuitor!”",
+              "„Eu sunt de la început și nimeni nu izbăvește din mâna Mea. Când lucrez Eu, cine se poate împotrivi?”"
+            ],
+            "es": [
+              "«Yo, yo Jehová, y fuera de mí no hay quien salve».",
+              "«Aun antes que hubiera día, yo era; y no hay quien de mi mano libre. Lo que hago yo, ¿quién lo estorbará?»."
+            ]
+          }
+        },
+        {
+          "t": 1260,
+          "title": {
+            "ro": "Singurul Mântuitor",
+            "es": "El único Salvador"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Știm că Dumnezeu este Mântuitorul nostru; dar cum reacționăm când vin problemele?",
+              "Popoarele din jurul lui Israel se închinau la idoli care nu vedeau și nu auzeau; Dumnezeu le redă speranța.",
+              "Poate așteptăm de mult un răspuns sau Îl simțim departe; El este Dumnezeul care ne aude și lucrează."
+            ],
+            "es": [
+              "Sabemos que Dios es nuestro Salvador; pero ¿cómo reaccionamos cuando llegan los problemas?",
+              "Los pueblos alrededor de Israel adoraban ídolos que no veían ni oían; Dios les devuelve la esperanza.",
+              "Quizá esperamos una respuesta desde hace tiempo o lo sentimos lejos; Él es el Dios que nos oye y obra."
+            ]
+          }
+        },
+        {
+          "t": 1372,
+          "title": {
+            "ro": "Ce a făcut în trecut",
+            "es": "Lo que hizo en el pasado"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Teoria o știm; practica? Dumnezeu nu cere credință oarbă: „Eu am vestit, am mântuit, am prorocit.”",
+              "Uităm minunile trecutului când apare o problemă în prezent. Greu este să rămânem ancorați în El chiar în furtună.",
+              "Dumnezeul lui Avraam, al lui Israel, rămâne Dumnezeu și în 2026."
+            ],
+            "es": [
+              "La teoría la sabemos; ¿y la práctica? Dios no pide fe ciega: «Yo anuncié, y salvé, e hice oír».",
+              "Olvidamos los milagros del pasado cuando surge un problema en el presente. Lo difícil es seguir anclados en Él en plena tormenta.",
+              "El Dios de Abraham y de Israel sigue siendo Dios en 2026."
+            ]
+          }
+        },
+        {
+          "t": 1471,
+          "title": {
+            "ro": "Cine se poate împotrivi?",
+            "es": "¿Quién lo estorbará?"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Ce poate fi mai mare decât să-L ai de partea ta pe Creatorul universului? Dumnezeu nu ne abandonează.",
+              "Noi vedem prezentul și obstacolele; El vede viitorul și ieșirea. Fără El nu putem face nimic.",
+              "Rugăciune pentru pace și ca să nu ne pierdem nădejdea în prezent."
+            ],
+            "es": [
+              "¿Qué puede haber más grande que tener de tu lado al Creador del universo? Dios no nos abandona.",
+              "Nosotros vemos el presente y los obstáculos; Él ve el futuro y la salida. Sin Él no podemos hacer nada.",
+              "Oración por la paz y para no perder la esperanza en el presente."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "argint-si-aur-n-am",
+      "kind": "indemn",
+      "speaker": {
+        "personId": "iosif-negru",
+        "name": "Iosif Negru"
+      },
+      "startS": 3037,
+      "endS": 3367,
+      "title": {
+        "ro": "Argint și aur n-am",
+        "es": "No tengo plata ni oro"
+      },
+      "passages": [
+        "ACT.3.1-8"
+      ],
+      "bigIdea": {
+        "ro": "Mulți avem argint și aur, dar ne lipsește ce aveau Petru și Ioan: puterea Numelui lui Isus. Să punem pe primul loc Împărăția lui Dumnezeu și puterea Lui și să ne rugăm cu credință pentru cei în suferință.",
+        "es": "Muchos tenemos plata y oro, pero nos falta lo que tenían Pedro y Juan: el poder del nombre de Jesús. Pongamos en primer lugar el reino de Dios y Su poder, y oremos con fe por los que sufren."
+      },
+      "summary": {
+        "ro": [
+          "Îndemn la rugăciune pentru cei în suferință. Iosif Negru amintește că într-o zi Dumnezeu va șterge orice lacrimă, iar până atunci cine trece prin încercare are nevoie de frați care se roagă pentru el. Isus a promis: „cine crede în Mine va face și el lucrările pe care le fac Eu” (Ioan 14:12-14).",
+          "La poarta Templului, ologul cerea bani, iar Petru i-a spus: „Argint și aur n-am, dar ce am, îți dau: În Numele lui Isus Hristos din Nazaret, scoală-te și umblă!” Mulți dintre noi o ducem bine, dar ne lipsește puterea lui Isus. Să căutăm mai întâi Împărăția lui Dumnezeu (Matei 6:33), ca omul vindecat în Numele Lui (Fapte 4:9-10), și să ne rugăm pentru toate cauzele bisericii."
+        ],
+        "es": [
+          "Exhortación a la oración por los que sufren. Iosif Negru recuerda que un día Dios enjugará toda lágrima, y que hasta entonces quien pasa por la prueba necesita hermanos que oren por él. Jesús prometió: «el que en mí cree, las obras que yo hago, él las hará también» (Juan 14:12-14).",
+          "A la puerta del templo, el cojo pedía dinero, y Pedro le dijo: «No tengo plata ni oro, pero lo que tengo te doy; en el nombre de Jesucristo de Nazaret, levántate y anda». Muchos de nosotros vivimos bien, pero nos falta el poder de Jesús. Busquemos primero el reino de Dios (Mateo 6:33), como el hombre sanado en Su nombre (Hechos 4:9-10), y oremos por todas las peticiones de la iglesia."
+        ]
+      },
+      "outline": [
+        {
+          "t": 3037,
+          "title": {
+            "ro": "Orice lacrimă va fi ștearsă",
+            "es": "Toda lágrima será enjugada"
+          },
+          "refs": [
+            "REV.21.4"
+          ],
+          "points": {
+            "ro": [
+              "Într-o zi Îl vom vedea, iar „El va șterge orice lacrimă din ochii lor”: lucrurile dintâi vor trece.",
+              "Când treci prin încercare ai nevoie de cineva care se roagă pentru tine: un obicei bun al bisericii."
+            ],
+            "es": [
+              "Un día lo veremos, y «enjugará Dios toda lágrima de los ojos de ellos»: las primeras cosas pasarán.",
+              "Cuando pasas por la prueba necesitas a alguien que ore por ti: una buena costumbre de la iglesia."
+            ]
+          }
+        },
+        {
+          "t": 3108,
+          "title": {
+            "ro": "Promisiunea lui Isus",
+            "es": "La promesa de Jesús"
+          },
+          "refs": [
+            "JHN.14.12-14"
+          ],
+          "points": {
+            "ro": [
+              "„Cine crede în Mine va face și el lucrările pe care le fac Eu.”",
+              "„Orice veți cere în Numele Meu, voi face.” Dacă credem în El, ne ascultă rugăciunile."
+            ],
+            "es": [
+              "«El que en mí cree, las obras que yo hago, él las hará también».",
+              "«Todo lo que pidiereis al Padre en mi nombre, lo haré». Si creemos en Él, escucha nuestras oraciones."
+            ]
+          }
+        },
+        {
+          "t": 3154,
+          "title": {
+            "ro": "Argint și aur n-am",
+            "es": "No tengo plata ni oro"
+          },
+          "refs": [
+            "ACT.3.1-8"
+          ],
+          "points": {
+            "ro": [
+              "Ologul de la poarta Templului le-a cerut bani lui Petru și Ioan.",
+              "„Argint și aur n-am, dar ce am, îți dau: În Numele lui Isus Hristos din Nazaret, scoală-te și umblă!” Și a început să umble.",
+              "Mulți dintre noi avem argint și aur, dar ne lipsește puterea lui Isus Hristos."
+            ],
+            "es": [
+              "El cojo a la puerta del templo pidió dinero a Pedro y a Juan.",
+              "«No tengo plata ni oro, pero lo que tengo te doy; en el nombre de Jesucristo de Nazaret, levántate y anda». Y comenzó a andar.",
+              "Muchos de nosotros tenemos plata y oro, pero nos falta el poder de Jesucristo."
+            ]
+          }
+        },
+        {
+          "t": 3242,
+          "title": {
+            "ro": "Mai întâi Împărăția",
+            "es": "Primero el Reino"
+          },
+          "refs": [
+            "MAT.6.33",
+            "ACT.4.9-10"
+          ],
+          "points": {
+            "ro": [
+              "„Căutați mai întâi Împărăția lui Dumnezeu și neprihănirea Lui.” Avem cele trebuincioase: a fost mila Lui; să punem pe primul loc Cuvântul și puterea Lui.",
+              "Omul vindecat stătea „pe deplin sănătos în Numele lui Isus Hristos din Nazaret”.",
+              "Rugăciune pentru toate cauzele bisericii, pentru frații plecați în Africa și pentru familiile care au nevoie de vindecare: „Doamne, pe primul loc să fie puterea Ta.”"
+            ],
+            "es": [
+              "«Buscad primeramente el reino de Dios y su justicia». Tenemos lo necesario: ha sido Su misericordia; pongamos en primer lugar Su Palabra y Su poder.",
+              "El hombre sanado estaba sano en el nombre de Jesucristo de Nazaret.",
+              "Oración por todas las peticiones de la iglesia, por los hermanos que están en África y por las familias que necesitan sanidad: «Señor, que lo primero sea tu poder»."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

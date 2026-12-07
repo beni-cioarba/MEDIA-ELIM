@@ -158,6 +158,15 @@ export function formatClock(seconds: number): string {
   return h ? `${h}:${String(m).padStart(2, '0')}:${ss}` : `${m}:${ss}`;
 }
 
+/** Iniciales de quien predica (nombre y último apellido): `Gabriel Daniel Cifor` → `GC`. */
+export function speakerInitials(name: string): string {
+  const words = name.trim().split(/\s+/).filter(Boolean);
+  if (!words.length) return '';
+  const first = words[0][0];
+  const last = words.length > 1 ? words[words.length - 1][0] : '';
+  return (first + last).toLocaleUpperCase('ro');
+}
+
 /** Duración legible: `1636` → `27 min`. */
 export const durationMinutes = (fromS: number, toS: number): number => Math.max(1, Math.round((toS - fromS) / 60));
 
