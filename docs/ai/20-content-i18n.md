@@ -82,6 +82,7 @@ calcula solo recorriendo la estructura.
 | Añadir un departamento         | Meterlo en su `ServiceArea` + clave `leadership.departments.<id>` en es/ro |
 | Añadir un cargo permanente     | Valor en `PersonTitle` + clave `leadership.titles.*`                       |
 | Añadir una función interna     | Valor en `ServiceRole` + clave `leadership.roles.*`                        |
+| Añadir grupos de un departamento | Patrón de Copii y Laudă: el departamento madre lleva al responsable (`lead`) y cada grupo es un `Department` hermano justo debajo (`worship_<grupo>`, rótulo «Laudă · Eben-Ezer»), con quien lo conduce sin rol. Así la fila de la tabla ya dice «grupo → persona», y el perfil y el buscador lo recogen solos |
 | Poner la foto de alguien       | `node scripts/import-leadership-photos.mjs "<carpeta>"` (fichero «Nombre Apellido.jpg»; ver abajo). No se toca `PEOPLE` |
 
 **Página «Conducere»** (rediseño del 29/09/2026, de 4.200 a ~1.850 px en

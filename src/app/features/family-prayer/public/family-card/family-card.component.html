@@ -17,6 +17,7 @@
   [class.fcard--long]="longText"
   [class.fcard--roomy]="landscape && !longText"
   [class.fcard--web]="!fullscreen()"
+  [class.fcard--text]="!family.photo"
   [class.fcard--photo-compact]="family.photo?.size === 'compact'"
   [class.fcard--photo-large]="family.photo?.size === 'large'"
   [attr.id]="family.anchor"
@@ -25,15 +26,19 @@
   [style.--frame]="family.photo?.frameRatio ?? 0.8"
 >
   <!-- Web: foto a sangre en su columna, de arriba abajo. Proyección: foto
-       entera; si el marco no coincide, el hueco lo rellena ella difuminada. -->
-  <div
-    class="fcard__media"
-    [appViewable]="viewerItems"
-    [appViewableIndex]="viewerIndex"
-    [appViewableDisabled]="fullscreen()"
-  >
-    <app-family-photo class="fcard__photo" [family]="family" [sizes]="sizes()" [detail]="true" [eager]="eager" />
-  </div>
+       entera; si el marco no coincide, el hueco lo rellena ella difuminada.
+       Sin foto (la familia no quiere publicarla o aún no ha llegado) la
+       ficha es sólo texto y el panel ocupa todo el ancho. -->
+  @if (family.photo) {
+    <div
+      class="fcard__media"
+      [appViewable]="viewerItems"
+      [appViewableIndex]="viewerIndex"
+      [appViewableDisabled]="fullscreen()"
+    >
+      <app-family-photo class="fcard__photo" [family]="family" [sizes]="sizes()" [detail]="true" [eager]="eager" />
+    </div>
+  }
 
   <div class="fcard__panel" appFitToBox [appFitToBoxMax]="1.4">
     <div class="fcard__panel-inner">
@@ -82,7 +87,7 @@
             </ul>
           }
 
-          @if (family.verse; as verse) {
+          @for (verse of family.verses; track $index) {
             <!-- Sin mensaje, el versículo ES el contenido: sube a cuerpo de texto. -->
             <figure class="fcard__verse" [class.fcard__verse--solo]="family.message.length === 0 && family.wishes.length === 0">
               <blockquote class="fcard__verse-text">{{ verse.text }}</blockquote>
@@ -91,7 +96,7 @@
           }
 
           <!-- Aún sin mensaje: una invitación a orar, no un hueco. -->
-          @if (family.message.length === 0 && family.wishes.length === 0 && !family.verse) {
+          @if (family.message.length === 0 && family.wishes.length === 0 && family.verses.length === 0) {
             <p class="fcard__prompt">{{ 'family_prayer.pray_prompt' | translate: { name: family.fullName } }}</p>
           }
 

@@ -50,7 +50,14 @@ export interface PrayerFamily {
    * introduce. Un punto por elemento, tal como lo escriben.
    */
   readonly wishes?: readonly string[];
-  readonly verse?: PrayerVerse;
+  /** Uno o varios versículos (si mandan dos, cada uno con su referencia). */
+  readonly verse?: PrayerVerse | readonly PrayerVerse[];
+  /**
+   * La familia ha pedido que **no** se publique su foto: se ignora aunque
+   * alguien la importe por error, y la ficha y el resumen se maquetan sin
+   * ella (como si no la hubieran mandado, pero para siempre).
+   */
+  readonly withoutPhoto?: boolean;
   /**
    * Ajustes manuales de la foto. **Sólo para una foto que se sale de lo
    * normal**; lo demás lo resuelve la ficha sola con la proporción real.
@@ -935,6 +942,96 @@ export const FAMILY_PRAYER_WEEKS: readonly PrayerWeek[] = [
           text: 'Nu te teme, căci Eu sunt cu tine; nu te uita cu îngrijorare, căci Eu sunt Dumnezeul tău; Eu te întăresc, tot Eu îți vin în ajutor, Eu te sprijin cu dreapta Mea biruitoare.',
           reference: 'Isaia 41:10',
         },
+      },
+    ],
+  },
+  {
+    number: 15,
+    presentedOn: '2026-12-13',
+    // Orden pedido por la iglesia para esta semana (no alfabético).
+    families: [
+      {
+        id: 'dumitrean-vasile-pamela',
+        surname: 'Dumitrean',
+        names: 'Vasile și Pamela',
+        children: ['Lavinia Damaris', 'Darius'],
+        message: [
+          'Aducem mulțumiri lui Dumnezeu pentru binecuvântările Sale revărsate peste noi, peste casa noastră și în familia noastră.',
+          'Dorința noastră este ca Domnul să ne ajute să creștem și să ne maturizăm din punct de vedere spiritual și să slujim Domnului toată familia!',
+        ],
+        // Sólo la referencia («Filipeni 4:6»); el versículo va completo (Cornilescu).
+        verse: {
+          text: 'Nu vă îngrijorați de nimic; ci, în orice lucru, aduceți cererile voastre la cunoștința lui Dumnezeu, prin rugăciuni și cereri, cu mulțumiri.',
+          reference: 'Filipeni 4:6',
+        },
+      },
+      {
+        id: 'dumitrean-roberto-ioana',
+        surname: 'Dumitrean',
+        names: 'Roberto și Ioana',
+        children: ['Izan', 'Iker'],
+        message: [
+          'Mulțumesc Domnului pentru chemarea la mântuire și binecuvântările primite din mâna Lui.',
+          'Doresc ca Domnul să lucreze cu mântuire în toată familia noastră, harul Său însoțit de prezența Sa să învioreze sufletele din casa noastră și în încercările vieții să nu ne lase singuri, El să fie cu noi.',
+        ],
+        // Mandaron el salmo entero («Psalmul 23»): va su primer versículo, que lo resume.
+        verse: {
+          text: 'Domnul este Păstorul meu: nu voi duce lipsă de nimic.',
+          reference: 'Psalmul 23:1',
+        },
+      },
+      {
+        id: 'gaita-elena',
+        surname: 'Gaiță',
+        names: 'Elena',
+        children: ['Darius'],
+        message: [
+          'Mulțumesc lui Dumnezeu pentru protecția, dragostea, grija și bunătatea pe care ne-o arată zi de zi.',
+          'Dorința noastră este să ne apropiem mai mult de Dumnezeu și să putem duce sfințenia cerută de El până la capăt și să avem parte cu El în Împărăția Sa.',
+        ],
+        // Sólo la referencia («Isaia 49:15-16»); el pasaje va completo (Cornilescu).
+        // U+2060 (word joiner) tras el guion: «n-aibă» no se parte en dos renglones.
+        verse: {
+          text: 'Poate o femeie să uite copilul pe care-l alăptează și să n-⁠aibă milă de rodul pântecelui ei? Dar chiar dacă l-ar uita, totuși Eu nu te voi uita cu niciun chip: iată că te-am săpat pe mâinile Mele; zidurile tale sunt totdeauna înaintea ochilor Mei.',
+          reference: 'Isaia 49:15-16',
+        },
+      },
+      {
+        id: 'filimon-gabriel-lenuta',
+        surname: 'Filimon',
+        names: 'Gabriel și Lenuța',
+        children: ['Roland', 'Natanael', 'Sarai'],
+        // U+2060 (word joiner) tras los guiones: «să-I», «să-L» no se parten.
+        message: [
+          'Mulțumim Domnului pentru sănătate și purtarea Lui de grijă.',
+          'Dorința noastră este ca Domnul să ne ajute să-⁠I rămânem credincioși și să-⁠L slujim cu dăruire și din toată inima, toată viața.',
+        ],
+        // Sólo la referencia («Iosua 24:15»): la frase del versículo que la familia toma como lema.
+        verse: {
+          text: 'Cât despre mine, eu și casa mea vom sluji Domnului.',
+          reference: 'Iosua 24:15',
+        },
+      },
+      {
+        id: 'fechete-cosma-simona',
+        surname: 'Fechete',
+        names: 'Cosma și Simona',
+        // La familia ha pedido que no se publique su foto.
+        withoutPhoto: true,
+        message: [
+          'Dorim să mulțumim lui Dumnezeu pentru pacea și binecuvântările revărsate peste familia noastră.',
+        ],
+        // Mandaron dos versículos: cada uno con su referencia.
+        verse: [
+          {
+            text: 'Voi cânta totdeauna îndurările Domnului, voi spune din neam în neam, cu gura mea, credincioșia Ta.',
+            reference: 'Psalmul 89:1',
+          },
+          {
+            text: 'Căci mare este bunătatea Lui față de noi, și credincioșia Lui ține în veci.',
+            reference: 'Psalmul 117:2',
+          },
+        ],
       },
     ],
   },

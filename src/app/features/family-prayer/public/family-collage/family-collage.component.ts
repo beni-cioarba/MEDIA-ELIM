@@ -14,6 +14,7 @@ import {
 import { TranslatePipe } from '@ngx-translate/core';
 import {
   FamilyPrayerService,
+  PrayerFamilyView,
   PrayerWeekView,
 } from '../../../../core/services/family-prayer.service';
 import { FitToBoxDirective } from '../../../../shared/fit-to-box/fit-to-box.directive';
@@ -89,15 +90,25 @@ export class FamilyCollageComponent {
     });
   }
 
+  /**
+   * Familias con foto, en el orden de la lista. Una familia sin foto (no
+   * quiere publicarla o aún no ha llegado) sale en la lista pero no ocupa un
+   * hueco en el collage: un recuadro con sus iniciales parecía una foto que
+   * no ha cargado.
+   */
+  protected readonly withPhoto = computed<readonly PrayerFamilyView[]>(
+    () => this.week$()?.families.filter((family) => family.photo) ?? [],
+  );
+
   /** El collage: filas de igual altura en lo que deja la columna mínima de la lista. */
   protected readonly layout = computed<EvenRowsLayout | null>(() => {
     const box = this.box();
-    const week = this.week$();
-    if (!box || !week) return null;
+    const families = this.withPhoto();
+    if (!box || families.length === 0) return null;
     const gap = GAP_U * box.unit;
     const pad = PAD_U * box.unit;
     const width = box.width - SIDE_MIN_U * box.unit - 2 * pad;
-    const ratios = week.families.map((family) => family.photo?.ratio ?? 0.8);
+    const ratios = families.map((family) => family.photo?.ratio ?? 0.8);
     return evenRowsLayout(ratios, width, box.height - 2 * pad, gap);
   });
 

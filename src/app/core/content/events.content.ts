@@ -151,9 +151,8 @@ export const UPCOMING_EVENTS: readonly UpcomingEvent[] = [
     worshipLead: '',
   },
   {
-    // Cartel en español: es el que se reparte por el barrio.
     id: 'concert_colinde_copii_2026_12_19',
-    poster: 'assets/posters/concert-colinde-copii-2026.webp',
+    poster: 'assets/posters/concert-colinde-copii-2026-12-19.webp',
     date: '2026-12-19',
     time: '19:00',
     title: 'Concert de colinde pentru copii',
@@ -166,11 +165,12 @@ export const UPCOMING_EVENTS: readonly UpcomingEvent[] = [
   {
     // Duminică seara: sustituye al culto de las 18:00 de ese día.
     id: 'concert_colinde_2026_12_20',
+    poster: 'assets/posters/concert-colinde-slava-2026-12-20.webp',
     date: '2026-12-20',
     time: '18:00',
-    title: 'Concert de colinde',
-    description: '',
-    verse: '',
+    title: 'Concert de colinde „Slavă”',
+    description: 'Vă invităm la concertul de colinde. Invitat: Iacob Miron.',
+    verse: '„Slavă lui Dumnezeu în locurile preaînalte și pace pe pământ.” (Luca 2:14)',
     preacher: '',
     worshipLead: '',
   },

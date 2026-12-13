@@ -1231,3 +1231,99 @@ $today-fill: map.get($status-text, 'live');
     gap: var(--sp-2);
   }
 }
+
+// =====================================================================
+// Proyección · evento con cartel (`.ev--poster`): su propia diapositiva, a
+// pantalla completa (`StageComponent.bleed`).
+//
+// El cartel es lo que la gente reconoce desde el fondo, y en una tarjeta
+// compartida quedaba en sello. Aquí va **entero y a todo el alto** de la
+// pantalla, pegado al borde izquierdo; su ancho sale de su proporción
+// (`--poster-ar`, medida al cargar) con un tope que deja al menos 64u al
+// texto. Al lado, sobre navy, sólo lo que el cartel no dice desde lejos:
+// titular, fecha y hora, y la cuenta atrás. El versículo no se repite: ya
+// está en el cartel. Los eventos sin cartel siguen en páginas compactas.
+// =====================================================================
+.upcoming--poster .upcoming__header {
+  display: none;
+}
+
+.ev--pj.ev--poster {
+  container-type: size;
+  height: 100%;
+  gap: 0;
+  --ev-panel: auto;
+  --evp-poster-w: min(calc(100cqh * var(--poster-ar, 0.8)), calc(100cqw - var(--pj-u) * 64));
+
+  .ev-hero,
+  .ev-hero.has-poster,
+  .ev-hero.has-wide-poster {
+    grid-template-columns: var(--evp-poster-w) minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr) auto;
+    grid-template-areas:
+      'poster body'
+      'poster panel';
+    height: 100%;
+    border: 0;
+    border-radius: 0;
+    background: var(--c-primary-darkest);
+    color: var(--c-on-primary);
+
+    &::before {
+      display: none;
+    }
+  }
+
+  .ev-hero__poster {
+    grid-area: poster;
+  }
+
+  // Texto pegado a la consola de abajo con `margin-top: auto` y no con
+  // `justify-content: flex-end`: así, si no cabe, desborda por abajo, donde
+  // el autoajuste lo ve (por arriba se cortaba el chip sin que lo notara).
+  // El relleno va en el hijo medido, no en la caja: `appFitToBox` compara el
+  // alto del contenido con el de la caja (relleno incluido) y no veía los
+  // desbordes menores que el relleno (la descripción quedaba cortada).
+  .ev-hero__body {
+    justify-content: flex-start;
+    padding: 0;
+  }
+
+  .ev-hero__content {
+    box-sizing: border-box;
+    margin-top: auto;
+    padding: var(--pj-sp-6) var(--pj-sp-6) var(--pj-sp-4);
+  }
+
+  .ev-hero__title {
+    color: var(--c-on-primary);
+  }
+
+  // Dos líneas: el detalle está en el cartel.
+  .ev-hero__desc {
+    color: rgba(255, 255, 255, 0.82);
+    @include line-clamp(2);
+  }
+
+  .ev-hero__verse {
+    display: none;
+  }
+
+  .ev-facts {
+    border-top-color: rgba(255, 255, 255, 0.18);
+
+    dt {
+      color: var(--c-gold-soft);
+    }
+
+    dd {
+      color: var(--c-on-primary);
+    }
+  }
+
+  .ev-panel {
+    padding: var(--pj-sp-4) var(--pj-sp-6) var(--pj-sp-6);
+    border-left: 0;
+    border-top: var(--pj-stroke) solid color-mix(in srgb, var(--c-gold) 30%, transparent);
+  }
+}

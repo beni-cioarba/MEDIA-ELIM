@@ -72,7 +72,8 @@ export interface PrayerFamilyView {
   readonly message: readonly string[];
   /** Lista de deseos detrás del mensaje (vacía si escribieron en párrafos). */
   readonly wishes: readonly string[];
-  readonly verse: PrayerVerse | null;
+  /** Versículos que acompañan la petición (normalmente uno; vacío si no mandaron). */
+  readonly verses: readonly PrayerVerse[];
   readonly photo: PrayerPhotoView | null;
 }
 
@@ -252,7 +253,7 @@ function toFamilyView(
   presentedOn: string,
 ): PrayerFamilyView {
   const base = `${PHOTO_ROOT}/${presentedOn}/${family.id}`;
-  const entry = FAMILY_PHOTOS[`${presentedOn}/${family.id}`];
+  const entry = family.withoutPhoto ? undefined : FAMILY_PHOTOS[`${presentedOn}/${family.id}`];
   const file = (size: number) => `${base}-${size}.webp`;
   const toSrcset = (variants: readonly (readonly [number, number])[]) =>
     variants.map(([size, width]) => `${file(size)} ${width}w`).join(', ');
@@ -283,7 +284,7 @@ function toFamilyView(
     children: family.children ?? [],
     message: family.message ?? [],
     wishes: family.wishes ?? [],
-    verse: family.verse ?? null,
+    verses: family.verse ? ([] as PrayerVerse[]).concat(family.verse) : [],
     photo,
   };
 }

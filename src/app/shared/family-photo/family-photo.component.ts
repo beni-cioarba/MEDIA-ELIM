@@ -18,7 +18,9 @@ import { PrayerFamilyView } from '../../core/services/family-prayer.service';
  * El fondo difuminado sale siempre de la miniatura (480 px): a ese desenfoque
  * no se distingue y cuesta una décima parte.
  *
- * Sin foto (aún no la han enviado) pinta un monograma con las iniciales.
+ * Sin foto (aún no la han enviado, o la familia no quiere publicarla) pinta
+ * un monograma con las iniciales. Sólo en miniaturas (resumen web, portada):
+ * la ficha y el collage proyectado se maquetan sin foto.
  */
 @Component({
   selector: 'app-family-photo',

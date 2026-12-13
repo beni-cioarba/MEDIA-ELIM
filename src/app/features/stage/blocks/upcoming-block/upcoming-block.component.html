@@ -1,4 +1,4 @@
-<section class="upcoming" aria-labelledby="upcoming-title">
+<section class="upcoming" [class.upcoming--poster]="posterSlide()" aria-labelledby="upcoming-title">
   <header class="upcoming__header">
     <div class="upcoming__heading">
       <h2 id="upcoming-title" class="upcoming__title">
@@ -21,8 +21,16 @@
     <p class="upcoming__empty">{{ 'upcoming.empty' | translate }}</p>
   } @else if (fullscreen()) {
     <!-- ================= Proyección: la misma tarjeta, a escala --pj-u =================
-         Una por evento de la página (1 ⇒ cartel a toda la diapositiva; 2 ⇒ mitad y mitad). -->
-    <div class="ev ev--pj" [class.ev--pair]="cards().length === 2" [class.ev--trio]="cards().length >= 3">
+         Una por evento de la página (1 ⇒ toda la diapositiva; 2 ⇒ mitad y
+         mitad). Un evento con cartel va solo y a pantalla completa
+         (`.ev--poster`): el cartel a todo el alto y el texto al lado. -->
+    <div
+      class="ev ev--pj"
+      [class.ev--pair]="cards().length === 2"
+      [class.ev--trio]="cards().length >= 3"
+      [class.ev--poster]="posterSlide()"
+      [style.--poster-ar]="posterSlide() ? (posterRatios().get(cards()[0].ev.poster ?? '') ?? 0.8) : null"
+    >
       @for (c of cards(); track c.ev.id; let first = $first) {
         <ng-container
           *ngTemplateOutlet="hero; context: { $implicit: c, next: first && !c.ev.isToday && (!page || page.index === 0), pj: true }"

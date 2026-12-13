@@ -440,6 +440,50 @@ export const ANNOUNCEMENTS: readonly Announcement[] = [
     expiresOn: '2026-12-12',
   },
   /*
+   * Semana de intercesión por todos los que sirven en la iglesia
+   * (13/12 → 19/12).
+   *
+   * Erratas del original: continuam→continuăm, jerfa→jertfa,
+   * biserici→Bisericii, espacios antes de coma, «domnului»→«Domnului».
+   * La prosa se reparte en dos columnas: lo que se pide para su servicio y,
+   * en `highlight`, lo que se pide cuando predican. El versículo, cortado
+   * con «…» por el límite de una línea.
+   */
+  {
+    id: 'mijlocire_slujitori',
+    title: 'Săptămână de rugăciune pentru slujitorii bisericii',
+    lead: 'Continuăm jertfa și îi aducem în rugăciune pe toți slujitorii Bisericii Elim.',
+    sections: [
+      {
+        heading: 'Ce cerem pentru ei',
+        kind: 'list',
+        items: [
+          { label: 'Să-i îmbrace cu putere' },
+          { label: 'Ungere proaspătă' },
+          { label: 'Lumină de sus' },
+          { label: 'Călăuzire în toată slujirea lor' },
+          { label: 'Mâna Domnului mereu peste ei' },
+        ],
+      },
+      {
+        heading: 'Când vestesc Cuvântul',
+        kind: 'list',
+        highlight: true,
+        items: [
+          { label: 'Duhul Domnului să cerceteze inimile' },
+          { label: 'Să aducă mângâiere și alinare' },
+          { label: 'Să aducă mântuire' },
+        ],
+      },
+    ],
+    verse: {
+      text: 'Rugați-vă și pentru mine, ca să mi se dea cuvânt…',
+      reference: 'Efeseni 6:19',
+    },
+    publishedOn: '2026-12-13',
+    expiresOn: '2026-12-19',
+  },
+  /*
    * Lanzamiento de Proiectul Împreună en la web (`/impreuna`,
    * docs/ai/32-impreuna.md). Redactado por la IA a petición del usuario
    * (11/11/2026), no llegó como aviso en bruto: revisar el tono antes de

@@ -82,4 +82,8 @@ export const FAMILY_PHOTOS: Readonly<Record<string, FamilyPhotoManifestEntry>> =
   '2026-12-06/dragan-simion-simona': { width: 630, height: 545, variants: [[480, 480], [630, 630]] },
   '2026-12-06/dulca-beniamin-adina': { width: 845, height: 1039, variants: [[480, 390], [960, 781], [1039, 845]] },
   '2026-12-06/dumea-emil-andrea': { width: 862, height: 1168, variants: [[480, 354], [960, 708], [1168, 862]] },
+  '2026-12-13/dumitrean-roberto-ioana': { width: 1014, height: 1600, variants: [[480, 304], [960, 608], [1600, 1014]] },
+  '2026-12-13/dumitrean-vasile-pamela': { width: 1032, height: 544, variants: [[480, 480], [960, 960], [1032, 1032]] },
+  '2026-12-13/filimon-gabriel-lenuta': { width: 1583, height: 1600, variants: [[480, 475], [960, 950], [1600, 1583]] },
+  '2026-12-13/gaita-elena': { width: 470, height: 485, variants: [[480, 465], [485, 470]] },
 };

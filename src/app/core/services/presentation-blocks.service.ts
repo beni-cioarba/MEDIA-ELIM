@@ -172,6 +172,36 @@ export function balancedPages(count: number, max: number): number[] {
   return Array.from({ length: total }, (_, index) => base + (index < extra ? 1 : 0));
 }
 
+/**
+ * Páginas de eventos para la proyección, en orden de fecha. Un evento con
+ * **cartel** va solo, a pantalla completa: el cartel es lo que la gente
+ * reconoce y en una tarjeta compartida quedaba en sello. Los demás (sólo la
+ * información básica) se agrupan en páginas compactas de hasta `max`, con
+ * `balancedPages` por cada tramo seguido entre carteles.
+ */
+export function upcomingPages<T extends { readonly poster?: string }>(events: readonly T[], max: number): T[][] {
+  const pages: T[][] = [];
+  let run: T[] = [];
+  const flush = () => {
+    let start = 0;
+    for (const size of balancedPages(run.length, max)) {
+      pages.push(run.slice(start, start + size));
+      start += size;
+    }
+    run = [];
+  };
+  for (const event of events) {
+    if (event.poster) {
+      flush();
+      pages.push([event]);
+    } else {
+      run.push(event);
+    }
+  }
+  flush();
+  return pages;
+}
+
 const STORAGE_KEY = 'iglesia-redes.presentation.blocks';
 const HIDDEN_ANNOUNCEMENTS_KEY = 'iglesia-redes.presentation.announcements.hidden';
 const HIDDEN_EVENTS_KEY = 'iglesia-redes.presentation.events.hidden';
@@ -743,13 +773,14 @@ export class PresentationBlocksService {
           events: [event],
         }));
       }
-      const sizes = balancedPages(events.length, UPCOMING_PER_SLIDE);
-      let start = 0;
-      return sizes.map((size, index) => {
-        const page = events.slice(start, start + size);
-        start += size;
-        return { key: `${id}:${index}`, block: id, titleKey, events: page, page: { index, total: sizes.length } };
-      });
+      const pages = upcomingPages(events, UPCOMING_PER_SLIDE);
+      return pages.map((page, index) => ({
+        key: `${id}:${index}`,
+        block: id,
+        titleKey,
+        events: page,
+        page: { index, total: pages.length },
+      }));
     }
 
     if (id === 'families') {

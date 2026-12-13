@@ -695,7 +695,7 @@ Cada diapositiva dura lo que su bloque tenga fijado
 | `causes`        | 30 | la lista se lee en voz alta y se ora por ella (04/10/2026; antes 60) |
 | `announcements` | 30 | se leen, y hay que darles tiempo a los más lentos     |
 | `bible`         | 20 | siete lecturas que muchos apuntan                     |
-| `upcoming`      | 15 | uno o dos eventos por página: cartel, título, resumen y cuenta atrás |
+| `upcoming`      | 15 | un evento con cartel por página, o hasta tres sin cartel: título, resumen y cuenta atrás |
 | resto           | 12 | contenido que se reconoce, no se lee                  |
 
 El operador lo ajusta en el panel con `−` / `+` (pasos de 5 s, entre 5 y 120)
@@ -866,6 +866,18 @@ Reglas que se derivan (y que ya cumplen todos los bloques):
      (`upcoming.in_days_pj`). Sin hora, no se pinta el reloj solo.
    - **Cartel** entero a toda la altura de la tarjeta, sin margen; los
      apaisados (`.has-wide-poster`) con columna más ancha (64u / 66u / 44u).
+   - **Evento con cartel = su propia diapositiva** (13/12/2026, petición del
+     usuario: «que el cartel se vea lo más posible»). `upcomingPages` saca
+     cada evento con `poster` a una página propia y agrupa el resto (sólo la
+     información básica) con `balancedPages` por tramos, en orden de fecha.
+     Esa diapositiva va **a sangre** (`StageComponent.bleed`) y sin rótulo de
+     bloque (`.upcoming--poster`, `.ev--poster`): cartel entero a todo el
+     alto, pegado a la izquierda, ancho = alto × su proporción (medida al
+     cargar, `--poster-ar`) con tope para dejar ≥ 64u al texto; al lado, sobre
+     navy, titular, descripción (2 líneas), fecha/hora y cuenta atrás. El
+     versículo no se repite (está en el cartel); texto ×1,25 como mucho.
+     Para revisarla: `/media/ecran?rol=solo&evenimente=<n>` (página n tal
+     como se proyecta).
    - Medido a 1080p con 3 eventos: texto del 23 % al 36 %, titulares 76 px
      (antes 50-60), cero desbordes; mínimo visible ≥ 3,2u también a 4:3.
    - **Galería** (de paso, para que `check:projection` pase): carril de 60u

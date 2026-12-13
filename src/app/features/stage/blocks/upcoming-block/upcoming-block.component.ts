@@ -176,10 +176,26 @@ export class UpcomingBlockComponent {
    */
   protected readonly widePosters = signal<ReadonlySet<string>>(new Set());
 
+  /**
+   * Diapositiva de cartel (proyección): la página trae un único evento y
+   * tiene cartel. El cartel ocupa todo el alto de la pantalla y al lado van
+   * el titular, la fecha y la cuenta atrás (`.ev--poster`).
+   */
+  protected readonly posterSlide = computed<boolean>(
+    () => this.fullscreen() && this.pageEvents() !== null && this.cards().length === 1 && !!this.cards()[0].poster,
+  );
+
+  /** Proporción (ancho / alto) de cada cartel, por URL: fija el ancho de su columna a pantalla completa. */
+  protected readonly posterRatios = signal<ReadonlyMap<string, number>>(new Map());
+
   protected onPosterLoad(event: Event): void {
     const img = event.target as HTMLImageElement;
     const src = img.getAttribute('src');
     if (!src || !img.naturalHeight) return;
+    const ratio = img.naturalWidth / img.naturalHeight;
+    if (this.posterRatios().get(src) !== ratio) {
+      this.posterRatios.update((map) => new Map(map).set(src, ratio));
+    }
     if (img.naturalWidth / img.naturalHeight >= 1.2 && !this.widePosters().has(src)) {
       this.widePosters.update((set) => new Set(set).add(src));
     }
@@ -205,6 +221,8 @@ export class UpcomingBlockComponent {
    * caja en vez de dejarla casi vacía).
    */
   protected readonly fitMax = computed<number>(() => {
+    // Con cartel, el texto acompaña: crece poco y deja el protagonismo al cartel.
+    if (this.posterSlide()) return 1.25;
     const n = this.cards().length;
     return n <= 1 ? 1.6 : n === 2 ? 1.4 : 1.25;
   });

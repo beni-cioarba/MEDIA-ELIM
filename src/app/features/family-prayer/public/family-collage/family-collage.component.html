@@ -37,7 +37,7 @@
             <figure class="collage__tile" [style.width.px]="tile.width" [style.height.px]="tile.height">
               <app-family-photo
                 class="collage__photo"
-                [family]="week.families[tile.index]"
+                [family]="withPhoto()[tile.index]"
                 [sizes]="tile.width + 'px'"
                 [detail]="true"
                 [eager]="true"

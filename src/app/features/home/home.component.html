@@ -413,8 +413,8 @@
                       @if (familia.single) {
                         {{ familia.fullName }}
                       } @else {
-                        <span class="fam-card__pre">{{ 'family_prayer.family' | translate }}</span>
-                        <b>{{ familia.surname }}</b>
+                        <!-- `&ngsp;`: Angular borra el espacio entre dos elementos («FamiliaBena»). -->
+                        <span class="fam-card__pre">{{ 'family_prayer.family' | translate }}</span>&ngsp;<b>{{ familia.surname }}</b>
                       }
                     </span>
                     @if (!familia.single) {

@@ -264,7 +264,7 @@ export class HomeComponent {
     if (first?.endsWith(':') && family.wishes.length > 0) {
       return `${first} ${family.wishes[0]}`;
     }
-    return first ?? family.wishes[0] ?? family.verse?.text ?? '';
+    return first ?? family.wishes[0] ?? family.verses[0]?.text ?? '';
   }
 
   /** Primeros ministerios a modo de aperitivo de la página de liderazgo. */

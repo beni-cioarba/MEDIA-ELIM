@@ -63,8 +63,9 @@ app-announcement-card {
 }
 
 // Ficha del periodo: la misma pieza que la de fecha, a la derecha. Admite
-// «22–28», más ancho que un solo día.
-.announcement__period {
+// «13–19», más ancho que un solo día. Doble clase: la ficha de fecha va
+// después en la hoja y su ancho fijo (4,6 rem) se imponía; «13–19» se salía.
+.announcement__datebox.announcement__period {
   width: auto;
   min-width: 4.6rem;
   margin: 0;

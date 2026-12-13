@@ -186,7 +186,7 @@ export class FamilyCardComponent {
   protected get longText(): boolean {
     const chars =
       [...this.family.message, ...this.family.wishes].reduce((total, paragraph) => total + paragraph.length, 0) +
-      (this.family.verse?.text.length ?? 0);
+      this.family.verses.reduce((total, verse) => total + verse.text.length, 0);
     return chars > LONG_TEXT_CHARS;
   }
 
@@ -239,7 +239,8 @@ export class FamilyCardComponent {
 
     card.classList.remove('fcard--wrap');
     card.style.removeProperty('--fcard-photo-w');
-    if (this.fullscreen() || this.panoramic || !matchMedia(TWO_COLUMNS_QUERY).matches) return;
+    // Sin foto no hay columna que medir: la ficha es sólo texto.
+    if (!this.family.photo || this.fullscreen() || this.panoramic || !matchMedia(TWO_COLUMNS_QUERY).matches) return;
 
     const rem = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
     const total = card.clientWidth;

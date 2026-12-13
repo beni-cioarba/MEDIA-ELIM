@@ -492,6 +492,17 @@ app-family-card {
   }
 }
 
+// ---- Sin foto -------------------------------------------------------------
+// La familia no quiere publicar su foto (o aún no ha llegado): la ficha es
+// sólo texto y el panel ocupa todo el ancho. Nada de monograma en un hueco
+// del tamaño de una foto: parecería una imagen que no ha cargado. Con ancho
+// de sobra, el panel pasa a dos columnas (quiénes son | mensaje) por la
+// container query de arriba. Doble clase: gana al «al lado» y al apilado.
+.fcard.fcard--text {
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: 'panel';
+}
+
 // ---------------------------------------------------------------------
 // 2 · Proyección — a sangre, foto + panel navy, todo en `--pj-*`
 // ---------------------------------------------------------------------
@@ -763,6 +774,27 @@ app-family-card {
     .fcard__inner {
       box-sizing: border-box;
       padding: var(--fcard-pad-top) var(--fcard-pad-x) var(--fcard-pad-bottom) var(--fcard-pad-left);
+    }
+  }
+
+  // Sin foto: la diapositiva entera es el panel. Quiénes son a la izquierda
+  // y el mensaje a la derecha, como la apaisada pero sin foto encima: en una
+  // sola columna el texto quedaba en un tercio del lienzo y el resto vacío.
+  // Márgenes laterales mayores que junto a una foto: no hay nada al lado.
+  .fcard.fcard--text {
+    --fcard-pad-left: calc(var(--pj-u) * 9);
+    --fcard-pad-x: calc(var(--pj-u) * 9);
+    --fcard-pad-top: calc(var(--pj-u) * 9);
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'panel';
+
+    .fcard__panel-inner {
+      display: grid;
+      // Quiénes son, a su ancho (hasta media diapositiva): con una fracción
+      // fija «Familia Fechete» y los nombres se partían en dos renglones.
+      grid-template-columns: fit-content(50%) minmax(0, 1fr);
+      column-gap: fit(calc(var(--pj-u) * 8));
+      align-items: start;
     }
   }
 

@@ -6,7 +6,7 @@ import { fakeClock } from '../testing/fake-clock';
 import { PRESENTATION_BLOCKS } from '../presentation/blocks';
 import { AnnouncementsService } from './announcements.service';
 import { BibleReadingService } from './bible-reading.service';
-import { PresentationBlocksService } from './presentation-blocks.service';
+import { PresentationBlocksService, upcomingPages } from './presentation-blocks.service';
 
 const NOW = '2026-11-16T10:00:00';
 
@@ -195,5 +195,19 @@ describe('PresentationBlocksService (qué se proyecta)', () => {
     expect(blocks.states().find((s) => s.id === 'announcements')?.autoAvailable).toBe(false);
     expect(blocks.activeBlockIds()).not.toContain('announcements');
     expect(blocks.activeSlides().length).toBeGreaterThan(0);
+  });
+});
+
+describe('upcomingPages (eventos por diapositiva)', () => {
+  const ev = (id: string, poster = false) => ({ id, ...(poster ? { poster: `${id}.webp` } : {}) });
+  const ids = (pages: { id: string }[][]) => pages.map((page) => page.map((e) => e.id));
+
+  it('un evento con cartel va solo; los demás, agrupados y en orden', () => {
+    const pages = upcomingPages([ev('a'), ev('b', true), ev('c'), ev('d'), ev('e'), ev('f'), ev('g', true)], 3);
+    expect(ids(pages)).toEqual([['a'], ['b'], ['c', 'd'], ['e', 'f'], ['g']]);
+  });
+
+  it('sin carteles, páginas equilibradas como siempre', () => {
+    expect(ids(upcomingPages([ev('a'), ev('b'), ev('c'), ev('d')], 3))).toEqual([['a', 'b'], ['c', 'd']]);
   });
 });

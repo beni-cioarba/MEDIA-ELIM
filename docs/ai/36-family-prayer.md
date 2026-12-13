@@ -124,15 +124,24 @@ saturar la página, y un índice como el de la confesión de fe.
    orden de las diapositivas). Por familia: `surname`, `names`, `children`,
    `message` (un párrafo por elemento), `wishes` (si mandan una **lista**:
    «Dorința noastră este ca: – … – …»; la entrada va como último párrafo de
-   `message` y cada punto en `wishes`), `verse` `{ text, reference }` y
+   `message` y cada punto en `wishes`), `verse` `{ text, reference }` (o una
+   lista si mandan varios versículos: cada uno sale con su referencia) y
    `single: true` si es una persona sola. La foto no se declara: la aporta el
-   manifiesto por `<domingo>/<id>`.
+   manifiesto por `<domingo>/<id>`. Si la familia **no quiere que salga su
+   foto**: `withoutPhoto: true` (se ignora aunque alguien la importe).
 3. Texto: en rumano tal como lo escribe la familia; **sólo** se corrigen
    erratas y diacríticos (ș ț con coma, «și» no «si»). No se reescribe ni se
    acorta: es su voz. Si falta el mensaje, se omite y la ficha invita a orar.
 4. Comprobar la proyección con y sin QR (ver abajo).
 
-Sin foto todavía: no hay entrada en el manifiesto y se pinta un monograma;
+**Sin foto** (13/12/2026, Fechete: la familia no quiso publicarla): la ficha
+es **sólo texto** (`.fcard--text`, sin hueco de foto): en la web el panel a
+todo el ancho (dos columnas con ancho de sobra); proyectada, quiénes son a la
+izquierda a su ancho (`fit-content(50%)`) y mensaje y versículos a la
+derecha, con márgenes de 9u. El collage proyectado **no le reserva hueco**
+(sólo sale en la lista): un recuadro con iniciales parecía una foto sin
+cargar. El monograma queda para las miniaturas (resumen web, portada,
+`/anunturi`), donde funciona como avatar. Igual si aún no ha llegado:
 cuando llegue, basta con ejecutar el script.
 
 **Tamaño servido (`srcset` + `sizes`)**: el resumen usa las tres variantes; la

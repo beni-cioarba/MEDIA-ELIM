@@ -169,6 +169,13 @@ const PEOPLE = [
   // departamento conocidos. Nombres como los anuncia quien preside.
   { id: 'andrei-creta', name: 'Andrei Creța' },
   { id: 'daniel-riza', name: 'Daniel Riza' },
+  // Grupuri de laudă (12/12/2026). «Sebi Birle» = `sebastian-birle` (Sebi es
+  // su diminutivo); Kevin y Eunice ya estaban. «Leș» tal cual llegó.
+  // «Paul Negrușier» NO es el pastor Pavel: persona distinta (confirmado).
+  { id: 'paul-negrusier', name: 'Paul Negrușier' },
+  { id: 'zoltan-toth', name: 'Zoltan Toth' },
+  { id: 'timo-halas', name: 'Timo Halas' },
+  { id: 'alina-les', name: 'Alina Leș' },
 ] as const satisfies readonly Person[];
 
 /** Unión derivada del registro: referenciar a alguien inexistente no compila. */
@@ -414,8 +421,21 @@ export const SERVICE_AREAS: readonly ServiceArea[] = [
       {
         id: 'worship_groups',
         i18nKey: 'worship_groups',
-        members: [{ person: 'beni-galambicza' }],
+        // Responsable de todos los grupos; cada grupo, con quien lo conduce
+        // (12/12/2026), como Copii: una fila por grupo, en el orden de la
+        // lista de la iglesia. Quien conduce varios sale en cada uno.
+        members: [{ person: 'beni-galambicza', roles: ['lead'] }],
       },
+      { id: 'worship_eben_ezer', i18nKey: 'worship_eben_ezer', members: [{ person: 'beni-galambicza' }] },
+      { id: 'worship_eklesia', i18nKey: 'worship_eklesia', members: [{ person: 'paul-negrusier' }] },
+      { id: 'worship_adonai', i18nKey: 'worship_adonai', members: [{ person: 'beni-galambicza' }] },
+      { id: 'worship_maranata', i18nKey: 'worship_maranata', members: [{ person: 'zoltan-toth' }] },
+      { id: 'worship_men_1', i18nKey: 'worship_men_1', members: [{ person: 'sebastian-birle' }] },
+      { id: 'worship_men_2', i18nKey: 'worship_men_2', members: [{ person: 'beni-galambicza' }] },
+      { id: 'worship_metanoya', i18nKey: 'worship_metanoya', members: [{ person: 'timo-halas' }] },
+      { id: 'worship_elohim', i18nKey: 'worship_elohim', members: [{ person: 'kevin-mitoseriu' }] },
+      { id: 'worship_agape', i18nKey: 'worship_agape', members: [{ person: 'eunice-rahela-tomoiaga' }] },
+      { id: 'worship_credinta', i18nKey: 'worship_credinta', members: [{ person: 'alina-les' }] },
       {
         id: 'choir',
         i18nKey: 'choir',

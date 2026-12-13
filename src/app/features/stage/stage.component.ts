@@ -217,13 +217,17 @@ export class StageComponent implements OnInit {
    *   · `talent`: el cartel de Talantul în Negoț, superficie oscura entera.
    *   · `impreuna`: la semana de Proiectul Împreună, navy entero con el QR.
    *   · `baptism`: el retrato del candidato llega al borde, como las familias.
+   *   · `upcoming` con cartel: un evento con cartel va solo en su diapositiva
+   *     y el cartel ocupa todo el alto de la pantalla.
    * El texto conserva su propio aire dentro de cada panel.
    */
   protected readonly bleed = computed<boolean>(() => {
-    const block = (this.soloSlide() ?? this.carousel.currentSlide())?.block;
+    const slide = this.soloSlide() ?? this.carousel.currentSlide();
+    const block = slide?.block;
     return (
       this.fullscreen() &&
       (block === 'families' ||
+        (block === 'upcoming' && slide?.events?.length === 1 && !!slide.events[0].poster) ||
         block === 'baptism' ||
         block === 'causes' ||
         block === 'talent' ||
@@ -244,6 +248,8 @@ export class StageComponent implements OnInit {
    *    imprime una a una); el total va en `data-solo-pages` del escenario.
    *  - `&botez=<fecha>&pagina=<n>`: la página n de ese botez (0 = los
    *    candidatos juntos, 1… = cada candidato), para revisarlo antes del día.
+   *  - `&evenimente=<n>`: la página n de «Evenimente viitoare» tal como se
+   *    proyecta (0 = la primera; un evento con cartel es su propia página).
    */
   protected readonly soloSlide = computed<StageSlide | null>(() => {
     if (!this.presentation.isSolo()) return null;
@@ -257,6 +263,11 @@ export class StageComponent implements OnInit {
     if (baptism) {
       const slides = this.blocks.baptismSlides(baptism);
       return slides[Math.min(slides.length - 1, Math.max(0, Number(params?.get('pagina')) || 0))] ?? null;
+    }
+    const eventsPage = params?.get('evenimente');
+    if (eventsPage !== null && eventsPage !== undefined) {
+      const slides = this.blocks.expand('upcoming');
+      return slides[Math.min(slides.length - 1, Math.max(0, Number(eventsPage) || 0))] ?? null;
     }
     const announcement = this.announcements.anyById(params?.get('anunt'));
     if (!announcement) return null;
