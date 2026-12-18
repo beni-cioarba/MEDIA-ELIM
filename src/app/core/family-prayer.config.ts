@@ -948,7 +948,6 @@ export const FAMILY_PRAYER_WEEKS: readonly PrayerWeek[] = [
   {
     number: 15,
     presentedOn: '2026-12-13',
-    // Orden pedido por la iglesia para esta semana (no alfabético).
     families: [
       {
         id: 'dumitrean-vasile-pamela',
@@ -981,38 +980,6 @@ export const FAMILY_PRAYER_WEEKS: readonly PrayerWeek[] = [
         },
       },
       {
-        id: 'gaita-elena',
-        surname: 'Gaiță',
-        names: 'Elena',
-        children: ['Darius'],
-        message: [
-          'Mulțumesc lui Dumnezeu pentru protecția, dragostea, grija și bunătatea pe care ne-o arată zi de zi.',
-          'Dorința noastră este să ne apropiem mai mult de Dumnezeu și să putem duce sfințenia cerută de El până la capăt și să avem parte cu El în Împărăția Sa.',
-        ],
-        // Sólo la referencia («Isaia 49:15-16»); el pasaje va completo (Cornilescu).
-        // U+2060 (word joiner) tras el guion: «n-aibă» no se parte en dos renglones.
-        verse: {
-          text: 'Poate o femeie să uite copilul pe care-l alăptează și să n-⁠aibă milă de rodul pântecelui ei? Dar chiar dacă l-ar uita, totuși Eu nu te voi uita cu niciun chip: iată că te-am săpat pe mâinile Mele; zidurile tale sunt totdeauna înaintea ochilor Mei.',
-          reference: 'Isaia 49:15-16',
-        },
-      },
-      {
-        id: 'filimon-gabriel-lenuta',
-        surname: 'Filimon',
-        names: 'Gabriel și Lenuța',
-        children: ['Roland', 'Natanael', 'Sarai'],
-        // U+2060 (word joiner) tras los guiones: «să-I», «să-L» no se parten.
-        message: [
-          'Mulțumim Domnului pentru sănătate și purtarea Lui de grijă.',
-          'Dorința noastră este ca Domnul să ne ajute să-⁠I rămânem credincioși și să-⁠L slujim cu dăruire și din toată inima, toată viața.',
-        ],
-        // Sólo la referencia («Iosua 24:15»): la frase del versículo que la familia toma como lema.
-        verse: {
-          text: 'Cât despre mine, eu și casa mea vom sluji Domnului.',
-          reference: 'Iosua 24:15',
-        },
-      },
-      {
         id: 'fechete-cosma-simona',
         surname: 'Fechete',
         names: 'Cosma și Simona',
@@ -1032,6 +999,38 @@ export const FAMILY_PRAYER_WEEKS: readonly PrayerWeek[] = [
             reference: 'Psalmul 117:2',
           },
         ],
+      },
+      {
+        id: 'filimon-gabriel-lenuta',
+        surname: 'Filimon',
+        names: 'Gabriel și Lenuța',
+        children: ['Roland', 'Natanael', 'Sarai'],
+        // U+2060 (word joiner) tras los guiones: «să-I», «să-L» no se parten.
+        message: [
+          'Mulțumim Domnului pentru sănătate și purtarea Lui de grijă.',
+          'Dorința noastră este ca Domnul să ne ajute să-⁠I rămânem credincioși și să-⁠L slujim cu dăruire și din toată inima, toată viața.',
+        ],
+        // Sólo la referencia («Iosua 24:15»): la frase del versículo que la familia toma como lema.
+        verse: {
+          text: 'Cât despre mine, eu și casa mea vom sluji Domnului.',
+          reference: 'Iosua 24:15',
+        },
+      },
+      {
+        id: 'gaita-elena',
+        surname: 'Gaiță',
+        names: 'Elena',
+        children: ['Darius'],
+        message: [
+          'Mulțumesc lui Dumnezeu pentru protecția, dragostea, grija și bunătatea pe care ne-o arată zi de zi.',
+          'Dorința noastră este să ne apropiem mai mult de Dumnezeu și să putem duce sfințenia cerută de El până la capăt și să avem parte cu El în Împărăția Sa.',
+        ],
+        // Sólo la referencia («Isaia 49:15-16»); el pasaje va completo (Cornilescu).
+        // U+2060 (word joiner) tras el guion: «n-aibă» no se parte en dos renglones.
+        verse: {
+          text: 'Poate o femeie să uite copilul pe care-l alăptează și să n-⁠aibă milă de rodul pântecelui ei? Dar chiar dacă l-ar uita, totuși Eu nu te voi uita cu niciun chip: iată că te-am săpat pe mâinile Mele; zidurile tale sunt totdeauna înaintea ochilor Mei.',
+          reference: 'Isaia 49:15-16',
+        },
       },
     ],
   },
