@@ -86,4 +86,9 @@ export const FAMILY_PHOTOS: Readonly<Record<string, FamilyPhotoManifestEntry>> =
   '2026-12-13/dumitrean-vasile-pamela': { width: 1032, height: 544, variants: [[480, 480], [960, 960], [1032, 1032]] },
   '2026-12-13/filimon-gabriel-lenuta': { width: 1583, height: 1600, variants: [[480, 475], [960, 950], [1600, 1583]] },
   '2026-12-13/gaita-elena': { width: 470, height: 485, variants: [[480, 465], [485, 470]] },
+  '2026-12-20/fluerariu-marginean-ionut-ramona': { width: 1429, height: 1068, variants: [[480, 480], [960, 960], [1429, 1429]] },
+  '2026-12-20/galambicza-beni-ionela': { width: 702, height: 1057, variants: [[480, 319], [960, 638], [1057, 702]] },
+  '2026-12-20/georgiu-vasile-lidia': { width: 1600, height: 1547, variants: [[480, 480], [960, 960], [1600, 1600]] },
+  '2026-12-20/grijincu-iosif-mirabela': { width: 1423, height: 1600, variants: [[480, 427], [960, 854], [1600, 1423]] },
+  '2026-12-20/halas-petrica-lidia': { width: 732, height: 718, variants: [[480, 480], [732, 732]] },
 };

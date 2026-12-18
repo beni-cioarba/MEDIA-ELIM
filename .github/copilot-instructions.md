@@ -24,6 +24,7 @@ repositorio, lee el shard que corresponda a tu tarea** (y sólo ese).
 | Convenciones de código y recetas paso a paso                        | `docs/ai/60-conventions.md` |
 | Deuda técnica conocida y mejoras pendientes                          | `docs/ai/70-roadmap.md`    |
 | **Plan vigente** (auditoría nov. 2026 y fases)                       | `docs/ai/76-plan-maestro.md` |
+| **Qué falta / cómo seguir** (trabajo a medias o a la espera)         | `docs/ai/90-pendientes.md` |
 
 La tabla completa de shards (módulos 32-39, diseño 47-49) está en `AGENTS.md`:
 es la que manda.
@@ -34,6 +35,8 @@ Reglas de uso:
 - No hagas búsquedas semánticas globales para preguntas ya cubiertas arriba.
 - Si cambias arquitectura, contenido o presentación, **actualiza el shard**
   afectado en el mismo cambio.
+- Lo que quede a medias o a la espera de alguien va como fila a
+  `docs/ai/90-pendientes.md`; lo terminado sale de allí a «Cerrados».
 
 ## Postura por defecto
 

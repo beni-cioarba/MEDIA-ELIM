@@ -1035,4 +1035,80 @@ export const FAMILY_PRAYER_WEEKS: readonly PrayerWeek[] = [
       },
     ],
   },
+  {
+    number: 16,
+    presentedOn: '2026-12-20',
+    families: [
+      {
+        id: 'fluerariu-marginean-ionut-ramona',
+        surname: 'Fluerariu Mărginean',
+        names: 'Ionuț și Ramona',
+        // Mandaron también las edades (11 y 8 años); como en el resto, sólo los nombres.
+        children: ['Ionatan', 'David'],
+        message: [
+          'Mulțumim lui Dumnezeu pentru toată dragostea Sa, pe care ne-o arată în fiecare zi în familia noastră.',
+          'Dorința noastră este să rămânem credincioși până la sfârșitul zilelor noastre. Amin.',
+        ],
+        verse: {
+          text: 'Dacă ați gustat în adevăr că bun este Domnul. Apropiați-vă de El, piatra vie, lepădată de oameni, dar aleasă și scumpă înaintea lui Dumnezeu. Și voi, ca niște pietre vii, sunteți zidiți ca să fiți o casă duhovnicească, o preoție sfântă, și să aduceți jertfe duhovnicești plăcute lui Dumnezeu, prin Isus Hristos.',
+          reference: '1 Petru 2:3-5',
+        },
+      },
+      {
+        id: 'galambicza-beni-ionela',
+        surname: 'Galambicza',
+        names: 'Beni și Ionela',
+        children: ['David'],
+        // Espacio de no separación antes de «Sa»: no queda sola en el último renglón.
+        message: [
+          'Domnul S-a îndurat de noi, ne-a binecuvântat cu binecuvântări cerești și pământești. Suntem pe deplin recunoscători.',
+          'Dorim în continuare ca Domnul să ne dea har în slujire și toate să le facem sub călăuzirea Sa.',
+        ],
+        verse: {
+          text: 'Cât despre mine, eu și casa mea vom sluji Domnului.',
+          reference: 'Iosua 24:15',
+        },
+      },
+      {
+        id: 'georgiu-vasile-lidia',
+        surname: 'Georgiu',
+        names: 'Vasile și Lidia',
+        children: ['Miriam', 'Cadmiel', 'Sofia'],
+        // El texto llegó en una captura de WhatsApp; se omiten el saludo y la despedida.
+        message: [
+          'Binecuvântat să fie Domnul, care ne poartă de grijă zi de zi. Mulțumim pentru toate binecuvântările Lui.',
+          'Dorim să ne ajute să ne apropiem în fiecare zi mai mult de El.',
+        ],
+        verse: {
+          text: 'De aceea, preaiubiții mei frați, fiți tari, neclintiți, sporiți totdeauna în lucrul Domnului, căci știți că osteneala voastră în Domnul nu este zadarnică.',
+          reference: '1 Corinteni 15:58',
+        },
+      },
+      {
+        id: 'grijincu-iosif-mirabela',
+        surname: 'Grijincu',
+        names: 'Iosif și Mirabela',
+        children: ['Teresa', 'Miriam', 'Sara'],
+        // U+2060 (word joiner) tras el guion: «să-L» no se parte en dos renglones.
+        message: [
+          'Dorința noastră este ca Domnul să ne ajute să trăim pocăința, să stăm în veghe, să ascultăm de Cuvântul Domnului și să-⁠L iubim mai mult pe Isus, Domnul slavei.',
+          'Să trăim o viață sfântă și curată împreună cu toată familia.',
+        ],
+        verse: {
+          text: 'Domnul Însuși va merge înaintea ta, El Însuși va fi cu tine, nu te va părăsi și nu te va lăsa; nu te teme și nu te înspăimânta!',
+          reference: 'Deuteronom 31:8',
+        },
+      },
+      {
+        id: 'halas-petrica-lidia',
+        surname: 'Halas',
+        names: 'Petrică și Lidia',
+        children: ['Luigi', 'Noemi', 'Ariana'],
+        message: [
+          'Mulțumim lui Dumnezeu pentru fiecare binecuvântare, pentru belșugul de har revărsat și lucrarea de mântuire din familia noastră.',
+          'Dorința noastră ca familie este de a ne apropia tot mai mult de Domnul, de a fi credincioși față de marea Sa îndurare și să aducem roadă pentru gloria Domnului!',
+        ],
+      },
+    ],
+  },
 ];

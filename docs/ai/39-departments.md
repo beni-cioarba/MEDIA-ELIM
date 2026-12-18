@@ -309,6 +309,26 @@ Pieza nueva (galería propia, documentos, inscripción…) = un `kind` más y su
     rotación −90°; ffmpeg sólo saca una tesela con `-map 0:g:0`: se sacan
     las 54 (`-map 0:i`), se cosen, se recortan a 6048 y se giran. Luego
     `optimize-images.js` (1600 × 2133, sin 2560).
+  - **PENDIENTE (P-01): vídeo del reparto** (16/12/2026, en espera de que se
+    publique en YouTube). El usuario pasó `Descargas/elim arganda.mp4`
+    (6:29, 1080p60, 990 MB, creado el 15/12): reportaje de MGM del reparto
+    en Rumanía (colegio, casas, la antigua granja; al final, las mesas del
+    empaquetado), subtítulos en rumano incrustados y agradecimiento a la
+    iglesia de España. Decisión del usuario: **opción A**, tarjeta de vídeo
+    como en 2022/2024, sin código nuevo ni alojarlo en `assets/video`
+    (~60–75 MB, descuadraría el mosaico 4 × 4). Al publicarse (canal de la
+    iglesia o de MGM; el 16/12 no estaba en ninguno de los dos):
+    1. `links: [{ key: 'distribution', url, youtubeId, source, thumb:
+       'zambetul_2026_impartire' }]` en `zambetul_2026`; `source` = el canal
+       que lo publique.
+    2. Miniatura: fotograma a 1080p que elija el usuario (candidatos: el
+       patio con los niños y las cajas, la niña abriendo la caja) →
+       `zambetul_2026_impartire{,-thumb}.webp`, receta de 2022.
+    3. Textos `links.distribution` en `departments.{ro,es}.json`: «Împărțirea
+       cutiilor, în imagini» / «El reparto de las cajas, en imágenes».
+    4. Antes: confirmar con MGM el permiso (niños con nombre y en sus
+       casas). El vídeo dice «o mie de cutiuțe» y la crónica, meta de
+       1.500: no cambiar la cifra sin confirmarla.
 - **Ajutorare «Zâmbetul din Cutie» 2024** (`zambetul_2024`, compacta). Fuentes:
   cartel oficial («Anul 2024 · Bucuria TA», con el logo de AMAE), mensajes de
   la iglesia por WhatsApp y el vídeo del canal Elim Arganda «Pregătirea

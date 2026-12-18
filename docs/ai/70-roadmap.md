@@ -542,6 +542,9 @@ los cuatro anuncios encajan (0,70–1,0 con QR); ocultar un evento lo quita de
 la proyección y repagina; ocultarlos todos retira el bloque; 518 claves en
 ambos idiomas; `npm run check` y `npm run build` en verde.
 
+> **Estado vivo de lo pendiente: `90-pendientes.md`** (cada punto de abajo
+> tiene allí su fila `P-NN`). Esta sección conserva el razonamiento.
+
 ## Pendiente — prioridad alta
 
 1. **Tests de los servicios de proyección.** Hay 23 `.spec.ts` (177 tests,
@@ -569,7 +572,8 @@ ambos idiomas; `npm run check` y `npm run build` en verde.
 
 4. **`angularx-qrcode` arrastra `qrcode` (CommonJS)** y provoca un bailout de
    optimización. Ya está aislado en un chunk `@defer`; evaluar alternativa ESM.
-5. **`npm test` no tiene CI**: añadir un job de build+test a los workflows.
+5. ~~**`npm test` no tiene CI**~~ — hecho: `npm run check` (incluye los tests)
+   corre en `deploy.yml`.
 6. **SEO** — hecho el 14/11/2026: páginas 200 para todas las rutas públicas,
    canónica, `sitemap.xml`, `robots.txt`, JSON-LD `WebSite` + `Church`, títulos
    propios por bloque, favicon de 96 px (`50-build-deploy.md`). Queda:
@@ -590,7 +594,7 @@ ambos idiomas; `npm run check` y `npm run build` en verde.
 ## Pendiente — prioridad baja
 
 8. Rotación manual de la clave de YouTube (hoy restringida por referrer).
-9. Analítica sin cookies (ej. Plausible autoalojado) para saber qué se usa.
+9. ~~Analítica sin cookies~~ — hecho (19/11/2026): GoatCounter, `77-analitica-errores.md`.
 10. Tests e2e de humo (Playwright) sobre las rutas y el modo presentación.
 
 ## Ideas de producto

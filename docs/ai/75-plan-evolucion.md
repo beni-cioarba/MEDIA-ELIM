@@ -1,5 +1,10 @@
 # 75 · Plan de evolución — escalable, rápida, profesional y 100 % responsive
 
+> **HISTÓRICO.** Sustituido por `76-plan-maestro.md` (16/11/2026), que repasa
+> su estado en § 2.9. Lo que aquí figura como pendiente (*zoneless*,
+> prerender, tests) ya está hecho; lo que sigue abierto está en
+> `90-pendientes.md`. No usar este documento para decidir.
+
 > Auditoría completa (sep. 2026) y plan por fases. Es el documento de referencia
 > para las próximas iteraciones: cuando se cierre una fase, se marca aquí y se
 > mueve el detalle a `70-roadmap.md`. Las cifras son medidas reales sobre el

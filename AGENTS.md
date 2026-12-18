@@ -58,12 +58,19 @@ salvo que el usuario lo pida expresamente en esa tarea.
 ## Cómo trabajar aquí (protocolo de contexto)
 
 1. Lee `docs/ai/00-index.md` — es el mapa y cuesta muy poco.
-2. Abre **sólo** el shard que cubra tu tarea.
+2. Abre **sólo** el shard que cubra tu tarea. Si retomas trabajo, o el
+   usuario pregunta «qué falta» / «cómo seguimos», mira antes
+   `docs/ai/90-pendientes.md`: el tablero único de lo que está a medias o a
+   la espera, con el shard donde está el detalle.
 3. Actúa. No explores el árbol completo ni releas ficheros grandes
    (`home.component.scss` tiene ~2.100 líneas: consulta `docs/ai/40-styling.md`
    antes de abrirlo).
 4. Si tu cambio altera arquitectura, contenido o presentación, actualiza el
    shard correspondiente en el mismo commit.
+5. **Al cerrar cada bloque de trabajo**, deja el estado para quien venga
+   detrás (otra sesión u otra IA): lo que quede a medias o a la espera de
+   alguien entra como fila en `docs/ai/90-pendientes.md`; lo que se termine,
+   se quita de allí y pasa a «Cerrados». Reglas del tablero en su cabecera.
 
 | Shard                        | Cuándo                                                    |
 | ---------------------------- | --------------------------------------------------------- |
@@ -91,13 +98,14 @@ salvo que el usuario lo pida expresamente en esa tarea.
 | `docs/ai/50-build-deploy.md` | Build, PWA, GitHub Actions, scripts de datos e imágenes    |
 | `docs/ai/60-conventions.md`  | Convenciones y recetas paso a paso                         |
 | `docs/ai/70-roadmap.md`      | Deuda técnica y mejoras pendientes                         |
+| `docs/ai/90-pendientes.md`   | **Pendientes**: tablero único de lo que falta (a la espera de alguien / listo para hacer), con id `P-NN` y enlace al shard. Leer al retomar trabajo; actualizar al cerrar cada bloque |
 | `docs/ai/76-plan-maestro.md` | **Plan maestro** (auditoría 16/11/2026): fases 0-5, estado de cada una, decisiones |
 | `docs/ai/77-analitica-errores.md` | **Analítica sin cookies y registro de errores**: `core/telemetry`, eventos, qué se envía y qué no |
 | `docs/ai/78-search.md`      | **Buscador de la cabecera**: contrato por módulo (`<x>.search.ts`), receta, privacidad (qué personas NO se indexan), motor, medidas de la cabecera |
 | `docs/ai/79-install.md`     | **Instalar la app**: detector de quién la tiene, censo anónimo, calendario de avisos, icono de cabecera, qué ve cada dispositivo, láminas y manifiesto por idioma (`npm run pwa:install`), hoja de pasos |
 | `docs/ai/80-faq.md`         | **Întrebări frecvente**: `/intrebari-frecvente`, franja de la portada, preguntas de Invitați; receta de una pregunta nueva, datos vivos, pendientes de la iglesia |
 | `docs/ai/81-google.md`      | **Google**: cómo aparece la iglesia (resultado, ficha de Maps), imagen de compartir, datos estructurados, qué falta por hacer fuera del código; título de la ventana de la app instalada |
-| `docs/ai/75-plan-evolucion.md` | **Plan por fases**: carga rápida, proyección legible, web compacta, arquitectura modular, Angular 20/zoneless, CI. Leer antes de empezar cualquier fase |
+| `docs/ai/75-plan-evolucion.md` | **Histórico** (sep. 2026): plan por fases sustituido por `76-plan-maestro.md`. Sólo para arqueología; su estado no es el actual |
 
 Instrucciones automáticas por tipo de fichero (se aplican solas al editar):
 `.github/instructions/*.instructions.md`.

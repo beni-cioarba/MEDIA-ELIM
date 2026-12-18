@@ -136,6 +136,7 @@ src/push/onesignal/           Service worker de OneSignal (ámbito propio `/push
 
 | Petición típica                                     | Fichero(s)                                              |
 | --------------------------------------------------- | ------------------------------------------------------- |
+| «¿Qué falta?» · «¿Cómo seguimos?» · retomar algo de otra sesión | `docs/ai/90-pendientes.md` (tablero único; cada fila enlaza su shard) |
 | «Añade / retira un anuncio (anunț)»                 | `docs/ai/35-announcements.md` → `core/content/announcements.content.ts` |
 | «Proiectul Împreună» · «lectura / vídeo del día del Cult» · «plan 2027» · «proyectar la semana del proyecto» | `docs/ai/32-impreuna.md` → `npm run impreuna:sync` (vídeos; lo hace cada deploy) · `-- --plan --year <año>` (edición nueva) · diapositiva `impreuna` (apagada por defecto desde el 15/11/2026; se enciende en el panel) · tema del ayuno del primer jueves → `IMPREUNA_FASTING_THEMES` · **aviso de las 08:00** (activar OneSignal, probar, `dry-run`) → § 7 |
 | «Página para los que vienen por primera vez» · «QR de bienvenida» · «imprimir el QR» | `docs/ai/33-guests.md` → `/invitati`, `/invitati/qr`, `core/guests.config.ts` |
@@ -185,7 +186,7 @@ src/push/onesignal/           Service worker de OneSignal (ámbito propio `/push
 | «¿Qué logo pongo aquí?» · «Cambia el icono de la app» · «Logo de INEB» | `docs/ai/45-design-system.md` → «Marca» (wordmark `app-brand-logo` / emblema → `npm run pwa:icons` / `app-ineb-logo`; hoja de marca INEB en `shared/ineb-logo/README.md`) |
 | «Pantalla completa de la proyección desde el panel» | Botón «Pantalla completa» del panel (`ProjectionWindowService.toggleFullscreen`, gesto delegado) — `docs/ai/30-presentation.md` |
 | «¿Se ve bien en móvil?» · «Hazlo responsive»        | `scripts/responsive-audit.snippet.js` en 320 · 375 · 768 · 1024 · 1280 — regla en `docs/ai/40-styling.md` → Responsive |
-| «Mejorar rendimiento / carga» · «Nuevo módulo grande» | `docs/ai/76-plan-maestro.md` (auditoría y fases 0-5, con su estado) y `docs/ai/75-plan-evolucion.md` (el plan anterior) |
+| «Mejorar rendimiento / carga» · «Nuevo módulo grande» | `docs/ai/76-plan-maestro.md` (auditoría y fases 0-5, con su estado; `75-plan-evolucion.md` es el plan anterior, sólo histórico) |
 | «Prerender» · «Página sin contenido en el HTML» · «`window is not defined` en el build» | `docs/ai/50-build-deploy.md` → «Prerender»; reglas en `docs/ai/10-architecture.md` → «Código que corre también en Node» |
 | «Analítica» · «Registro de errores» · «Sentry»       | `docs/ai/77-analitica-errores.md` (`core/telemetry`: GoatCounter y Sentry activos; añadir un evento) |
 | «Textos pequeños al proyectar» · «No cabe en la diapositiva» | `docs/ai/30-presentation.md` → «Legibilidad» (escala de cartel: un anuncio = una diapositiva, jerarquía, autoajuste 1–0,7, `webOnly`); `npm run check:projection` |
