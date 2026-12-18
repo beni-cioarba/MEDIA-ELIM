@@ -14,7 +14,7 @@ un versículo. Antes era un PowerPoint; ahora es un módulo:
 | --- | --- |
 | Web `/rugaciune-pentru-familii` | **Feed de semanas**: la en curso arriba y, al bajar, las anteriores (resumen + fichas de cada una), con índice lateral |
 | Web `/rugaciune-pentru-familii/<domingo>` | El mismo feed, colocado en esa semana (enlace para compartir) |
-| `#<id>-<domingo>` sobre esa URL | Salta a la ficha de una familia (botón «Distribuie»). Se sigue aceptando el formato antiguo `#<id>` |
+| `#<id>-<domingo>` sobre esa URL | Salta a la ficha de una familia (icono de enlace de la ficha). Se sigue aceptando el formato antiguo `#<id>` |
 | Proyección, bloque `families` | **Resumen (mosaico de fotos) + una diapositiva por familia**, justo detrás de «Cauzele Bisericii Elim» (orden por defecto: `30-presentation.md`) |
 | `/anunturi` | Tarjeta de acceso encima de los anuncios (`FamilyPrayerTeaserComponent`) |
 | Menú | Program → «Rugăciune pentru familii» (icono `hand-heart`) |
@@ -45,10 +45,18 @@ Pedido del usuario: poder revisar las semanas ya cargadas antes de su domingo.
   («Săptămânile următoare» + contador), con el estilo del archivo plegable
   (`shared/styles/_past-archive.scss`, aquí con el filete abajo). Se pinta
   sólo al abrirlo (`previstasAbiertas`). Cada semana prevista lleva el chip
-  «Programată · Săptămâna N» y la misma plantilla que el feed, **sin
-  «Distribuie»** (su enlace `/<domingo>` no abre nada hasta que le toque:
-  `byDate` sigue sin adelantar semanas); el PDF sí, para revisarlo. No entran
-  en el feed ni en el índice. Fuente: `FamilyPrayerService.upcoming` / `next`.
+  «Programată · Săptămâna N» y la misma plantilla que el feed, **con
+  «Distribuie»** en la semana y en cada ficha, y el PDF. No entran en el feed
+  ni en el índice. Fuente: `FamilyPrayerService.upcoming` / `next`.
+- **Enlace a una prevista** (18/12/2026, pedido del usuario: compartir las
+  familias antes de su domingo). `/<domingo>` de una prevista ya no da «no
+  encontrada»: la página entra con el desplegable **abierto** y salta a la
+  semana; con `#<id>-<domingo>` (también sin `/<domingo>`), a la ficha. Salto
+  directo (no por el índice: las previstas no están en él) y el mismo
+  `asentar`. `byDate` sigue sin adelantar semanas (portada, panel y
+  proyección no cambian); lo decide la página (`esPrevista`,
+  `enlaceAPrevista`). Cuando llega su domingo el enlace sigue valiendo: la
+  semana pasa al feed con las mismas anclas.
 - **Panel de control** (revisión del 19/11/2026): arriba del bloque de
   familias, desplegable cerrado «Familii din săptămâna următoare · 22–28 nov.
   (5)», con el mismo estilo que el de semanas anteriores (filete abajo).
@@ -62,6 +70,28 @@ Pedido del usuario: poder revisar las semanas ya cargadas antes de su domingo.
   (`…families.next`) y **caduca a medianoche**, como las familias
   anteriores: un domingo no puede quedarse proyectando la semana que no es.
   «Restablecer» también lo apaga.
+
+## Enlace discreto por familia (18/12/2026)
+
+Pedido del usuario: un enlace por ficha «que no destaque casi nada», o un
+perfil por familia. Se aplica la opción del enlace (`family-link/`,
+`app-family-link`), en lugar de la barra «Distribuie» del pie de cada ficha
+(el «Distribuie» de la semana se queda):
+- Icono de enlace sin texto en la esquina superior derecha del panel, al
+  35 % de opacidad; 75 % al pasar por la ficha, entero sobre el icono o con
+  el foco; en táctil, 55 % fijo. Estilos en la hoja global de la ficha
+  (§ Enlace discreto); el apellido reserva 1,75 rem a su derecha.
+- Es un `<a href>` real (copiar dirección, abrir en pestaña). Clic: en
+  táctil con `navigator.share`, la hoja del sistema; si no, copia (API del
+  portapapeles o, si la deniegan, `execCommand`) y muestra «Link copiat» a la
+  izquierda del icono 1,8 s. Sin portapapeles, deja el ancla en la barra de
+  direcciones (sin recargar). El enlace lleva `?lang=` como «Distribuie».
+- También en las semanas previstas (ver arriba: su enlace ya abre).
+- **Perfil por familia** (`…/familia/<id>`): descartado por ahora. Cada
+  familia sale una vez por rotación (la ficha ya es todo su contenido),
+  serían páginas `noindex` con menores y el apellido no se liga a `PersonId`
+  (`83-person-links.md`). Si la rotación empieza a repetir familias, basta un
+  enlace fijo que redirija a su ficha más reciente.
 
 ## Feed de semanas, carga progresiva e índice (30/09/2026)
 
@@ -375,6 +405,7 @@ convierte en rutas de Windows); por eso el `base href` se lee de la compilación
 | `features/family-prayer/family-summary/` | Resumen web (mosaico enlazado) |
 | `features/family-prayer/family-collage/` | Resumen proyectado: filas de igual altura + lista (`even-rows-layout.ts`, función pura) |
 | `features/family-prayer/family-card/` | Ficha (web + proyección, hoja global) |
+| `features/family-prayer/family-link/` | Enlace discreto de cada ficha (copiar / compartir) |
 | `features/family-prayer/family-photo/` | Foto entera + fondo difuminado / monograma |
 | `features/family-prayer/family-prayer-teaser/` | Acceso desde `/anunturi` |
 | `features/stage/blocks/family-block/` | Bloque del escenario (resumen o ficha según la diapositiva) |

@@ -343,6 +343,9 @@
     "app_reset": "Ya la tengo"
   },
   "family_prayer": {
+    "link_aria": "Enlace a la familia {{name}}",
+    "link_title": "Copiar el enlace de esta familia",
+    "link_copied": "Enlace copiado",
     "title": "Oración por las familias",
     "eyebrow": "Programa",
     "lead": "Cada semana oramos, por turnos, por algunas familias de la iglesia. Aquí están las familias de la semana y sus motivos de oración.",

@@ -343,6 +343,9 @@
     "app_reset": "Am instalat-o"
   },
   "family_prayer": {
+    "link_aria": "Linkul către familia {{name}}",
+    "link_title": "Copiază linkul acestei familii",
+    "link_copied": "Link copiat",
     "title": "Rugăciune pentru familii",
     "eyebrow": "Program",
     "lead": "În fiecare săptămână ne rugăm, pe rând, pentru câteva familii din biserică. Aici găsești familiile săptămânii, cu motivele lor de rugăciune.",

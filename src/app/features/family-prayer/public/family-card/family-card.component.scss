@@ -813,3 +813,104 @@ app-family-card {
     }
   }
 }
+
+// ---- Enlace discreto a la ficha (web) ---------------------------------------
+// `app-family-link` (18/12/2026): un icono sin texto en la esquina superior
+// derecha del panel, casi invisible; se aviva al pasar por la ficha o con el
+// foco. En táctil (sin «pasar por encima») queda tenue fijo. Sustituye a la
+// barra «Distribuie» del pie. Sólo web: la proyección no proyecta contenido.
+.fcard--web .fcard__panel {
+  position: relative;
+}
+
+// Reserva para que un apellido largo no pase por debajo del icono.
+.fcard--web .fcard__id {
+  padding-inline-end: 1.75rem;
+}
+
+.flink {
+  position: absolute;
+  top: var(--sp-3);
+  right: var(--sp-3);
+  display: flex;
+  align-items: center;
+  flex-direction: row-reverse;
+  gap: var(--sp-2);
+}
+
+.flink__a {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 999px;
+  color: var(--c-muted);
+  opacity: 0.35;
+  transition:
+    opacity 0.2s ease,
+    color 0.2s ease,
+    background-color 0.2s ease;
+
+  &:hover {
+    opacity: 1;
+    color: var(--c-primary);
+    background: color-mix(in srgb, var(--c-primary) 7%, transparent);
+  }
+
+  &:focus-visible {
+    opacity: 1;
+    color: var(--c-primary);
+    outline: 2px solid var(--c-gold-deep);
+    outline-offset: 2px;
+  }
+}
+
+@media (hover: hover) {
+  .fcard--web:hover .flink__a {
+    opacity: 0.75;
+  }
+}
+
+@media (hover: none) {
+  .flink__a {
+    opacity: 0.55;
+  }
+}
+
+.flink__icon {
+  width: 1.05rem;
+  height: 1.05rem;
+}
+
+// «Link copiat»: aparece a la izquierda del icono y se va solo.
+.flink__toast {
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  background: var(--c-primary);
+  color: #fff;
+  font-size: var(--fs-xs, 0.75rem);
+  font-weight: 600;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateX(4px);
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+  pointer-events: none;
+
+  &:empty {
+    padding: 0;
+  }
+}
+
+.flink__toast--on {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flink__a,
+  .flink__toast {
+    transition: none;
+  }
+}

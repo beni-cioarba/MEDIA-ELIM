@@ -29,6 +29,7 @@ import { PageSectionComponent } from '../../shared/page-section/page-section.com
 import { ShareButtonComponent } from '../../shared/share-button/share-button.component';
 import { IconComponent } from '../../shared/icon/icon.component';
 import { FamilyCardComponent } from './public/family-card/family-card.component';
+import { FamilyLinkComponent } from './family-link/family-link.component';
 import { FamilyPdfComponent } from './family-pdf/family-pdf.component';
 import { FamilySummaryComponent } from './family-summary/family-summary.component';
 
@@ -81,6 +82,7 @@ const ANCLA_SEMANA = 'saptamana-';
     DocTocComponent,
     NearViewportDirective,
     FamilyCardComponent,
+    FamilyLinkComponent,
     FamilySummaryComponent,
     FamilyPdfComponent,
   ],
@@ -101,11 +103,19 @@ export class FamilyPrayerComponent {
   /** Todas las semanas publicadas: la actual y, debajo, las anteriores. */
   protected readonly weeks = this.prayer.feed;
 
-  /** La URL pide una semana que no existe (o que aún no se ha publicado). */
+  /**
+   * La URL pide una semana que no existe. Una semana prevista sí existe: su
+   * enlace abre «Săptămânile următoare» y lleva a ella (se comparte antes de
+   * su domingo para que las familias la vean).
+   */
   protected readonly notFound = computed<boolean>(() => {
     const date = this.requested();
-    return date !== null && this.prayer.byDate(date) === null;
+    return date !== null && this.prayer.byDate(date) === null && !this.esPrevista(date);
   });
+
+  private esPrevista(date: string): boolean {
+    return this.prayer.upcoming().some((w) => w.presentedOn === date);
+  }
 
   /**
    * Semanas ya pintadas. Empieza con la primera (lo que se ve al entrar) y
@@ -137,11 +147,27 @@ export class FamilyPrayerComponent {
    */
   protected readonly previstas = this.prayer.upcoming;
 
-  /** Se pintan al abrir el desplegable por primera vez (y no se despintan). */
-  protected readonly previstasAbiertas = signal(false);
+  /**
+   * Se pintan al abrir el desplegable por primera vez (y no se despintan).
+   * Un enlace a una semana prevista (o a una de sus familias) lo abre ya.
+   */
+  protected readonly previstasAbiertas = signal(this.enlaceAPrevista());
 
   protected alAlternarPrevistas(event: Event): void {
     if ((event.target as HTMLDetailsElement).open) this.previstasAbiertas.set(true);
+  }
+
+  /** La URL de entrada lleva a una semana prevista o a una de sus familias. */
+  private enlaceAPrevista(): boolean {
+    const week = this.route.snapshot.paramMap.get('week');
+    const hash = decodeURIComponent(location.hash.replace(/^#/, ''));
+    return this.prayer
+      .upcoming()
+      .some(
+        (w) =>
+          w.presentedOn === week ||
+          (!!hash && w.families.some((f) => f.anchor === hash)),
+      );
   }
 
   // ── Índice ─────────────────────────────────────────────────────────
@@ -152,7 +178,7 @@ export class FamilyPrayerComponent {
   /** Ancla (de semana o de familia) → domingo de su semana. */
   private readonly semanaDeAncla = computed(() => {
     const mapa = new Map<string, string>();
-    for (const week of this.weeks()) {
+    for (const week of [...this.previstas(), ...this.weeks()]) {
       mapa.set(this.weekAnchor(week), week.presentedOn);
       for (const family of week.families) mapa.set(family.anchor, week.presentedOn);
     }
@@ -341,7 +367,8 @@ export class FamilyPrayerComponent {
       // Una macrotarea: llega después de que Angular pinte la semana.
       setTimeout(() => {
         const toc = this.toc();
-        if (toc) toc.irA(destino);
+        // Las previstas no están en el índice: salto directo.
+        if (toc && !this.esAnclaPrevista(destino)) toc.irA(destino);
         else document.getElementById(destino)?.scrollIntoView({ behavior: 'instant' });
         this.asentar(destino, destroyRef);
       });
@@ -378,11 +405,21 @@ export class FamilyPrayerComponent {
     destroyRef.onDestroy(soltar);
   }
 
+  private esAnclaPrevista(ancla: string): boolean {
+    const semana = this.semanaDeAncla().get(ancla);
+    return !!semana && this.esPrevista(semana);
+  }
+
   /** Ancla a la que lleva la URL de entrada, o `null` si es arriba del todo. */
   private destinoDelEnlace(): string | null {
     const hash = decodeURIComponent(location.hash.replace(/^#/, ''));
     const anclas = this.semanaDeAncla();
     if (hash && anclas.has(hash)) return hash;
+
+    const prevista = this.previstas().find((w) => w.presentedOn === this.requested());
+    if (prevista) {
+      return prevista.families.find((f) => f.id === hash)?.anchor ?? this.weekAnchor(prevista);
+    }
 
     const week = this.weeks().find((w) => w.presentedOn === this.requested());
     if (!week) return null;

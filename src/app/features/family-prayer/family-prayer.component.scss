@@ -280,14 +280,6 @@
   gap: var(--sp-2);
 }
 
-.fp__actions {
-  display: flex;
-  justify-content: flex-start;
-  margin-top: auto;
-  padding-top: var(--sp-4);
-  border-top: 1px solid var(--c-hairline);
-}
-
 /* --- Sin semana vigente: aviso encima de las anteriores ---------------- */
 
 .fp__notice {

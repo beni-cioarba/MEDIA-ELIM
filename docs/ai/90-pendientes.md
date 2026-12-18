@@ -74,6 +74,10 @@ Tableros propios de un área (no se duplican aquí): **Predici** →
 
 ## Cerrados
 
+- 18/12/2026 · P-32 · Enlace por familia: icono discreto en la esquina de
+  cada ficha (copia / comparte) en lugar de «Distribuie», también en semanas
+  previstas, cuyo enlace ya abre «Săptămânile următoare». Perfil por familia
+  descartado por ahora → `36-family-prayer.md` § Enlace discreto por familia.
 - 17/12/2026 · Inventario inicial: ya estaban hechos y los shards antiguos aún
   los daban por pendientes → *zoneless* y prerender de rutas públicas (fase 5,
   `76-plan-maestro.md`), tests en CI (`npm run check` en `deploy.yml`) y
