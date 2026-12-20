@@ -484,6 +484,46 @@ export const ANNOUNCEMENTS: readonly Announcement[] = [
     expiresOn: '2026-12-19',
   },
   /*
+   * Semana de intercesión por las hermanas viudas y por las familias donde
+   * sólo uno de los esposos es creyente (20/12 → 26/12).
+   *
+   * Erratas del original: rugaciunea→rugăciune, «le intareasca sa la
+   * dea»→«să le întărească, să le dea», «ca,Domnul»→«ca Domnul»,
+   * famili→familii, sin diacríticos en varias palabras. Dos grupos, dos
+   * columnas: lo que se pide para las viudas y, en `highlight`, lo que se
+   * pide para esas familias; la última frase («Domnul să asculte…»), al pie.
+   * «Le aducem pe toate» del `lead` recoge a los dos grupos (femenino
+   * plural: surorile, familiile). Sin versículo: no venía en el aviso.
+   */
+  {
+    id: 'mijlocire_vaduve_familii',
+    title: 'Săptămână de rugăciune pentru surorile văduve și familii',
+    lead: 'În săptămâna în care intrăm le aducem pe toate înaintea Domnului în rugăciune.',
+    sections: [
+      {
+        heading: 'Surorile văduve din biserică',
+        kind: 'list',
+        items: [
+          { label: 'Domnul să le întărească' },
+          { label: 'Să le dea putere' },
+          { label: 'Multă binecuvântare' },
+        ],
+      },
+      {
+        heading: 'Familiile unde doar soțul sau soția sunt credincioși',
+        kind: 'list',
+        highlight: true,
+        items: [
+          { label: 'Domnul să aducă mântuire' },
+          { label: 'Să aducă pace în aceste familii' },
+        ],
+      },
+    ],
+    footnote: 'Domnul să asculte rugăciunea și să reverse îndurare peste fiecare familie.',
+    publishedOn: '2026-12-20',
+    expiresOn: '2026-12-26',
+  },
+  /*
    * Lanzamiento de Proiectul Împreună en la web (`/impreuna`,
    * docs/ai/32-impreuna.md). Redactado por la IA a petición del usuario
    * (11/11/2026), no llegó como aviso en bruto: revisar el tono antes de

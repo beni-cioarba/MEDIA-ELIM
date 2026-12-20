@@ -80,7 +80,9 @@ perfil por familia. Se aplica la opción del enlace (`family-link/`,
 - Icono de enlace sin texto en la esquina superior derecha del panel, al
   35 % de opacidad; 75 % al pasar por la ficha, entero sobre el icono o con
   el foco; en táctil, 55 % fijo. Estilos en la hoja global de la ficha
-  (§ Enlace discreto); el apellido reserva 1,75 rem a su derecha.
+  (§ Enlace discreto), sólo con tokens; círculo de 32 px con área táctil de
+  44 (`tap-target`) y `focus-ring`; el apellido reserva `--sp-6` a su
+  derecha. Excluido de la regla `flow-root` de «revista».
 - Es un `<a href>` real (copiar dirección, abrir en pestaña). Clic: en
   táctil con `navigator.share`, la hoja del sistema; si no, copia (API del
   portapapeles o, si la deniegan, `execCommand`) y muestra «Link copiat» a la
@@ -205,7 +207,8 @@ a ~480 px, ampliada. `sizes` sale de la maquetación (`FamilyCardComponent.sizes
   así una familia con poco texto no sale con una foto la mitad de grande que
   las demás. Y la vertical no pasa de min(36 rem, 75 vh) sólo por cumplir el
   mínimo. Se recalcula al cambiar el ancho, al cargar las fuentes y al
-  entrar/salir de proyección. Barra de compartir anclada al pie (columnas flex).
+  entrar/salir de proyección. El enlace de la ficha va en la esquina superior
+  derecha del panel (§ Enlace discreto por familia).
 - **Formato automático ≥ lg** (29/09/2026, noche) — tres formatos:
   · **Al lado** (arriba): vertical, cuadrada o apaisada suave.
   · **Banda** (`fcard--banner`, en plantilla: `frameRatio ≥ 1,45`): foto arriba

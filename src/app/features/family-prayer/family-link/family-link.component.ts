@@ -1,7 +1,11 @@
 import { ChangeDetectionStrategy, Component, DestroyRef, inject, input, signal } from '@angular/core';
 import { TranslatePipe } from '@ngx-translate/core';
+import { IconComponent } from '../../../shared/icon/icon.component';
 import { LanguageService } from '../../../core/services/language.service';
 import { withShareLang } from '../../../core/util/share-lang';
+
+/** Cuánto se ve «Link copiat» tras copiar. */
+const COPIED_MS = 1_800;
 
 /**
  * Enlace discreto a la ficha de una familia (18/12/2026, pedido del usuario:
@@ -19,7 +23,7 @@ import { withShareLang } from '../../../core/util/share-lang';
 @Component({
   selector: 'app-family-link',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [TranslatePipe],
+  imports: [TranslatePipe, IconComponent],
   host: { class: 'flink' },
   template: `
     <a
@@ -29,16 +33,7 @@ import { withShareLang } from '../../../core/util/share-lang';
       [title]="'family_prayer.link_title' | translate"
       (click)="onClick($event)"
     >
-      <svg class="flink__icon" viewBox="0 0 24 24" aria-hidden="true">
-        <path
-          d="M10 13.5a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1.2 1.2M14 10.5a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1.2-1.2"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.8"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-        />
-      </svg>
+      <app-icon class="flink__icon" name="link" />
     </a>
     <span class="flink__toast" [class.flink__toast--on]="copied()" role="status" aria-live="polite">
       @if (copied()) {
@@ -94,7 +89,7 @@ export class FamilyLinkComponent {
     }
     this.copied.set(true);
     clearTimeout(this.timer);
-    this.timer = setTimeout(() => this.copied.set(false), 1800);
+    this.timer = setTimeout(() => this.copied.set(false), COPIED_MS);
   }
 }
 

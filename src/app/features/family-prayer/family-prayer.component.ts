@@ -157,10 +157,14 @@ export class FamilyPrayerComponent {
     if ((event.target as HTMLDetailsElement).open) this.previstasAbiertas.set(true);
   }
 
-  /** La URL de entrada lleva a una semana prevista o a una de sus familias. */
+  /**
+   * La URL de entrada lleva a una semana prevista o a una de sus familias.
+   * Lee la ruta (no `location`): corre al crear la página, también en el
+   * prerenderizado, donde no hay `location`.
+   */
   private enlaceAPrevista(): boolean {
     const week = this.route.snapshot.paramMap.get('week');
-    const hash = decodeURIComponent(location.hash.replace(/^#/, ''));
+    const hash = this.route.snapshot.fragment ?? '';
     return this.prayer
       .upcoming()
       .some(

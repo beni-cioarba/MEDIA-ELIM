@@ -296,8 +296,9 @@ app-family-card {
     flex-direction: column;
   }
 
-  // Panel, cuerpo y texto en columnas flexibles que llenan el alto: así la
-  // barra de compartir (`margin-top: auto`) cae siempre al pie de la ficha.
+  // Panel, cuerpo y texto en columnas flexibles que llenan el alto (lo que
+  // se proyecte al final del texto cae al pie de la ficha con `margin-top:
+  // auto`; el enlace de la ficha no: va absoluto en la esquina).
   .fcard--web:not(.fcard--banner, .fcard--wrap) {
     .fcard__panel-inner,
     .fcard__body,
@@ -455,11 +456,12 @@ app-family-card {
       max-width: none;
     }
 
-    // Piezas con filete (cita, barra de compartir): `flow-root` las encaja
-    // enteras al lado de la foto o debajo; como bloque normal su filete
-    // pasaba por debajo de la foto y asomaba cortado.
+    // Piezas con filete (cita): `flow-root` las encaja enteras al lado de la
+    // foto o debajo; como bloque normal su filete pasaba por debajo de la
+    // foto y asomaba cortado. El enlace de la ficha (`.flink`) se excluye:
+    // va absoluto y es flex (icono + aviso).
     .fcard__verse,
-    .fcard__inner > :not(p, figure) {
+    .fcard__inner > :not(p, figure, .flink) {
       display: flow-root;
     }
   }
@@ -486,7 +488,7 @@ app-family-card {
     align-items: start;
   }
 
-  // El cuerpo llena su celda: la barra de compartir sigue cayendo al pie.
+  // El cuerpo llena su celda (lo proyectado al final cae al pie).
   .fcard.fcard--web:not(.fcard--wrap) .fcard__body {
     align-self: stretch;
   }
@@ -825,7 +827,7 @@ app-family-card {
 
 // Reserva para que un apellido largo no pase por debajo del icono.
 .fcard--web .fcard__id {
-  padding-inline-end: 1.75rem;
+  padding-inline-end: var(--sp-6);
 }
 
 .flink {
@@ -833,40 +835,42 @@ app-family-card {
   top: var(--sp-3);
   right: var(--sp-3);
   display: flex;
-  align-items: center;
   flex-direction: row-reverse;
+  align-items: center;
   gap: var(--sp-2);
 }
 
+// Círculo visible de 32 px; el área táctil llega a 44 (`tap-target`).
 .flink__a {
+  @include tap-target;
+  @include focus-ring;
   display: grid;
   place-items: center;
-  width: 2rem;
-  height: 2rem;
-  border-radius: 999px;
+  width: var(--sp-8);
+  height: var(--sp-8);
+  border-radius: var(--r-pill);
+  font-size: var(--fs-body);
   color: var(--c-muted);
   opacity: 0.35;
   transition:
-    opacity 0.2s ease,
-    color 0.2s ease,
-    background-color 0.2s ease;
+    opacity var(--mo-fast) var(--ea-standard),
+    color var(--mo-fast) var(--ea-standard),
+    background-color var(--mo-fast) var(--ea-standard);
 
-  &:hover {
+  &:hover,
+  &:focus-visible {
     opacity: 1;
     color: var(--c-primary);
     background: color-mix(in srgb, var(--c-primary) 7%, transparent);
   }
 
-  &:focus-visible {
-    opacity: 1;
-    color: var(--c-primary);
-    outline: 2px solid var(--c-gold-deep);
-    outline-offset: 2px;
+  &:active {
+    background: color-mix(in srgb, var(--c-primary) 12%, transparent);
   }
 }
 
 @media (hover: hover) {
-  .fcard--web:hover .flink__a {
+  .fcard--web:hover .flink__a:not(:hover) {
     opacity: 0.75;
   }
 }
@@ -877,26 +881,21 @@ app-family-card {
   }
 }
 
-.flink__icon {
-  width: 1.05rem;
-  height: 1.05rem;
-}
-
 // «Link copiat»: aparece a la izquierda del icono y se va solo.
 .flink__toast {
-  padding: 0.25rem 0.6rem;
-  border-radius: 999px;
+  padding: var(--sp-1) var(--sp-3);
+  border-radius: var(--r-pill);
   background: var(--c-primary);
-  color: #fff;
-  font-size: var(--fs-xs, 0.75rem);
+  color: var(--c-on-primary);
+  font-size: var(--fs-xs);
   font-weight: 600;
   white-space: nowrap;
   opacity: 0;
-  transform: translateX(4px);
-  transition:
-    opacity 0.2s ease,
-    transform 0.2s ease;
+  translate: var(--sp-1) 0;
   pointer-events: none;
+  transition:
+    opacity var(--mo-fast) var(--ea-standard),
+    translate var(--mo-fast) var(--ea-standard);
 
   &:empty {
     padding: 0;
@@ -905,10 +904,10 @@ app-family-card {
 
 .flink__toast--on {
   opacity: 1;
-  transform: none;
+  translate: 0 0;
 }
 
-@media (prefers-reduced-motion: reduce) {
+@include motion-reduce {
   .flink__a,
   .flink__toast {
     transition: none;
