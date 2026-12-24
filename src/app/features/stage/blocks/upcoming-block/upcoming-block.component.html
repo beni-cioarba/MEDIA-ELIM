@@ -81,7 +81,7 @@
                       } @else if (c.ev.daysLeft === 1) {
                         {{ 'upcoming.tomorrow' | translate }}
                       } @else {
-                        {{ 'upcoming.in_days' | translate: { n: c.ev.daysLeft } }}
+                        {{ 'upcoming.in_days' | plural: c.ev.daysLeft | translate: { n: c.ev.daysLeft } }}
                       }
                     </span>
                     <div class="ev-row__actions">
@@ -248,7 +248,7 @@
              evento de la semana; los demás, «Peste N zile» en una línea. -->
         <div class="ev-panel__count">
           <span class="ev-panel__in">
-            {{ daysAway === 1 ? ('upcoming.tomorrow' | translate) : ('upcoming.in_days_pj' | translate: { n: daysAway }) }}
+            {{ daysAway === 1 ? ('upcoming.tomorrow' | translate) : ('upcoming.in_days_pj' | plural: daysAway | translate: { n: daysAway }) }}
           </span>
         </div>
       } @else if (countdowns().get(f.ev.id); as c) {
@@ -263,7 +263,7 @@
             <span class="ev-panel__label">{{ 'upcoming.starts_in' | translate }}</span>
             <span class="u-sr-only">
               @if (c.days > 0) {
-                {{ c.days }} {{ 'upcoming.unit_days' | translate }},
+                {{ c.days }} {{ 'upcoming.unit_days' | plural: c.days | translate }},
               }
               {{ c.hours }} {{ 'upcoming.unit_hours' | translate }},
               {{ c.minutes }} {{ 'upcoming.unit_minutes' | translate }}
@@ -272,7 +272,7 @@
               <!-- El mismo día, «0 días» sobra: horas y minutos. -->
               @if (c.days > 0) {
                 <span class="ev-timer__seg">
-                  <b>{{ c.days }}</b><small>{{ 'upcoming.unit_days' | translate }}</small>
+                  <b>{{ c.days }}</b><small>{{ 'upcoming.unit_days' | plural: c.days | translate }}</small>
                 </span>
               }
               <span class="ev-timer__seg">

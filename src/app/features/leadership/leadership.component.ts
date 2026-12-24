@@ -35,6 +35,7 @@ import { ViewableDirective } from '../../shared/viewer/viewable.directive';
 import { ViewerDocument } from '../../shared/viewer/core/viewer-document.model';
 import { PersonAvatarComponent } from './public/person-avatar.component';
 import { IconComponent } from '../../shared/icon/icon.component';
+import { PluralPipe } from '../../shared/plural.pipe';
 
 /** Vista del directorio: por departamentos (índice) o por personas (tarjetas). */
 type DirectoryView = 'areas' | 'people';
@@ -60,7 +61,7 @@ type DirectoryView = 'areas' | 'people';
 @Component({
   selector: 'app-leadership',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [RouterLink, TranslatePipe, IconComponent, PersonAvatarComponent, HighlightPipe, ViewableDirective],
+  imports: [RouterLink, TranslatePipe, PluralPipe, IconComponent, PersonAvatarComponent, HighlightPipe, ViewableDirective],
   templateUrl: './leadership.component.html',
   styleUrl: './leadership.component.scss',
   host: { '(document:keydown)': 'onShortcut($event)' },

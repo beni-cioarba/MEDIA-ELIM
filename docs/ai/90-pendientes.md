@@ -5,7 +5,7 @@
 > asunto vive en el shard que se enlaza; aquí sólo qué falta, a qué se espera y
 > en qué estado está. Si la sesión se corta, otra (u otra IA) sigue desde aquí.
 >
-> Última revisión completa: 17/12/2026 (inventario de los 24 shards).
+> Última revisión completa: 23/12/2026 (auditoría `84-auditoria-2026-12.md`).
 
 ## Reglas del tablero
 
@@ -39,7 +39,7 @@ Estados: `·` pendiente · `…` en curso · `⛔` bloqueado (espera a alguien) 
 | P-03 | Departamente · Tineret | Viernes 18/12: el calendario dice sólo «TEMA CRACIUN» (publicado como «Seară de Crăciun») | Tineret | ⛔ | `39-departments.md` § Programa de temas |
 | P-04 | Departamente | Textos de todos los departamentos y crónicas, provisionales: que cada uno revise los suyos | Cada departamento | ⛔ | `39-departments.md` (TODO(iglesia)) |
 | P-05 | Legal | NIF y nº de registro de la iglesia | Iglesia | ⛔ | `76-plan-maestro.md` § Página legal · `core/legal.config.ts` |
-| P-06 | Contenido | `foundedYear: 2000` sin confirmar (`church.config.ts`) | Iglesia | ⛔ | `70-roadmap.md` § prioridad alta |
+| P-06 | Contenido | Confirmar la fecha de fundación (`foundedYear: 2001`, deducido del 25.º aniversario del 18/10/2026) | Iglesia | ⛔ | `church.config.ts` · P-36 |
 | P-07 | Contenido | ¿Programa semanal en rumano también en la interfaz en español («Vineri · Seară de tineret»)? Decisión de contenido, no fallo | Usuario | ⛔ | `70-roadmap.md` § «Pendiente detectado» |
 | P-08 | Invitați | Mensaje de bienvenida del pastor (no se escribe en su nombre); Wi-Fi y punto de bienvenida | Iglesia | ⛔ | `33-guests.md` § Pendiente de la iglesia |
 | P-09 | FAQ | Bodas y funerales, presentación de niños, membresía, Wi-Fi, consejería, transporte, edades del programa de niños | Iglesia | ⛔ | `80-faq.md` § Pendiente de la iglesia |
@@ -50,23 +50,30 @@ Estados: `·` pendiente · `…` en curso · `⛔` bloqueado (espera a alguien) 
 | P-14 | Errores y analítica | Secreto `SENTRY_AUTH_TOKEN` en GitHub (sin él, errores minificados); activar *Prevent Storing of IP Addresses*; decidir quién recibe los avisos; verificar el correo de GoatCounter | Usuario | ⛔ | `77-analitica-errores.md` § 5 |
 | P-15 | Proiectul Împreună | Amintire zilnică 08:00: desplegar y probar en un móvil | Usuario (con el móvil) | ⛔ | `32-impreuna.md` § 7.4 |
 | P-16 | Proyección | Comprobar en el templo, un domingo, el primer arranque de la proyección (los bloques ya no van en el mismo chunk) | Usuario (en el templo) | ⛔ | `76-plan-maestro.md` § Fase 4 |
+| P-33 | Citirea Bibliei | **Termina el 26/12/2026**: Excel del plan nuevo. La web ya avisa sola de que ha terminado | Usuario (avisará cuando lo tenga) | ⛔ | `20-content-i18n.md` § Actualizar el plan de lectura bíblica |
+| P-34 | Proiectul Împreună | **Termina el 31/12/2026**: edición 2027. Buscado el 23/12: aún no hay plan publicado. La web ya enseña el cierre. Volver a mirar proiectulimpreuna.ro a primeros de enero | Cultul Penticostal | ⛔ | `32-impreuna.md` § Edición nueva |
+| P-35 | Programa | Horario del 31/12 y del 01/01 (el 1 la web anuncia «Seară de tineret» a las 20:30) y viernes de tineret hasta el 15/01. Faltan los temas del 25/12 (Ionel Sidor) y del 27/12 seara (Ilie Petrescu), y confirmar el título del 24/12 (Samuel Bogdan). Hecho: cultos del 24, 25 y 27/12 | Usuario | ⛔ | `20-content-i18n.md` § Añadir un evento futuro (`replacesProgram`) |
+| P-38 | Contact | Clave de Web3Forms (`contact.form.accessKey`). Sin ella el formulario no se enseña; al ponerla, vuelve solo | Usuario (avisará cuando la tenga) | ⛔ | `20-content-i18n.md` § `church.config.ts` |
 
 ## Listo para hacer (depende sólo del código)
 
 | Id | Área | Qué falta | Est. | Detalle |
 | --- | --- | --- | --- | --- |
 | P-20 | Cine suntem | `about.es.json` dice «Una sonrisa en una caja»; el nombre en español es «Sonrisa en una caja» (como el cartel y Ajutorare) | · | `39-departments.md` § Auditoría de Ajutorare |
-| P-21 | SEO / prerender | Páginas estáticas de las URL con datos (`/anunturi/<id>`, `/conducere/<persona>`, `/impreuna/ziua/<n>`, cada predicación): hoy 404 (los enlaces profundos abren, pero con estado 404) | · | `76-plan-maestro.md` § Fase 5 · `70-roadmap.md` § 6 · `50-build-deploy.md` § Enlaces profundos · `82-predici.md` § Pendiente |
+| P-21 | SEO / prerender | Las páginas con datos (anuncios, perfiles, días de Împreună, predicaciones) ya responden 200 (529), pero su HTML llega sin contenido: prerender al menos de predicaciones y perfiles | · | `84-auditoria-2026-12.md` § Fase 4 · `50-build-deploy.md` § Enlaces profundos |
 | P-22 | SEO | JSON-LD `Event` de eventos y programa semanal; URL propia para el español (`/es/…` + `hreflang`) | · | `70-roadmap.md` § 6 · `81-google.md` |
-| P-23 | Calidad | Tests de los servicios de proyección (`ScheduleService`, `PresentationBlocksService`, `CarouselService`, `UiStore`) | · | `70-roadmap.md` § prioridad alta 1 |
+| P-23 | Calidad | Tests de `PresentationSyncService`, `CalendarService`, `BibleReadingService`, `youtube-title` y `UiStore` (`Schedule`, `PresentationBlocks` y `Carousel` ya tienen) | · | `84-auditoria-2026-12.md` § Fase 5 |
 | P-24 | Estilos | Partir `stage.component.scss` (1.121 líneas el 17/12/2026; ya dentro del presupuesto tras la fase 4) en parciales por bloque, con la proyección delante | ? | `70-roadmap.md` § prioridad alta 3 · `76-plan-maestro.md` § Fase 4 |
-| P-25 | Arquitectura | Fase 4 · arquitectura modular: sin empezar; en una rama propia con el árbol limpio | · | `76-plan-maestro.md` § 2.9 y § 4 |
 | P-26 | Rendimiento | `angularx-qrcode` arrastra `qrcode` (CommonJS): evaluar alternativa ESM | · | `70-roadmap.md` § 4 |
 | P-27 | Imágenes | Galería y hero con una sola resolución: revisar qué queda tras los `srcset` de la portada | ? | `70-roadmap.md` § 7 |
 | P-28 | Departamente | Mosaico de ANCORAT y Tabăra (con vídeo lateral): apaisadas en tira de 339 × 111. Sólo si el usuario lo quiere | ? | `39-departments.md` § Proporciones del mosaico |
 | P-29 | Diseño | Migración de pantallas a primitivas `ui-*`: sólo cuando el usuario pida seguir la guía (`AGENTS.md`) | ? | `47-design-language.md` § Pendiente |
-| P-30 | Baja | Rotación manual de la clave de YouTube; e2e de humo con Playwright | · | `70-roadmap.md` § prioridad baja |
+| P-30 | Baja | Rotación manual de la clave de YouTube | · | `70-roadmap.md` § prioridad baja |
 | P-31 | Otro repo (ADM-TINERET) | El pie enlaza `/admin` contra su regla 7; `og:url`/`og:image` a la URL antigua de GitHub Pages | · | `39-departments.md` § Auditoría de ADM-TINERET |
+| P-42 | Rendimiento | Salto visual al arrancar en `/media/*` (CLS 0,338 en `/media/program`) | · | `84-auditoria-2026-12.md` § Fase 3 |
+| P-43 | Rendimiento | Precarga de la foto de portada en páginas que no la usan; 1 MB de fotos de familias en la portada sin scroll | · | `84-auditoria-2026-12.md` § Fase 3 |
+| P-44 | Accesibilidad | Salto `h1 → h3` en Cauze, contrastes (confesión de fe, panel) y botón flotante sobre «Vezi tot» | · | `84-auditoria-2026-12.md` § Fase 4 |
+| P-45 | Mantenimiento | Vídeos propios a YouTube (126 MB en la web, repositorio en 485 MB) y dependencias (9 avisos de `npm audit`) | · | `84-auditoria-2026-12.md` § Fase 5 |
 
 Tableros propios de un área (no se duplican aquí): **Predici** →
 `82-predici-seguimiento.md` (programas pedidos y su paso; los que tienen `·` en
@@ -74,6 +81,17 @@ Tableros propios de un área (no se duplican aquí): **Predici** →
 
 ## Cerrados
 
+- 23/12/2026 · P-46 · Predici: publicados los tres îndemnuri del 13 y 20/12 cuyo
+  orador faltaba por identificar.
+- 23/12/2026 · P-36 · Años de la iglesia: años cumplidos desde el 18 de octubre
+  (`yearsSince`, `church.config.ts` → `anniversary`).
+- 23/12/2026 · P-37 · `check:content` avisa cuando a un plan le quedan 30 días o
+  menos, y si las familias se quedan sin semana siguiente (3 días o menos).
+- 23/12/2026 · P-39 · Cuenta atrás: `splitCountdown` (`core/util/countdown.ts`).
+- 23/12/2026 · P-40 · Plurales: pipe `plural` → `20-content-i18n.md` § Reglas.
+- 23/12/2026 · P-41 · Títulos de YouTube: `youtube-title.ts`, con spec.
+- 23/12/2026 · P-25 · Arquitectura modular: ya estaba hecha (fase 3, 17/11/2026)
+  → `76-plan-maestro.md`. También el e2e de humo que citaba P-30.
 - 18/12/2026 · P-32 · Enlace por familia: icono discreto en la esquina de
   cada ficha (copia / comparte) en lugar de «Distribuie», también en semanas
   previstas, cuyo enlace ya abre «Săptămânile următoare». Perfil por familia

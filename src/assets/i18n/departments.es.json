@@ -847,7 +847,9 @@
       "next": "La próxima",
       "today": "¡Hoy!",
       "tomorrow": "Mañana",
-      "in_days": "Dentro de {{days}} días",
+      "in_days_one": "Dentro de 1 día",
+      "in_days_few": "Dentro de {{days}} días",
+      "in_days_other": "Dentro de {{days}} días",
       "after": "Después"
     },
     "cta_stories": "Fotos y momentos",

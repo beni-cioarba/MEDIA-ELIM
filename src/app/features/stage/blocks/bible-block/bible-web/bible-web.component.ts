@@ -27,6 +27,7 @@ import { BibleOptionsComponent } from '../../../../../shared/bible/bible-options
 import { BiblePassagesComponent } from '../../../../../shared/bible/bible-passages.component';
 import { IconComponent } from '../../../../../shared/icon/icon.component';
 import { PushReminderComponent } from '../../../../../shared/push-reminder/push-reminder.component';
+import { PluralPipe } from '../../../../../shared/plural.pipe';
 
 const LOCALES = { ro: 'ro-RO', es: 'es-ES' } as const;
 
@@ -61,7 +62,7 @@ interface CalendarCell {
   changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [
     RouterLink,
-    TranslatePipe,
+    TranslatePipe, PluralPipe,
     IconComponent,
     BiblePassagesComponent,
     BibleOptionsComponent,
@@ -299,7 +300,7 @@ export class BibleWebComponent implements OnInit {
     return `bible_app.verses_${pluralKey(this.plural(), count)}`;
   }
 
-  /** «1 zi la rând» / «5 zile la rând». */
+  /** «1 necitită» / «5 necitite» (sin sustantivo: en rumano no lleva «de»). */
   protected countKey(base: string, count: number): string {
     return count === 1 ? `${base}_one` : base;
   }

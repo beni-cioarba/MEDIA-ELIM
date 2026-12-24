@@ -42,7 +42,7 @@
           } @else {
             <span class="tn-count__num">{{ phase.daysLeft }}</span>
             <span class="tn-count__unit">
-              {{ (phase.daysLeft === 1 ? 'talent_contest.countdown.days_one' : 'talent_contest.countdown.days_other') | translate }}
+              {{ 'talent_contest.countdown.days' | plural: phase.daysLeft | translate }}
             </span>
           }
         </p>

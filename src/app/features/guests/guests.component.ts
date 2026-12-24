@@ -28,7 +28,7 @@ import { AppLanguage, LanguageService } from '../../core/services/language.servi
 import { ScheduleService } from '../../core/services/schedule.service';
 import { telHref, whatsappHref } from '../../core/util/contact-links';
 import { formatIn } from '../../core/util/countdown';
-import { toIsoDate } from '../../core/util/iso-date';
+import { toIsoDate, yearsSince } from '../../core/util/iso-date';
 import { nextWeeklyDates } from '../../core/util/recurrence';
 import { IconName } from '../../core/ui/icon-name';
 import { CopyButtonComponent } from '../../shared/copy-button/copy-button.component';
@@ -215,7 +215,7 @@ export class GuestsComponent {
 
   /** Años desde la fundación (mismo cálculo que «Despre noi»). */
   protected readonly years = computed(
-    () => new Date(this.clock.now()).getFullYear() - this.config.foundedYear,
+    () => yearsSince(this.config.foundedYear, this.config.anniversary, new Date(this.clock.now())),
   );
 
   protected readonly facts = STORY_FACTS;

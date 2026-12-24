@@ -120,6 +120,15 @@ export class PersonProfileComponent {
 
   protected readonly inCommittee = computed(() => COMMITTEE.has(this.id()));
 
+  /**
+   * ¿Se enseña «Unde slujește»? Con departamentos o con cargo (sin área: «en
+   * la dirección»). Un miembro que sólo trae un îndemn no lleva el apartado:
+   * decía que sirve en la dirección de la iglesia, y no es verdad.
+   */
+  protected readonly showServes = computed(
+    () => this.areas().length > 0 || this.card().titles.length > 0 || this.inCommittee(),
+  );
+
   protected readonly peers = computed<readonly PersonCard[]>(() =>
     coServants(this.id()).map((peer) => cardOf(peer.id as PersonId)),
   );

@@ -37,8 +37,10 @@ ChurchConfig {
 > `church.config.ts`). La clave es pública por diseño (sólo envía al buzón
 > con el que se creó) y el correo llega con «Responder a» = el visitante.
 > Antispam sin captcha (campo trampa + 3 s mínimos; al bot se le simula el
-> éxito) y casilla RGPD obligatoria. **Mientras `accessKey` sea `null` no
-> envía**: muestra el error con el correo directo. `donations` ya es
+> éxito) y casilla RGPD obligatoria. **Mientras `accessKey` sea `null` el
+> formulario no se pinta** (23/12/2026): quedan las acciones directas y, a dos
+> columnas, los datos con el mapa y la semana; `/legal` cambia su texto. Al
+> poner la clave vuelve solo. `donations` ya es
 > **real** (29/09/2026): una cuenta en euros en BBVA a nombre de «IGLESIA
 > APOSTOLICA ELIM», IBAN comprobado, sin Bizum. `bank`, `bic` y `bizum`
 > admiten `null`: lo que no exista no se pinta.
@@ -251,6 +253,15 @@ nombre en la tarjeta que ya se titula «Cenzori».
 }
 ```
 
+**Un culto especial que cambia el horario del día** (Nochebuena a las 19:00 en
+vez del jueves a las 20:30; 23/12/2026): `replacesProgram: true` en el evento.
+Ese día los cultos de siempre desaparecen de la portada, el programa, la
+proyección, la cuenta atrás, el calendario de suscripción y la reunión de
+tineret, y en su lugar va el evento. A la **misma** hora que un culto no hace
+falta: el evento ya manda. El pasaje va en `description` (se lee en todas las
+tarjetas; `verse` sólo en la destacada y es para la cita entera). Si aún no se
+sabe el tema, un título neutro («Slujbă de Crăciun») y se cambia al llegar.
+
 No hace falta borrar los pasados: `ScheduleService` los filtra solos (y
 salen en el desplegable «Evenimente trecute»).
 
@@ -284,7 +295,9 @@ python scripts/import-bible-plan.py "ruta/PROGRAMARE_CITIREA_BIBLIEI.xlsx"
   tramo en la tercera). Si falta el resumen, lo deriva de las lecturas diarias.
 - Qué semana se proyecta lo decide `BibleReadingService` (la que contiene
   *mañana*); cuando el plan termina el bloque se autoexcluye. Detalle en
-  `docs/ai/30-presentation.md`.
+  `docs/ai/30-presentation.md`. En la web, desde el día siguiente al último
+  (`planEnded`) sale «Planul de citire s-a încheiat» encima de las semanas,
+  que se pueden seguir abriendo. `check:content` avisa 30 días antes.
 - Cuando llegue el Excel del año siguiente, basta con importarlo: los meses
   se ordenan por fecha y las semanas siguen la numeración del Excel.
 
@@ -442,6 +455,13 @@ vuelve a fusionar al cambiar de idioma). Referencia:
 
 ## Reglas de i18n
 
+- **Números y plurales** (23/12/2026): el rumano dice «19 zile» pero «20 **de**
+  zile». Toda frase con un número que pueda llegar a 20 lleva tres claves,
+  `x_one` · `x_few` · `x_other` (en español `_few` repite `_other`), y se pinta
+  con el pipe: `{{ 'x' | plural: n | translate: { n } }}`
+  (`shared/plural.pipe.ts`; en TypeScript, `withPlural`). Nada de
+  `n === 1 ? 'x_one' : 'x'` a mano. Un adjetivo suelto («21 citite») no lleva
+  «de» y no lo necesita.
 - **Comillas según el idioma del texto** (01/12/2026): rumano `„…”`, español
   `«…»`. Un texto rumano con «» es un error (se corrigieron 48 en los
   paquetes `*.ro.json`). Las comillas que pone una **plantilla** alrededor de

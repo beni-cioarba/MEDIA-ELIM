@@ -364,7 +364,7 @@ export function dataPages({ texts, today }) {
   for (const sermon of SERMON_ENTRIES) {
     pages.push({
       path: `predici/${sermon.id}`,
-      title: `${sermon.title.ro} · ${sermon.speaker.name}`,
+      title: [sermon.title.ro, sermon.speaker.name].filter(Boolean).join(' · '),
       description: clip(sermon.bigIdea.ro),
     });
   }

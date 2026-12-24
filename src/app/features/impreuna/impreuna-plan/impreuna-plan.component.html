@@ -41,7 +41,7 @@
   </div>
 
   <div class="plan-meta">
-    <p class="plan-meta__summary">{{ 'impreuna.plan.summary' | translate: { days: days().length, read: readInMonth() } }}</p>
+    <p class="plan-meta__summary">{{ 'impreuna.plan.summary' | translate: { days: 'impreuna.plan.days' | plural: days().length | translate: { n: days().length }, read: readInMonth() } }}</p>
     <p class="plan-legend">
       <span class="plan-legend__item"><span class="plan-legend__sw" aria-hidden="true"></span>{{ 'impreuna.plan.legend_nt' | translate }}</span>
       <span class="plan-legend__item is-wisdom"><span class="plan-legend__sw" aria-hidden="true"></span>{{ 'impreuna.plan.legend_wisdom' | translate }}</span>

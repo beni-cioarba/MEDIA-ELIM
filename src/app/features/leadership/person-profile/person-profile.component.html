@@ -80,6 +80,7 @@
        Con biografía: relato a la izquierda + datos a la derecha.
        Sin biografía: sólo los datos, repartidos a todo el ancho
        (`layout--facts`); nunca un hueco donde iría el relato. -->
+  @if (hasStory() || showServes() || peers().length) {
   <div class="layout" [class.layout--facts]="!hasStory()">
     @if (hasStory() && story(); as s) {
       <div class="main">
@@ -122,6 +123,7 @@
     <aside class="side">
       <!-- Dónde sirve, por áreas. Cada departamento abre el directorio
            filtrado por él. -->
+      @if (showServes()) {
       <section class="panel" aria-labelledby="serves-title">
         <h2 class="panel__title" id="serves-title">{{ 'leadership.profile.serves' | translate }}</h2>
         @if (areas().length) {
@@ -157,6 +159,7 @@
           <p class="side__empty">{{ 'leadership.profile.serves_none' | translate }}</p>
         }
       </section>
+      }
 
       <!-- Con quién comparte departamento. Enlaza sólo a quien tiene perfil
            (`peer.link` nulo → sin `href`, la fila es informativa). -->
@@ -179,6 +182,7 @@
       }
     </aside>
   </div>
+  }
 
   <!-- ================= Lo suyo en la web =================
        Todo lo que la web tiene de esta persona (`personActivity`): sus

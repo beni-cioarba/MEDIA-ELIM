@@ -26,6 +26,8 @@ import { ContestTeaserComponent } from '../talent-contest/public/contest-teaser/
 import { ImpreunaTeaserComponent } from './impreuna-teaser/impreuna-teaser.component';
 import { BibleWeekComponent } from './bible-week/bible-week.component';
 import { WeekScheduleComponent } from '../../shared/week-schedule/week-schedule.component';
+import { pluralRules, withPlural } from '../../core/util/plural';
+import { yearsSince } from '../../core/util/iso-date';
 
 
 
@@ -415,7 +417,7 @@ export class HomeComponent {
   /** «Hoy» o «faltan N días», que es como se mide un evento próximo. */
   private daysLeftLabel(event: { readonly isToday: boolean; readonly daysLeft: number }): string {
     if (event.isToday) return this.translate.instant('upcoming.today');
-    const unit = event.daysLeft === 1 ? 'upcoming.day_left' : 'upcoming.days_left';
+    const unit = withPlural('upcoming.days_left', pluralRules(this.language.current()), event.daysLeft);
     return `${event.daysLeft} ${this.translate.instant(unit)}`;
   }
 
@@ -424,7 +426,7 @@ export class HomeComponent {
 
   /** Años de historia de la congregación, calculados en tiempo real. */
   protected readonly years = computed(
-    () => new Date().getFullYear() - this.config.foundedYear,
+    () => yearsSince(this.config.foundedYear, this.config.anniversary, new Date(this.clock.now())),
   );
 
   // ====================================================================

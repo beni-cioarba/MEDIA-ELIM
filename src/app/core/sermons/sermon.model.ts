@@ -30,8 +30,13 @@ export type SermonKind = 'predica' | 'indemn';
 export interface SermonSpeaker {
   /** Id de `PEOPLE` (`core/leadership.config.ts`) si es de la casa: enlaza su perfil si lo tiene. */
   readonly personId?: string;
-  /** Nombre tal cual se publica (también para invitados, que no tienen `personId`). */
+  /** Nombre tal cual se publica (también para invitados, que no tienen `personId`). Vacío si es `anonymous`. */
   readonly name: string;
+  /**
+   * Quien predica ha pedido no aparecer en la web: el mensaje se publica sin
+   * decir quién habla (`name: ''`, sin `personId` ni `role`).
+   */
+  readonly anonymous?: true;
   /** Invitados: quién es («Păstor, Biserica Ebenezer din Castellón»). Los de la casa lo sacan de su perfil. */
   readonly role?: Localized;
   /** Sólo en el índice: tiene perfil `/conducere/<personId>` (lo calcula el script). */

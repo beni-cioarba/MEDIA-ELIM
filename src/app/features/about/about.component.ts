@@ -21,6 +21,8 @@ import {
   StoryEra,
   StoryMilestone,
 } from './public/about-story.data';
+import { yearsSince } from '../../core/util/iso-date';
+import { ClockService } from '../../core/services/clock.service';
 
 /** Pilar de identidad (misión, visión, valores…). */
 interface Pillar {
@@ -108,6 +110,7 @@ export class AboutComponent {
     }));
   });
   private readonly language = inject(LanguageService);
+  private readonly clock = inject(ClockService);
   private readonly translate = inject(TranslateService);
 
   /** La foto de la historia, para el visor (nombre = su `alt`, en el idioma activo). */
@@ -193,6 +196,6 @@ export class AboutComponent {
   protected readonly expectations: readonly string[] = ['welcome', 'worship', 'word', 'family'];
 
   protected readonly years = computed(
-    () => new Date().getFullYear() - this.config.foundedYear,
+    () => yearsSince(this.config.foundedYear, this.config.anniversary, new Date(this.clock.now())),
   );
 }

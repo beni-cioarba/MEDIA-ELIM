@@ -6,6 +6,7 @@ import { LanguageService } from '../../../../core/services/language.service';
 import { TalentContestService } from '../../../../core/services/talent-contest.service';
 import { parseIsoDate } from '../../../../core/util/iso-date';
 import { IconComponent } from '../../../../shared/icon/icon.component';
+import { PluralPipe } from '../../../../shared/plural.pipe';
 
 /**
  * Franja de la portada: que se sepa que el concurso existe y que tiene
@@ -20,7 +21,7 @@ import { IconComponent } from '../../../../shared/icon/icon.component';
 @Component({
   selector: 'app-contest-teaser',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [RouterLink, TranslatePipe, IconComponent],
+  imports: [RouterLink, TranslatePipe, PluralPipe, IconComponent],
   template: `
     @if (focus(); as phase) {
       <section class="tt" aria-labelledby="tt-title">
@@ -40,7 +41,7 @@ import { IconComponent } from '../../../../shared/icon/icon.component';
             } @else {
               <span class="tt__num">{{ phase.daysLeft }}</span>
               <span class="tt__unit">
-                {{ (phase.daysLeft === 1 ? 'talent_contest.countdown.days_one' : 'talent_contest.countdown.days_other') | translate }}
+                {{ 'talent_contest.countdown.days' | plural: phase.daysLeft | translate }}
               </span>
             }
             <span class="tt__phase">

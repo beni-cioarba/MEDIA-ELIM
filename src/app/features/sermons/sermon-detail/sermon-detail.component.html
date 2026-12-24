@@ -86,6 +86,7 @@
       <h1 class="sd__title">{{ l(m.title) }}</h1>
 
       <ul class="sd__facts">
+        @if (m.speaker.name) {
         <li class="sd__speaker">
           @if (speaker(); as sp) {
             <app-person-avatar class="sd__avatar" slot="tiny" [photo]="sp.photo" sizes="1.75rem" />
@@ -101,6 +102,7 @@
             <span class="sd__role">{{ l(role) }}</span>
           }
         </li>
+        }
         <li class="sd__passages">
             <app-icon name="book-open" />
             @for (code of m.passages; track code; let last = $last) {
@@ -287,7 +289,7 @@
                 }
               </span>
             }
-            <span class="sd__person-count">{{ (speakerCount() === 1 ? 'sermons.speaker_count_one' : 'sermons.speaker_count') | translate: { n: speakerCount() } }}</span>
+            <span class="sd__person-count">{{ 'sermons.speaker_count' | plural: speakerCount() | translate: { n: speakerCount() } }}</span>
           </span>
           <span class="sd__person-go">{{ 'sermons.speaker_profile' | translate }} <app-icon name="chevron-right" /></span>
         </a>

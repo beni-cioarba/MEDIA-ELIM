@@ -14,9 +14,10 @@ import { ViewableDirective } from '../../../../shared/viewer/viewable.directive'
 import { ViewerDocument } from '../../../../shared/viewer/core/viewer-document.model';
 import { posterThumb } from '../../../../core/util/poster-thumb';
 import { FitToBoxDirective } from '../../../../shared/fit-to-box/fit-to-box.directive';
+import { PluralPipe } from '../../../../shared/plural.pipe';
+import { splitCountdown } from '../../../../core/util/countdown';
 
-const MINUTE_MS = 60_000;
-const HOUR_MS = 60 * MINUTE_MS;
+const HOUR_MS = 3_600_000;
 
 /**
  * Cuánto se dice «En curso» tras la hora de inicio. Los eventos no tienen hora
@@ -89,7 +90,7 @@ interface Countdown {
   selector: 'app-upcoming-block',
   imports: [
     NgTemplateOutlet,
-    TranslatePipe,
+    TranslatePipe, PluralPipe,
     CalendarSyncButtonComponent,
     ShareButtonComponent,
     IconComponent,
@@ -267,13 +268,7 @@ export class UpcomingBlockComponent {
   private countdownTo(diff: number): Countdown | null {
     if (diff <= -LIVE_WINDOW_MS) return null;
     if (diff <= 0) return { state: 'live', days: 0, hours: 0, minutes: 0 };
-    return {
-      state: 'upcoming',
-      days: Math.floor(diff / DAY_MS),
-      hours: Math.floor((diff % DAY_MS) / HOUR_MS),
-      // Hacia arriba: «0 min» con el culto a punto de empezar se leería como «ya».
-      minutes: Math.ceil((diff % HOUR_MS) / MINUTE_MS) % 60,
-    };
+    return { state: 'upcoming', ...splitCountdown(diff) };
   }
 
   /** Inicio del primer pase (`date` + primera `HH:MM`; sin hora, el día a las 00:00). */

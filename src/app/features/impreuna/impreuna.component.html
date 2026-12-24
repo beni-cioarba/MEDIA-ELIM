@@ -5,6 +5,13 @@
     <p class="imp-notice" role="status">{{ 'impreuna.day.not_found' | translate: { day: raw, year } }}</p>
   }
 
+  @if (impreuna.today().status === 'ended') {
+    <p class="imp-notice" role="status">
+      <strong>{{ 'impreuna.year.ended' | translate: { year } }}.</strong>
+      {{ 'impreuna.year.ended_hint' | translate: { next: year + 1 } }}
+    </p>
+  }
+
   <div class="imp-grid">
     <!-- ═══ El día: qué día es, qué se lee y la meditación ═══════════════ -->
     <section class="imp-day" [class.is-wisdom]="day().kind === 'wisdom'" aria-labelledby="imp-day-title">
@@ -18,7 +25,10 @@
           <app-icon class="imp-date__caret" name="chevron-down" />
           <span class="u-sr-only">· {{ 'impreuna.day.pick' | translate }}</span>
         </button>
-        <span class="imp-rel" [class.is-today]="day().isToday">{{ relative() }}</span>
+        <!-- «Azi», «ieri»… sólo con la edición en marcha: después no hay hoy. -->
+        @if (isRunning()) {
+          <span class="imp-rel" [class.is-today]="day().isToday">{{ relative() }}</span>
+        }
 
         <nav class="imp-day__nav" [attr.aria-label]="'impreuna.day.nav_aria' | translate">
           @if (day().day > 1) {
@@ -188,7 +198,7 @@
           @if (impreuna.streak() > 0) {
             <li>
               <app-icon name="flame" />
-              {{ (impreuna.streak() === 1 ? 'impreuna.progress.streak_one' : 'impreuna.progress.streak') | translate: { count: impreuna.streak() } }}
+              {{ 'impreuna.progress.streak' | plural: impreuna.streak() | translate: { count: impreuna.streak() } }}
             </li>
           }
           @if (impreuna.today().status !== 'before') {
@@ -198,7 +208,7 @@
                 {{ 'impreuna.progress.up_to_date' | translate }}
               } @else {
                 <app-icon name="clock" />
-                {{ (impreuna.behind() === 1 ? 'impreuna.progress.behind_one' : 'impreuna.progress.behind') | translate: { count: impreuna.behind() } }}
+                {{ 'impreuna.progress.behind' | plural: impreuna.behind() | translate: { count: impreuna.behind() } }}
               }
             </li>
           }
@@ -207,7 +217,7 @@
           <!-- Marcar todo es masivo: se puede deshacer durante unos segundos. -->
           <p class="imp-undo" role="status">
             <app-icon name="check" />
-            <span>{{ 'impreuna.progress.marked' | translate: { count: u.added } }}</span>
+            <span>{{ 'impreuna.progress.marked' | plural: u.added | translate: { count: u.added } }}</span>
             <button type="button" class="imp-link-btn" (click)="undoMarkThrough()">
               {{ 'impreuna.progress.undo' | translate }}
             </button>
@@ -382,7 +392,14 @@
     <div class="imp-notes">
       <div class="imp-note-card">
         <h3>{{ 'impreuna.how.rhythm_title' | translate }}</h3>
-        <p>{{ 'impreuna.how.rhythm_text' | translate: { nt: stats.ntDays, wisdom: stats.wisdomDays } }}</p>
+        <p>{{
+          'impreuna.how.rhythm_text'
+            | translate
+              : {
+                  nt: 'impreuna.plan.days' | plural: stats.ntDays | translate: { n: stats.ntDays },
+                  wisdom: 'impreuna.plan.days' | plural: stats.wisdomDays | translate: { n: stats.wisdomDays },
+                }
+        }}</p>
         <p class="imp-legend">
           <span class="imp-legend__item"><span class="imp-legend__sw" aria-hidden="true"></span>{{ 'impreuna.plan.legend_nt' | translate }}</span>
           <span class="imp-legend__item is-wisdom"><span class="imp-legend__sw" aria-hidden="true"></span>{{ 'impreuna.plan.legend_wisdom' | translate }}</span>

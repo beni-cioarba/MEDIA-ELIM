@@ -23,6 +23,7 @@ import { TextSegment, highlightTerms } from '../../core/search/search-text';
 import { SearchEntry, SearchKind } from '../../core/search/search.model';
 import { SearchService } from '../../core/search/search.service';
 import { IconComponent } from '../../shared/icon/icon.component';
+import { PluralPipe } from '../../shared/plural.pipe';
 
 /** Resultados por grupo antes de «Ver todos», si hay más de un grupo. */
 const PER_GROUP = 4;
@@ -67,7 +68,7 @@ interface OptionGroup {
 @Component({
   selector: 'app-search-dialog',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [RouterLink, TranslatePipe, IconComponent],
+  imports: [RouterLink, TranslatePipe, PluralPipe, IconComponent],
   templateUrl: './search-dialog.component.html',
   styleUrl: './search-dialog.component.scss',
 })

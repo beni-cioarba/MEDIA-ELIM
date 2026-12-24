@@ -52,6 +52,7 @@ import { DayReadComponent } from './day-read/day-read.component';
 import { DayVideoComponent } from './day-video/day-video.component';
 import { ImpreunaHeaderComponent } from './impreuna-header/impreuna-header.component';
 import { ImpreunaReminderComponent } from './reminder/impreuna-reminder.component';
+import { PluralPipe } from '../../shared/plural.pipe';
 
 const LOCALES = { ro: 'ro-RO', es: 'es-ES' } as const;
 /** Cuánto se ve «Enlace copiado» tras compartir sin Web Share. */
@@ -88,7 +89,7 @@ interface FastView {
   selector: 'app-impreuna',
   imports: [
     RouterLink,
-    TranslatePipe,
+    TranslatePipe, PluralPipe,
     IconComponent,
     QRCodeComponent,
     DayCalendarComponent,

@@ -44,6 +44,7 @@ import { GalleryViewerService } from '../../../shared/viewer/gallery/gallery-vie
 import { SermonPlayerComponent } from '../sermon-player/sermon-player.component';
 import type { LoadedSermon } from '../sermons.data';
 import { formatSermonDate } from '../sermons.format';
+import { PluralPipe } from '../../../shared/plural.pipe';
 
 /**
  * `/predici/:id` — un mensaje con sus notas.
@@ -58,7 +59,7 @@ import { formatSermonDate } from '../sermons.format';
 @Component({
   selector: 'app-sermon-detail',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [TranslatePipe, RouterLink, IconComponent, ShareButtonComponent, SermonPlayerComponent, PersonAvatarComponent],
+  imports: [TranslatePipe, PluralPipe, RouterLink, IconComponent, ShareButtonComponent, SermonPlayerComponent, PersonAvatarComponent],
   templateUrl: './sermon-detail.component.html',
   styleUrl: './sermon-detail.component.scss',
 })
@@ -190,7 +191,7 @@ export class SermonDetailComponent {
     effect(() => {
       const m = this.message();
       const lang = this.lang();
-      seo.setOverride({ title: `${m.title[lang]} · ${m.speaker.name}`, description: m.bigIdea[lang] });
+      seo.setOverride({ title: [m.title[lang], m.speaker.name].filter(Boolean).join(' · '), description: m.bigIdea[lang] });
       breadcrumb.set(m.title[lang]);
     });
     // Llegada por un enlace a un minuto: se lleva a la vista ese apartado.

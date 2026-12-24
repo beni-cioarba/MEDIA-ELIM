@@ -10,6 +10,7 @@ import { SERMON_ENTRIES } from '../../core/sermons/sermons.index';
 import { FilterOption, FilterSelectComponent } from '../../shared/filter-select/filter-select.component';
 import { IconComponent } from '../../shared/icon/icon.component';
 import { dateParts, formatSermonDate } from './sermons.format';
+import { PluralPipe } from '../../shared/plural.pipe';
 
 /** Mensajes del mismo programa (un culto), en el orden del índice. */
 interface ProgramGroup {
@@ -39,7 +40,7 @@ const fold = (text: string): string =>
 @Component({
   selector: 'app-sermons',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [TranslatePipe, RouterLink, IconComponent, FilterSelectComponent],
+  imports: [TranslatePipe, PluralPipe, RouterLink, IconComponent, FilterSelectComponent],
   templateUrl: './sermons.component.html',
   styleUrl: './sermons.component.scss',
 })
@@ -86,7 +87,7 @@ export class SermonsComponent {
 
   /** Predicadores, por nombre, con cuántos mensajes quedan de cada uno. */
   protected readonly speakerOptions = computed<readonly FilterOption[]>(() => {
-    const names = [...new Set(SERMON_ENTRIES.map((e) => e.speaker.name))].sort((a, b) => a.localeCompare(b));
+    const names = [...new Set(SERMON_ENTRIES.map((e) => e.speaker.name).filter(Boolean))].sort((a, b) => a.localeCompare(b));
     const pool = SERMON_ENTRIES.filter((e) => this.matches(e, 'speaker'));
     return names.map((name) => ({ value: name, label: name, count: pool.filter((e) => e.speaker.name === name).length }));
   });

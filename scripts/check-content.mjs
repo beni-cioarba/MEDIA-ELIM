@@ -16,6 +16,7 @@
  * Uso: node scripts/check-content.mjs   (dentro de `npm run check`)
  *      node scripts/check-content.mjs --today 2027-01-15   (probar otra fecha)
  */
+import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { imageBudgetKb } from './lib/image-budget.mjs';
@@ -121,6 +122,7 @@ for (const event of church.upcomingEvents) {
   date(where, event.date);
   if (event.time && !/^\d{1,2}:\d{2}(\s*&\s*\d{1,2}:\d{2})*$/.test(event.time)) error(where, `hora no válida: «${event.time}»`);
   if (!event.title?.trim()) error(where, 'sin título');
+  if (event.replacesProgram && !event.time) error(where, '`replacesProgram` necesita la hora del evento');
   assetsIn(where, event);
   // El cartel va también en pequeño en la agenda (ver core/util/poster-thumb.ts).
   if (typeof event.poster === 'string' && event.poster.endsWith('.webp')) {
@@ -211,8 +213,52 @@ for (const [id, where] of linked) {
   }
 }
 
+// ── Personas que han pedido no aparecer ─────────────────────────────────
+// La lista vive **sólo en local** (`.private/`, fuera de git): el repositorio
+// es público y escribirla aquí sería publicar lo que se quiere evitar. Sin
+// el fichero (CI, otro equipo) no se comprueba. docs/ai/83-person-links.md.
+const PRIVATE_LIST = '.private/no-publicar.txt';
+if (existsSync(PRIVATE_LIST)) {
+  const fold = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const terms = readFileSync(PRIVATE_LIST, 'utf8')
+    .split(/\r?\n/)
+    .map((l) => fold(l.replace(/#.*/, '').trim()))
+    .filter(Boolean);
+  const files = execFileSync('git', ['ls-files', '-co', '--exclude-standard', '-z'], { encoding: 'utf8', maxBuffer: 1 << 26 });
+  for (const file of new Set(files.split('\0').filter(Boolean))) {
+    if (!existsSync(file)) continue;
+    const text = /\.(ts|js|mjs|json|html|scss|md|txt|py|yml|svg|xml|webmanifest)$/i.test(file) ? readFileSync(file, 'utf8') : '';
+    const hay = fold(`${file}\n${text}`);
+    if (terms.some((term) => hay.includes(term))) error(file, `nombra a alguien que pidió no aparecer (${PRIVATE_LIST})`);
+  }
+}
+
 const { LEGAL_INFO } = loadTsModule('src/app/core/legal.config.ts');
 date('LEGAL_INFO.updatedOn', LEGAL_INFO.updatedOn);
+
+// ── Planes de lectura: avisar antes de que se acaben ────────────────────
+// El plan nuevo tarda en llegar (Excel de la iglesia, publicación del Cult):
+// sin este aviso la web se quedaba con el viejo el mismo día en que terminaba.
+const PLAN_NOTICE_DAYS = 30;
+function planEnd(where, end) {
+  const left = daysBetween(TODAY, end);
+  if (left < 0) warn(where, `el plan terminó el ${end}: la web lo da por terminado; falta cargar el siguiente`);
+  else if (left <= PLAN_NOTICE_DAYS) warn(where, `el plan termina el ${end} (${left} días): pide ya el siguiente`);
+}
+const { BIBLE_READING_PLAN } = loadTsModule('src/app/core/bible-reading.config.ts');
+const lastWeek = BIBLE_READING_PLAN.months.flatMap((month) => month.weeks).at(-1);
+if (lastWeek) {
+  const end = new Date(Date.parse(lastWeek.start) + (lastWeek.readings.length - 1) * 86_400_000);
+  planEnd('Citirea Bibliei', end.toISOString().slice(0, 10));
+}
+const { IMPREUNA_EDITION } = loadTsModule('src/app/core/impreuna/impreuna-edition.ts');
+planEnd('Proiectul Împreună', `${IMPREUNA_EDITION.year}-12-31`);
+// Familias: la semana dura hasta el sábado siguiente al domingo en que se presenta.
+const lastFamilies = FAMILY_PRAYER_WEEKS.map((week) => week.presentedOn).sort().at(-1);
+if (lastFamilies) {
+  const left = daysBetween(TODAY, lastFamilies) + 6;
+  if (left <= 3) warn('Rugăciune pentru familii', `la última semana cargada es la del ${lastFamilies}: faltan las siguientes`);
+}
 
 // ── Resultado ───────────────────────────────────────────────────────────
 for (const message of warnings) console.warn(`⚠ ${message}`);

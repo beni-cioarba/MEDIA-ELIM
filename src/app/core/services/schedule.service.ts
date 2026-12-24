@@ -86,6 +86,8 @@ export interface WeeklyServiceView {
   readonly monthlyNote: MonthlyNoteView | null;
   /** Alguna sesión lleva eventos: se pinta sesión a sesión. Sólo en `week()`. */
   readonly merged?: boolean;
+  /** Lo ocupa un evento que sustituye al programa del día (`replacesProgram`). */
+  readonly replaced?: boolean;
   /**
    * Título del culto como contexto («Închinare și învățătură») cuando todas
    * sus sesiones las ocupan eventos y si no no se leería. Sólo en `week()`.
@@ -152,18 +154,36 @@ export class ScheduleService {
    */
   readonly weeklyProgram = computed<readonly WeeklyProgram[]>(() => {
     const today = startOfDay(new Date(this.clock.now()));
-    const offset = (p: WeeklyProgram) => (p.day - today.getDay() + 7) % 7;
     // Cada culto con el título de su próxima fecha: el primer domingo del
     // mes, «Cina Domnului · Seară de tineret» en vez de «Închinare și
     // învățătură». Quien lea `title` (portada, proyección, menú) ya lo dice.
-    return [...this.config.weeklyProgram]
-      .sort((a, b) => offset(a) - offset(b))
-      .map((p) => {
-        const date = new Date(today);
-        date.setDate(today.getDate() + offset(p));
-        return resolveOn(p, date);
-      });
+    return Array.from({ length: 7 }, (_, offset) => {
+      const date = new Date(today);
+      date.setDate(today.getDate() + offset);
+      return this.programOn(date).map((p) => resolveOn(p, date));
+    }).flat();
   });
+
+  /** ¿Ese día un evento ocupa el lugar del programa de siempre? */
+  isReplaced(iso: string): boolean {
+    return this.config.upcomingEvents.some((ev) => ev.replacesProgram && ev.date === iso);
+  }
+
+  /**
+   * Los cultos de una fecha: los del programa semanal o, si ese día un evento
+   * los sustituye (`replacesProgram`), el evento con su hora y su título. Con
+   * el id del evento, para que nadie lo tome por el culto de siempre (el
+   * viernes de Navidad no hay reunión de tineret).
+   */
+  private programOn(date: Date): readonly WeeklyProgram[] {
+    const usual = this.config.weeklyProgram.filter((p) => p.day === date.getDay());
+    if (!usual.length) return usual;
+    const iso = isoDeFecha(date);
+    const special = this.config.upcomingEvents.filter((ev) => ev.replacesProgram && ev.date === iso);
+    if (!special.length) return usual;
+    const { day, dayLabel } = usual[0];
+    return special.map(({ id, time, title }) => ({ id, day, dayLabel, time, title, description: '' }));
+  }
 
   /** Servicio de hoy, si existe (para el badge "HOY"), con el título de hoy. */
   readonly todayProgram = computed<WeeklyProgram | null>(
@@ -202,9 +222,8 @@ export class ScheduleService {
       date.setDate(monday.getDate() + i);
       const day = date.getDay() as WeekDayIndex;
       const iso = isoDeFecha(date);
-      const services = this.config.weeklyProgram
-        .filter((p) => p.day === day)
-        .map((p) => toServiceView(p, date));
+      const replaced = this.isReplaced(iso);
+      const services = this.programOn(date).map((p) => ({ ...toServiceView(p, date), replaced }));
       const merged = mergeEvents(services, this.eventsByDate().get(iso) ?? []);
       return {
         day,
@@ -231,8 +250,7 @@ export class ScheduleService {
       date.setDate(today.getDate() + offset);
       const day = date.getDay() as WeekDayIndex;
 
-      const sessions = this.config.weeklyProgram
-        .filter((p) => p.day === day)
+      const sessions = this.programOn(date)
         .flatMap((p) => {
           const view = toServiceView(p, date);
           // La sesión lleva su propio título: el primer domingo a las 10:00
@@ -274,11 +292,8 @@ export class ScheduleService {
   private readonly comienzosDeHoy = computed<readonly number[]>(() => {
     const ahora = new Date(this.clock.now());
     const hoyIso = isoDeFecha(ahora);
-    const dia = ahora.getDay();
 
-    const delPrograma = this.config.weeklyProgram
-      .filter((p) => p.day === dia)
-      .flatMap((p) => parseAllTimesToMinutes(p.time));
+    const delPrograma = this.programOn(ahora).flatMap((p) => parseAllTimesToMinutes(p.time));
 
     const deEventos = this.config.upcomingEvents
       .filter((e) => e.date === hoyIso)
@@ -326,7 +341,7 @@ export class ScheduleService {
     return this.config.weeklyProgram.flatMap((p) =>
       (p.monthly ?? []).flatMap((m) => {
         const [date] = nextMonthlyDates(m.rule, today, 1);
-        if (!date || manual.has(`${date} ${m.time}`)) return [];
+        if (!date || manual.has(`${date} ${m.time}`) || this.isReplaced(date)) return [];
         return [
           {
             id: `auto_${p.id}_${m.time.replace(':', '')}`,
@@ -554,7 +569,7 @@ function mergeEvents(
         sessions,
         merged,
         contextTitle:
-          merged && !s.special && sessions.every((x) => x.events.length > 0) ? s.title : null,
+          merged && !s.special && !s.replaced && sessions.every((x) => x.events.length > 0) ? s.title : null,
       };
     }),
   };

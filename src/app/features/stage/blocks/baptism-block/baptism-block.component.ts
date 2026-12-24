@@ -2,6 +2,7 @@ import { ChangeDetectionStrategy, Component, computed, inject, input } from '@an
 import { TranslatePipe } from '@ngx-translate/core';
 import { BaptismView, BaptismsService, CandidateView } from '../../../../core/services/baptisms.service';
 import { FitToBoxDirective } from '../../../../shared/fit-to-box/fit-to-box.directive';
+import { PluralPipe } from '../../../../shared/plural.pipe';
 
 /** Hasta este número de candidatos el resumen los pone en una sola fila. */
 const ONE_ROW_MAX = 7;
@@ -32,7 +33,7 @@ const FULL_TESTIMONY_MAX_CHARS = 480;
  */
 @Component({
   selector: 'app-baptism-block',
-  imports: [TranslatePipe, FitToBoxDirective],
+  imports: [TranslatePipe, PluralPipe, FitToBoxDirective],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './baptism-block.component.html',
   styleUrl: './baptism-block.component.scss',

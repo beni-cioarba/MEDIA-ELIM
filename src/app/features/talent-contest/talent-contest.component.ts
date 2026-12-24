@@ -19,6 +19,7 @@ import { telHref, whatsappHref } from '../../core/util/contact-links';
 import { youtubeThumbFallback } from '../../core/youtube-thumb';
 import { IconComponent } from '../../shared/icon/icon.component';
 import { ContestCategoriesComponent } from './contest-categories/contest-categories.component';
+import { PluralPipe } from '../../shared/plural.pipe';
 
 /** Parámetro de la URL con la categoría elegida (`?categoria=8-9`). */
 const CATEGORY_PARAM = 'categoria';
@@ -37,7 +38,7 @@ const CATEGORY_PARAM = 'categoria';
 @Component({
   selector: 'app-talent-contest',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [TranslatePipe, RouterLink, IconComponent, ContestCategoriesComponent],
+  imports: [TranslatePipe, PluralPipe, RouterLink, IconComponent, ContestCategoriesComponent],
   templateUrl: './talent-contest.component.html',
   styleUrl: './talent-contest.component.scss',
 })

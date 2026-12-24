@@ -3,6 +3,7 @@ import { TranslatePipe } from '@ngx-translate/core';
 import { PresentationService } from '../../../../core/presentation.service';
 import { BibleReadingService } from '../../../../core/services/bible-reading.service';
 import { IconComponent } from '../../../../shared/icon/icon.component';
+import { PluralPipe } from '../../../../shared/plural.pipe';
 import { BibleWebComponent } from './bible-web/bible-web.component';
 
 /**
@@ -29,7 +30,7 @@ import { BibleWebComponent } from './bible-web/bible-web.component';
  */
 @Component({
   selector: 'app-bible-block',
-  imports: [TranslatePipe, IconComponent, BibleWebComponent],
+  imports: [TranslatePipe, PluralPipe, IconComponent, BibleWebComponent],
   changeDetection: ChangeDetectionStrategy.OnPush,
   encapsulation: ViewEncapsulation.None,
   templateUrl: './bible-block.component.html',

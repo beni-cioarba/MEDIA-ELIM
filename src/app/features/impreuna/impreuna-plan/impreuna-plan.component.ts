@@ -10,6 +10,7 @@ import { ImpreunaService } from '../../../core/impreuna/impreuna.service';
 import { APP_PATHS } from '../../../core/navigation/app-paths';
 import { IconComponent } from '../../../shared/icon/icon.component';
 import { ImpreunaHeaderComponent } from '../impreuna-header/impreuna-header.component';
+import { PluralPipe } from '../../../shared/plural.pipe';
 
 const LOCALES = { ro: 'ro-RO', es: 'es-ES' } as const;
 
@@ -33,7 +34,7 @@ interface MonthTab {
  */
 @Component({
   selector: 'app-impreuna-plan',
-  imports: [RouterLink, TranslatePipe, IconComponent, ImpreunaHeaderComponent],
+  imports: [RouterLink, TranslatePipe, PluralPipe, IconComponent, ImpreunaHeaderComponent],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './impreuna-plan.component.html',
   styleUrl: './impreuna-plan.component.scss',

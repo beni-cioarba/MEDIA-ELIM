@@ -90,6 +90,7 @@ salvo que el usuario lo pida expresamente en esa tarea.
 | `docs/ai/36-family-prayer.md`| **Rugăciune pentru familii**: semana por fecha, añadir una semana (script de fotos), diseño de resumen y fichas |
 | `docs/ai/82-predici.md`      | **Predici**: «añade la predicación de este programa» (sólo los que indique el usuario): transcripción con `npm run predici:extract`, localizar inicio y final, redactar el JSON del programa (protocolo editorial), validar con `predici:index`; bitácora de programas procesados. Estado del trabajo (pedidos, pasos, pendiente): `docs/ai/82-predici-seguimiento.md` |
 | `docs/ai/83-person-links.md` | **Vínculos de personas**: toda persona con contenido en la web tiene perfil que lo reúne (predici, temas de tineret…); nombrar por `PersonId`; receta para una fuente nueva; bitácora |
+| `docs/ai/84-auditoria-2026-12.md` | **Auditoría del 23/12/2026**: caducidades de fin de año, fallos, carga, accesibilidad y mantenimiento, con evidencia y solución por fases (P-33 a P-45) |
 | `docs/ai/40-styling.md`      | SCSS del escenario, responsive, encapsulación              |
 | `docs/ai/45-design-system.md`| Tokens, tema, Angular Material, iconos, tipografía         |
 | `docs/ai/47-design-language.md` | **Lenguaje visual**: superficies (web / consola / proyección), decisiones y catálogo `ui-*`. Referencia viva: `/stil` |

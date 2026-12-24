@@ -43,7 +43,7 @@
 
     <p class="u-sr-only" role="status">
       @if (announced(); as count) {
-        {{ (count === 1 ? 'search.results_one' : 'search.results_other') | translate: { count } }}
+        {{ 'search.results' | plural: count | translate: { count } }}
       } @else if (announced() === 0) {
         {{ 'search.empty_title' | translate: { query: query().trim() } }}
       }

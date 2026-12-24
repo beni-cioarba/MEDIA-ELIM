@@ -3,6 +3,7 @@ import { TranslatePipe } from '@ngx-translate/core';
 import { ClockService } from '../../../core/services/clock.service';
 import { ScheduleService } from '../../../core/services/schedule.service';
 import { parseIsoDate, startOfDay } from '../../../core/util/iso-date';
+import { PluralPipe } from '../../../shared/plural.pipe';
 
 const DAY_MS = 86_400_000;
 
@@ -15,7 +16,7 @@ const DAY_MS = 86_400_000;
 @Component({
   selector: 'app-date-ticket',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [TranslatePipe],
+  imports: [TranslatePipe, PluralPipe],
   host: { '[class.is-today]': 'daysLeft() === 0' },
   template: `
     @let p = schedule.formatDayParts(date());
@@ -31,7 +32,7 @@ const DAY_MS = 86_400_000;
       } @else if (left === 1) {
         {{ 'departments.ticket.tomorrow' | translate }}
       } @else {
-        {{ 'departments.ticket.in_days' | translate: { days: left } }}
+        {{ 'departments.ticket.in_days' | plural: left | translate: { days: left } }}
       }
     </span>
   `,

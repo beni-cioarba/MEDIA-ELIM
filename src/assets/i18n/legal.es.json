@@ -19,7 +19,8 @@
       "form": {
         "title": "El formulario de contacto",
         "sent": "Tu nombre, tu correo y tu mensaje llegan al correo de la iglesia a través del servicio Web3Forms. Los usamos sólo para responderte; no se guardan en la web ni se ceden a nadie.",
-        "mail_app": "El formulario abre tu aplicación de correo con el mensaje preparado: lo envías tú, desde tu cuenta. La web no recibe ni guarda nada."
+        "direct_title": "Cuando nos escribes",
+        "direct": "Nos contactas desde tu propia aplicación de correo, WhatsApp o teléfono: la web no recibe ni guarda nada. Usamos tus datos sólo para responderte."
       },
       "push": {
         "title": "El recordatorio diario",

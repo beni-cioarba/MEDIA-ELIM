@@ -19,7 +19,8 @@
       "form": {
         "title": "Formularul de contact",
         "sent": "Numele, adresa de e-mail și mesajul tău ajung pe e-mailul bisericii prin serviciul Web3Forms. Le folosim doar ca să îți răspundem; nu le păstrăm pe site și nu le dăm mai departe.",
-        "mail_app": "Formularul deschide aplicația ta de e-mail cu mesajul pregătit: îl trimiți tu, din contul tău. Site-ul nu primește și nu păstrează nimic."
+        "direct_title": "Când ne scrii",
+        "direct": "Ne contactezi din propria aplicație de e-mail, WhatsApp sau telefon: site-ul nu primește și nu păstrează nimic. Folosim datele tale doar ca să îți răspundem."
       },
       "push": {
         "title": "Amintirea zilnică",

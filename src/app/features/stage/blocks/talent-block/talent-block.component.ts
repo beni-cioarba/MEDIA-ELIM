@@ -7,6 +7,7 @@ import { TalentContestService } from '../../../../core/services/talent-contest.s
 import { CONTEST_CATEGORY_IDS } from '../../../../core/talent-contest.config';
 import { parseIsoDate } from '../../../../core/util/iso-date';
 import { QrPanelComponent } from '../../../../shared/qr-panel/qr-panel.component';
+import { PluralPipe } from '../../../../shared/plural.pipe';
 
 /**
  * Diapositiva «Talantul în Negoț»: el cartel del concurso para quien quiera
@@ -26,7 +27,7 @@ import { QrPanelComponent } from '../../../../shared/qr-panel/qr-panel.component
  */
 @Component({
   selector: 'app-talent-block',
-  imports: [TranslatePipe, QrPanelComponent],
+  imports: [TranslatePipe, PluralPipe, QrPanelComponent],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './talent-block.component.html',
   styleUrl: './talent-block.component.scss',

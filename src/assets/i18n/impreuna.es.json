@@ -13,7 +13,8 @@
       "progress": "Hoy: día {{day}} de {{total}}",
       "aria": "Año de lectura: {{percent}} % recorrido",
       "before": "Empieza el 1 de enero de {{year}}",
-      "ended": "La edición {{year}} ha terminado"
+      "ended": "La edición {{year}} ha terminado",
+      "ended_hint": "Los textos y las meditaciones siguen aquí. El plan de {{next}} lo pondremos en la web en cuanto se publique."
     },
     "day": {
       "today": "Hoy",
@@ -50,23 +51,27 @@
       "play_generic": "Reproducir la meditación del día",
       "privacy": "Se carga desde YouTube sólo al pulsar. En rumano.",
       "pending": "La meditación de este día se publica la mañana de ese día.",
-      "missing": "La meditación de hoy aún no está aquí. La encontrarás en el canal de YouTube.",
+      "missing": "La meditación de este día no está aquí. La encontrarás en el canal de YouTube.",
       "open_youtube": "Abrir en YouTube",
       "channel": "Canal de YouTube"
     },
     "progress": {
       "title": "Tu progreso",
-      "streak": "{{count}} días seguidos",
       "streak_one": "1 día seguido",
-      "behind": "{{count}} días sin leer hasta hoy",
+      "streak_few": "{{count}} días seguidos",
+      "streak_other": "{{count}} días seguidos",
       "behind_one": "1 día sin leer hasta hoy",
+      "behind_few": "{{count}} días sin leer hasta hoy",
+      "behind_other": "{{count}} días sin leer hasta hoy",
       "up_to_date": "Vas al día.",
       "mark_through": "Marcar todo hasta hoy",
       "mark_through_hint": "Si has leído en otro sitio: en la app o en papel.",
       "reset": "Borrar el progreso",
       "reset_confirm": "¿Borrar el progreso guardado en este dispositivo?",
       "local": "Se guarda sólo en este dispositivo.",
-      "marked": "Marcados {{count}} días como leídos.",
+      "marked_one": "Marcado 1 día como leído.",
+      "marked_few": "Marcados {{count}} días como leídos.",
+      "marked_other": "Marcados {{count}} días como leídos.",
       "undo": "Deshacer"
     },
     "reminder": {
@@ -118,7 +123,7 @@
       "step4_text": "El primer jueves de cada mes es día de ayuno y oración.",
       "next_fast": "Próximo día de ayuno: {{date}}",
       "rhythm_title": "El ritmo de la semana",
-      "rhythm_text": "{{nt}} días del Nuevo Testamento y {{wisdom}} días de Salmos y Proverbios en todo el año.",
+      "rhythm_text": "{{nt}} del Nuevo Testamento y {{wisdom}} de Salmos y Proverbios en todo el año.",
       "behind_title": "¿Te has quedado atrás?",
       "behind_text": "No intentes recuperarlo todo en un día. Sigue con el texto de hoy, para ir al paso de toda la iglesia, y recupera poco a poco en los días de Salmos y Proverbios, que son más cortos.",
       "youversion_title": "Sigue el plan en la app Biblia",
@@ -154,7 +159,7 @@
       "only_unread": "Sólo sin leer",
       "today": "Hoy",
       "print": "Imprimir el mes",
-      "summary": "{{days}} días · {{read}} leídos",
+      "summary": "{{days}} · {{read}} leídos",
       "col_day": "Día",
       "col_date": "Fecha",
       "col_reading": "Lectura",
@@ -165,7 +170,10 @@
       "empty": "Has leído todos los días de este mes.",
       "legend_nt": "Nuevo Testamento",
       "legend_wisdom": "Salmos y Proverbios",
-      "fast_tag": "Ayuno"
+      "fast_tag": "Ayuno",
+      "days_one": "1 día",
+      "days_few": "{{n}} días",
+      "days_other": "{{n}} días"
     },
     "print": {
       "title": "Proiectul Împreună · {{month}} {{year}}",

@@ -96,7 +96,7 @@
               <span>{{ f.baptism.time }}</span>
             }
             @if (f.baptism.candidates.length) {
-              <span>{{ 'baptisms.candidates_count' | translate: { count: f.baptism.candidates.length } }}</span>
+              <span>{{ 'baptisms.candidates_count' | plural: f.baptism.candidates.length | translate: { count: f.baptism.candidates.length } }}</span>
             }
           </p>
           @if (f.baptism.ministers?.length) {
@@ -256,7 +256,7 @@
                 {{ countdownKey(b) | translate: { days: b.daysLeft } }}
               </span>
             } @else if (b.candidates.length) {
-              <span class="bz-pill">{{ 'baptisms.candidates_count' | translate: { count: b.candidates.length } }}</span>
+              <span class="bz-pill">{{ 'baptisms.candidates_count' | plural: b.candidates.length | translate: { count: b.candidates.length } }}</span>
             }
           </div>
 
@@ -271,7 +271,7 @@
                         <img [src]="cover.medium" alt="" loading="lazy" decoding="async" />
                       </span>
                       <span class="bz-tile__name">{{ 'baptisms.group_photo' | translate }}</span>
-                      <span class="bz-tile__meta">{{ 'baptisms.candidates_count' | translate: { count: b.candidates.length } }}</span>
+                      <span class="bz-tile__meta">{{ 'baptisms.candidates_count' | plural: b.candidates.length | translate: { count: b.candidates.length } }}</span>
                     </button>
                   </li>
                 }

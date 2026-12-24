@@ -14,6 +14,7 @@ import { LanguageService } from '../services/language.service';
 import { PrayerCausesService } from '../services/prayer-causes.service';
 import { ScheduleService } from '../services/schedule.service';
 import { TalentContestService } from '../services/talent-contest.service';
+import { yearsSince } from '../util/iso-date';
 
 /** Texto traducible: clave i18n y, si hace falta, sus parámetros. */
 export interface NavText {
@@ -109,7 +110,7 @@ export class NavSummaryService {
           kicker: { key: 'nav_hub.about_kicker', params: { year: this.config.foundedYear } },
           valueText: {
             key: 'nav_hub.about_value',
-            params: { years: new Date(this.clock.now()).getFullYear() - this.config.foundedYear },
+            params: { years: yearsSince(this.config.foundedYear, this.config.anniversary, new Date(this.clock.now())) },
           },
         };
       case 'credo':

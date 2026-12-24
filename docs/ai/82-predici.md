@@ -121,6 +121,14 @@ Sin `personId`; con `speaker.role` en los dos idiomas («Păstor, Biserica
 Ebenezer din Castellón»). Se pinta junto al nombre y en una ficha «Invitat»
 al final, sin enlace. Si el invitado vuelve a predicar, se escribe igual.
 
+### Quien ha pedido no aparecer
+
+Si quien predica está en la lista de `83-person-links.md` § Personas que no se
+publican, el mensaje se publica igual pero sin nombre: `speaker: { "name": "",
+"anonymous": true }`, sin `personId` ni `role`. Tampoco se le nombra en el
+resumen («El mensaje parte de…»), en estos shards ni en la bitácora. Mirar
+también que la miniatura y el título del vídeo no lo digan.
+
 ### Portada de cada mensaje (decidido el 01/12/2026)
 
 La miniatura de un vídeo la diseña la iglesia **para el mensaje principal**
@@ -261,5 +269,10 @@ Una fila por programa. Si un mensaje queda pendiente de confirmar, se anota aqu�
 
 | Fecha | Programa | Vídeo | Mensajes | Notas |
 | --- | --- | --- | --- | --- |
+| 20/12/2026 | Slujbă de seară (concert de colinde) | `VIvI5iyCK00` | Predică «Iubirea venită din cer» (Iacob Miron, invitado, Galateni 4:4-5, 1:26:29–2:02:30) | Îndemn «O veste bună pentru toți» (Samuel Bogdan, Luca 2:10-14, 40:41–44:28) |
+| 20/12/2026 | Slujbă de dimineață | `Zi80-Il4JLI` | Predică «Oamenii de care Se folosește Dumnezeu» (Petrică Halas, Luca 1:26-38, 1:18:05–1:50:03) · îndemn «Cu mulțumiri înaintea lui Dumnezeu» (Otniel Bîrle, Filipeni 4:6-8, 43:32–49:34) | Îndemn «O inimă mai mulțumitoare» (David Copran, Psalmul 103:1-11, 16:38–22:16) |
+| 19/12/2026 | Concert de colinde pentru copii | `t43pFJ3h5GE` | Predică «Cel mai frumos dar» (David Pintilei, Isaia 9:6-7, 1:14:42–1:28:17) | Mensaje en español |
+| 13/12/2026 | Slujbă de seară | `WU8Lbpu2mR0` | Predică «Cuvântul S-a făcut trup» (sin nombre: `anonymous`, Ioan 1:1-14, 1:27:57–1:44:05) · îndemn «Cât împlinim din ce cunoaștem?» (Sebastian Bîrle, Exodul 39, 20:36–29:22) · îndemn «Doamne, rostește un cuvânt» (Călin Mic, Matei 8:16, 52:56–57:36) | Quien predica pidió no aparecer: el mensaje va sin nombre |
+| 13/12/2026 | Slujbă de dimineață (binecuvântare de copii) | `TgeUNwXfhgM` | Predică «Ce cerem pentru copiii noștri» (Romulus Ganea, invitado, Numeri 6:22-27 y Matei 6:9-13, 1:39:23–2:21:10) · îndemn «Preoți treji și veghetori» (Andrei Creța, 2 Timotei 3:16-17, 29:38–35:55) | Îndemn «Dacă vrei, poți să mă curățești» (Sorin Sav, invitado, Biserica Muntele Sionului din Arganda del Rey, Marcu 1:40-41, 1:00:32–1:08:40) |
 | 29/11/2026 | Slujbă de dimineață (fanfara Eben Ezer Castellón) | `_yYfJLJifGU` (parte 1, 17:41) + `LrXOuMtzRX8` (parte 2, 2:10:50) | Predică «Iertarea care aduce putere» (Nicu Micle, invitado, Matei 18:15-22, parte 2 1:17:31–2:06:30) · îndemn «Nu vă temeți» (Robert Maxim, invitado, Luca 2:8-11, parte 2 13:44–19:56) | Primer directo partido: la parte 1 sólo tiene la apertura (lectura de 1 Ioan 1:7-9 y oración), sin ficha. Nombres de familias, enfermos y difuntos citados de pasada, omitidos. **Incidente (01/12/2026):** al cambiar «» por „…” en rumano, el script dejó U+0001 en lugar de las citas en dos párrafos del resumen; se vio en la página. Restaurado a mano; el validador rechaza ahora caracteres de control y «» en rumano (con prueba), y la revisión final es obligatoria |
 | 29/11/2026 | Slujbă de seară | `tlwCPbza3gs` | Predică «Stăpânește-ți limba» (Pavel Negrușier, Iacov 3:1-10, 1:22:34–1:49:50) · îndemn «Înrădăcinați și zidiți în Hristos» (Pavel Șanta, Coloseni 2:6-7, 6:26–16:45) · îndemn «Lui Isus I s-a făcut milă» (Sebastian Bîrle, Matei 9:35-38, 31:59–42:30) | Piloto. El segundo îndemn lo anuncian como «fratele Sebi»: es Sebastian Bîrle (confirmado por el usuario el 01/12/2026). La causa de una familia mencionada en él se omitió (privacidad) |

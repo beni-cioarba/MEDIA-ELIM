@@ -992,7 +992,7 @@
     <details class="past__group">
       <summary class="past__group-summary">
         <span class="past__name">{{ baptismShort(option.baptism.date) }}</span>
-        <span class="past__week">{{ 'presenter.baptism_candidates' | translate: { n: option.baptism.candidates.length } }}</span>
+        <span class="past__week">{{ 'presenter.baptism_candidates' | plural: option.baptism.candidates.length | translate: { n: option.baptism.candidates.length } }}</span>
       </summary>
       <ul class="past__list" role="list">
         @for (item of option.items; track item.id) {

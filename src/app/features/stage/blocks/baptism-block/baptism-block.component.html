@@ -77,7 +77,7 @@
           <span>{{ 'baptism_slide.at' | translate: { time: b.time } }}</span>
         }
         <span class="bzs__sep" aria-hidden="true"></span>
-        <span>{{ 'baptism_slide.count' | translate: { n: candidates().length } }}</span>
+        <span>{{ 'baptism_slide.count' | plural: candidates().length | translate: { n: candidates().length } }}</span>
       </p>
     </header>
 

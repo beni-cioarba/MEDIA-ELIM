@@ -14,7 +14,8 @@
  *     `PROGRAM_SINCE`. Las sesiones mensuales (`monthly`: Cina Domnului el primer
  *     domingo…) son series propias, descontadas de la normal;
  *   · un evento a la hora de un culto lo sustituye ese día (`EXDATE`): como en la
- *     web (`ScheduleService`), «manda el manual».
+ *     web (`ScheduleService`), «manda el manual». Con `replacesProgram`, quita
+ *     todos los cultos de ese día, sea cual sea su hora.
  *
  * Determinista: el mismo config da el mismo fichero byte a byte (DTSTAMP fijo,
  * orden estable). Por eso no se sube al repo (`.gitignore`): se regenera siempre.
@@ -299,7 +300,10 @@ export function buildEventsCalendar({
     .map((ev) => ({ ev, date: parseDay(ev.date, `upcomingEvents «${ev.id}»`), times: timesOf(ev.time) }))
     .sort((a, b) => a.date - b.date || minutesOf(a.times[0]) - minutesOf(b.times[0]) || compare(a.ev.id, b.ev.id));
   // Cada hora con evento: si es la de un culto, el culto no sale ese día.
-  const slots = events.flatMap(({ date, times }) => times.map((time) => ({ date, time })));
+  // Con `replacesProgram`, no sale ninguno de ese día (`time: null`).
+  const slots = events.flatMap(({ ev, date, times }) =>
+    ev.replacesProgram ? [{ date, time: null }] : times.map((time) => ({ date, time })),
+  );
 
   const lines = [
     'BEGIN:VCALENDAR',
@@ -321,8 +325,8 @@ export function buildEventsCalendar({
     const start = Array.from({ length: 400 }, (_, i) => addDays(first, i)).find((d) => seriesHits(s, d));
     if (!start) continue;
     const exdates = slots
-      .filter((x) => x.time === s.time && x.date >= start && seriesHits(s, x.date))
-      .map((x) => `EXDATE;TZID=${TZID}:${icsLocal(x.date, x.time)}`);
+      .filter((x) => (x.time === null || x.time === s.time) && x.date >= start && seriesHits(s, x.date))
+      .map((x) => `EXDATE;TZID=${TZID}:${icsLocal(x.date, s.time)}`);
     lines.push(
       'BEGIN:VEVENT',
       uid(s.uid, `weeklyProgram «${s.source}» (dos cultos con el mismo id y hora)`),

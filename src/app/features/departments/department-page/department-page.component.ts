@@ -163,7 +163,8 @@ export class DepartmentPageComponent {
       if (m.kind === 'weekly') {
         const program = this.config.weeklyProgram.find((p) => p.id === m.weeklyProgramId);
         if (!program) continue;
-        for (const date of nextWeeklyDates(program.day as Weekday, now, 2)) {
+        for (const date of nextWeeklyDates(program.day as Weekday, now, 4)) {
+          if (this.schedule.isReplaced(date)) continue; // esa noche hay otro culto (Crăciun)
           candidates.push({ anchor: `meet-${m.key}`, titleKey: `departments.${dept.id}.weekly.${m.key}.title`, date, time: program.time });
         }
       } else if (m.kind === 'monthly') {

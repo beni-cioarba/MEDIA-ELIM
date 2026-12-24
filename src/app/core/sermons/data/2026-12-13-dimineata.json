@@ -1,0 +1,743 @@
+{
+  "id": "2026-12-13-dimineata",
+  "date": "2026-12-13",
+  "service": "dimineata",
+  "videos": [
+    {
+      "youtubeId": "TgeUNwXfhgM",
+      "durationS": 8914
+    }
+  ],
+  "sourceTitle": "Binecuvântare de copii (Romulus Ganea) - Duminică 13 Decembrie 2026",
+  "messages": [
+    {
+      "slug": "ce-cerem-pentru-copiii-nostri",
+      "kind": "predica",
+      "speaker": {
+        "name": "Romulus Ganea",
+        "role": {
+          "ro": "Profesor, Institutul Teologic Penticostal din București",
+          "es": "Profesor, Instituto Teológico Pentecostal de Bucarest"
+        }
+      },
+      "startS": 5963,
+      "endS": 8470,
+      "title": {
+        "ro": "Ce cerem pentru copiii noștri",
+        "es": "Qué pedimos para nuestros hijos"
+      },
+      "passages": [
+        "NUM.6.22-27",
+        "MAT.6.9-13"
+      ],
+      "bigIdea": {
+        "ro": "Binecuvântarea vine de la Dumnezeu și în termenii Lui. „Tatăl nostru” ne învață ce să cerem pentru copiii noștri: să-L cunoască pe Dumnezeu ca Tată, să trăiască pentru gloria Lui, să se încreadă în purtarea Lui de grijă, să-I primească iertarea și să fie păziți de rău, cu valorile Împărăției în inimă.",
+        "es": "La bendición viene de Dios y en Sus términos. El «Padre nuestro» nos enseña qué pedir para nuestros hijos: que conozcan a Dios como Padre, que vivan para Su gloria, que confíen en Su cuidado, que reciban Su perdón y que sean guardados del mal, con los valores del reino en el corazón."
+      },
+      "summary": {
+        "ro": [
+          "La o slujbă de binecuvântare de copii, Romulus Ganea alătură două texte cunoscute: binecuvântarea preoțească din Numeri 6 și rugăciunea „Tatăl nostru” din Matei 6. Israel a primit binecuvântarea la începutul călătoriei spre Canaan; și noi suntem pe drum și avem nevoie ca Dumnezeu să ne însoțească. Cuvintele nu le-a compus Aaron: Dumnezeu a stabilit ce să se ceară, adică ocrotire, prezență și har, pace.",
+          "Prezența lui Dumnezeu nu este ceva ce ni se cuvine: El Își ascunde Fața de poporul care Îl părăsește (Deuteronomul 31:16-17). Pacea înseamnă mai mult decât lipsa războiului: integritate, siguranță, armonie cu frații. Iar Numele Lui pus peste popor ne amintește cine suntem.",
+          "„Tatăl nostru” arată ce să cerem. Să-L cunoască pe Dumnezeu ca Tată și să facă parte din familia Lui, ca Iacov, care s-a întâlnit cu El la Peniel. Să trăiască pentru gloria Lui, nu pentru orgoliul părinților. Să știe că pâinea vine de la Dumnezeu, chiar dacă muncim, cum au învățat Ilie și văduva din Sarepta.",
+          "Să trăiască harul și iertarea, iar pentru aceasta părinții vorbesc acasă despre greșelile lor, nu despre ale altora. Și să fie ocrotiți de ispită: nu doar prin garduri, ci prin valorile Împărăției, care devin convingeri și discernământ. Educația creștină este centrată pe Hristos."
+        ],
+        "es": [
+          "En un culto de presentación de niños, Romulus Ganea une dos textos conocidos: la bendición sacerdotal de Números 6 y el «Padre nuestro» de Mateo 6. Israel recibió la bendición al comienzo del viaje a Canaán; también nosotros vamos de camino y necesitamos que Dios nos acompañe. Las palabras no las compuso Aarón: Dios estableció qué pedir, es decir, protección, presencia y gracia, y paz.",
+          "La presencia de Dios no es algo que se nos deba: Él esconde Su rostro del pueblo que lo abandona (Deuteronomio 31:16-17). La paz es más que la ausencia de guerra: integridad, seguridad, armonía con los hermanos. Y Su Nombre puesto sobre el pueblo nos recuerda quiénes somos.",
+          "El «Padre nuestro» muestra qué pedir. Que conozcan a Dios como Padre y formen parte de Su familia, como Jacob, que se encontró con Él en Peniel. Que vivan para Su gloria, no para el orgullo de los padres. Que sepan que el pan viene de Dios, aunque trabajemos, como aprendieron Elías y la viuda de Sarepta.",
+          "Que experimenten la gracia y el perdón, y para ello los padres hablan en casa de sus propias faltas, no de las ajenas. Y que sean guardados de la tentación: no solo con vallas, sino con los valores del reino, que se convierten en convicciones y discernimiento. La educación cristiana está centrada en Cristo."
+        ]
+      },
+      "outline": [
+        {
+          "t": 5963,
+          "title": {
+            "ro": "Două texte cunoscute",
+            "es": "Dos textos conocidos"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Cuvântul este pentru copilul adus la binecuvântare, dar și pentru părinți, bunici și cei care se pregătesc să fie părinți."
+            ],
+            "es": [
+              "La palabra es para el niño que se presenta, pero también para padres, abuelos y quienes se preparan para serlo."
+            ]
+          }
+        },
+        {
+          "t": 6046,
+          "title": {
+            "ro": "Lectura",
+            "es": "Lectura"
+          },
+          "refs": [
+            "NUM.6.22-27",
+            "MAT.6.7-13"
+          ],
+          "points": {
+            "ro": [
+              "„Domnul să te binecuvânteze și să te păzească! Domnul să facă să lumineze Fața Lui peste tine și să Se îndure de tine! Domnul să-Și înalțe Fața peste tine și să-ți dea pacea!”",
+              "Biserica rostește împreună „Tatăl nostru”."
+            ],
+            "es": [
+              "«Jehová te bendiga, y te guarde; Jehová haga resplandecer su rostro sobre ti, y tenga de ti misericordia; Jehová alce sobre ti su rostro, y ponga en ti paz».",
+              "La iglesia recita junta el «Padre nuestro»."
+            ]
+          }
+        },
+        {
+          "t": 6200,
+          "title": {
+            "ro": "La început de călătorie",
+            "es": "Al comienzo del viaje"
+          },
+          "refs": [
+            "EXO.33.15"
+          ],
+          "points": {
+            "ro": [
+              "Binecuvântarea a fost dată în Sinai, când Israel se pregătea să plece spre Canaan. Copilul este la început de drum; noi, la un popas.",
+              "Ca Moise, ne dorim ca Dumnezeu Însuși să meargă cu noi."
+            ],
+            "es": [
+              "La bendición se dio en el Sinaí, cuando Israel se preparaba para salir hacia Canaán. El niño está al comienzo del camino; nosotros, en una parada.",
+              "Como Moisés, deseamos que Dios mismo vaya con nosotros."
+            ]
+          }
+        },
+        {
+          "t": 6306,
+          "title": {
+            "ro": "Dumnezeu stabilește conținutul",
+            "es": "Dios establece el contenido"
+          },
+          "refs": [
+            "NUM.6.24-25",
+            "DEU.31.16-17"
+          ],
+          "points": {
+            "ro": [
+              "Nu Aaron a compus rugăciunea: Dumnezeu i-a spus cum să binecuvânteze. „Să te păzească” cere ocrotire; „să lumineze Fața Lui” cere prezența și harul Lui în fiecare zi.",
+              "Prezența Lui ține de rămânerea noastră pe cale: poporul care L-a părăsit a ajuns în exil. Ne putem obișnui, ca Samson, cu gândul că multe ni se cuvin.",
+              "Binecuvântarea nu se revarsă peste o viață plină de păcat, ci peste una înnoită prin Duhul și sfințită prin jertfa Domnului Isus."
+            ],
+            "es": [
+              "Aarón no compuso la oración: Dios le dijo cómo bendecir. «Te guarde» pide protección; «haga resplandecer su rostro» pide Su presencia y Su gracia cada día.",
+              "Su presencia va unida a que permanezcamos en el camino: el pueblo que lo abandonó acabó en el exilio. Podemos acostumbrarnos, como Sansón, a la idea de que muchas cosas se nos deben.",
+              "La bendición no se derrama sobre una vida llena de pecado, sino sobre una renovada por el Espíritu y santificada por el sacrificio del Señor Jesús."
+            ]
+          }
+        },
+        {
+          "t": 6602,
+          "title": {
+            "ro": "Pacea și Numele Lui",
+            "es": "La paz y Su Nombre"
+          },
+          "refs": [
+            "NUM.6.26-27"
+          ],
+          "points": {
+            "ro": [
+              "Pentru un evreu, pacea nu era doar lipsa războiului: însemna integritate, siguranță, armonie cu frații.",
+              "„Astfel să pună Numele Meu peste copiii lui Israel”: binecuvântarea era ca o pecete care le amintea că sunt poporul lui Dumnezeu."
+            ],
+            "es": [
+              "Para un hebreo, la paz no era solo la ausencia de guerra: significaba integridad, seguridad, armonía con los hermanos.",
+              "«Y pondrán mi nombre sobre los hijos de Israel»: la bendición era como un sello que les recordaba que eran el pueblo de Dios."
+            ]
+          }
+        },
+        {
+          "t": 6853,
+          "title": {
+            "ro": "1 · Să-L cunoască pe Tatăl",
+            "es": "1 · Que conozcan al Padre"
+          },
+          "refs": [
+            "MAT.6.9"
+          ],
+          "points": {
+            "ro": [
+              "„Tatăl nostru” nu începe cu o cerere, ci cu o declarație: Îi aparținem lui Dumnezeu ca niște copii.",
+              "Nu ne rugăm fiindcă urmează să primim ceva, ci fiindcă El este Tatăl nostru. Într-o lume individualistă, aceasta este temelia de care au nevoie copiii noștri."
+            ],
+            "es": [
+              "El «Padre nuestro» no empieza con una petición, sino con una declaración: pertenecemos a Dios como hijos.",
+              "No oramos porque vayamos a recibir algo, sino porque Él es nuestro Padre. En un mundo individualista, este es el fundamento que necesitan nuestros hijos."
+            ]
+          }
+        },
+        {
+          "t": 7041,
+          "title": {
+            "ro": "Tatăl „nostru”: o familie",
+            "es": "Padre «nuestro»: una familia"
+          },
+          "refs": [
+            "MAT.6.9"
+          ],
+          "points": {
+            "ro": [
+              "Domnul nu ne-a învățat să spunem „Tatăl meu”, ci „Tatăl nostru”: aparținem unei comunități.",
+              "Cea mai mare binecuvântare pentru copii este să-L cunoască pe Dumnezeu ca Tată și să ajungă parte a Bisericii lui Hristos."
+            ],
+            "es": [
+              "El Señor no nos enseñó a decir «Padre mío», sino «Padre nuestro»: pertenecemos a una comunidad.",
+              "La mayor bendición para los hijos es conocer a Dios como Padre y llegar a formar parte de la Iglesia de Cristo."
+            ]
+          }
+        },
+        {
+          "t": 7147,
+          "title": {
+            "ro": "Iacov își întâlnește Dumnezeul",
+            "es": "Jacob se encuentra con su Dios"
+          },
+          "refs": [
+            "GEN.28.20-22",
+            "GEN.32.27-30"
+          ],
+          "points": {
+            "ro": [
+              "La Betel, Iacov vorbea despre Dumnezeul părinților lui și se târguia cu El. La Peniel a fost întrebat: „Cum îți este numele?” și s-a întâlnit cu trecutul lui, dar a fost și vindecat de el.",
+              "Dumnezeul lui Avraam și al lui Isaac a devenit și Dumnezeul lui Iacov.",
+              "Să prețuim biserica: mulți nu au cu cine să plângă și cu cine să se bucure."
+            ],
+            "es": [
+              "En Betel, Jacob hablaba del Dios de sus padres y regateaba con Él. En Peniel se le preguntó: «¿Cuál es tu nombre?», y se encontró con su pasado, pero también fue sanado de él.",
+              "El Dios de Abraham y de Isaac llegó a ser también el Dios de Jacob.",
+              "Valoremos la iglesia: muchos no tienen con quién llorar ni con quién alegrarse."
+            ]
+          }
+        },
+        {
+          "t": 7327,
+          "title": {
+            "ro": "2 · Pentru gloria lui Dumnezeu",
+            "es": "2 · Para la gloria de Dios"
+          },
+          "refs": [
+            "MAT.6.9-10"
+          ],
+          "points": {
+            "ro": [
+              "„Sfințească-se Numele Tău” ne obligă să trăim pentru gloria Lui și sub autoritatea Lui, într-o vreme care idolatrizează succesul.",
+              "Investim în copii, dar nu ca să ne lăudăm cu succesul lor, ci ca Dumnezeu să fie lăudat acolo unde vor ajunge.",
+              "Să nu punem orgoliul nostru înaintea Împărăției Lui."
+            ],
+            "es": [
+              "«Santificado sea tu nombre» nos obliga a vivir para Su gloria y bajo Su autoridad, en un tiempo que idolatra el éxito.",
+              "Invertimos en los hijos, pero no para presumir de su éxito, sino para que Dios sea alabado allí donde lleguen.",
+              "No pongamos nuestro orgullo por delante de Su reino."
+            ]
+          }
+        },
+        {
+          "t": 7535,
+          "title": {
+            "ro": "3 · Pâinea de astăzi",
+            "es": "3 · El pan de hoy"
+          },
+          "refs": [
+            "MAT.6.11",
+            "HAG.1.6",
+            "HAG.1.9"
+          ],
+          "points": {
+            "ro": [
+              "Cerem esențialul. Odinioară alegeam între nimic și ceva; astăzi, între ceva și ceva mai mult, și tot nu suntem mulțumiți.",
+              "Trebuie să muncim, dar Cel care dă pâinea este Dumnezeu. Când au lăsat deoparte templul, evreii se așteptau la mult și găseau puțin.",
+              "„Astăzi”, nu „mâine”: aceasta înseamnă încredere."
+            ],
+            "es": [
+              "Pedimos lo esencial. Antes elegíamos entre nada y algo; hoy, entre algo y algo más, y aun así no estamos contentos.",
+              "Tenemos que trabajar, pero quien da el pan es Dios. Cuando dejaron de lado el templo, los judíos esperaban mucho y hallaban poco.",
+              "«Hoy», no «mañana»: eso es confianza."
+            ]
+          }
+        },
+        {
+          "t": 7706,
+          "title": {
+            "ro": "Ilie învață încrederea",
+            "es": "Elías aprende a confiar"
+          },
+          "refs": [
+            "1KI.17.2-16"
+          ],
+          "points": {
+            "ro": [
+              "La Cherit și la Sarepta, Ilie a învățat că Dumnezeu poartă de grijă. O femeie străină, fără Lege și fără profeți, a recunoscut puterea lui Dumnezeu, pe când Israel Îl slujea pe Baal.",
+              "Ne putem opri cu ochii la binecuvântări și să uităm de Cel ce le dă: orice minune trebuie să ne ducă la El.",
+              "Lenea este păcat, iar munca vine de la Dumnezeu; dar binecuvântarea o dă El."
+            ],
+            "es": [
+              "En Querit y en Sarepta, Elías aprendió que Dios cuida. Una mujer extranjera, sin Ley y sin profetas, reconoció el poder de Dios, mientras Israel servía a Baal.",
+              "Podemos quedarnos mirando las bendiciones y olvidar a Quien las da: todo milagro debe llevarnos a Él.",
+              "La pereza es pecado y el trabajo viene de Dios; pero la bendición la da Él."
+            ]
+          }
+        },
+        {
+          "t": 7964,
+          "title": {
+            "ro": "4 · Harul și iertarea",
+            "es": "4 · La gracia y el perdón"
+          },
+          "refs": [
+            "MAT.6.12"
+          ],
+          "points": {
+            "ro": [
+              "„Greșelile noastre”, nu ale altora: nu există pocăință fără asumarea răspunderii. Una este să te justifici, alta este să mărturisești.",
+              "Unii copii n-au mai vrut să vină la adunare pentru că părinții au adus acasă nemulțumiri și bârfe. Să creăm un mediu în care vorbim despre greșelile noastre.",
+              "Cine trăiește iertarea lui Dumnezeu va putea să-i ierte și pe alții."
+            ],
+            "es": [
+              "«Nuestras deudas», no las de otros: no hay arrepentimiento sin asumir la responsabilidad. Una cosa es justificarse y otra, confesar.",
+              "Algunos hijos no quisieron volver a la iglesia porque sus padres llevaron a casa quejas y chismes. Creemos un ambiente en el que hablemos de nuestras propias faltas.",
+              "Quien experimenta el perdón de Dios podrá perdonar también a otros."
+            ]
+          }
+        },
+        {
+          "t": 8206,
+          "title": {
+            "ro": "5 · Protecție și pace",
+            "es": "5 · Protección y paz"
+          },
+          "refs": [
+            "MAT.6.13"
+          ],
+          "points": {
+            "ro": [
+              "Aici „Tatăl nostru” se întâlnește cu binecuvântarea lui Aaron: cerem ocrotirea și pacea lui Dumnezeu, mai ales când presiunea anturajului este mare.",
+              "Să nu ne idealizăm copiii: și ei au nevoie de îndreptare, cum am avut și noi.",
+              "Educația creștină nu este centrată pe elev, ci pe Hristos și pe valorile Lui."
+            ],
+            "es": [
+              "Aquí el «Padre nuestro» se encuentra con la bendición de Aarón: pedimos la protección y la paz de Dios, sobre todo cuando la presión del entorno es grande.",
+              "No idealicemos a nuestros hijos: también ellos necesitan corrección, como la necesitamos nosotros.",
+              "La educación cristiana no está centrada en el alumno, sino en Cristo y en Sus valores."
+            ]
+          }
+        },
+        {
+          "t": 8342,
+          "title": {
+            "ro": "Dincolo de garduri, discernământ",
+            "es": "Más allá de las vallas, discernimiento"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Este ușor să punem garduri și uneori trebuie, dar datoria noastră este să așezăm valorile Împărăției în inima lor, până devin convingeri.",
+              "Oricât am face pentru copii, Dumnezeu este Cel care binecuvântează. Să vadă mai întâi la noi asumarea greșelilor."
+            ],
+            "es": [
+              "Es fácil poner vallas, y a veces hay que ponerlas, pero nuestro deber es sembrar los valores del reino en su corazón, hasta que sean convicciones.",
+              "Por mucho que hagamos por los hijos, es Dios quien bendice. Que vean primero en nosotros cómo se asumen las faltas."
+            ]
+          }
+        }
+      ],
+      "quotes": [
+        {
+          "t": 7471,
+          "ro": "Nu ca să ne lăudăm cu succesul lor.",
+          "es": "No para presumir de su éxito."
+        },
+        {
+          "t": 7846,
+          "ro": "Tu faci minuni ca să [ne] încredem în Tine.",
+          "es": "Tú haces milagros para que confiemos en Ti."
+        },
+        {
+          "t": 7939,
+          "ro": "Lenea nu este virtute. Lenea este păcat. Dumnezeu este Acela care a inventat munca.",
+          "es": "La pereza no es una virtud. La pereza es pecado. Dios es quien inventó el trabajo."
+        },
+        {
+          "t": 8005,
+          "ro": "Ce ușoară e pocăința fără asumarea responsabilității.",
+          "es": "Qué fácil es el arrepentimiento sin asumir la responsabilidad."
+        },
+        {
+          "t": 8315,
+          "ro": "Educația creștină trebuie să fie centrată pe Hristos și pe valorile Lui.",
+          "es": "La educación cristiana debe estar centrada en Cristo y en Sus valores."
+        }
+      ],
+      "takeaways": {
+        "ro": [
+          "Roagă-te pentru copiii tăi după modelul „Tatăl nostru”: mai întâi să-L cunoască pe Dumnezeu ca Tată.",
+          "Întreabă-te dacă planurile pentru copii Îl slăvesc pe Dumnezeu sau te slăvesc pe tine.",
+          "Mulțumește astăzi pentru pâinea de astăzi și spune-le copiilor cine o dă.",
+          "Acasă, vorbește despre greșelile tale, nu despre ale altora.",
+          "Pe lângă reguli, explică valorile din spatele lor, ca să devină convingeri."
+        ],
+        "es": [
+          "Ora por tus hijos según el «Padre nuestro»: ante todo, que conozcan a Dios como Padre.",
+          "Pregúntate si los planes para tus hijos glorifican a Dios o te glorifican a ti.",
+          "Da gracias hoy por el pan de hoy y diles a tus hijos quién lo da.",
+          "En casa, habla de tus faltas, no de las de otros.",
+          "Además de las normas, explica los valores que hay detrás, para que sean convicciones."
+        ]
+      },
+      "questions": {
+        "ro": [
+          "Ce ceri cel mai des pentru copiii tăi sau pentru cei apropiați?",
+          "Când a devenit „Dumnezeul părinților” tăi și Dumnezeul tău?",
+          "Unde ai ajuns să crezi că binecuvântarea ți se cuvine?",
+          "Ce diferență este între a te justifica și a mărturisi?",
+          "Ce valoare a Împărăției vrei să lași în inima celor de acasă?"
+        ],
+        "es": [
+          "¿Qué pides con más frecuencia para tus hijos o para los tuyos?",
+          "¿Cuándo llegó a ser «el Dios de tus padres» también tu Dios?",
+          "¿Dónde has llegado a creer que la bendición se te debe?",
+          "¿Qué diferencia hay entre justificarse y confesar?",
+          "¿Qué valor del reino quieres dejar en el corazón de los de tu casa?"
+        ]
+      }
+    },
+    {
+      "slug": "preoti-treji-si-veghetori",
+      "kind": "indemn",
+      "speaker": {
+        "personId": "andrei-creta",
+        "name": "Andrei Creța"
+      },
+      "startS": 1778,
+      "endS": 2155,
+      "title": {
+        "ro": "Preoți treji și veghetori",
+        "es": "Sacerdotes sobrios y vigilantes"
+      },
+      "passages": [
+        "2TI.3.16-17",
+        "LEV.10.9-10"
+      ],
+      "bigIdea": {
+        "ro": "Toată Scriptura ne învață care este voia lui Dumnezeu: sfințirea noastră. Suntem preoți ai Lui, chemați să trăim treji, să deosebim ce este sfânt și să ne rugăm cu milă pentru cei care au căzut.",
+        "es": "Toda la Escritura nos enseña cuál es la voluntad de Dios: nuestra santificación. Somos Sus sacerdotes, llamados a vivir sobrios, a discernir lo santo y a orar con misericordia por los que han caído."
+      },
+      "summary": {
+        "ro": [
+          "Îndemn la rugăciune. Andrei Creța pornește de la 2 Timotei 3:16-17 și citește, din toată Scriptura, același avertisment: „Nu vă îmbătați de vin… Dimpotrivă, fiți plini de Duh” (Efeseni 5), iar Proverbele arată unde duce paharul care „alunecă ușor”. Trăim vremuri în care răului i se spune bine, iar unii își caută versete pentru libertățile lor.",
+          "Prin sângele lui Hristos am fost făcuți preoți pentru Dumnezeu (1 Petru 2; Apocalipsa 1). Preoților li s-a poruncit să nu bea când intrau în cortul întâlnirii, ca să poată deosebi ce este sfânt (Levitic 10:9-10). Să veghem noi înșine și să ne rugăm pentru cei prinși în lanțuri, cu milă, pentru că „mila biruiește judecata”."
+        ],
+        "es": [
+          "Exhortación a la oración. Andrei Creța parte de 2 Timoteo 3:16-17 y lee, en toda la Escritura, la misma advertencia: «No os embriaguéis con vino… antes bien sed llenos del Espíritu» (Efesios 5), y Proverbios muestra adónde lleva la copa que «se entra suavemente». Vivimos tiempos en que a lo malo se le llama bueno, y algunos buscan versículos para sus libertades.",
+          "Por la sangre de Cristo fuimos hechos sacerdotes para Dios (1 Pedro 2; Apocalipsis 1). A los sacerdotes se les mandó no beber al entrar en el tabernáculo de reunión, para poder discernir lo santo (Levítico 10:9-10). Velemos nosotros mismos y oremos por los que están encadenados, con misericordia, porque «la misericordia triunfa sobre el juicio»."
+        ]
+      },
+      "outline": [
+        {
+          "t": 1778,
+          "title": {
+            "ro": "Lectura",
+            "es": "Lectura"
+          },
+          "refs": [
+            "2TI.3.16-17"
+          ],
+          "points": {
+            "ro": [
+              "„Toată Scriptura este insuflată de Dumnezeu și de folos ca să învețe, să mustre, să îndrepte, să dea înțelepciune în neprihănire.”"
+            ],
+            "es": [
+              "«Toda la Escritura es inspirada por Dios, y útil para enseñar, para redargüir, para corregir, para instruir en justicia»."
+            ]
+          }
+        },
+        {
+          "t": 1804,
+          "title": {
+            "ro": "Toată Scriptura e de folos",
+            "es": "Toda la Escritura es útil"
+          },
+          "refs": [
+            "COL.1.25"
+          ],
+          "points": {
+            "ro": [
+              "Pavel vorbea mai întâi despre Vechiul Testament; noi avem astăzi Biblia întreagă, iar toată este valabilă pentru noi."
+            ],
+            "es": [
+              "Pablo hablaba ante todo del Antiguo Testamento; nosotros tenemos hoy la Biblia entera, y toda es válida para nosotros."
+            ]
+          }
+        },
+        {
+          "t": 1856,
+          "title": {
+            "ro": "Fiți plini de Duh",
+            "es": "Sed llenos del Espíritu"
+          },
+          "refs": [
+            "EPH.5.16-18",
+            "PRO.20.1",
+            "PRO.23.19-20",
+            "PRO.23.31-33"
+          ],
+          "points": {
+            "ro": [
+              "„Nu vă îmbătați de vin, aceasta este destrăbălare. Dimpotrivă, fiți plini de Duh.”",
+              "„Vinul este batjocoritor”; „el alunecă ușor, dar pe urmă ca un șarpe mușcă”: Dumnezeu ne vrea înțelepți și veghetori."
+            ],
+            "es": [
+              "«No os embriaguéis con vino, en lo cual hay disolución; antes bien sed llenos del Espíritu».",
+              "«El vino es escarnecedor»; «se entra suavemente; mas al fin como serpiente morderá»: Dios nos quiere sabios y vigilantes."
+            ]
+          }
+        },
+        {
+          "t": 1924,
+          "title": {
+            "ro": "Discernământ în vremuri tulburi",
+            "es": "Discernimiento en tiempos confusos"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Răului i se spune bine, iar binelui, rău; oamenii citesc tot mai puțin Cuvântul.",
+              "Unii și-au găsit versete ca să-și îndreptățească libertățile; voia lui Dumnezeu este să nu ne amestecăm cu lucrurile lumești."
+            ],
+            "es": [
+              "A lo malo se le llama bueno y a lo bueno, malo; la gente lee cada vez menos la Palabra.",
+              "Algunos han encontrado versículos para justificar sus libertades; la voluntad de Dios es que no nos mezclemos con lo mundano."
+            ]
+          }
+        },
+        {
+          "t": 1975,
+          "title": {
+            "ro": "Preoți ai lui Dumnezeu",
+            "es": "Sacerdotes de Dios"
+          },
+          "refs": [
+            "1PE.2.5",
+            "1PE.2.9",
+            "REV.1.5-6",
+            "LEV.10.9-10"
+          ],
+          "points": {
+            "ro": [
+              "„Voi însă sunteți o seminție aleasă, o preoție împărătească, un neam sfânt.”",
+              "Lui Aaron și fiilor lui li s-a poruncit să nu bea când intrau în cortul întâlnirii, „ca să puteți deosebi ce este sfânt de ce nu este sfânt”. Bărbați și femei, suntem preoți într-o lume întinată."
+            ],
+            "es": [
+              "«Mas vosotros sois linaje escogido, real sacerdocio, nación santa».",
+              "A Aarón y a sus hijos se les mandó no beber al entrar en el tabernáculo de reunión, «para poder discernir entre lo santo y lo profano». Hombres y mujeres, somos sacerdotes en un mundo manchado."
+            ]
+          }
+        },
+        {
+          "t": 2077,
+          "title": {
+            "ro": "Veghe și milă",
+            "es": "Vigilancia y misericordia"
+          },
+          "refs": [
+            "JAS.2.13"
+          ],
+          "points": {
+            "ro": [
+              "Să veghem, ca să nu cădem în ispită, și să ne rugăm pentru cei prinși în lanțurile băuturii sau în alte legături.",
+              "N-am fost chemați să judecăm, ci să veghem și să ne rugăm: „mila biruiește judecata”."
+            ],
+            "es": [
+              "Velemos, para no caer en tentación, y oremos por los que están presos en las cadenas de la bebida o en otras ataduras.",
+              "No fuimos llamados a juzgar, sino a velar y a orar: «la misericordia triunfa sobre el juicio»."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "daca-vrei-poti-sa-ma-curatesti",
+      "kind": "indemn",
+      "speaker": {
+        "name": "Sorin Sav",
+        "role": {
+          "ro": "Biserica Muntele Sionului din Arganda del Rey",
+          "es": "Iglesia Muntele Sionului de Arganda del Rey"
+        }
+      },
+      "startS": 3632,
+      "endS": 4120,
+      "title": {
+        "ro": "Dacă vrei, poți să mă curățești",
+        "es": "Si quieres, puedes limpiarme"
+      },
+      "passages": [
+        "MRK.1.40-41"
+      ],
+      "bigIdea": {
+        "ro": "Când nu mai există nicio soluție omenească, Isus rămâne Cel care poate schimba orice. Ca leprosul din Marcu 1, ne apropiem cu credință, ne sprijinim pe puterea lui Dumnezeu și așteptăm atingerea Lui, care restaurează.",
+        "es": "Cuando ya no hay ninguna solución humana, Jesús sigue siendo el que puede cambiarlo todo. Como el leproso de Marcos 1, nos acercamos con fe, nos apoyamos en el poder de Dios y esperamos Su toque, que restaura."
+      },
+      "summary": {
+        "ro": [
+          "Îndemn la rugăciune pentru familii și pentru cei în suferință. Sorin Sav pornește de la ultimul verset din Psalmul 5 și își dorește ca sărbătorile să-i apropie pe părinți de Hristos, ca să transmită copiilor ce este cel mai important. Apoi se oprește la leprosul din Marcu 1, care a îngenuncheat înaintea Domnului: „Dacă vrei, poți să mă curățești.”",
+          "De la el învățăm trei lucruri: credința adevărată ne apropie de Dumnezeu chiar și când situația este complicată; rugăciunea puternică se bazează pe puterea lui Dumnezeu, nu pe mărimea problemei; iar atingerea lui Isus restaurează orice situație. De aceea nu obosim în rugăciune: Cel care a fost cu noi tot anul va fi și în anul care vine."
+        ],
+        "es": [
+          "Exhortación a la oración por las familias y por los que sufren. Sorin Sav parte del último versículo del Salmo 5 y desea que las fiestas acerquen a los padres a Cristo, para que transmitan a sus hijos lo más importante. Después se detiene en el leproso de Marcos 1, que se arrodilló delante del Señor: «Si quieres, puedes limpiarme».",
+          "De él aprendemos tres cosas: la fe verdadera nos acerca a Dios incluso cuando la situación es complicada; la oración poderosa se apoya en el poder de Dios, no en el tamaño del problema; y el toque de Jesús restaura cualquier situación. Por eso no nos cansamos de orar: el que ha estado con nosotros todo el año estará también en el año que viene."
+        ]
+      },
+      "outline": [
+        {
+          "t": 3632,
+          "title": {
+            "ro": "Binecuvântarea Domnului",
+            "es": "La bendición del Señor"
+          },
+          "refs": [
+            "PSA.5.12"
+          ],
+          "points": {
+            "ro": [
+              "„Căci Tu binecuvântezi pe cel neprihănit, Doamne…” Este ultima lună din an și ne rugăm ca Dumnezeu să binecuvânteze familiile și copiii."
+            ],
+            "es": [
+              "«Porque tú, oh Jehová, bendecirás al justo». Es el último mes del año y oramos para que Dios bendiga a las familias y a los niños."
+            ]
+          }
+        },
+        {
+          "t": 3679,
+          "title": {
+            "ro": "Sărbători care ne apropie de Hristos",
+            "es": "Fiestas que nos acercan a Cristo"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Dorința lui: ca sărbătorile să ne apropie pe noi, părinții, mai mult de Hristos, ca să transmitem copiilor ce este cel mai important."
+            ],
+            "es": [
+              "Su deseo: que las fiestas nos acerquen más a Cristo a nosotros, los padres, para transmitir a los hijos lo más importante."
+            ]
+          }
+        },
+        {
+          "t": 3714,
+          "title": {
+            "ro": "Leprosul din Marcu 1",
+            "es": "El leproso de Marcos 1"
+          },
+          "refs": [
+            "MRK.1.40"
+          ],
+          "points": {
+            "ro": [
+              "Psalmistul striga către Domnul; la fel, un lepros a venit la Isus și I-a zis: „Dacă vrei, poți să mă curățești.”"
+            ],
+            "es": [
+              "El salmista clamaba al Señor; del mismo modo, un leproso vino a Jesús y le dijo: «Si quieres, puedes limpiarme»."
+            ]
+          }
+        },
+        {
+          "t": 3753,
+          "title": {
+            "ro": "Dumnezeu este în control",
+            "es": "Dios tiene el control"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Nu știm cum a fost anul pentru fiecare, dar când nu mai există nicio soluție omenească, Isus are puterea să schimbe orice.",
+              "Dumnezeu ascultă și astăzi rugăciunile și dă pace și în suferință."
+            ],
+            "es": [
+              "No sabemos cómo ha sido el año para cada uno, pero cuando ya no hay ninguna solución humana, Jesús tiene poder para cambiarlo todo.",
+              "Dios escucha también hoy las oraciones y da paz incluso en el sufrimiento."
+            ]
+          }
+        },
+        {
+          "t": 3790,
+          "title": {
+            "ro": "1 · Ne apropiem cu credință",
+            "es": "1 · Nos acercamos con fe"
+          },
+          "refs": [
+            "MRK.1.40"
+          ],
+          "points": {
+            "ro": [
+              "Leprosul a îngenuncheat înaintea lui Isus. Noi vorbim adesea mai mult despre probleme decât despre cât de mare este Dumnezeu; dezamăgirea și obstacolele să nu ne țină departe de El.",
+              "Poate te rogi de ani de zile pentru un copil sau pentru o boală: nu obosi, continuă să te rogi și în anul care vine."
+            ],
+            "es": [
+              "El leproso se arrodilló delante de Jesús. Nosotros hablamos a menudo más de los problemas que de lo grande que es Dios; que la decepción y los obstáculos no nos mantengan lejos de Él.",
+              "Quizá oras desde hace años por un hijo o por una enfermedad: no te canses, sigue orando también el año que viene."
+            ]
+          }
+        },
+        {
+          "t": 3896,
+          "title": {
+            "ro": "2 · Pe puterea lui Dumnezeu",
+            "es": "2 · En el poder de Dios"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "O rugăciune puternică se bazează pe puterea lui Dumnezeu: „poți să mă curățești”. Nu ne uităm la cât de mari sunt problemele, ci ne încredem în El chiar și când nu mai putem face nimic."
+            ],
+            "es": [
+              "Una oración poderosa se apoya en el poder de Dios: «puedes limpiarme». No miramos lo grandes que son los problemas, sino que confiamos en Él incluso cuando ya no podemos hacer nada."
+            ]
+          }
+        },
+        {
+          "t": 3961,
+          "title": {
+            "ro": "3 · Atingerea lui Isus",
+            "es": "3 · El toque de Jesús"
+          },
+          "refs": [
+            "MRK.1.41"
+          ],
+          "points": {
+            "ro": [
+              "„Lui Isus I s-a făcut milă de el, a întins mâna, S-a atins de el și i-a zis: ‘Da, voiesc, fii curățit!’” Atingerea Lui restaurează orice situație.",
+              "Cel care a fost cu noi tot anul acesta va fi și anul viitor."
+            ],
+            "es": [
+              "«Y Jesús, teniendo misericordia de él, extendió la mano y le tocó, y le dijo: Quiero, sé limpio». Su toque restaura cualquier situación.",
+              "El que ha estado con nosotros todo este año estará también el año que viene."
+            ]
+          }
+        },
+        {
+          "t": 4043,
+          "title": {
+            "ro": "Rugăciune pentru familii",
+            "es": "Oración por las familias"
+          },
+          "refs": [
+            "PSA.127.3"
+          ],
+          "points": {
+            "ro": [
+              "Copiii sunt o moștenire de la Domnul: cariera este importantă, dar mai important este ca sufletul lor să-L cunoască pe Dumnezeu.",
+              "Ne rugăm pentru fiecare familie și pentru cei în suferință, cu dorința de a-L sluji mai mult pe Domnul."
+            ],
+            "es": [
+              "Los hijos son herencia del Señor: la carrera es importante, pero más importante es que su alma conozca a Dios.",
+              "Oramos por cada familia y por los que sufren, con el deseo de servir más al Señor."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

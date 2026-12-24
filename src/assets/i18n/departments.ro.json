@@ -847,7 +847,9 @@
       "next": "Următoarea",
       "today": "Azi!",
       "tomorrow": "Mâine",
-      "in_days": "Peste {{days}} zile",
+      "in_days_one": "Peste o zi",
+      "in_days_few": "Peste {{days}} zile",
+      "in_days_other": "Peste {{days}} de zile",
       "after": "Apoi"
     },
     "cta_stories": "Fotografii și momente",

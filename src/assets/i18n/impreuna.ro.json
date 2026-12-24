@@ -13,7 +13,8 @@
       "progress": "Azi: ziua {{day}} din {{total}}",
       "aria": "Anul de citire: {{percent}}% parcurs",
       "before": "Începe pe 1 ianuarie {{year}}",
-      "ended": "Ediția {{year}} s-a încheiat"
+      "ended": "Ediția {{year}} s-a încheiat",
+      "ended_hint": "Textele și meditațiile rămân aici. Planul pentru {{next}} îl punem pe site imediat ce se publică."
     },
     "day": {
       "today": "Azi",
@@ -50,23 +51,27 @@
       "play_generic": "Redă meditația zilei",
       "privacy": "Se încarcă de pe YouTube doar când apeși.",
       "pending": "Meditația pentru această zi apare în dimineața zilei respective.",
-      "missing": "Meditația de azi nu e încă aici. O găsești pe canalul de YouTube.",
+      "missing": "Meditația acestei zile nu e aici. O găsești pe canalul de YouTube.",
       "open_youtube": "Deschide în YouTube",
       "channel": "Canalul de YouTube"
     },
     "progress": {
       "title": "Progresul tău",
-      "streak": "{{count}} zile la rând",
       "streak_one": "1 zi la rând",
-      "behind": "{{count}} zile necitite până azi",
+      "streak_few": "{{count}} zile la rând",
+      "streak_other": "{{count}} de zile la rând",
       "behind_one": "1 zi necitită până azi",
+      "behind_few": "{{count}} zile necitite până azi",
+      "behind_other": "{{count}} de zile necitite până azi",
       "up_to_date": "Ești la zi.",
       "mark_through": "Marchează tot până azi",
       "mark_through_hint": "Dacă ai citit în altă parte: în aplicație sau pe hârtie.",
       "reset": "Șterge progresul",
       "reset_confirm": "Ștergi progresul salvat pe acest dispozitiv?",
       "local": "Se păstrează doar pe acest dispozitiv.",
-      "marked": "Am marcat {{count}} zile ca citite.",
+      "marked_one": "Am marcat o zi ca citită.",
+      "marked_few": "Am marcat {{count}} zile ca citite.",
+      "marked_other": "Am marcat {{count}} de zile ca citite.",
       "undo": "Anulează"
     },
     "reminder": {
@@ -118,7 +123,7 @@
       "step4_text": "Prima joi din fiecare lună este zi de post și rugăciune.",
       "next_fast": "Următoarea zi de post: {{date}}",
       "rhythm_title": "Ritmul săptămânii",
-      "rhythm_text": "{{nt}} zile din Noul Testament și {{wisdom}} zile din Psalmi și Proverbe în tot anul.",
+      "rhythm_text": "{{nt}} din Noul Testament și {{wisdom}} din Psalmi și Proverbe în tot anul.",
       "behind_title": "Ai rămas în urmă?",
       "behind_text": "Nu încerca să recuperezi totul într-o zi. Continuă cu textul de azi, ca să rămâi în pas cu toată biserica, și recuperează pe rând, în zilele cu Psalmi și Proverbe, care sunt mai scurte.",
       "youversion_title": "Urmează planul în aplicația Biblia",
@@ -154,7 +159,7 @@
       "only_unread": "Doar necitite",
       "today": "Azi",
       "print": "Tipărește luna",
-      "summary": "{{days}} zile · {{read}} citite",
+      "summary": "{{days}} · {{read}} citite",
       "col_day": "Ziua",
       "col_date": "Data",
       "col_reading": "Citirea",
@@ -165,7 +170,10 @@
       "empty": "Ai citit toate zilele din această lună.",
       "legend_nt": "Noul Testament",
       "legend_wisdom": "Psalmi și Proverbe",
-      "fast_tag": "Post"
+      "fast_tag": "Post",
+      "days_one": "1 zi",
+      "days_few": "{{n}} zile",
+      "days_other": "{{n}} de zile"
     },
     "print": {
       "title": "Proiectul Împreună · {{month}} {{year}}",

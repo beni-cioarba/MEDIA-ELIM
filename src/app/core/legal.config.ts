@@ -60,7 +60,7 @@ export const LEGAL_INFO: LegalInfo = {
   taxId: null,
   registry: null,
   privacyEmail: 'beni.cioarba@gmail.com',
-  updatedOn: '2026-11-24',
+  updatedOn: '2026-12-23',
 };
 
 /**

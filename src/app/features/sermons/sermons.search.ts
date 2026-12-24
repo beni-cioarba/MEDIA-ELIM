@@ -19,7 +19,9 @@ export const SERMONS_SEARCH: SearchProvider = async (ctx) => {
       kind: 'media',
       title: e.title[ctx.lang],
       altTitle: e.title[other],
-      context: `${ctx.t(`sermons.kind.${e.kind}`)} · ${e.speaker.name} · ${refs.map((r) => refLabel(r, ctx.lang)).join('; ')}`,
+      context: [ctx.t(`sermons.kind.${e.kind}`), e.speaker.name, refs.map((r) => refLabel(r, ctx.lang)).join('; ')]
+        .filter(Boolean)
+        .join(' · '),
       path: `/${APP_PATHS.sermons}/${e.id}`,
       icon: 'mic-vocal',
       keywords: [

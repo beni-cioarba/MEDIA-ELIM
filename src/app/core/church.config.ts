@@ -177,6 +177,13 @@ export interface UpcomingEvent {
    * enseña sus eventos futuros (`/departamente/<slug>` → «Evenimente»).
    */
   readonly departments?: readonly DepartmentId[];
+  /**
+   * Ese día **no hay** el culto de siempre: este evento ocupa su lugar, aunque
+   * sea a otra hora (Nochebuena a las 19:00 en vez del jueves a las 20:30).
+   * Lo aplica `ScheduleService` en toda la web y el calendario de suscripción.
+   * A la misma hora no hace falta: el evento ya manda.
+   */
+  readonly replacesProgram?: true;
 }
 
 /**
@@ -487,8 +494,10 @@ export interface ChurchConfig {
   readonly contact: ChurchContact;
   /** Datos bancarios para donativos. */
   readonly donations: DonationInfo;
-  /** Año de fundación — se usa para calcular «años de historia». */
+  /** Año de fundación — con `anniversary`, da los «años de historia» (`yearsSince`). */
   readonly foundedYear: number;
+  /** Día del aniversario (`MM-DD`): hasta entonces no se cumple un año más. */
+  readonly anniversary: string;
   /** Diapositivas del carrusel de portada. */
   /**
    * Foto de «Nuestra historia» en la página Quiénes somos. Entrada propia y
@@ -652,6 +661,9 @@ export const DEFAULT_CHURCH_CONFIG: ChurchConfig = {
   // (es el evento `aniversare_25_2026_10_18`), así que se fundó en 2001. Con
   // 2000 la portada anunciaba 26 años de servicio, uno de más.
   foundedYear: 2001,
+  // El culto de aniversario de 2026. Sin este dato, el 1 de enero la web
+  // sumaba un año que la iglesia no cumple hasta octubre.
+  anniversary: '10-18',
   aboutImage: ABOUT_IMAGE,
   heroSlides: HERO_SLIDES,
 

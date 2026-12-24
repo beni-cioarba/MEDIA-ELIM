@@ -144,6 +144,29 @@
   gap: 1rem;
 }
 
+.ct__week {
+  min-width: 0;
+}
+
+.ct__faq {
+  margin: 0.9rem 0 0;
+  font-size: 0.875rem;
+  color: var(--c-muted);
+}
+
+// Sin formulario: los datos con el mapa | la semana, a partes iguales.
+.ct__grid--direct {
+  grid-template-columns: minmax(0, 1fr);
+
+  @include from('lg') {
+    .ct__side {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      align-items: start;
+      gap: clamp(1.25rem, 3vw, 2.25rem);
+    }
+  }
+}
+
 // ---------------------------------------------------------------------
 // Formulario
 // ---------------------------------------------------------------------

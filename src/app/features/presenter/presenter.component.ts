@@ -52,6 +52,7 @@ import { APP_VERSION } from '../../../environments/version';
 import { BrandLogoComponent } from '../../shared/brand-logo/brand-logo.component';
 import { IconComponent } from '../../shared/icon/icon.component';
 import { SlideProgressDirective } from '../../shared/slide-progress/slide-progress.directive';
+import { PluralPipe } from '../../shared/plural.pipe';
 
 /** Un bloque con sus diapositivas, para la lista lateral del panel. */
 interface BlockGroup {
@@ -83,7 +84,7 @@ interface BlockGroup {
     selector: 'app-presenter',
     // Consola de realización con su propio lenguaje visual (no el de la web):
     // sus tokens viven en el `:host` de su hoja de estilos.
-    imports: [TranslatePipe, NgTemplateOutlet, DragDropModule, BrandLogoComponent, IconComponent, SlideProgressDirective],
+    imports: [TranslatePipe, PluralPipe, NgTemplateOutlet, DragDropModule, BrandLogoComponent, IconComponent, SlideProgressDirective],
     changeDetection: ChangeDetectionStrategy.OnPush,
     templateUrl: './presenter.component.html',
     styleUrl: './presenter.component.scss'

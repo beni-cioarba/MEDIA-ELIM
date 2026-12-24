@@ -50,7 +50,7 @@ export class ContactFormService {
   private readonly config = inject(CHURCH_CONFIG);
   private readonly log = inject(LoggerService).prefix('contact-form');
 
-  /** `false` mientras no haya clave: la página lo avisa antes de escribir. */
+  /** `false` mientras no haya clave: la página no enseña el formulario. */
   readonly configured = this.config.contact.form.accessKey !== null;
 
   async send(msg: ContactMessage): Promise<ContactSendResult> {

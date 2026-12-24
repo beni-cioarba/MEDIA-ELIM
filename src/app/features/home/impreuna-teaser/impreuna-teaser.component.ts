@@ -9,6 +9,7 @@ import { ClockService } from '../../../core/services/clock.service';
 import { LanguageService } from '../../../core/services/language.service';
 import { BiblePassagesComponent } from '../../../shared/bible/bible-passages.component';
 import { IconComponent } from '../../../shared/icon/icon.component';
+import { pluralRules, withPlural } from '../../../core/util/plural';
 
 /**
  * **Proiectul Împreună en la portada** — una franja que presenta el proyecto
@@ -69,8 +70,9 @@ export class ImpreunaTeaserComponent {
   /** Lo suyo, si ya marca lo que lee en el módulo: la racha o lo leído (nada si aún no). */
   protected readonly mine = computed(() => {
     const streak = this.impreuna.streak();
-    if (streak > 1) return { key: 'home.impreuna.streak', count: streak };
-    if (streak === 1) return { key: 'home.impreuna.streak_one', count: 1 };
+    if (streak > 0) {
+      return { key: withPlural('home.impreuna.streak', pluralRules(this.language.current()), streak), count: streak };
+    }
     const read = this.impreuna.readCount();
     return read > 0 ? { key: 'home.impreuna.read_count', count: read } : null;
   });

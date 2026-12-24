@@ -58,7 +58,7 @@
           </li>
           @if (st.streak > 0) {
             <li class="cbw__stat cbw__stat--gold">
-              <span>{{ countKey('bible.web.streak', st.streak) | translate: { count: st.streak } }}</span>
+              <span>{{ 'bible.web.streak' | plural: st.streak | translate: { count: st.streak } }}</span>
             </li>
           }
           <!-- Lo pendiente, sólo a quien ya lleva el plan (a quien empieza hoy,
@@ -223,6 +223,7 @@
         welcomeKeys="bible.reminder"
         [path]="returnPath"
         [readingFor]="readingFor"
+        [active]="!bible.planEnded()"
         idPrefix="bible-rem"
       />
       @if (impreunaToday(); as reading) {

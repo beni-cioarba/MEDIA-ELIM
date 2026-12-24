@@ -250,9 +250,9 @@
     <p class="status" aria-live="polite">
       @if (needle() && resultCount() > 0) {
         @if (view() === 'people') {
-          {{ (resultCount() === 1 ? 'leadership.directory.results_people_one' : 'leadership.directory.results_people_other') | translate: { n: resultCount() } }}
+          {{ 'leadership.directory.results_people' | plural: resultCount() | translate: { n: resultCount() } }}
         } @else {
-          {{ (resultCount() === 1 ? 'leadership.directory.results_one' : 'leadership.directory.results_other') | translate: { n: resultCount() } }}
+          {{ 'leadership.directory.results' | plural: resultCount() | translate: { n: resultCount() } }}
         }
       }
     </p>

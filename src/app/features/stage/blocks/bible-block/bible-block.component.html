@@ -74,6 +74,15 @@
     <!-- Web: moverse por todo el plan, marcar lo leído, leer y escuchar
          (`bible-web/`). La proyección, arriba, no cambia. -->
     @if (bible.planDates().length) {
+      @if (bible.planEnded()) {
+        <p class="bible__ended" role="status">
+          <app-icon name="check" />
+          <span>
+            <strong>{{ 'bible.empty' | translate }}</strong>
+            {{ 'bible.ended_hint' | translate }}
+          </span>
+        </p>
+      }
       <app-bible-web />
       @if (week(); as w) {
         <p class="bible__meta">
@@ -96,7 +105,7 @@
         <app-icon name="chevron-down" />
         <span class="bible__all-title">{{ 'bible.plan_toggle' | translate }}</span>
         <span class="bible__all-range">
-          {{ 'bible.plan_range' | translate: { range: bible.formatRange(span.start, span.end), weeks: span.weeks } }}
+          {{ 'bible.plan_range' | plural: span.weeks | translate: { range: bible.formatRange(span.start, span.end), weeks: span.weeks } }}
         </span>
       </summary>
 

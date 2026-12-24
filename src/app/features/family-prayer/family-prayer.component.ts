@@ -32,6 +32,7 @@ import { FamilyCardComponent } from './public/family-card/family-card.component'
 import { FamilyLinkComponent } from './family-link/family-link.component';
 import { FamilyPdfComponent } from './family-pdf/family-pdf.component';
 import { FamilySummaryComponent } from './family-summary/family-summary.component';
+import { PluralPipe } from '../../shared/plural.pipe';
 
 /** Prefijo del `id` de cada semana en el documento (`#saptamana-2026-09-20`). */
 const ANCLA_SEMANA = 'saptamana-';
@@ -75,7 +76,7 @@ const ANCLA_SEMANA = 'saptamana-';
   imports: [
     RouterLink,
     NgTemplateOutlet,
-    TranslatePipe,
+    TranslatePipe, PluralPipe,
     PageSectionComponent,
     ShareButtonComponent,
     IconComponent,

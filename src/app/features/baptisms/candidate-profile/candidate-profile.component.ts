@@ -13,6 +13,7 @@ import { CopyButtonComponent } from '../../../shared/copy-button/copy-button.com
 import { IconComponent } from '../../../shared/icon/icon.component';
 import { ViewerDocument } from '../../../shared/viewer/core/viewer-document.model';
 import { ViewableDirective } from '../../../shared/viewer/viewable.directive';
+import { PluralPipe } from '../../../shared/plural.pipe';
 
 /**
  * Perfil de un candidato: `/botezuri/<fecha>/<candidato>`.
@@ -29,7 +30,7 @@ import { ViewableDirective } from '../../../shared/viewer/viewable.directive';
 @Component({
   selector: 'app-candidate-profile',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [RouterLink, TranslatePipe, IconComponent, CopyButtonComponent, ViewableDirective],
+  imports: [RouterLink, TranslatePipe, PluralPipe, IconComponent, CopyButtonComponent, ViewableDirective],
   templateUrl: './candidate-profile.component.html',
   styleUrl: './candidate-profile.component.scss',
 })

@@ -14,7 +14,7 @@ class FixedClock {
   readonly pageVisible = signal(true);
 }
 
-function render(fullscreen: boolean, zi?: string): { fixture: ComponentFixture<BibleBlockComponent>; el: HTMLElement } {
+function render(fullscreen: boolean, zi?: string, now?: Date): { fixture: ComponentFixture<BibleBlockComponent>; el: HTMLElement } {
   TestBed.configureTestingModule({
     imports: [BibleBlockComponent],
     providers: [
@@ -29,6 +29,7 @@ function render(fullscreen: boolean, zi?: string): { fixture: ComponentFixture<B
   TestBed.overrideProvider(ActivatedRoute, {
     useValue: { snapshot: { queryParamMap: convertToParamMap(zi ? { zi } : {}) } },
   });
+  if (now) (TestBed.inject(ClockService) as unknown as FixedClock).now.set(now.getTime());
   const fixture = TestBed.createComponent(BibleBlockComponent);
   fixture.detectChanges();
   return { fixture, el: fixture.nativeElement as HTMLElement };
@@ -110,5 +111,15 @@ describe('BibleBlockComponent (Citirea Bibliei)', () => {
     const { el } = render(true);
     expect(el.querySelector('app-bible-web')).toBeNull();
     expect(el.querySelectorAll('.bible__day').length).toBe(7);
+  });
+
+  it('el último día aún se lee; al siguiente, el plan consta como terminado y se puede hojear', () => {
+    const last = render(false, undefined, new Date(2026, 11, 26, 10)).el;
+    expect(last.querySelector('.bible__ended')).toBeNull();
+    expect(last.querySelector('.cbw__day.is-selected')?.classList).toContain('is-today');
+    TestBed.resetTestingModule();
+    const after = render(false, undefined, new Date(2026, 11, 27, 10)).el;
+    expect(after.querySelector('.bible__ended')!.textContent).toContain('bible.empty');
+    expect(picks(after).length).toBeGreaterThan(0);
   });
 });

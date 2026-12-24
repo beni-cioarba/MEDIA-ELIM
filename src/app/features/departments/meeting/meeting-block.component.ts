@@ -106,7 +106,10 @@ export class MeetingBlockComponent {
       key: m.key,
       base,
       time: program.time,
-      dates: nextWeeklyDates(weekday, now, DATES_SHOWN),
+      // Sin las noches que ocupa otro culto (Crăciun): se piden de más y se quitan.
+      dates: nextWeeklyDates(weekday, now, DATES_SHOWN + 4)
+        .filter((iso) => !this.schedule.isReplaced(iso))
+        .slice(0, DATES_SHOWN),
       rrule: weeklyRrule(weekday),
     };
   });

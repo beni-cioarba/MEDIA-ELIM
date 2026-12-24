@@ -94,7 +94,7 @@
                 <p class="fw__chip">
                   <span class="fw__ago">
                     {{
-                      (weeksAgo(i) === 1 ? 'family_prayer.ago_one' : 'family_prayer.ago_other')
+                      'family_prayer.ago' | plural: weeksAgo(i)
                         | translate: { n: weeksAgo(i) }
                     }}
                   </span>

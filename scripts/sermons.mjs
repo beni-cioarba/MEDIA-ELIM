@@ -102,7 +102,9 @@ export function loadPrograms(dir = DATA_DIR) {
       if (seen.has(id)) fail(`${at}.slug`, `id repetido «${id}»`);
       seen.add(id);
       if (!KINDS.includes(m.kind)) fail(`${at}.kind`, `uno de ${KINDS.join(', ')}`);
-      if (!m.speaker?.name?.trim()) fail(`${at}.speaker.name`, 'obligatorio');
+      if (m.speaker?.anonymous) {
+        if (m.speaker.name || m.speaker.personId || m.speaker.role) fail(`${at}.speaker`, 'anónimo: name vacío, sin personId ni role');
+      } else if (!m.speaker?.name?.trim()) fail(`${at}.speaker.name`, 'obligatorio (o `anonymous: true` si pidió no aparecer)');
       if (m.speaker?.personId && !PEOPLE_INDEX.has(m.speaker.personId)) {
         fail(`${at}.speaker.personId`, `«${m.speaker.personId}» no está en leadership.config.ts`);
       }

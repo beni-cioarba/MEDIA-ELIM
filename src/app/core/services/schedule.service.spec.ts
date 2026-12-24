@@ -101,6 +101,23 @@ describe('ScheduleService · programa y ventana de culto', () => {
     expect(schedule.todayProgram()).toBeNull();
   });
 
+  // Nochebuena: el culto pasa a las 19:00 y no hay el del jueves a las 20:30.
+  it('un evento con `replacesProgram` ocupa el lugar del culto de ese día', () => {
+    const ajun = { ...event('ajun', '2026-11-19', '19:00'), replacesProgram: true } as UpcomingEvent;
+    const { schedule, clock } = setup('2026-11-18T10:00:00', [ajun]); // miércoles
+    expect(schedule.nextService()).toMatchObject({ iso: '2026-11-19', time: '19:00', service: { title: 'ajun' } });
+    const thursday = schedule.week().find((d) => d.iso === '2026-11-19');
+    expect(thursday?.services.map((s) => s.times)).toEqual([['19:00']]);
+    expect(thursday?.services[0]).toMatchObject({ merged: true, contextTitle: null });
+    expect(thursday?.events).toEqual([]);
+    clock.set('2026-11-19T10:00:00');
+    expect(schedule.todayProgram()?.id).toBe('ajun');
+    expect(schedule.todayStarts()).toEqual([19 * 60]);
+    // La semana siguiente, el de siempre.
+    clock.set('2026-11-20T10:00:00');
+    expect(schedule.weeklyProgram().map((p) => p.id)).toEqual(['duminica', 'joi']);
+  });
+
   // La llamada con cuota a YouTube sólo se hace dentro de esta ventana: de un
   // poco antes de cada comienzo a un par de horas después.
   it.each([

@@ -12,6 +12,7 @@
     "empty_hint": "Prueba con una palabra más corta o parecida, en español o en rumano.",
     "partial": "Ninguna página tiene todas las palabras. Las más cercanas:",
     "results_one": "Un resultado",
+    "results_few": "{{count}} resultados",
     "results_other": "{{count}} resultados",
     "more": "Ver todos ({{count}})",
     "recent": "Búsquedas recientes",

@@ -308,6 +308,12 @@ deploy refresca la instantánea): `npm run impreuna:sync` → reescribe
 las erratas de su web. `--offline` sólo regenera los `.ics`. La clave de
 YouTube sale de `YOUTUBE_API_KEY` o, si no, de `church.config.ts`.
 
+**Edición terminada** (23/12/2026): desde el 1 de enero y hasta cargar la
+siguiente, `/impreuna` abre el último día con un aviso («Ediția 2026 s-a
+încheiat…»), sin «Azi», y el recordatorio y la franja de la portada desaparecen.
+El plan 2027 se buscó el 23/12/2026 (proiectulimpreuna.ro, cultulpenticostal.ro,
+YouTube y buscador, también para YouVersion): **sin publicar todavía**.
+
 **Edición nueva (p. ej. 2027)**, en diciembre, cuando publiquen el plan:
 1. Averiguar qué plan siguen (artículo de anuncio / primeras entradas de enero).
    Si es de YouVersion, su id; categoría de WordPress `proiectul-impreuna-2027`.

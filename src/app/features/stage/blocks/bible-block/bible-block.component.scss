@@ -366,6 +366,30 @@ app-bible-block {
   border-radius: var(--r-md);
 }
 
+// Plan terminado (sólo web): encima de lo que ya se puede hojear.
+.bible__ended {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-3);
+  margin: 0;
+  max-width: none;
+  padding: var(--sp-3) var(--sp-4);
+  border: 1px solid var(--c-gold);
+  border-radius: var(--r-md);
+  background: var(--c-gold-tint);
+  color: var(--c-text);
+
+  app-icon {
+    flex: 0 0 auto;
+    margin-top: 0.2em;
+    color: var(--c-gold-deep);
+  }
+
+  strong {
+    color: var(--c-primary);
+  }
+}
+
 // ---- Toda la programación (desplegable, sólo web) ---------------------
 // `<details>` nativo: accesible, sin JS y recuerda el estado abierto en la
 // navegación hacia atrás. Dentro, cada semana es a su vez un `<details>`

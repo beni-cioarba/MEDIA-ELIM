@@ -58,5 +58,8 @@ Thumbs.db
 # scripts/generate-events-calendar.mjs en prestart, prebuild y el deploy.
 /src/assets/calendars/elim-events.ics
 
+# Datos que nunca se publican (personas que han pedido no aparecer en la web)
+/.private
+
 # Transcripciones de predici (npm run predici:extract): material de trabajo, no se publica
 /.cache

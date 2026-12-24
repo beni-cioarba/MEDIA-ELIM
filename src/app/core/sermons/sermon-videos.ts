@@ -12,6 +12,46 @@ export interface SermonVideo {
 }
 
 export const SERMON_VIDEOS: Readonly<Record<string, SermonVideo>> = {
+  "VIvI5iyCK00": {
+    "id": "2026-12-20-iubirea-venita-din-cer",
+    "title": {
+      "ro": "Iubirea venită din cer",
+      "es": "El amor venido del cielo"
+    },
+    "count": 2
+  },
+  "Zi80-Il4JLI": {
+    "id": "2026-12-20-oamenii-de-care-se-foloseste-dumnezeu",
+    "title": {
+      "ro": "Oamenii de care Se folosește Dumnezeu",
+      "es": "Las personas que Dios usa"
+    },
+    "count": 3
+  },
+  "t43pFJ3h5GE": {
+    "id": "2026-12-19-cel-mai-frumos-dar",
+    "title": {
+      "ro": "Cel mai frumos dar",
+      "es": "El mejor regalo"
+    },
+    "count": 1
+  },
+  "WU8Lbpu2mR0": {
+    "id": "2026-12-13-cuvantul-s-a-facut-trup",
+    "title": {
+      "ro": "Cuvântul S-a făcut trup",
+      "es": "El Verbo fue hecho carne"
+    },
+    "count": 3
+  },
+  "TgeUNwXfhgM": {
+    "id": "2026-12-13-ce-cerem-pentru-copiii-nostri",
+    "title": {
+      "ro": "Ce cerem pentru copiii noștri",
+      "es": "Qué pedimos para nuestros hijos"
+    },
+    "count": 3
+  },
   "pImgCR2jkUI": {
     "id": "2026-12-06-fara-filtru",
     "title": {

@@ -123,7 +123,8 @@
 
   button {
     min-height: 2.125rem;
-    padding: 0 var(--sp-4);
+    // Se estrecha en móviles de 320 px («Exhortaciones» no cabía).
+    padding: 0 clamp(var(--sp-2), 3.4vw, var(--sp-4));
     border: 0;
     border-radius: var(--r-pill);
     background: none;

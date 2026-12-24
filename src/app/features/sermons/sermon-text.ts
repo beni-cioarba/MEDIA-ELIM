@@ -32,7 +32,7 @@ export function sermonText(m: SermonMessage, ctx: SermonTextContext, outlineOnly
   const refs = (codes: readonly string[]) => codes.map(ctx.ref).join('; ');
   const out: string[] = [];
 
-  out.push(`*${m.title[l]}* — ${m.speaker.name}`, ctx.when, refs(m.passages));
+  out.push(`*${m.title[l]}*${m.speaker.name ? ` — ${m.speaker.name}` : ''}`, ctx.when, refs(m.passages));
 
   if (!outlineOnly) {
     out.push('', `*${ctx.labels.bigIdea}*`, m.bigIdea[l]);

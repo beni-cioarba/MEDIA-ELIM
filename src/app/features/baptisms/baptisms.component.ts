@@ -17,6 +17,9 @@ import { CardCarouselComponent } from '../../shared/card-carousel/card-carousel.
 import { IconComponent } from '../../shared/icon/icon.component';
 import { ViewerDocument } from '../../shared/viewer/core/viewer-document.model';
 import { ViewableDirective } from '../../shared/viewer/viewable.directive';
+import { PluralPipe } from '../../shared/plural.pipe';
+import { pluralRules, withPlural } from '../../core/util/plural';
+import { LanguageService } from '../../core/services/language.service';
 
 /**
  * Botezuri — `/botezuri` (y `/botezuri/<fecha>`, que lleva a ese botez).
@@ -38,12 +41,13 @@ import { ViewableDirective } from '../../shared/viewer/viewable.directive';
 @Component({
   selector: 'app-baptisms',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [TranslatePipe, RouterLink, IconComponent, ViewableDirective, CardCarouselComponent],
+  imports: [TranslatePipe, PluralPipe, RouterLink, IconComponent, ViewableDirective, CardCarouselComponent],
   templateUrl: './baptisms.component.html',
   styleUrl: './baptisms.component.scss',
 })
 export class BaptismsComponent {
   protected readonly baptisms = inject(BaptismsService);
+  private readonly language = inject(LanguageService);
   private readonly host = inject<ElementRef<HTMLElement>>(ElementRef);
 
   protected readonly contactPath = `/${APP_PATHS.contact}`;
@@ -148,7 +152,9 @@ export class BaptismsComponent {
 
   /** Rótulo de la cuenta atrás: «Astăzi», «Mâine», «În 12 zile». */
   protected countdownKey(b: BaptismView): string {
-    return b.daysLeft <= 0 ? 'baptisms.today' : b.daysLeft === 1 ? 'baptisms.tomorrow' : 'baptisms.in_days';
+    if (b.daysLeft <= 0) return 'baptisms.today';
+    if (b.daysLeft === 1) return 'baptisms.tomorrow';
+    return withPlural('baptisms.in_days', pluralRules(this.language.current()), b.daysLeft);
   }
 
   protected pad(n: number): string {

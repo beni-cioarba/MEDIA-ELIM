@@ -49,8 +49,8 @@
       <p class="lg__text">{{ 'legal.data.lead' | translate }}</p>
       <ul class="lg__list">
         <li>
-          <strong>{{ 'legal.data.form.title' | translate }}.</strong>
-          {{ (formConfigured ? 'legal.data.form.sent' : 'legal.data.form.mail_app') | translate }}
+          <strong>{{ (formConfigured ? 'legal.data.form.title' : 'legal.data.form.direct_title') | translate }}.</strong>
+          {{ (formConfigured ? 'legal.data.form.sent' : 'legal.data.form.direct') | translate }}
         </li>
         @if (pushConfigured) {
           <li>

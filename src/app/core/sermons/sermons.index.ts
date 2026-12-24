@@ -5,6 +5,348 @@ import type { SermonEntry, SermonProgram } from './sermon.model';
 /** Todos los mensajes, más recientes primero (lo que pinta la lista, sin esquemas). */
 export const SERMON_ENTRIES: readonly SermonEntry[] = [
   {
+    "id": "2026-12-20-iubirea-venita-din-cer",
+    "programId": "2026-12-20-seara",
+    "date": "2026-12-20",
+    "service": "seara",
+    "youtubeId": "VIvI5iyCK00",
+    "part": null,
+    "kind": "predica",
+    "speaker": {
+      "name": "Iacob Miron"
+    },
+    "startS": 5189,
+    "endS": 7350,
+    "title": {
+      "ro": "Iubirea venită din cer",
+      "es": "El amor venido del cielo"
+    },
+    "passages": [
+      "GAL.4.4-5",
+      "1JN.4.9-11"
+    ],
+    "bigIdea": {
+      "ro": "La împlinirea vremii, Dumnezeu Și-a trimis Fiul: o iubire care a rupt tăcerea, care a ales să Se smerească și care cere un răspuns. Păstorii și magii au pornit la drum; acum este rândul nostru să-I dăm viața noastră.",
+      "es": "Al cumplirse el tiempo, Dios envió a Su Hijo: un amor que rompió el silencio, que eligió humillarse y que pide una respuesta. Los pastores y los magos se pusieron en camino; ahora nos toca a nosotros darle nuestra vida."
+    },
+    "sections": 13
+  },
+  {
+    "id": "2026-12-20-o-veste-buna",
+    "programId": "2026-12-20-seara",
+    "date": "2026-12-20",
+    "service": "seara",
+    "youtubeId": "VIvI5iyCK00",
+    "part": null,
+    "kind": "indemn",
+    "speaker": {
+      "personId": "samuel-bogdan",
+      "name": "Samuel Bogdan",
+      "profile": true
+    },
+    "startS": 2441,
+    "endS": 2668,
+    "title": {
+      "ro": "O veste bună pentru toți",
+      "es": "Una buena noticia para todos"
+    },
+    "passages": [
+      "LUK.2.10-14"
+    ],
+    "bigIdea": {
+      "ro": "De-a lungul vieții primim vești mai bune și mai puțin bune, dar de una am avut cu toții nevoie: S-a născut un Mântuitor. Vestea aceasta aduce pace în inimă și pace între om și Dumnezeu.",
+      "es": "A lo largo de la vida recibimos noticias mejores y peores, pero hay una que todos necesitábamos: ha nacido un Salvador. Esta noticia trae paz al corazón y paz entre el hombre y Dios."
+    },
+    "sections": 6
+  },
+  {
+    "id": "2026-12-20-oamenii-de-care-se-foloseste-dumnezeu",
+    "programId": "2026-12-20-dimineata",
+    "date": "2026-12-20",
+    "service": "dimineata",
+    "youtubeId": "Zi80-Il4JLI",
+    "part": null,
+    "kind": "predica",
+    "speaker": {
+      "personId": "petrica-halas",
+      "name": "Petrică Halas",
+      "profile": true
+    },
+    "startS": 4685,
+    "endS": 6603,
+    "title": {
+      "ro": "Oamenii de care Se folosește Dumnezeu",
+      "es": "Las personas que Dios usa"
+    },
+    "passages": [
+      "LUK.1.26-38"
+    ],
+    "bigIdea": {
+      "ro": "Dumnezeu a ales o fecioară dintr-un sat neînsemnat ca să-Și trimită Fiul în lume. Din răspunsul Mariei învățăm de cine Se folosește El: de oameni credincioși care Îi acceptă planul, care vor să facă voia Lui, care sunt gata de jertfă și care se încred în promisiunile Sale.",
+      "es": "Dios eligió a una virgen de una aldea insignificante para enviar a Su Hijo al mundo. De la respuesta de María aprendemos a quién usa Él: a personas fieles que aceptan Su plan, que quieren hacer Su voluntad, que están dispuestas al sacrificio y que confían en Sus promesas."
+    },
+    "sections": 11
+  },
+  {
+    "id": "2026-12-20-o-inima-mai-multumitoare",
+    "programId": "2026-12-20-dimineata",
+    "date": "2026-12-20",
+    "service": "dimineata",
+    "youtubeId": "Zi80-Il4JLI",
+    "part": null,
+    "kind": "indemn",
+    "speaker": {
+      "personId": "david-copran",
+      "name": "David Copran",
+      "profile": true
+    },
+    "startS": 998,
+    "endS": 1336,
+    "title": {
+      "ro": "O inimă mai mulțumitoare",
+      "es": "Un corazón más agradecido"
+    },
+    "passages": [
+      "PSA.103.1-11",
+      "ACT.20.35"
+    ],
+    "bigIdea": {
+      "ro": "După un an în care Dumnezeu ne-a purtat de grijă, Îi cerem o inimă mai mulțumitoare. Copii care nu au aproape nimic se bucură de un singur dar; noi avem de toate și uităm să mulțumim pentru cel mai mare dar, Fiul lui Dumnezeu.",
+      "es": "Después de un año en que Dios ha cuidado de nosotros, le pedimos un corazón más agradecido. Niños que no tienen casi nada se alegran con un solo regalo; nosotros tenemos de todo y olvidamos dar gracias por el regalo más grande, el Hijo de Dios."
+    },
+    "sections": 7
+  },
+  {
+    "id": "2026-12-20-cu-multumiri",
+    "programId": "2026-12-20-dimineata",
+    "date": "2026-12-20",
+    "service": "dimineata",
+    "youtubeId": "Zi80-Il4JLI",
+    "part": null,
+    "kind": "indemn",
+    "speaker": {
+      "personId": "otniel-birle",
+      "name": "Otniel Bîrle",
+      "profile": true
+    },
+    "startS": 2612,
+    "endS": 2974,
+    "title": {
+      "ro": "Cu mulțumiri înaintea lui Dumnezeu",
+      "es": "Con gratitud delante de Dios"
+    },
+    "passages": [
+      "PHP.4.6-8"
+    ],
+    "bigIdea": {
+      "ro": "La capătul anului, nu venim doar cu cereri, ci și cu mulțumire: Dumnezeu ne-a fost alături și în încercare. Când ne rugăm pentru alții ca pentru noi, El lucrează, iar pacea Lui ne păzește inimile.",
+      "es": "Al final del año no venimos solo con peticiones, sino también con gratitud: Dios ha estado a nuestro lado también en la prueba. Cuando oramos por otros como por nosotros, Él obra, y Su paz guarda nuestros corazones."
+    },
+    "sections": 4
+  },
+  {
+    "id": "2026-12-19-cel-mai-frumos-dar",
+    "programId": "2026-12-19-special",
+    "date": "2026-12-19",
+    "service": "special",
+    "youtubeId": "t43pFJ3h5GE",
+    "part": null,
+    "kind": "predica",
+    "speaker": {
+      "personId": "david-pintilei",
+      "name": "David Pintilei",
+      "profile": true
+    },
+    "startS": 4482,
+    "endS": 5297,
+    "title": {
+      "ro": "Cel mai frumos dar",
+      "es": "El mejor regalo"
+    },
+    "passages": [
+      "ISA.9.6-7"
+    ],
+    "bigIdea": {
+      "ro": "Dulciurile se termină, jucăriile se strică, hainele rămân mici. Dar Dumnezeu ne-a trimis un dar care nu-și pierde niciodată valoarea: Isus, Minunat, Sfetnic, Dumnezeu tare, Părintele veșniciilor, Domn al păcii.",
+      "es": "Las chuches se acaban, los juguetes se rompen, la ropa se queda pequeña. Pero Dios nos mandó un regalo que nunca pierde su valor: Jesús, Admirable, Consejero, Dios Fuerte, Padre Eterno, Príncipe de Paz."
+    },
+    "sections": 11
+  },
+  {
+    "id": "2026-12-13-cuvantul-s-a-facut-trup",
+    "programId": "2026-12-13-seara",
+    "date": "2026-12-13",
+    "service": "seara",
+    "youtubeId": "WU8Lbpu2mR0",
+    "part": null,
+    "kind": "predica",
+    "speaker": {
+      "name": "",
+      "anonymous": true
+    },
+    "startS": 5277,
+    "endS": 6245,
+    "title": {
+      "ro": "Cuvântul S-a făcut trup",
+      "es": "El Verbo fue hecho carne"
+    },
+    "passages": [
+      "JHN.1.1-14"
+    ],
+    "bigIdea": {
+      "ro": "Înainte să existe ceva, era Cuvântul: Isus Hristos, prin care toate au luat ființă. El este viața, nu doar cea biologică, ci și cea veșnică; de aceea S-a făcut trup: ca să ne nască din nou și să ne facă asemenea chipului Său.",
+      "es": "Antes de que existiera nada, era el Verbo: Jesucristo, por quien todo llegó a existir. Él es la vida, no solo la biológica, sino también la eterna; por eso se hizo carne: para hacernos nacer de nuevo y conformarnos a Su imagen."
+    },
+    "sections": 11
+  },
+  {
+    "id": "2026-12-13-cat-implinim-din-ce-cunoastem",
+    "programId": "2026-12-13-seara",
+    "date": "2026-12-13",
+    "service": "seara",
+    "youtubeId": "WU8Lbpu2mR0",
+    "part": null,
+    "kind": "indemn",
+    "speaker": {
+      "personId": "sebastian-birle",
+      "name": "Sebastian Bîrle",
+      "profile": true
+    },
+    "startS": 1236,
+    "endS": 1762,
+    "title": {
+      "ro": "Cât împlinim din ce cunoaștem?",
+      "es": "¿Cuánto cumplimos de lo que sabemos?"
+    },
+    "passages": [
+      "EXO.39.32",
+      "EXO.39.42-43"
+    ],
+    "bigIdea": {
+      "ro": "Un popor îndărătnic a ajuns totuși să facă tot ce a poruncit Domnul, iar Moise l-a binecuvântat. Noi, care am auzit atâta Cuvânt, să ne cercetăm cât punem în practică și să cerem daruri pentru biserică.",
+      "es": "Un pueblo terco llegó, a pesar de todo, a hacer cuanto había mandado el Señor, y Moisés lo bendijo. Nosotros, que hemos oído tanta Palabra, examinemos cuánto ponemos en práctica y pidamos dones para la iglesia."
+    },
+    "sections": 6
+  },
+  {
+    "id": "2026-12-13-rosteste-un-cuvant",
+    "programId": "2026-12-13-seara",
+    "date": "2026-12-13",
+    "service": "seara",
+    "youtubeId": "WU8Lbpu2mR0",
+    "part": null,
+    "kind": "indemn",
+    "speaker": {
+      "personId": "calin-mic",
+      "name": "Călin Mic",
+      "profile": true
+    },
+    "startS": 3176,
+    "endS": 3456,
+    "title": {
+      "ro": "Doamne, rostește un cuvânt",
+      "es": "Señor, di la palabra"
+    },
+    "passages": [
+      "MAT.8.16"
+    ],
+    "bigIdea": {
+      "ro": "Oamenii pot ajunge să spună că nu mai este nimic de făcut, dar Dumnezeu are ultimul cuvânt. Cuvântul Lui care a vindecat bolnavii are putere și astăzi: să venim cu credința sutașului.",
+      "es": "Los hombres pueden llegar a decir que ya no hay nada que hacer, pero Dios tiene la última palabra. Su Palabra, que sanó a los enfermos, tiene poder también hoy: vengamos con la fe del centurión."
+    },
+    "sections": 4
+  },
+  {
+    "id": "2026-12-13-ce-cerem-pentru-copiii-nostri",
+    "programId": "2026-12-13-dimineata",
+    "date": "2026-12-13",
+    "service": "dimineata",
+    "youtubeId": "TgeUNwXfhgM",
+    "part": null,
+    "kind": "predica",
+    "speaker": {
+      "name": "Romulus Ganea",
+      "role": {
+        "ro": "Profesor, Institutul Teologic Penticostal din București",
+        "es": "Profesor, Instituto Teológico Pentecostal de Bucarest"
+      }
+    },
+    "startS": 5963,
+    "endS": 8470,
+    "title": {
+      "ro": "Ce cerem pentru copiii noștri",
+      "es": "Qué pedimos para nuestros hijos"
+    },
+    "passages": [
+      "NUM.6.22-27",
+      "MAT.6.9-13"
+    ],
+    "bigIdea": {
+      "ro": "Binecuvântarea vine de la Dumnezeu și în termenii Lui. „Tatăl nostru” ne învață ce să cerem pentru copiii noștri: să-L cunoască pe Dumnezeu ca Tată, să trăiască pentru gloria Lui, să se încreadă în purtarea Lui de grijă, să-I primească iertarea și să fie păziți de rău, cu valorile Împărăției în inimă.",
+      "es": "La bendición viene de Dios y en Sus términos. El «Padre nuestro» nos enseña qué pedir para nuestros hijos: que conozcan a Dios como Padre, que vivan para Su gloria, que confíen en Su cuidado, que reciban Su perdón y que sean guardados del mal, con los valores del reino en el corazón."
+    },
+    "sections": 14
+  },
+  {
+    "id": "2026-12-13-preoti-treji-si-veghetori",
+    "programId": "2026-12-13-dimineata",
+    "date": "2026-12-13",
+    "service": "dimineata",
+    "youtubeId": "TgeUNwXfhgM",
+    "part": null,
+    "kind": "indemn",
+    "speaker": {
+      "personId": "andrei-creta",
+      "name": "Andrei Creța",
+      "profile": true
+    },
+    "startS": 1778,
+    "endS": 2155,
+    "title": {
+      "ro": "Preoți treji și veghetori",
+      "es": "Sacerdotes sobrios y vigilantes"
+    },
+    "passages": [
+      "2TI.3.16-17",
+      "LEV.10.9-10"
+    ],
+    "bigIdea": {
+      "ro": "Toată Scriptura ne învață care este voia lui Dumnezeu: sfințirea noastră. Suntem preoți ai Lui, chemați să trăim treji, să deosebim ce este sfânt și să ne rugăm cu milă pentru cei care au căzut.",
+      "es": "Toda la Escritura nos enseña cuál es la voluntad de Dios: nuestra santificación. Somos Sus sacerdotes, llamados a vivir sobrios, a discernir lo santo y a orar con misericordia por los que han caído."
+    },
+    "sections": 6
+  },
+  {
+    "id": "2026-12-13-daca-vrei-poti-sa-ma-curatesti",
+    "programId": "2026-12-13-dimineata",
+    "date": "2026-12-13",
+    "service": "dimineata",
+    "youtubeId": "TgeUNwXfhgM",
+    "part": null,
+    "kind": "indemn",
+    "speaker": {
+      "name": "Sorin Sav",
+      "role": {
+        "ro": "Biserica Muntele Sionului din Arganda del Rey",
+        "es": "Iglesia Muntele Sionului de Arganda del Rey"
+      }
+    },
+    "startS": 3632,
+    "endS": 4120,
+    "title": {
+      "ro": "Dacă vrei, poți să mă curățești",
+      "es": "Si quieres, puedes limpiarme"
+    },
+    "passages": [
+      "MRK.1.40-41"
+    ],
+    "bigIdea": {
+      "ro": "Când nu mai există nicio soluție omenească, Isus rămâne Cel care poate schimba orice. Ca leprosul din Marcu 1, ne apropiem cu credință, ne sprijinim pe puterea lui Dumnezeu și așteptăm atingerea Lui, care restaurează.",
+      "es": "Cuando ya no hay ninguna solución humana, Jesús sigue siendo el que puede cambiarlo todo. Como el leproso de Marcos 1, nos acercamos con fe, nos apoyamos en el poder de Dios y esperamos Su toque, que restaura."
+    },
+    "sections": 8
+  },
+  {
     "id": "2026-12-06-fara-filtru",
     "programId": "2026-12-06-seara",
     "date": "2026-12-06",
@@ -619,6 +961,11 @@ export const SERMON_ENTRIES: readonly SermonEntry[] = [
 
 /** Un `import()` literal por programa: el bundler hace un trozo por fichero y sólo se baja al abrirlo. */
 export const SERMON_PROGRAMS: Readonly<Record<string, () => Promise<SermonProgram>>> = {
+  '2026-12-20-seara': () => import('./data/2026-12-20-seara.json').then((m) => m.default as unknown as SermonProgram),
+  '2026-12-20-dimineata': () => import('./data/2026-12-20-dimineata.json').then((m) => m.default as unknown as SermonProgram),
+  '2026-12-19-special': () => import('./data/2026-12-19-special.json').then((m) => m.default as unknown as SermonProgram),
+  '2026-12-13-seara': () => import('./data/2026-12-13-seara.json').then((m) => m.default as unknown as SermonProgram),
+  '2026-12-13-dimineata': () => import('./data/2026-12-13-dimineata.json').then((m) => m.default as unknown as SermonProgram),
   '2026-12-06-seara': () => import('./data/2026-12-06-seara.json').then((m) => m.default as unknown as SermonProgram),
   '2026-12-06-dimineata': () => import('./data/2026-12-06-dimineata.json').then((m) => m.default as unknown as SermonProgram),
   '2026-11-29-seara': () => import('./data/2026-11-29-seara.json').then((m) => m.default as unknown as SermonProgram),

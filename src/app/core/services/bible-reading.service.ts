@@ -145,6 +145,16 @@ export class BibleReadingService {
     },
   );
 
+  /**
+   * El plan ya se leyó entero: ayer (o antes) fue su último día. No es lo
+   * mismo que `!hasReading`: el sábado final ya no hay semana que anunciar,
+   * pero ese día todavía se lee.
+   */
+  readonly planEnded = computed<boolean>(() => {
+    const span = this.planSpan();
+    return span !== null && span.end < toIsoDate(startOfDay(new Date(this.clock.now())));
+  });
+
   private toView(week: PlannedWeek): BibleReadingWeekView {
     const today = startOfDay(new Date(this.clock.now()));
     const todayIso = toIsoDate(today);

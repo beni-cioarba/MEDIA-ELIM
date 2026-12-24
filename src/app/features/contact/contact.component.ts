@@ -71,6 +71,9 @@ export class ContactComponent {
   private readonly contactForm = inject(ContactFormService);
   private readonly language = inject(LanguageService);
 
+  /** Con la clave de Web3Forms puesta; sin ella no hay formulario que enseñar. */
+  protected readonly hasForm = this.contactForm.configured;
+
   protected readonly links = {
     donate: `/${APP_PATHS.donate}`,
     about: `/${APP_PATHS.about}`,

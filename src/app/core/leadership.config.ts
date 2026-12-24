@@ -169,6 +169,10 @@ const PEOPLE = [
   // departamento conocidos. Nombres como los anuncia quien preside.
   { id: 'andrei-creta', name: 'Andrei Creța' },
   { id: 'daniel-riza', name: 'Daniel Riza' },
+  // Îndemn del 13/12/2026; miembro de la iglesia (confirmado el 23/12/2026).
+  { id: 'calin-mic', name: 'Călin Mic' },
+  // Îndemn del 20/12/2026; bautizado en la iglesia (`baptisms.config.ts`).
+  { id: 'david-copran', name: 'David Copran' },
   // Grupuri de laudă (12/12/2026). «Sebi Birle» = `sebastian-birle` (Sebi es
   // su diminutivo); Kevin y Eunice ya estaban. «Leș» tal cual llegó.
   // «Paul Negrușier» NO es el pastor Pavel: persona distinta (confirmado).

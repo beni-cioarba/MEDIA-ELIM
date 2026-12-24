@@ -47,8 +47,23 @@ de la receta).
    `linked` para que exija el perfil.
 6. Esta tabla, y la bitácora de abajo.
 
+## Personas que no se publican (23/12/2026)
+
+Hay quien ha pedido no aparecer en la web: ni nombre, ni foto, ni perfil.
+**La lista no está aquí** porque este repositorio es público: vive en
+`.private/no-publicar.txt` (fuera de git; sólo en el equipo del usuario), una
+persona por línea. Con ese fichero presente, `npm run check:content` falla si
+algo publicable —código, textos, docs o nombres de fichero— la nombra.
+
+Antes de nombrar a alguien nuevo, mirar esa lista; si no existe en este equipo,
+preguntar al usuario. Un mensaje de Predici suyo va sin nombre
+(`82-predici.md` § Quien ha pedido no aparecer).
+
 ## Bitácora
 
 | Fecha | Qué | Personas |
 | --- | --- | --- |
 | 01/12/2026 | Se crean los vínculos: predici, temas de tineret; perfil para quien tenía contenido sin perfil. La cabecera del perfil ya no muestra «0 slujiri · 0 arii» | `pavel-santa`, `sebastian-birle` (predici), `samuel-bogdan` (temas de tineret) |
+| 23/12/2026 | Perfil para quien habla por primera vez en Predici (programas del 13 al 20/12) | `otniel-birle` |
+| 23/12/2026 | Miembro confirmado por el usuario (îndemn del 13/12). «Unde slujește» ya sólo sale con departamento, cargo o comité: a un miembro sin ellos le decía que sirve en la dirección | `calin-mic` |
+| 23/12/2026 | Îndemn del 20/12; bautizado en la iglesia en 2022 | `david-copran` |

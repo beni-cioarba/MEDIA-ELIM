@@ -1,0 +1,301 @@
+{
+  "id": "2026-12-19-special",
+  "date": "2026-12-19",
+  "service": "special",
+  "videos": [
+    {
+      "youtubeId": "t43pFJ3h5GE",
+      "durationS": 5712
+    }
+  ],
+  "sourceTitle": "Concert de Colinde pentru Copii - Sambată 19 Decembrie 2026",
+  "messages": [
+    {
+      "slug": "cel-mai-frumos-dar",
+      "kind": "predica",
+      "speaker": {
+        "personId": "david-pintilei",
+        "name": "David Pintilei"
+      },
+      "startS": 4482,
+      "endS": 5297,
+      "title": {
+        "ro": "Cel mai frumos dar",
+        "es": "El mejor regalo"
+      },
+      "passages": [
+        "ISA.9.6-7"
+      ],
+      "bigIdea": {
+        "ro": "Dulciurile se termină, jucăriile se strică, hainele rămân mici. Dar Dumnezeu ne-a trimis un dar care nu-și pierde niciodată valoarea: Isus, Minunat, Sfetnic, Dumnezeu tare, Părintele veșniciilor, Domn al păcii.",
+        "es": "Las chuches se acaban, los juguetes se rompen, la ropa se queda pequeña. Pero Dios nos mandó un regalo que nunca pierde su valor: Jesús, Admirable, Consejero, Dios Fuerte, Padre Eterno, Príncipe de Paz."
+      },
+      "summary": {
+        "ro": [
+          "La concertul de colinde pentru copii, David Pintilei vorbește în spaniolă, pe înțelesul celor mici. Îi întreabă cui îi plac darurile și le arată că toate cele pe care le primim trec. Există însă un dar pe care Dumnezeu l-a trimis pe pământ și care trăiește în inimile noastre: Isus, care S-a născut într-o iesle, a crescut, a murit pentru noi, a înviat și Se va întoarce.",
+          "Isaia 9:6 arată cine este El. Minunat, pentru că ne lasă fără cuvinte. Sfetnic, pentru că ne arată calea bună când nu știm ce să facem. Dumnezeu tare, mai puternic decât orice erou de desene animate, lângă noi când ne este teamă. Părintele veșniciilor, care nu ne lasă niciodată singuri. Domn al păcii, care ne dă liniște și o iertare pe care n-o merităm.",
+          "Toate acestea se găsesc într-o singură Persoană. Împărații trec, dar domnia Lui, pe tronul lui David, nu are sfârșit. Copiii și părinții se ridică și repetă împreună o rugăciune scurtă, iar mesajul se încheie cu un gând de ținut minte: noi Îl sărbătorim pe Isus."
+        ],
+        "es": [
+          "En el concierto de villancicos para niños, David Pintilei habla en español, para que los pequeños lo entiendan. Les pregunta a quién le gustan los regalos y les muestra que todos los que recibimos son pasajeros. Pero hay un regalo que Dios mandó a la tierra y que vive en nuestros corazones: Jesús, que nació en un pesebre, creció, murió por nosotros, resucitó y volverá.",
+          "Isaías 9:6 muestra quién es Él. Admirable, porque nos deja sin palabras. Consejero, porque nos enseña el camino correcto cuando no sabemos qué hacer. Dios fuerte, más que cualquier héroe de dibujos animados, a nuestro lado cuando tenemos miedo. Padre eterno, que no nos deja solos nunca. Príncipe de paz, que nos da calma y un perdón que no merecemos.",
+          "Todo esto lo reúne una sola persona. Los reyes pasan, pero Su reinado, en el trono de David, no tiene fin. Niños y padres se ponen en pie y repiten juntos una oración muy corta, y el mensaje termina con una idea para recordar: nosotros celebramos a Jesús."
+        ]
+      },
+      "outline": [
+        {
+          "t": 4482,
+          "title": {
+            "ro": "Cui îi plac darurile?",
+            "es": "¿A quién le gustan los regalos?"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Tuturor ne plac darurile, dar ele trec: dulciurile se termină, jucăriile se strică, hainele rămân mici."
+            ],
+            "es": [
+              "A todos nos gustan los regalos, pero son pasajeros: las chuches se terminan, los juguetes se rompen, la ropa se queda pequeña."
+            ]
+          }
+        },
+        {
+          "t": 4595,
+          "title": {
+            "ro": "Un dar care nu trece",
+            "es": "Un regalo que no pasa"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Dumnezeu a trimis pe pământ un dar care trăiește în inimile noastre și nu-și pierde valoarea. Copiii îi știu numele: Isus.",
+              "S-a născut într-o iesle, a crescut, a murit pe cruce ca noi să avem nădejde, a înviat și este la dreapta Tatălui. Îl așteptăm să Se întoarcă."
+            ],
+            "es": [
+              "Dios mandó a la tierra un regalo que vive en nuestros corazones y no pierde su valor. Los niños saben su nombre: Jesús.",
+              "Nació en un pesebre, creció, murió en la cruz para que tengamos esperanza, resucitó y está a la derecha del Padre. Esperamos Su venida."
+            ]
+          }
+        },
+        {
+          "t": 4707,
+          "title": {
+            "ro": "Lectura",
+            "es": "Lectura"
+          },
+          "refs": [
+            "ISA.9.6-7"
+          ],
+          "points": {
+            "ro": [
+              "„Căci un Copil ni S-a născut, un Fiu ni s-a dat și domnia va fi pe umărul Lui; Îl vor numi: Minunat, Sfetnic, Dumnezeu tare, Părintele veșniciilor, Domn al păcii.”"
+            ],
+            "es": [
+              "«Porque un niño nos es nacido, hijo nos es dado, y el principado sobre su hombro; y se llamará su nombre Admirable, Consejero, Dios Fuerte, Padre Eterno, Príncipe de Paz»."
+            ]
+          }
+        },
+        {
+          "t": 4786,
+          "title": {
+            "ro": "1 · Minunat",
+            "es": "1 · Admirable"
+          },
+          "refs": [
+            "ISA.9.6"
+          ],
+          "points": {
+            "ro": [
+              "Când ceva ne uimește, ducem mâna la gură și spunem „uau!”. Isus este uimirea aceasta: plin de înțelepciune și de bunătate, mai presus de noi toți."
+            ],
+            "es": [
+              "Cuando algo nos sorprende, nos llevamos la mano a la boca y decimos «¡guau!». Jesús es ese «guau»: lleno de sabiduría y de bondad, superior a todos nosotros."
+            ]
+          }
+        },
+        {
+          "t": 4854,
+          "title": {
+            "ro": "2 · Sfetnic",
+            "es": "2 · Consejero"
+          },
+          "refs": [
+            "ISA.9.6"
+          ],
+          "points": {
+            "ro": [
+              "Un sfetnic te călăuzește când nu știi ce să faci, de pildă când te-ai certat cu un coleg de clasă.",
+              "Roagă-te Lui: poate răspunsul întârzie, dar Isus nu te lasă cu îndoiala în minte."
+            ],
+            "es": [
+              "Un consejero te guía cuando no sabes qué hacer, por ejemplo cuando te has peleado con un compañero de clase.",
+              "Ora a Él: quizá la respuesta tarde, pero Jesús no te va a dejar con la duda en la mente."
+            ]
+          }
+        },
+        {
+          "t": 4926,
+          "title": {
+            "ro": "3 · Dumnezeu tare",
+            "es": "3 · Dios fuerte"
+          },
+          "refs": [
+            "ISA.9.6"
+          ],
+          "points": {
+            "ro": [
+              "Eroii din desene și filme sunt puternici, dar Isus există cu adevărat și este mai puternic decât toți.",
+              "Nu trebuie să te temi de El; când îți este frică, El este lângă tine ca să te țină și să te ocrotească."
+            ],
+            "es": [
+              "Los personajes de dibujos y películas son fuertes, pero Jesús existe de verdad y es más fuerte que todos ellos.",
+              "No tienes que tenerle miedo; cuando algo te asusta, Él está a tu lado para sostenerte y protegerte."
+            ]
+          }
+        },
+        {
+          "t": 4979,
+          "title": {
+            "ro": "4 · Părintele veșniciilor",
+            "es": "4 · Padre eterno"
+          },
+          "refs": [
+            "ISA.9.6"
+          ],
+          "points": {
+            "ro": [
+              "Un tată te hrănește, te îmbracă, te iubește și te ocrotește. Părinții noștri nu trăiesc veșnic pe pământ, dar Dumnezeu nu are sfârșit.",
+              "Fie că ești copil, adolescent sau bunic, El nu te lasă niciodată singur."
+            ],
+            "es": [
+              "Un padre te da de comer, te viste, te ama y te protege. Nuestros padres no viven para siempre en la tierra, pero Dios no tiene fin.",
+              "Seas niño, adolescente o abuelo, Él no te deja solo nunca."
+            ]
+          }
+        },
+        {
+          "t": 5049,
+          "title": {
+            "ro": "5 · Domn al păcii",
+            "es": "5 · Príncipe de paz"
+          },
+          "refs": [
+            "ISA.9.6"
+          ],
+          "points": {
+            "ro": [
+              "Când ne certăm sau greșim, și cei mari, și cei mici, Isus ne dă liniște și iertarea pe care n-o merităm, câștigată pe cruce."
+            ],
+            "es": [
+              "Cuando nos peleamos o fallamos, mayores y pequeños, Jesús nos da calma y el perdón que no merecemos, ganado en la cruz."
+            ]
+          }
+        },
+        {
+          "t": 5088,
+          "title": {
+            "ro": "Toate, într-o singură Persoană",
+            "es": "Todas, en una sola persona"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Cel mai frumos dar din lume este Isus Hristos: un Copil născut la Betleem, care a trăit în sfințenie.",
+              "N-a venit doar să moară pentru noi, ci și să ne lase o pildă de viață și să ne arate ce este dragostea de aproapele."
+            ],
+            "es": [
+              "El mejor regalo del mundo es Jesucristo: un bebé nacido en Belén que vivió en santidad.",
+              "No vino solo a morir por nosotros, sino también a dejarnos un ejemplo de vida y a enseñarnos qué es el amor al prójimo."
+            ]
+          }
+        },
+        {
+          "t": 5144,
+          "title": {
+            "ro": "O Împărăție fără sfârșit",
+            "es": "Un reino sin fin"
+          },
+          "refs": [
+            "ISA.9.7",
+            "2SA.7.12-13"
+          ],
+          "points": {
+            "ro": [
+              "Domniile oamenilor țin câțiva ani; a Lui, pentru totdeauna.",
+              "Dumnezeu îi promisese lui David, cu mult înainte, că din familia lui va veni Împăratul veșnic."
+            ],
+            "es": [
+              "Los reinados de los hombres duran unos años; el Suyo, para siempre.",
+              "Dios le había prometido a David, mucho antes, que de su familia saldría el Rey eterno."
+            ]
+          }
+        },
+        {
+          "t": 5193,
+          "title": {
+            "ro": "O rugăciune împreună",
+            "es": "Una oración juntos"
+          },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Copii și părinți repetă: „Dragă Isus, mulțumesc că ești cel mai frumos dar… Fii Sfetnicul meu, Dumnezeul meu tare, Părintele meu veșnic și Domnul păcii mele… Vreau să fii Împăratul vieții mele.”",
+              "De ținut minte: nu-i sărbătorim pe Moș Crăciun sau pe Magi, ci pe Isus."
+            ],
+            "es": [
+              "Niños y padres repiten: «Querido Jesús, gracias por ser el mejor regalo… Sé mi consejero, mi Dios fuerte, mi Padre eterno y mi príncipe de paz… Quiero que seas el rey de mi vida».",
+              "Para recordar: no celebramos a Papá Noel ni a los Reyes Magos, celebramos a Jesús."
+            ]
+          }
+        }
+      ],
+      "quotes": [
+        {
+          "t": 4604,
+          "ro": "Este un dar pentru care trebuie să fim mereu fericiți.",
+          "es": "Es un regalo del que siempre debemos estar felices."
+        },
+        {
+          "t": 4917,
+          "ro": "Isus nu te va lăsa niciodată cu îndoiala aceasta în minte.",
+          "es": "Jesús jamás te va a dejar con esa duda en tu mente."
+        },
+        {
+          "t": 5283,
+          "ro": "Noi nu-l sărbătorim nici pe Moș Crăciun, nici pe Magi: noi Îl sărbătorim pe Isus.",
+          "es": "Nosotros no celebramos ni a Papá Noel, no celebramos ni a los Reyes Magos, nosotros celebramos a Jesús."
+        }
+      ],
+      "takeaways": {
+        "ro": [
+          "Citiți împreună, în familie, Isaia 9:6 și învățați cele cinci nume.",
+          "Când nu știi ce să faci, întreabă-L mai întâi pe Isus, în rugăciune.",
+          "Când îți este teamă, amintește-ți că El este lângă tine.",
+          "Dacă te-ai certat cu cineva, cere pacea Lui și împacă-te.",
+          "De Crăciun, spune-i cuiva cine este Cel sărbătorit."
+        ],
+        "es": [
+          "Leed juntos, en familia, Isaías 9:6 y aprended los cinco nombres.",
+          "Cuando no sepas qué hacer, pregúntale primero a Jesús, orando.",
+          "Cuando tengas miedo, recuerda que Él está a tu lado.",
+          "Si te has peleado con alguien, pide Su paz y haz las paces.",
+          "En Navidad, cuéntale a alguien quién es el que celebramos."
+        ]
+      },
+      "questions": {
+        "ro": [
+          "Care a fost darul care ți-a plăcut cel mai mult și ce s-a întâmplat cu el?",
+          "Care dintre cele cinci nume ale lui Isus îți place cel mai mult și de ce?",
+          "Când ai avut nevoie de un sfat bun?",
+          "Ce ai vrea să-I spui lui Isus de Crăciunul acesta?"
+        ],
+        "es": [
+          "¿Qué regalo te ha gustado más y qué pasó con él?",
+          "¿Cuál de los cinco nombres de Jesús te gusta más y por qué?",
+          "¿Cuándo has necesitado un buen consejo?",
+          "¿Qué te gustaría decirle a Jesús esta Navidad?"
+        ]
+      }
+    }
+  ]
+}

@@ -30,9 +30,14 @@ export interface TituloEmision {
 /**
  * Separador entre el tipo y el resto. Se admiten los tres guiones porque en el
  * canal conviven: el corto que escribe el teclado y el medio/largo que mete
- * la corrección automática del móvil.
+ * la corrección automática del móvil. Basta un espacio a **uno** de los lados
+ * («Concert de Colinde- Duminică…»): se escriben a mano y a veces falta el
+ * otro. Sin ninguno no separa («s-a»), ni pegado a una cifra («3 -5»).
  */
-const SEPARADOR = /\s+[-–—]\s+/;
+const SEPARADOR = /\s+[-–—]\s+|[-–—]\s+|\s+[-–—](?=\D)/;
+
+/** Guiones que quedan sueltos al sacar el tema: «(Halas Petrica)-Duminică». */
+const BORDES = /^[\s\-–—]+|[\s\-–—]+$/g;
 
 /** El tema va entre paréntesis. El espacio interior sobra: «( Ascultă…)». */
 const TEMA = /\(([^)]+)\)/;
@@ -52,12 +57,18 @@ export function partirTitulo(titulo: string): TituloEmision {
   const resto = limpio.slice(corte.index + corte[0].length).trim();
 
   const tema = TEMA.exec(resto);
+  // El tema, delante del guion: «Binecuvântare de copii (Romulus Ganea) - …».
+  const temaDelante = tema ? null : TEMA.exec(tipo);
+  if (temaDelante && resto) {
+    const soloTipo = tipo.replace(TEMA, ' ').replace(/\s{2,}/g, ' ').trim();
+    if (soloTipo) return { tipo: soloTipo, titulo: temaDelante[1].trim(), meta: resto };
+  }
   if (!tema) {
     // Sin tema: lo que queda es la fecha, y es lo único que distingue una
     // emisión de otra dentro del mismo tipo. Va al titular, no al pie.
     return { tipo, titulo: resto, meta: '' };
   }
 
-  const fecha = resto.replace(TEMA, ' ').replace(/\s{2,}/g, ' ').trim();
+  const fecha = resto.replace(TEMA, ' ').replace(/\s{2,}/g, ' ').replace(BORDES, '');
   return { tipo, titulo: tema[1].trim(), meta: fecha };
 }

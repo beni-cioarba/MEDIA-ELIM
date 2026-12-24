@@ -44,7 +44,7 @@
         }
         <div class="cp-fact">
           <dt>{{ 'baptisms.profile.group' | translate }}</dt>
-          <dd>{{ 'baptisms.candidates_count' | translate: { count: peers().length } }}</dd>
+          <dd>{{ 'baptisms.candidates_count' | plural: peers().length | translate: { count: peers().length } }}</dd>
         </div>
       </dl>
 

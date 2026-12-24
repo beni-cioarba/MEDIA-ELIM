@@ -5,7 +5,7 @@
       <h1 class="sl__title">{{ 'sermons.title' | translate }}</h1>
       <p class="sl__lead">{{ 'sermons.lead' | translate }}</p>
     </div>
-    <p class="sl__count" aria-live="polite">{{ (filtered().length === 1 ? 'sermons.count_one' : 'sermons.count') | translate: { n: filtered().length } }}</p>
+    <p class="sl__count" aria-live="polite">{{ 'sermons.count' | plural: filtered().length | translate: { n: filtered().length } }}</p>
   </header>
 
   <div class="sl__tools" role="search">
@@ -112,7 +112,9 @@
                     </h3>
                     <p class="sl__idea">{{ e.bigIdea[lang()] }}</p>
                     <p class="sl__meta">
-                      <span class="sl__speaker"><span class="sl__monogram" aria-hidden="true">{{ initials(e.speaker.name) }}</span>{{ e.speaker.name }}</span>
+                      @if (e.speaker.name) {
+                        <span class="sl__speaker"><span class="sl__monogram" aria-hidden="true">{{ initials(e.speaker.name) }}</span>{{ e.speaker.name }}</span>
+                      }
                       <span><app-icon name="book-open" />{{ passages(e) }}</span>
                       @if (e.kind === 'predica') {
                         <span class="sl__points">{{ 'sermons.points' | translate: { n: e.sections } }}</span>

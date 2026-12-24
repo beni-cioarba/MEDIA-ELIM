@@ -40,6 +40,16 @@ export function toIsoDate(date: Date): string {
 }
 
 /**
+ * Años **cumplidos** desde un aniversario (`MM-DD`), en hora local: con 2001 y
+ * `10-18`, el 17/10/2027 siguen siendo 25 y el 18 pasan a 26. Restar los años
+ * a secas sumaba uno cada 1 de enero.
+ */
+export function yearsSince(year: number, anniversary: string, now: Date): number {
+  const reached = toIsoDate(now).slice(5) >= anniversary;
+  return now.getFullYear() - year - (reached ? 0 : 1);
+}
+
+/**
  * Tramo de fechas localizado, sin repetir lo común:
  * «21 – 27 septembrie 2026» · «28 septembrie – 4 octombrie 2026».
  * Lo comparten el plan de lectura y la oración por las familias.

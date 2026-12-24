@@ -203,6 +203,18 @@ test('un evento a la hora de un culto lo sustituye ese día (EXDATE), sólo a es
   ]);
 });
 
+test('un evento con `replacesProgram` quita todos los cultos de ese día, a cualquier hora', () => {
+  const ics = build({
+    weeklyProgram: [SUNDAY],
+    upcomingEvents: [event({ time: '12:00', replacesProgram: true })],
+  });
+  for (const hhmm of ['1000', '1800']) {
+    assert.deepEqual(byUid(ics, `program-duminica-${hhmm}-recurring@elim-arganda`).EXDATE, [
+      `EXDATE;TZID=Europe/Madrid:20261122T${hhmm}00`,
+    ]);
+  }
+});
+
 test('ordinalsFor: el conjunto BYDAY exacto (meses de 4 y de 5 domingos)', () => {
   assert.deepEqual(ordinalsFor((nth) => nth !== 1), [2, 3, 4, 5]);
   assert.deepEqual(ordinalsFor((nth) => nth === 1), [1]);
