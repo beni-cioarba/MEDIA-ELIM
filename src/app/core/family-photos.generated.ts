@@ -91,4 +91,8 @@ export const FAMILY_PHOTOS: Readonly<Record<string, FamilyPhotoManifestEntry>> =
   '2026-12-20/georgiu-vasile-lidia': { width: 1600, height: 1547, variants: [[480, 480], [960, 960], [1600, 1600]] },
   '2026-12-20/grijincu-iosif-mirabela': { width: 1423, height: 1600, variants: [[480, 427], [960, 854], [1600, 1423]] },
   '2026-12-20/halas-petrica-lidia': { width: 732, height: 718, variants: [[480, 480], [732, 732]] },
+  '2026-12-27/hadarau-ioan-georgeana': { width: 747, height: 670, variants: [[480, 480], [747, 747]] },
+  '2026-12-27/halas-remus-lavinia': { width: 1363, height: 1410, variants: [[480, 464], [960, 928], [1410, 1363]] },
+  '2026-12-27/iacob-constantin-valerica': { width: 1399, height: 1340, variants: [[480, 480], [960, 960], [1399, 1399]] },
+  '2026-12-27/iasciuc-andrei-anamaria': { width: 746, height: 1076, variants: [[480, 333], [960, 666], [1076, 746]] },
 };

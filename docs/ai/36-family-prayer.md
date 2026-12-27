@@ -156,7 +156,8 @@ saturar la página, y un índice como el de la confesión de fe.
    orden de las diapositivas). Por familia: `surname`, `names`, `children`,
    `message` (un párrafo por elemento), `wishes` (si mandan una **lista**:
    «Dorința noastră este ca: – … – …»; la entrada va como último párrafo de
-   `message` y cada punto en `wishes`), `verse` `{ text, reference }` (o una
+   `message` y cada punto en `wishes`; lo que escriban **después** del último
+   punto, en `closing`), `verse` `{ text, reference }` (o una
    lista si mandan varios versículos: cada uno sale con su referencia) y
    `single: true` si es una persona sola. La foto no se declara: la aporta el
    manifiesto por `<domingo>/<id>`. Si la familia **no quiere que salga su
@@ -312,6 +313,18 @@ a ~480 px, ampliada. `sizes` sale de la maquetación (`FamilyCardComponent.sizes
     primera línea; entre puntos menos aire que entre párrafos. Antes iban
     como párrafos sueltos y la entrada «…este ca:» quedaba colgando.
     En la portada el extracto une la entrada y el primer deseo.
+    **Cierre** (`closing`, 27/12/2026, Halas Remus: una oración con cinco
+    peticiones y «Îți mulțumim frumos pentru tot!» al final): párrafos detrás
+    de la lista, con la letra del mensaje. El cuerpo de letra va en la lista y
+    no en cada punto: con la heredada (16 px) su `max-width: 34em` eran 544 px
+    fijos y partía los renglones a media columna. En «revista» la lista rodea
+    la foto punto a punto (cada `li` es `flow-root`); entera dejaba un hueco
+    blanco debajo de la foto.
+  - **Texto muy largo** (`.fcard--xlong`, > 520 caracteres; 27/12/2026): con la
+    foto al 50 % no cabía ni a la escala mínima (Halas, 591 en 9 bloques: 233 px
+    fuera a 1080p). La foto baja al 42 % del ancho y el texto queda a 0,727,
+    como la ficha más cargada hasta entonces (Gaiță, 497). Medidas las 81
+    fichas de las 17 semanas a 1920×1080: caben todas.
   - «Copiii:» atenuado y peso normal (como «Familia»); los nombres de los
     niños en blanco 600, `text-wrap: balance`. Entre etiqueta y nombres va
     `&ngsp;` (Angular borra el espacio entre dos elementos).

@@ -50,6 +50,12 @@ export interface PrayerFamily {
    * introduce. Un punto por elemento, tal como lo escriben.
    */
   readonly wishes?: readonly string[];
+  /**
+   * Cierre detrás de la lista de `wishes`, un párrafo por elemento: lo que la
+   * familia escribe después del último punto («Îți mulțumim pentru tot!»).
+   * Sin lista no hace falta: todo va en `message`.
+   */
+  readonly closing?: readonly string[];
   /** Uno o varios versículos (si mandan dos, cada uno con su referencia). */
   readonly verse?: PrayerVerse | readonly PrayerVerse[];
   /**
@@ -1106,6 +1112,72 @@ export const FAMILY_PRAYER_WEEKS: readonly PrayerWeek[] = [
         message: [
           'Mulțumim lui Dumnezeu pentru fiecare binecuvântare, pentru belșugul de har revărsat și lucrarea de mântuire din familia noastră.',
           'Dorința noastră ca familie este de a ne apropia tot mai mult de Domnul, de a fi credincioși față de marea Sa îndurare și să aducem roadă pentru gloria Domnului!',
+        ],
+      },
+    ],
+  },
+  {
+    number: 17,
+    presentedOn: '2026-12-27',
+    families: [
+      {
+        id: 'halas-remus-lavinia',
+        surname: 'Halas',
+        names: 'Remus și Lavinia',
+        children: ['Timo', 'Damaris', 'Flavius'],
+        // Lo mandaron como oración: la entrada, un punto por petición y el cierre.
+        // U+2060 (word joiner) tras los guiones: «îndură-Te», «crește-ne» no se parten.
+        message: [
+          'Doamne, ne-⁠am așezat cortul la umbra aripilor Tale…',
+          'Privim cu nădejde spre mâna harului Tău și Te rugăm:',
+        ],
+        wishes: [
+          'Binecuvântează și păzește umblarea noastră spre ceruri;',
+          'Fă să ne lumineze fața Ta și îndură-⁠Te de noi;',
+          'Înalță-⁠Ți fața peste noi și dă-⁠ne pacea, în fiecare zi;',
+          'Păzește-⁠ne de orice rău, la plecare și la venire;',
+          'Ascunde-⁠ne în Tine, căci din Tine își trage numele orice familie în ceruri și pe pământ, și crește-⁠ne pentru slava Împărăției Tale, căci Te iubim și vrem să rămânem ai Tăi pentru totdeauna.',
+        ],
+        closing: [
+          'Îți mulțumim frumos pentru tot!',
+          'Același lucru îl dorim pentru toate familiile Bisericii Elim.',
+        ],
+      },
+      {
+        id: 'hadarau-ioan-georgeana',
+        surname: 'Hădărău',
+        names: 'Ioan și Georgeana',
+        message: [
+          'Dorința noastră ca familie este să rămânem în dragostea lui Dumnezeu revărsată peste noi, având parte de ocrotirea Lui zilnică și de iubirea Lui dăruită prin jertfa Domnului Isus Hristos, pentru care Îi mulțumim.',
+        ],
+        verse: {
+          text: '…să trăim în veacul de acum cu cumpătare, dreptate și evlavie, așteptând fericita noastră nădejde și arătarea slavei marelui nostru Dumnezeu și Mântuitor Isus Hristos.',
+          reference: 'Tit 2:12-13',
+        },
+      },
+      {
+        id: 'iacob-constantin-valerica',
+        surname: 'Iacob',
+        names: 'Constantin și Valerica',
+        // «Abigaíl» con tilde: así lo escribe la familia.
+        children: ['Ionatan', 'Abigaíl', 'David'],
+        // U+2060 (word joiner) tras el guion: «să-I» no se parte en dos renglones.
+        message: [
+          'Mulțumim Domnului pentru toată purtarea de grijă de până aici, pentru că bun a fost cu noi, prin încercări, cât și în binecuvântări.',
+          'Dorim să-⁠I rămânem martori credincioși până la capăt. Domnul să fie lăudat.',
+        ],
+      },
+      {
+        id: 'iasciuc-andrei-anamaria',
+        surname: 'Iasciuc',
+        names: 'Andrei și Anamaria',
+        // Una sola hija, con dos nombres.
+        children: ['Andreea Isabela'],
+        // La primera frase es Psalmul 46:1, citado sin referencia: va en su mensaje,
+        // como lo escribieron (la segunda, «El să binecuvânteze…», se apoya en ella).
+        message: [
+          'Dumnezeu este adăpostul și sprijinul nostru, un ajutor care nu lipsește niciodată în nevoi.',
+          'El să binecuvânteze căminul nostru cu dragoste curată, unitate și prezența Sa în fiecare zi.',
         ],
       },
     ],

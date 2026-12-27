@@ -15,6 +15,7 @@
   [class.fcard--landscape]="landscape"
   [class.fcard--banner]="panoramic"
   [class.fcard--long]="longText"
+  [class.fcard--xlong]="extraLongText"
   [class.fcard--roomy]="landscape && !longText"
   [class.fcard--web]="!fullscreen()"
   [class.fcard--text]="!family.photo"
@@ -85,6 +86,11 @@
                 <li class="fcard__wish">{{ wish }}</li>
               }
             </ul>
+          }
+
+          <!-- Cierre de la familia, detrás de su lista. -->
+          @for (paragraph of family.closing; track $index) {
+            <p class="fcard__message">{{ paragraph }}</p>
           }
 
           @for (verse of family.verses; track $index) {

@@ -72,6 +72,8 @@ export interface PrayerFamilyView {
   readonly message: readonly string[];
   /** Lista de deseos detrás del mensaje (vacía si escribieron en párrafos). */
   readonly wishes: readonly string[];
+  /** Cierre detrás de la lista (vacío si no lo hay). */
+  readonly closing: readonly string[];
   /** Versículos que acompañan la petición (normalmente uno; vacío si no mandaron). */
   readonly verses: readonly PrayerVerse[];
   readonly photo: PrayerPhotoView | null;
@@ -284,6 +286,7 @@ function toFamilyView(
     children: family.children ?? [],
     message: family.message ?? [],
     wishes: family.wishes ?? [],
+    closing: family.closing ?? [],
     verses: family.verse ? ([] as PrayerVerse[]).concat(family.verse) : [],
     photo,
   };

@@ -27,6 +27,13 @@ const LANDSCAPE_RATIO = 1.2;
 /** Caracteres de mensaje + versículo a partir de los cuales la foto cede ancho. */
 const LONG_TEXT_CHARS = 260;
 
+/**
+ * Texto muy largo: proyectado, con la foto a media pantalla se cortaba por
+ * abajo aun a la escala mínima (Halas, 591 caracteres en 9 bloques,
+ * 27/12/2026). Hasta 497, el máximo anterior, cabe con la foto al 50 %.
+ */
+const EXTRA_LONG_TEXT_CHARS = 520;
+
 /** Ficha web a dos columnas desde `lg` (igual que en la hoja de estilos). */
 const TWO_COLUMNS_QUERY = '(min-width: 1024px)';
 
@@ -184,10 +191,21 @@ export class FamilyCardComponent {
 
   /** Mensaje largo: en proyección la foto cede ancho al texto (`.fcard--long`). */
   protected get longText(): boolean {
-    const chars =
-      [...this.family.message, ...this.family.wishes].reduce((total, paragraph) => total + paragraph.length, 0) +
-      this.family.verses.reduce((total, verse) => total + verse.text.length, 0);
-    return chars > LONG_TEXT_CHARS;
+    return this.textLength > LONG_TEXT_CHARS;
+  }
+
+  /** Mensaje muy largo: la foto cede aún más ancho (`.fcard--xlong`). */
+  protected get extraLongText(): boolean {
+    return this.textLength > EXTRA_LONG_TEXT_CHARS;
+  }
+
+  /** Caracteres de todo lo que escribe la familia: mensaje, lista, cierre y versículos. */
+  private get textLength(): number {
+    const { message, wishes, closing, verses } = this.family;
+    return [...message, ...wishes, ...closing, ...verses.map((verse) => verse.text)].reduce(
+      (total, text) => total + text.length,
+      0,
+    );
   }
 
   /**

@@ -168,13 +168,16 @@ app-family-card {
 // Deseos en lista («Dorința noastră este ca: – … – …»): la misma letra que
 // el mensaje, sangría francesa y un punto de oro como viñeta (el oro marca
 // la estructura, no compite con el texto). Entre puntos, menos aire que
-// entre párrafos: es una sola idea en partes.
+// entre párrafos: es una sola idea en partes. El cuerpo va en la lista y no en
+// cada punto: su `max-width` se mide en su propia letra (`ch`, `em`) y con la
+// heredada (16 px) la lista salía más estrecha que el mensaje.
 .fcard__wishes {
   display: grid;
   gap: var(--sp-2);
   max-width: 62ch;
   margin: 0;
   padding: 0;
+  font-size: var(--fs-body-lg);
   list-style: none;
 }
 
@@ -182,7 +185,6 @@ app-family-card {
   --wish-lh: 1.55;
   position: relative;
   padding-left: 1.25em;
-  font-size: var(--fs-body-lg);
   line-height: var(--wish-lh);
   text-wrap: pretty;
   color: var(--c-text);
@@ -461,8 +463,23 @@ app-family-card {
     // foto y asomaba cortado. El enlace de la ficha (`.flink`) se excluye:
     // va absoluto y es flex (icono + aviso).
     .fcard__verse,
-    .fcard__inner > :not(p, figure, .flink) {
+    .fcard__inner > :not(p, figure, .flink, .fcard__wishes) {
       display: flow-root;
+    }
+
+    // La lista rodea la foto punto a punto: entera en `flow-root` se quedaba
+    // al lado y dejaba un hueco blanco debajo de la foto. Cada punto sí es
+    // `flow-root`, para que su viñeta no pase por debajo de la foto.
+    .fcard__wishes {
+      display: block;
+    }
+
+    .fcard__wish {
+      display: flow-root;
+    }
+
+    .fcard__wish + .fcard__wish {
+      margin-top: var(--sp-2);
     }
   }
 }
@@ -550,6 +567,12 @@ app-family-card {
 
   .fcard--long {
     --fcard-photo-max: 50cqw;
+  }
+
+  // Texto muy largo: a media pantalla no cabía ni con la letra en su suelo
+  // (3,2u). La foto sigue entera; el hueco lo rellena ella difuminada.
+  .fcard--xlong {
+    --fcard-photo-max: 42cqw;
   }
 
   // `max-height: none`: la regla web de las apaisadas (`30rem`) no debe
@@ -668,11 +691,11 @@ app-family-card {
   .fcard__wishes {
     gap: fit(calc(var(--pj-u) * 1.2));
     max-width: 34em;
+    font-size: text-fit(var(--pj-fs-body));
   }
 
   .fcard__wish {
     --wish-lh: 1.36;
-    font-size: text-fit(var(--pj-fs-body));
     color: rgba(255, 255, 255, 0.88);
 
     &::before {
