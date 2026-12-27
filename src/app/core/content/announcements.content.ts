@@ -524,6 +524,45 @@ export const ANNOUNCEMENTS: readonly Announcement[] = [
     expiresOn: '2026-12-26',
   },
   /*
+   * Segunda semana de intercesión por quienes sirven en el orden, la
+   * amplificación, la transmisión en directo y la proyección (27/12 → 02/01).
+   *
+   * Mismo aviso que el del 04/10 (`mijlocire_ordine_sunet_proiectie`), con
+   * las mismas erratas (aducen→aducem, pt→pentru, sai→să-i, «sa le
+   * daruiasca Domnului»→«să le dăruiască Domnul»): se repite aquella
+   * redacción ya corregida, con lo que se pide en `highlight` y un resumen
+   * que no repite el título. Esta vez no trae la oración por la «înviorare»,
+   * así que va sin pie.
+   */
+  {
+    id: 'mijlocire_ordine_sunet_proiectie_2',
+    title: 'Săptămână de rugăciune pentru frații de la ordine, sunet și proiecție',
+    lead: 'Îi aducem în rugăciune pe frații care ne slujesc în aceste lucrări.',
+    sections: [
+      {
+        heading: 'Frații care ne slujesc',
+        kind: 'list',
+        items: [
+          { label: 'La ordine, în biserică' },
+          { label: 'La amplificare și transmisie live' },
+          { label: 'La proiecție' },
+        ],
+      },
+      {
+        heading: 'Ce cerem pentru ei',
+        kind: 'list',
+        highlight: true,
+        items: [
+          { label: 'Binecuvântare peste ei și familiile lor' },
+          { label: 'Putere și înțelepciune' },
+          { label: 'Lumină în slujire' },
+        ],
+      },
+    ],
+    publishedOn: '2026-12-27',
+    expiresOn: '2027-01-02',
+  },
+  /*
    * Lanzamiento de Proiectul Împreună en la web (`/impreuna`,
    * docs/ai/32-impreuna.md). Redactado por la IA a petición del usuario
    * (11/11/2026), no llegó como aviso en bruto: revisar el tono antes de
