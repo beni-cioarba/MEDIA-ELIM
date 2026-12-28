@@ -1,6 +1,7 @@
 import {
   ChangeDetectionStrategy,
   Component,
+  DOCUMENT,
   DestroyRef,
   ElementRef,
   HostListener,
@@ -112,6 +113,7 @@ export class TopNavComponent {
   protected readonly isExternal = isExternalNavItem;
 
   private readonly host = inject(ElementRef<HTMLElement>);
+  private readonly document = inject(DOCUMENT);
 
   /** La lista de escritorio (oculta por CSS por debajo de `lg`). */
   private readonly desktopNav = viewChild<ElementRef<HTMLElement>>('desktopNav');
@@ -133,7 +135,44 @@ export class TopNavComponent {
   protected hoverGroup(id: string): void {
     if (!apuntaConRaton()) return;
     this.cancelarCierre();
-    if (this.ui.openGroup() !== id) this.ui.toggleGroup(id);
+    if (this.ui.openGroup() === id) return;
+    this.abiertoAlApuntar = true;
+    this.ui.toggleGroup(id);
+  }
+
+  /** El grupo abierto lo abrió el ratón al pasar, no una pulsación. */
+  private abiertoAlApuntar = false;
+
+  /**
+   * Pulsar un grupo. Con ratón el panel ya se ha abierto al apuntar: el primer
+   * clic lo confirma en vez de cerrarlo, que era lo contrario de lo que se
+   * pedía. Con el dedo o el teclado, abre y cierra.
+   */
+  protected clickGroup(id: string): void {
+    const yaAbierto = this.ui.openGroup() === id && this.abiertoAlApuntar;
+    this.abiertoAlApuntar = false;
+    if (!yaAbierto) this.ui.toggleGroup(id);
+  }
+
+  /** El foco sale del grupo (botón y panel) con el tabulador: se cierra. */
+  protected onGroupFocusOut(event: FocusEvent, id: string): void {
+    const destino = event.relatedTarget as Node | null;
+    if (this.ui.openGroup() !== id || !destino) return;
+    if (!(event.currentTarget as HTMLElement).contains(destino)) this.ui.closeAll();
+  }
+
+  /**
+   * Destino de «saltar al contenido». Con `<base href="/">`, un `#ancla` a
+   * secas apunta a la portada: hay que llevar delante la página actual.
+   */
+  protected readonly skipHref = computed(() => `${this.navActive.url()}#main-content`);
+
+  protected skipToContent(event: Event): void {
+    const main = this.document.getElementById('main-content');
+    if (!main) return;
+    event.preventDefault();
+    main.focus();
+    main.scrollIntoView({ block: 'start' });
   }
 
   /**
@@ -173,10 +212,14 @@ export class TopNavComponent {
     this.cierreDiferido = null;
   }
 
-  /** `Escape` cierra el panel abierto, esté donde esté el foco. */
+  /** `Escape` cierra el panel abierto y, si el foco estaba dentro, lo devuelve a su botón. */
   @HostListener('document:keydown.escape')
   protected onEscape(): void {
-    if (this.ui.openGroup()) this.ui.closeAll();
+    const id = this.ui.openGroup();
+    if (!id) return;
+    const dentro = this.document.getElementById(`nav-panel-${id}`)?.contains(this.document.activeElement);
+    if (dentro) this.document.getElementById(`nav-group-${id}`)?.focus();
+    this.ui.closeAll();
   }
 
   /** Una pulsación fuera de la cabecera cierra el panel. */

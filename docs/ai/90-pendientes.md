@@ -5,7 +5,7 @@
 > asunto vive en el shard que se enlaza; aquí sólo qué falta, a qué se espera y
 > en qué estado está. Si la sesión se corta, otra (u otra IA) sigue desde aquí.
 >
-> Última revisión completa: 23/12/2026 (auditoría `84-auditoria-2026-12.md`).
+> Última revisión completa: 28/12/2026 (`85-plan-maestro-2027.md`; antes, `84-auditoria-2026-12.md`).
 
 ## Reglas del tablero
 
@@ -52,10 +52,15 @@ Estados: `·` pendiente · `…` en curso · `⛔` bloqueado (espera a alguien) 
 | P-16 | Proyección | Comprobar en el templo, un domingo, el primer arranque de la proyección (los bloques ya no van en el mismo chunk) | Usuario (en el templo) | ⛔ | `76-plan-maestro.md` § Fase 4 |
 | P-33 | Citirea Bibliei | **Termina el 26/12/2026**: Excel del plan nuevo. La web ya avisa sola de que ha terminado | Usuario (avisará cuando lo tenga) | ⛔ | `20-content-i18n.md` § Actualizar el plan de lectura bíblica |
 | P-34 | Proiectul Împreună | **Termina el 31/12/2026**: edición 2027. Buscado el 23/12: aún no hay plan publicado. La web ya enseña el cierre. Volver a mirar proiectulimpreuna.ro a primeros de enero | Cultul Penticostal | ⛔ | `32-impreuna.md` § Edición nueva |
-| P-35 | Programa | Horario del 31/12 y del 01/01 (el 1 la web anuncia «Seară de tineret» a las 20:30) y viernes de tineret hasta el 15/01. Faltan los temas del 25/12 (Ionel Sidor) y del 27/12 seara (Ilie Petrescu), y confirmar el título del 24/12 (Samuel Bogdan). Hecho: cultos del 24, 25 y 27/12 | Usuario | ⛔ | `20-content-i18n.md` § Añadir un evento futuro (`replacesProgram`) |
+| P-35 | Programa | Horario del 31/12 y del 01/01 (el 1 la web anuncia «Seară de tineret» a las 20:30) y viernes de tineret hasta el 15/01. Hecho: cultos del 24, 25 y 27/12, con el título de cada predicación tomado del vídeo | Usuario | ⛔ | `20-content-i18n.md` § Añadir un evento futuro (`replacesProgram`) |
 | P-38 | Contact | Clave de Web3Forms (`contact.form.accessKey`). Sin ella el formulario no se enseña; al ponerla, vuelve solo | Usuario (avisará cuando la tenga) | ⛔ | `20-content-i18n.md` § `church.config.ts` |
+| P-47 | Datos personales | Qué se enseña de las familias en páginas que lee Google, cuándo avisar de que Cauze lleva tiempo sin actualizar, y completar la página legal en consecuencia | Usuario | ⛔ | `85-plan-maestro-2027.md` § Decisiones |
+| P-54 | Panel | ¿Los ajustes de un domingo vuelven solos a los de siempre al día siguiente? | Usuario | ⛔ | `85-plan-maestro-2027.md` § Fase 2 |
 
 ## Listo para hacer (depende sólo del código)
+
+Las filas P-48 a P-60 son la propuesta del plan maestro: **no se empiezan sin
+el visto bueno del usuario**.
 
 | Id | Área | Qué falta | Est. | Detalle |
 | --- | --- | --- | --- | --- |
@@ -72,8 +77,20 @@ Estados: `·` pendiente · `…` en curso · `⛔` bloqueado (espera a alguien) 
 | P-31 | Otro repo (ADM-TINERET) | El pie enlaza `/admin` contra su regla 7; `og:url`/`og:image` a la URL antigua de GitHub Pages | · | `39-departments.md` § Auditoría de ADM-TINERET |
 | P-42 | Rendimiento | Salto visual al arrancar en `/media/*` (CLS 0,338 en `/media/program`) | · | `84-auditoria-2026-12.md` § Fase 3 |
 | P-43 | Rendimiento | Precarga de la foto de portada en páginas que no la usan; 1 MB de fotos de familias en la portada sin scroll | · | `84-auditoria-2026-12.md` § Fase 3 |
-| P-44 | Accesibilidad | Salto `h1 → h3` en Cauze, contrastes (confesión de fe, panel) y botón flotante sobre «Vezi tot» | · | `84-auditoria-2026-12.md` § Fase 4 |
+| P-44 | Accesibilidad | Contrastes (confesión de fe, panel) y botón flotante sobre «Vezi tot» | · | `84-auditoria-2026-12.md` § Fase 4 |
 | P-45 | Mantenimiento | Vídeos propios a YouTube (126 MB en la web, repositorio en 485 MB) y dependencias (9 avisos de `npm audit`) | · | `84-auditoria-2026-12.md` § Fase 5 |
+| P-48 | Citirea Bibliei | El importador no avisa si falta un día en el Excel. Hacerlo **antes** de cargar el plan nuevo (P-33) | · | `85-plan-maestro-2027.md` § Fase 1 |
+| P-49 | Proyección | Cuenta atrás una hora mal los domingos de cambio de hora. **Tope: 28/03/2027** | · | `85-plan-maestro-2027.md` § Fase 1 |
+| P-50 | Panel | Flechas muertas tras pulsar un botón; la pausa sobrevive a los atajos | · | `85-plan-maestro-2027.md` § Fase 2 |
+| P-51 | Proyección | «Nueva ventana» tras recargar pisa la que se proyecta; lista sin diapositivas | · | `85-plan-maestro-2027.md` § Fase 2 |
+| P-52 | Proyección | Tiempo propio de los bautismos perdido; doble temporizador; posición por clave | · | `85-plan-maestro-2027.md` § Fase 2 |
+| P-53 | Proyección | Que no se apague la pantalla del portátil; deshacer un cierre; avisar si se pierde la pantalla completa | · | `85-plan-maestro-2027.md` § Fase 2 |
+| P-55 | Publicación | Avisos de caducidad que lleguen a alguien; pruebas con fechas futuras | · | `85-plan-maestro-2027.md` § Fase 3 |
+| P-56 | YouTube | «En directo» pegado y lista vacía cuando falla la consulta | · | `85-plan-maestro-2027.md` § Fase 3 |
+| P-57 | Rendimiento | Descarga nocturna innecesaria en los móviles; apuntes de Predici fuera de la instalación | · | `85-plan-maestro-2027.md` § Fase 3 |
+| P-58 | Scripts | Importadores que vacían la carpeta antes de generar; fechas del sitemap; `.ics` de eventos con dos horas | · | `85-plan-maestro-2027.md` § Fase 3 |
+| P-59 | Predici | Lista por meses y mensajes relacionados; no recargar mientras se escucha | · | `85-plan-maestro-2027.md` § Fase 4 |
+| P-60 | Experiencia | «Atrás» con el cajón o el visor abierto; claves un instante al cambiar de idioma; responsables que promete la FAQ | · | `85-plan-maestro-2027.md` § Fase 4 |
 
 Tableros propios de un área (no se duplican aquí): **Predici** →
 `82-predici-seguimiento.md` (programas pedidos y su paso; los que tienen `·` en
@@ -81,6 +98,9 @@ Tableros propios de un área (no se duplican aquí): **Predici** →
 
 ## Cerrados
 
+- 28/12/2026 · Auditoría y repaso de la interfaz: lo aplicado está en
+  `85-plan-maestro-2027.md` § Hecho en esta revisión (incluye el fallo que
+  habría parado las publicaciones desde el 01/01/2027).
 - 23/12/2026 · P-46 · Predici: publicados los tres îndemnuri del 13 y 20/12 cuyo
   orador faltaba por identificar.
 - 23/12/2026 · P-36 · Años de la iglesia: años cumplidos desde el 18 de octubre

@@ -66,7 +66,7 @@ import { TabNavService } from './tab-nav.service';
         <a
           class="tab"
           [routerLink]="tab.path"
-          [attr.aria-label]="tab.labelKey | translate"
+          [attr.aria-label]="(tab.tabLabelKey ?? tab.labelKey) | translate"
           [class.is-active]="i === activeIndex()"
           [attr.aria-current]="i === activeIndex() ? 'page' : null"
           (click)="onTap(tab.path)"

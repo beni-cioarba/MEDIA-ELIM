@@ -52,7 +52,7 @@ const YT_ORIGIN = 'https://www.youtube-nocookie.com';
           (load)="listen()"
         ></iframe>
       } @else {
-        <button type="button" class="player__facade" (click)="seek(from() ?? start())" [attr.aria-label]="('sermons.play' | translate) + ': ' + title()">
+        <button type="button" class="player__facade" (click)="seek(from() ?? start())">
           @if (cover()) {
             <!-- Portada propia (mensaje que no es el principal del programa):
                  la miniatura del vídeo es la de la predicación y confundiría. -->
@@ -78,6 +78,7 @@ const YT_ORIGIN = 'https://www.youtube-nocookie.com';
               } @else {
                 <strong>{{ 'sermons.play' | translate }}</strong>
               }
+              <span class="u-sr-only">: {{ title() }}. </span>
               <span>{{ clock(start()) }} – {{ clock(end()) }} · {{ 'sermons.minutes' | translate: { n: minutes() } }}</span>
             </span>
           </span>
@@ -112,6 +113,8 @@ export class SermonPlayerComponent {
   readonly from = input<number | null>(null);
   /** Segundo actual del vídeo mientras suena. */
   readonly time = output<number>();
+  /** Empieza a sonar (`true`) o se para: pausa o final (`false`). */
+  readonly playing = output<boolean>();
 
   private readonly sanitizer = inject(DomSanitizer);
   private readonly browser = isPlatformBrowser(inject(PLATFORM_ID));
@@ -154,8 +157,12 @@ export class SermonPlayerComponent {
       if (event.origin !== YT_ORIGIN || typeof event.data !== 'string') return;
       if (event.source !== this.frame()?.nativeElement.contentWindow) return;
       try {
-        const data = JSON.parse(event.data) as { event?: string; info?: { currentTime?: number } | null };
+        const data = JSON.parse(event.data) as { event?: string; info?: { currentTime?: number; playerState?: number } | null };
         if (data.event === 'onReady' || data.event === 'initialDelivery') this.ready = true;
+        // 1 = suena, 3 = cargando (no es una pausa), 2 y 0 = parado.
+        const state = data.info?.playerState;
+        if (state === 1) this.playing.emit(true);
+        else if (state === 2 || state === 0) this.playing.emit(false);
         const t = data.info?.currentTime;
         if (data.event === 'infoDelivery' && typeof t === 'number') {
           this.ready = true;

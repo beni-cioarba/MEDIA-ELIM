@@ -1,6 +1,7 @@
-import { ChangeDetectionStrategy, Component, DestroyRef, effect, inject, DOCUMENT } from '@angular/core';
+import { ChangeDetectionStrategy, Component, DestroyRef, effect, inject, signal, DOCUMENT } from '@angular/core';
 
 import { RouteReuseStrategy, RouterOutlet } from '@angular/router';
+import { NavActiveService } from '../../core/navigation/nav-active.service';
 import { TabReuseStrategy } from '../../core/navigation/tab-reuse.strategy';
 import { PresentationService } from '../../core/presentation.service';
 import { UiStore } from '../../core/state/ui.store';
@@ -13,6 +14,9 @@ import { MobileNavComponent } from '../mobile-nav/mobile-nav.component';
 import { TabBarComponent } from '../tab-bar/tab-bar.component';
 import { SwipeTabsDirective } from '../tab-bar/swipe-tabs.directive';
 import { SwipePeekComponent } from '../tab-bar/swipe-peek.component';
+
+/** Espera antes de anunciar la página nueva: su título ya está escrito y pintado. */
+const ANNOUNCE_DELAY_MS = 400;
 
 /**
  * Envoltorio (`shell`) reutilizable de toda la web pública:
@@ -62,6 +66,10 @@ import { SwipePeekComponent } from '../tab-bar/swipe-peek.component';
     <main id="main-content" class="shell__main" tabindex="-1">
       <router-outlet />
     </main>
+
+    <!-- Sin recarga, un lector de pantalla no se entera de que la página ha
+         cambiado: aquí se dice el título de la nueva. -->
+    <p class="u-sr-only" role="status">{{ announced() }}</p>
 
     @if (!fullscreen()) {
       @defer (on viewport(footerAnchor)) {
@@ -169,7 +177,22 @@ export class MainLayoutComponent {
   protected readonly ui = inject(UiStore);
   protected readonly fullscreen = this.presentation.isFullscreen;
 
+  /** Título de la página recién abierta. Vacío en la carga inicial: ya lo dice el navegador. */
+  protected readonly announced = signal('');
+
   constructor() {
+    const navActive = inject(NavActiveService);
+    let previous = navActive.url();
+    effect((onCleanup) => {
+      const url = navActive.url();
+      if (url === previous) return;
+      previous = url;
+      // El título lo escribe el servicio de SEO en la misma navegación; un
+      // instante después ya es el definitivo.
+      const timer = setTimeout(() => this.announced.set(this.document.title), ANNOUNCE_DELAY_MS);
+      onCleanup(() => clearTimeout(timer));
+    });
+
     // Las páginas de pestaña guardadas cuelgan de este shell: si se destruye
     // (rutas del operador, fuera de él), se destruyen con él.
     const reuse = inject(RouteReuseStrategy);

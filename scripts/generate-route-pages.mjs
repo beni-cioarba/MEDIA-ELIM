@@ -93,6 +93,8 @@ export const ROBOTS_DISALLOW = MODULE_PAGES.filter((page) => page.tool).map((pag
 const argv = process.argv.slice(2);
 const distArg = argv.indexOf('--dist');
 const DIST = distArg >= 0 ? argv[distArg + 1] : 'dist/iglesia-redes/browser';
+/** `--today 2027-01-01`: genera como si fuera ese día (para probar un cambio de año). */
+const todayArg = argv.indexOf('--today');
 
 /** Escapa un valor para un atributo HTML entre comillas dobles. */
 export function escapeAttr(value) {
@@ -382,7 +384,17 @@ export function dataPages({ texts, today }) {
   return pages;
 }
 
-/** Un día de Proiectul Împreună por cada lectura del plan del año. */
+/**
+ * El plan de la edición que sirve la app, no el del año en curso: entre el 1 de
+ * enero y la edición nueva la página sigue en la anterior, y sus días
+ * (`/impreuna/ziua/N`) tienen que seguir existiendo.
+ */
+export async function readEditionPlan() {
+  const { IMPREUNA_EDITION } = loadTsModule('src/app/core/impreuna/impreuna-edition.ts');
+  return JSON.parse(await readFile(`src/app/core/impreuna/data/${IMPREUNA_EDITION.year}.plan.json`, 'utf8'));
+}
+
+/** Un día de Proiectul Împreună por cada lectura del plan de la edición. */
 export function impreunaDayPages({ texts, plan }) {
   const title = lookup(texts, 'seo.impreuna.title');
   const description = lookup(texts, 'seo.impreuna.description');
@@ -513,8 +525,9 @@ async function main() {
   }
 
   // ── Una página por URL con datos ─────────────────────────────────────
-  const today = new Date().toISOString().slice(0, 10);
-  const plan = JSON.parse(await readFile(`src/app/core/impreuna/data/${today.slice(0, 4)}.plan.json`, 'utf8').catch(() => '{"readings":[]}'));
+  const today = todayArg >= 0 ? argv[todayArg + 1] : new Date().toISOString().slice(0, 10);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(today ?? '')) throw new Error(`--today espera AAAA-MM-DD, no «${today}»`);
+  const plan = await readEditionPlan();
   const extra = [...dataPages({ texts: ro, today }), ...impreunaDayPages({ texts: ro, plan })];
   for (const page of extra) {
     const url = `${publicUrl}${page.path}/`;

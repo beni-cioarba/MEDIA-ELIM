@@ -1,0 +1,387 @@
+{
+  "id": "2026-12-25-seara",
+  "date": "2026-12-25",
+  "service": "seara",
+  "videos": [
+    {
+      "youtubeId": "QerEzj3T3uc",
+      "durationS": 6870
+    }
+  ],
+  "sourceTitle": "Crăciun Nașterea Domnului Isus - Vineri 25 Decembrie 2026",
+  "messages": [
+    {
+      "slug": "prioritatile-adevaratei-inchinari",
+      "kind": "predica",
+      "speaker": {
+        "personId": "ionel-sidor",
+        "name": "Ionel Sidor"
+      },
+      "startS": 5156,
+      "endS": 6751,
+      "title": {
+        "ro": "Prioritățile adevăratei închinări",
+        "es": "Las prioridades de la verdadera adoración"
+      },
+      "passages": ["MAT.2.1-12"],
+      "bigIdea": {
+        "ro": "Magii au venit de departe ca să se închine, iar drumul lor ne arată ce pune pe primul loc o închinare adevărată: sfințenia, călăuzirea lui Dumnezeu, smerenia și dorința ca Hristos, nu omul, să fie văzut.",
+        "es": "Los magos vinieron de lejos para adorar, y su camino nos muestra qué pone en primer lugar la verdadera adoración: la santidad, la guía de Dios, la humildad y el deseo de que se vea a Cristo, no al hombre."
+      },
+      "summary": {
+        "ro": [
+          "Ionel Sidor pornește de la Matei 2:1-12 și de la întrebarea: de ce venim la casa Domnului? Venim să primim iertare, să aducem mulțumire și închinare și să avem părtășie, așa cum în noaptea nașterii îngerul n-a rămas singur, ci i s-a alăturat o mulțime de oaste cerească. Iar închinarea nu înseamnă doar cântare: cuprinde tot ce facem pentru slava lui Dumnezeu.",
+          "Dumnezeu nu primește orice închinare: a privit cu plăcere spre jertfa lui Abel, dar nu și spre a lui Cain, iar în Isaia 1 respinge sărbătorile unite cu nelegiuirea. Esența închinării este sfințenia. Magii ne arată și celelalte priorități: s-au lăsat călăuziți până la capăt, s-au aruncat cu fața la pământ, au dăruit ceva de preț și L-au văzut mai întâi pe Prunc.",
+          "Avraam, care numește „închinare” drumul spre muntele jertfei, și Iov, care Îl binecuvântează pe Domnul după ce a pierdut totul, arată că închinarea adevărată costă și rezistă în încercare. Rămâne întrebarea pentru fiecare: este Hristos pe primul loc în inima mea?"
+        ],
+        "es": [
+          "Ionel Sidor parte de Mateo 2:1-12 y de una pregunta: ¿por qué venimos a la casa del Señor? Venimos a recibir perdón, a traer gratitud y adoración y a tener comunión, igual que en la noche del nacimiento el ángel no se quedó solo, sino que se le unió una multitud de las huestes celestiales. Y la adoración no es solo canto: abarca todo lo que hacemos para la gloria de Dios.",
+          "Dios no acepta cualquier adoración: miró con agrado la ofrenda de Abel, pero no la de Caín, y en Isaías 1 rechaza las fiestas unidas a la iniquidad. La esencia de la adoración es la santidad. Los magos nos muestran también las demás prioridades: se dejaron guiar hasta el final, se postraron, ofrecieron algo de valor y vieron primero al Niño.",
+          "Abraham, que llama «adorar» al camino hacia el monte del sacrificio, y Job, que bendice al Señor después de perderlo todo, muestran que la verdadera adoración cuesta y resiste en la prueba. Queda la pregunta para cada uno: ¿está Cristo en primer lugar en mi corazón?"
+        ]
+      },
+      "outline": [
+        {
+          "t": 5156,
+          "title": { "ro": "Lectura", "es": "Lectura" },
+          "refs": ["MAT.2.1-12"],
+          "points": {
+            "ro": ["„Unde este Împăratul de curând născut al iudeilor? Fiindcă I-am văzut steaua în Răsărit și am venit să ne închinăm Lui.”"],
+            "es": ["«¿Dónde está el rey de los judíos, que ha nacido? Porque su estrella hemos visto en el oriente, y venimos a adorarle»."]
+          }
+        },
+        {
+          "t": 5335,
+          "title": { "ro": "De ce venim la casa Domnului", "es": "Por qué venimos a la casa del Señor" },
+          "refs": ["HEB.12.28-29", "LUK.2.13-14"],
+          "points": {
+            "ro": [
+              "Ca să primim iertare și să avem pace cu Dumnezeu.",
+              "Ca să aducem mulțumire și „o închinare plăcută, cu evlavie și cu frică”.",
+              "Ca să avem părtășie: îngerului i s-a alăturat o mulțime de oaste cerească, lăudând pe Dumnezeu."
+            ],
+            "es": [
+              "Para recibir perdón y tener paz con Dios.",
+              "Para traer gratitud y servir a Dios «agradándole con temor y reverencia».",
+              "Para tener comunión: al ángel se le unió una multitud de las huestes celestiales, que alababan a Dios."
+            ]
+          }
+        },
+        {
+          "t": 5461,
+          "title": { "ro": "Ce este închinarea", "es": "Qué es la adoración" },
+          "refs": [],
+          "points": {
+            "ro": ["Nu doar cântarea: închinarea cuprinde tot ce facem pentru slava lui Dumnezeu, și rugăciunea, și ascultarea Cuvântului, și slujirea."],
+            "es": ["No es solo el canto: la adoración abarca todo lo que hacemos para la gloria de Dios, también la oración, la escucha de la Palabra y el servicio."]
+          }
+        },
+        {
+          "t": 5615,
+          "title": { "ro": "S-a născut Împărat", "es": "Nació Rey" },
+          "refs": ["MAT.2.2"],
+          "points": {
+            "ro": ["Un copil dintr-o familie regală este numit prinț; magii întreabă însă de un Împărat de curând născut. De aceea au venit să se închine."],
+            "es": ["Al niño que nace en una familia real se le llama príncipe; los magos, en cambio, preguntan por un Rey que ha nacido. Por eso vinieron a adorar."]
+          }
+        },
+        {
+          "t": 5676,
+          "title": { "ro": "1 · Esența închinării: sfințenia", "es": "1 · La esencia de la adoración: la santidad" },
+          "refs": ["GEN.4.3-5", "ISA.1.11-18", "PSA.93.5"],
+          "points": {
+            "ro": [
+              "Dumnezeu nu primește orice închinare: a privit cu plăcere spre jertfa lui Abel, dar nu și spre jertfa lui Cain.",
+              "„Nu pot să văd nelegiuirea unită cu sărbătoarea!” Domnul nu respinge jertfele, ci inima care nu vrea să se despartă de păcat.",
+              "Calea rămâne deschisă: „Spălați-vă deci și curățiți-vă!” Păcatele cele mai roșii se pot face albe ca zăpada."
+            ],
+            "es": [
+              "Dios no acepta cualquier adoración: miró con agrado la ofrenda de Abel, pero no la de Caín.",
+              "«Son iniquidad vuestras fiestas solemnes». El Señor no rechaza los sacrificios en sí, sino el corazón que no quiere apartarse del pecado.",
+              "El camino sigue abierto: «Lavaos y limpiaos». Los pecados más rojos pueden quedar blancos como la nieve."
+            ]
+          }
+        },
+        {
+          "t": 5950,
+          "title": { "ro": "2 · Lasă-te călăuzit", "es": "2 · Déjate guiar" },
+          "refs": ["MAT.2.9-10"],
+          "points": {
+            "ro": [
+              "Oameni înțelepți în vremea lor, magii s-au lăsat totuși conduși.",
+              "Cine se închină cu adevărat este supus și disponibil: Îl lasă pe Duhul Sfânt să-i arate drumul."
+            ],
+            "es": [
+              "Eran hombres sabios en su tiempo y, aun así, los magos se dejaron conducir.",
+              "Quien adora de verdad es obediente y está disponible: deja que el Espíritu Santo le muestre el camino."
+            ]
+          }
+        },
+        {
+          "t": 6049,
+          "title": { "ro": "3 · Cu fața la pământ", "es": "3 · Postrados" },
+          "refs": ["MAT.2.11", "JAS.4.6"],
+          "points": {
+            "ro": [
+              "Niște oameni de seamă se aruncă la pământ înaintea unui Prunc.",
+              "„Dumnezeu stă împotriva celor mândri, dar dă har celor smeriți.”"
+            ],
+            "es": [
+              "Hombres importantes se postran ante un Niño.",
+              "«Dios resiste a los soberbios, y da gracia a los humildes»."
+            ]
+          }
+        },
+        {
+          "t": 6110,
+          "title": { "ro": "4 · Închinarea costă", "es": "4 · La adoración cuesta" },
+          "refs": ["MAT.2.11"],
+          "points": {
+            "ro": [
+              "Pe magi i-a costat timp, drum și daruri. Dăruim pentru un lucru atât cât îl prețuim.",
+              "Plătim fără să stăm pe gânduri pentru o mașină, o haină sau o masă bună. Cât Îl prețuim pe Domnul Isus?"
+            ],
+            "es": [
+              "A los magos les costó tiempo, camino y presentes. Damos por algo en la medida en que lo valoramos.",
+              "Pagamos sin pensarlo por un coche, una prenda o una buena comida. ¿Cuánto valoramos al Señor Jesús?"
+            ]
+          }
+        },
+        {
+          "t": 6204,
+          "title": { "ro": "Avraam: ce ai mai scump", "es": "Abraham: lo que más quieres" },
+          "refs": ["GEN.22.5", "JHN.3.16"],
+          "points": {
+            "ro": [
+              "Mergând spre munte cu Isaac, Avraam le spune slugilor: „eu și băiatul ne vom duce până colo să ne închinăm”.",
+              "Dumnezeu nu ne-a dat ceva la întâmplare, ci pe singurul Lui Fiu. Este Hristos pe primul loc în inima noastră?"
+            ],
+            "es": [
+              "De camino al monte con Isaac, Abraham dice a sus siervos: «yo y el muchacho iremos hasta allí y adoraremos».",
+              "Dios no nos dio cualquier cosa, sino a Su Hijo unigénito. ¿Está Cristo en primer lugar en nuestro corazón?"
+            ]
+          }
+        },
+        {
+          "t": 6394,
+          "title": { "ro": "Iov: închinare în pierdere", "es": "Job: adorar en la pérdida" },
+          "refs": ["JOB.1.20-21"],
+          "points": {
+            "ro": ["După ce pierde totul, Iov se aruncă la pământ și se închină: „Domnul a dat și Domnul a luat. Binecuvântat fie Numele Domnului!”"],
+            "es": ["Después de perderlo todo, Job se postra en tierra y adora: «Jehová dio, y Jehová quitó; sea el nombre de Jehová bendito»."]
+          }
+        },
+        {
+          "t": 6470,
+          "title": { "ro": "5 · Să se vadă Hristos", "es": "5 · Que se vea a Cristo" },
+          "refs": ["MAT.2.11"],
+          "points": {
+            "ro": [
+              "Pe Prunc L-au văzut întâi, și apoi pe Maria.",
+              "Un cuvânt mai ales pentru cei care slujesc: nu omul, nu cântărețul, nu corul sau fanfara, ci Hristos să fie văzut."
+            ],
+            "es": [
+              "Vieron primero al Niño, y después a María.",
+              "Una palabra sobre todo para los que sirven: que no se vea al hombre, ni al cantante, ni al coro o la banda, sino a Cristo."
+            ]
+          }
+        },
+        {
+          "t": 6547,
+          "title": { "ro": "Călăuziți și la întoarcere", "es": "Guiados también al volver" },
+          "refs": ["MAT.2.12"],
+          "points": {
+            "ro": ["După închinare au ascultat din nou și s-au întors pe un alt drum. Călăuzirea lui Dumnezeu nu se oprește la ușa bisericii."],
+            "es": ["Después de adorar volvieron a obedecer y regresaron por otro camino. La guía de Dios no se detiene en la puerta de la iglesia."]
+          }
+        },
+        {
+          "t": 6603,
+          "title": { "ro": "Când este adevărată închinarea", "es": "Cuándo es verdadera la adoración" },
+          "refs": [],
+          "points": {
+            "ro": ["Dacă simți că rugăciunea nu-ți este ascultată și că închinarea ta s-a împletit cu altceva, vino înaintea lui Dumnezeu și cere-I să te spele și să te curețe."],
+            "es": ["Si sientes que tu oración no es escuchada y que tu adoración se ha mezclado con otra cosa, ven delante de Dios y pídele que te lave y te limpie."]
+          }
+        }
+      ],
+      "quotes": [
+        {
+          "t": 5927,
+          "ro": "Esența închinării este sfințenia.",
+          "es": "La esencia de la adoración es la santidad."
+        },
+        {
+          "t": 6142,
+          "ro": "Atât de mult dăruiești pentru un lucru, cât îl prețuiești de mult.",
+          "es": "Das por algo tanto como lo valoras."
+        },
+        {
+          "t": 6326,
+          "ro": "Oare este Hristos pe primul loc în inima noastră?",
+          "es": "¿Está Cristo en primer lugar en nuestro corazón?"
+        },
+        {
+          "t": 6524,
+          "ro": "Nu să se vadă omul: totdeauna în mijlocul nostru să se vadă Hristos.",
+          "es": "Que no se vea al hombre: que siempre se vea a Cristo en medio de nosotros."
+        }
+      ],
+      "takeaways": {
+        "ro": [
+          "Înainte de a cânta sau a te ruga, lasă-L pe Domnul să-ți cerceteze inima.",
+          "Cere călăuzirea lui Dumnezeu și fii gata să schimbi drumul.",
+          "Adu-I ceva care te costă: timp, atenție, bunuri.",
+          "Când slujești, întreabă-te cine se vede: tu sau Hristos.",
+          "Binecuvântează Numele Domnului și în ziua în care pierzi."
+        ],
+        "es": [
+          "Antes de cantar u orar, deja que el Señor examine tu corazón.",
+          "Pide la guía de Dios y prepárate para cambiar de camino.",
+          "Tráele algo que te cueste: tiempo, atención, bienes.",
+          "Cuando sirvas, pregúntate a quién se ve: a ti o a Cristo.",
+          "Bendice el nombre del Señor también el día en que pierdes."
+        ]
+      },
+      "questions": {
+        "ro": [
+          "De ce vii, de fapt, la casa Domnului?",
+          "Ce loc are sfințenia în închinarea ta din timpul săptămânii?",
+          "Ce te costă astăzi închinarea?",
+          "Ce ți-ar fi cel mai greu să pui pe altar, ca Avraam?",
+          "Cum poți sluji astfel încât să se vadă Hristos?"
+        ],
+        "es": [
+          "¿Por qué vienes, en realidad, a la casa del Señor?",
+          "¿Qué lugar tiene la santidad en tu adoración durante la semana?",
+          "¿Qué te cuesta hoy la adoración?",
+          "¿Qué es lo que más te costaría poner en el altar, como Abraham?",
+          "¿Cómo puedes servir de manera que se vea a Cristo?"
+        ]
+      }
+    },
+    {
+      "slug": "este-emanuel-in-inima-ta",
+      "kind": "indemn",
+      "speaker": {
+        "personId": "vali-roman",
+        "name": "Vali Roman"
+      },
+      "startS": 2700,
+      "endS": 3550,
+      "title": {
+        "ro": "Este Emanuel în inima ta?",
+        "es": "¿Está Emanuel en tu corazón?"
+      },
+      "passages": ["ISA.7.14"],
+      "bigIdea": {
+        "ro": "Emanuel înseamnă „Dumnezeu este cu noi”. Nicio sărbătoare n-are valoare fără Cel sărbătorit, așa că întrebarea serii este personală: S-a născut Isus și în inima mea?",
+        "es": "Emanuel significa «Dios con nosotros». Ninguna fiesta tiene valor sin Aquel a quien se celebra; por eso la pregunta de la noche es personal: ¿ha nacido Jesús también en mi corazón?"
+      },
+      "summary": {
+        "ro": [
+          "Îndemn la rugăciune în seara de Crăciun, pornind de la Isaia 7:14: este Dumnezeu cu mine sau nu? Vali Roman amintește făgăduințele prezenței Lui: acolo unde doi sau trei se adună în Numele Lui, în teamă („Eu sunt cu tine”), în doliu și în vinovăție, căci avem un Mijlocitor la Tatăl.",
+          "Domnul ne mai dă un an, ca smochinului din pildă, și caută roade. Isus stă la ușă și bate; păcatul este zidul care ascunde fața Lui, iar una este să greșești și alta să faci din păcat un mod de viață. Când Dumnezeu locuiește în inimă, alungă singurătatea. Îndemnul se încheie cu o mărturie personală și cu rugăciunea lui David: „Cercetează-mă, Dumnezeule”."
+        ],
+        "es": [
+          "Exhortación a la oración en la noche de Navidad, a partir de Isaías 7:14: ¿está Dios conmigo o no? Vali Roman recuerda las promesas de Su presencia: donde dos o tres se reúnen en Su nombre, en el temor («yo estoy contigo»), en el duelo y en la culpa, porque tenemos un Abogado para con el Padre.",
+          "El Señor nos da un año más, como a la higuera de la parábola, y busca fruto. Jesús está a la puerta y llama; el pecado es lo que oculta Su rostro, y una cosa es fallar y otra hacer del pecado una forma de vida. Cuando Dios vive en el corazón, aleja la soledad. La exhortación termina con un testimonio personal y con la oración de David: «Examíname, oh Dios»."
+        ]
+      },
+      "outline": [
+        {
+          "t": 2700,
+          "title": { "ro": "Dumnezeu cu noi", "es": "Dios con nosotros" },
+          "refs": ["ISA.7.14", "MAT.18.20"],
+          "points": {
+            "ro": [
+              "„Iată, fecioara va rămâne însărcinată, va naște un fiu și-i va pune numele Emanuel.”",
+              "Întrebarea pentru fiecare: este Dumnezeu cu mine sau nu? El este acolo unde doi sau trei se adună în Numele Lui."
+            ],
+            "es": [
+              "«He aquí que la virgen concebirá, y dará a luz un hijo, y llamará su nombre Emanuel».",
+              "La pregunta para cada uno: ¿está Dios conmigo o no? Él está donde dos o tres se reúnen en Su nombre."
+            ]
+          }
+        },
+        {
+          "t": 2806,
+          "title": { "ro": "Sărbătoarea și Sărbătoritul", "es": "La fiesta y el Homenajeado" },
+          "refs": ["ISA.41.10", "1TH.4.14", "1JN.2.1"],
+          "points": {
+            "ro": [
+              "Nicio sărbătoare n-are valoare dacă lipsește Cel sărbătorit.",
+              "Prezența Lui răspunde fricii („Nu te teme, căci Eu sunt cu tine”), durerii despărțirii și vinovăției: „avem la Tatăl un Mijlocitor, pe Isus Hristos”."
+            ],
+            "es": [
+              "Ninguna fiesta tiene valor si falta Aquel a quien se celebra.",
+              "Su presencia responde al temor («No temas, porque yo estoy contigo»), al dolor de la separación y a la culpa: «abogado tenemos para con el Padre, a Jesucristo»."
+            ]
+          }
+        },
+        {
+          "t": 3018,
+          "title": { "ro": "Încă un an de har", "es": "Un año más de gracia" },
+          "refs": ["PSA.50.14", "LUK.13.6-9", "1TI.6.6"],
+          "points": {
+            "ro": [
+              "„Adu ca jertfă lui Dumnezeu mulțumiri și împlinește-ți juruințele.”",
+              "Ca smochinul din pildă, mai primim un an. Ce roade găsește Domnul? Evlavia însoțită de mulțumire este un mare câștig."
+            ],
+            "es": [
+              "«Sacrifica a Dios alabanza, y paga tus votos al Altísimo».",
+              "Como la higuera de la parábola, recibimos un año más. ¿Qué fruto encuentra el Señor? Gran ganancia es la piedad acompañada de contentamiento."
+            ]
+          }
+        },
+        {
+          "t": 3138,
+          "title": { "ro": "S-a născut și în inima mea?", "es": "¿Ha nacido también en mi corazón?" },
+          "refs": ["REV.3.20", "JHN.14.23"],
+          "points": {
+            "ro": [
+              "Isus stă la ușă și bate; cine deschide se bucură de părtășia Lui.",
+              "Cine Îl iubește păzește Cuvântul Lui: „Noi vom veni la el și vom locui împreună cu el”."
+            ],
+            "es": [
+              "Jesús está a la puerta y llama; quien abre goza de Su comunión.",
+              "Quien lo ama guarda Su palabra: «vendremos a él, y haremos morada con él»."
+            ]
+          }
+        },
+        {
+          "t": 3259,
+          "title": { "ro": "Zidul care ascunde fața Lui", "es": "Lo que oculta Su rostro" },
+          "refs": ["ISA.59.1-2"],
+          "points": {
+            "ro": [
+              "Nu mâna Domnului este prea scurtă; păcatele pun un zid de despărțire.",
+              "Una este să greșești din neveghere și alta să faci din păcat un mod de viață."
+            ],
+            "es": [
+              "No es que la mano del Señor se haya acortado; son los pecados los que hacen división.",
+              "Una cosa es fallar por no velar y otra hacer del pecado una forma de vida."
+            ]
+          }
+        },
+        {
+          "t": 3325,
+          "title": { "ro": "Când Dumnezeu locuiește în tine", "es": "Cuando Dios vive en ti" },
+          "refs": ["PSA.139.23-24"],
+          "points": {
+            "ro": [
+              "Nu mai ești singur: Domnul alungă singurătatea.",
+              "Mărturia predicatorului: odinioară a intrat în biserică doar pentru câteva minute și a plecat, dar Dumnezeu l-a căutat.",
+              "„Cercetează-mă, Dumnezeule, și cunoaște-mi inima!”"
+            ],
+            "es": [
+              "Ya no estás solo: el Señor aleja la soledad.",
+              "El testimonio del predicador: hubo un tiempo en que entró en la iglesia solo unos minutos y se fue, pero Dios lo buscó.",
+              "«Examíname, oh Dios, y conoce mi corazón»."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

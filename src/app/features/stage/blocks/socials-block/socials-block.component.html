@@ -102,7 +102,7 @@
               }
               <span class="net__qr-text">
                 <span class="net__qr-label">{{ 'socials.scan' | translate }}</span>
-                <span class="net__qr-url">{{ displayUrl(link) }}</span>
+                <span class="net__qr-url">@for (parte of urlParts(link); track $index) {{{ parte }}<wbr />}</span>
               </span>
             </span>
           }

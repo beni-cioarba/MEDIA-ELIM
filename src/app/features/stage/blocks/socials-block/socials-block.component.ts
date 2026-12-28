@@ -117,8 +117,12 @@ export class SocialsBlockComponent {
   }
 
   /** URL legible bajo el QR: sin protocolo, `www.` ni barra final. */
-  protected displayUrl(link: SocialLink): string {
-    return link.url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
+  /** La dirección en trozos: si no cabe en una línea, se parte tras la barra y no a mitad de palabra. */
+  protected urlParts(link: SocialLink): readonly string[] {
+    return link.url
+      .replace(/^https?:\/\/(www\.)?/, '')
+      .replace(/\/$/, '')
+      .split(/(?<=\/)/);
   }
 
   /** Durante un directo, YouTube lleva a la emisión y no al canal. */

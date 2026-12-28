@@ -240,18 +240,19 @@
 // ── Cabecera ─────────────────────────────────────────────────────────────
 
 .sd__eyebrow {
-  display: flex;
-  flex-wrap: wrap;
+  @include dot-row(var(--sp-6), var(--sp-1));
   align-items: center;
-  gap: var(--sp-1) var(--sp-3);
-  margin: 0 0 var(--sp-2);
+  margin-block: 0 var(--sp-2);
   font-size: var(--fs-sm);
   color: var(--c-muted);
 
-  > span:not(.sd__kind) + span::before {
-    content: '·';
-    margin-inline-end: var(--sp-3);
-    color: var(--c-faint);
+  // Tras la marca de tipo no hace falta punto: ya la separa su pastilla.
+  > .sd__kind + span {
+    margin-inline-start: var(--sp-3);
+
+    &::before {
+      content: none;
+    }
   }
 }
 
@@ -1051,6 +1052,10 @@
 
 // ── Impresión: sólo las notas, en una columna ───────────────────────────
 
+.sd__print-url {
+  display: none;
+}
+
 @media print {
   .sd {
     display: block;
@@ -1063,8 +1068,18 @@
   .sd__person,
   .sd__stamp app-icon,
   .sd__more,
+  .sd__mini,
+  .sd__sec-link,
   .sd__back {
     display: none !important;
+  }
+
+  // De dónde salen los apuntes: en papel no hay enlace que pulsar.
+  .sd__print-url {
+    display: block;
+    margin-block-start: 6pt;
+    color: #555;
+    font-size: 9pt;
   }
 
   .sd__notes {

@@ -83,6 +83,7 @@
 .fact {
   display: flex;
   flex-direction: column-reverse; // <dt> antes en el DOM, número arriba en pantalla
+  justify-content: flex-end; // Cifras alineadas aunque un rótulo ocupe dos líneas.
   gap: 0.15rem;
   padding: 0.75rem 0.5rem 0.75rem 0;
 

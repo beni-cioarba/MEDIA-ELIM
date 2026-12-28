@@ -39,6 +39,9 @@ export type UpdateStatus = 'idle' | 'checking' | 'current' | 'updating' | 'offli
 /** Marca para no repetir la actualización forzada de la misma versión en bucle. */
 const FORCED_KEY = 'elim.pwa-update.forced';
 
+/** Fichero del service worker de la app (`provideServiceWorker`, en `app.config.ts`). */
+const APP_WORKER = 'ngsw-worker.js';
+
 /**
  * Parámetro de un solo uso en las recargas por actualización. GitHub Pages
  * sirve las páginas con `max-age=600` desde su CDN: justo tras publicar, una
@@ -266,7 +269,11 @@ export class PwaUpdateService {
         const storage = this.document.defaultView?.sessionStorage;
         if (storage?.getItem(FORCED_KEY) !== published.builtAt) {
           storage?.setItem(FORCED_KEY, published.builtAt);
-          const registrations = await sw.getRegistrations();
+          // Sólo el de la app: el de los avisos (OneSignal) vive en el mismo
+          // dominio y, sin él, el teléfono dejaría de recibirlos.
+          const registrations = (await sw.getRegistrations()).filter((r) =>
+            (r.active ?? r.waiting ?? r.installing)?.scriptURL.includes(APP_WORKER),
+          );
           await Promise.all(registrations.map((r) => r.unregister()));
           const keys = await caches.keys();
           await Promise.all(keys.filter((k) => k.startsWith('ngsw:')).map((k) => caches.delete(k)));

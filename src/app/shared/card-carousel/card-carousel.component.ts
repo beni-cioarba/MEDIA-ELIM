@@ -445,8 +445,13 @@ export class CardCarouselComponent {
         return;
       }
       const seHaEnsanchado = ventana > this.duplicatedAtWidth + tolerancia;
-      if (seHaEnsanchado && this.scrollWidth() / 2 - ventana <= tolerancia) {
+      const unaCopia = this.scrollWidth() / 2;
+      if (seHaEnsanchado && unaCopia - ventana <= tolerancia) {
         this.duplicated.set(false);
+        // El ancho medido es todavía el de las dos copias. Si se dejara, este
+        // mismo efecto lo leería como «no cabe» y volvería a pintarlas: al
+        // girar una tableta se veía dos veces la misma tarjeta.
+        this.scrollWidth.set(Math.max(unaCopia, ventana));
       }
     });
   }

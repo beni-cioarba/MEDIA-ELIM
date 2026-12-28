@@ -1,15 +1,17 @@
 import {
   ChangeDetectionStrategy,
   Component,
+  DestroyRef,
   ElementRef,
   afterNextRender,
   computed,
+  effect,
   inject,
   signal,
 } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, RouterLink } from '@angular/router';
-import { TranslatePipe } from '@ngx-translate/core';
+import { TranslatePipe, TranslateService } from '@ngx-translate/core';
 import { map } from 'rxjs';
 import { APP_PATHS } from '../../core/navigation/app-paths';
 import { BaptismView, BaptismsService, CandidateView } from '../../core/services/baptisms.service';
@@ -19,6 +21,7 @@ import { ViewerDocument } from '../../shared/viewer/core/viewer-document.model';
 import { ViewableDirective } from '../../shared/viewer/viewable.directive';
 import { PluralPipe } from '../../shared/plural.pipe';
 import { pluralRules, withPlural } from '../../core/util/plural';
+import { SeoService } from '../../core/seo/seo.service';
 import { LanguageService } from '../../core/services/language.service';
 
 /**
@@ -103,6 +106,18 @@ export class BaptismsComponent {
   }
 
   constructor() {
+    // `/botezuri/<fecha>` es el enlace de un bautismo concreto: lo dice el título.
+    const seo = inject(SeoService);
+    const translate = inject(TranslateService);
+    effect(() => {
+      this.language.current();
+      const date = this.focusDate();
+      const known = date !== null && this.all().some((b) => b.date === date);
+      const label = translate.instant('baptisms.profile.kicker') as string;
+      seo.setOverride(known ? { title: `${label} · ${this.baptisms.formatDate(date)}` } : null);
+    });
+    inject(DestroyRef).onDestroy(() => seo.setOverride(null));
+
     afterNextRender(() => {
       const date = this.focusDate();
       if (date) {

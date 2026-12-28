@@ -101,7 +101,8 @@ const DEFAULT_LABEL = 'Biserica Elim';
         </svg>
         <span class="brand__rule" aria-hidden="true"></span>
       }
-      <span class="brand__name">{{ name() }}</span>
+      <!-- Con espacio detrás: sin él, el texto se copia y se lee «ElimArganda». -->
+      <span class="brand__name">{{ name() }}</span>&ngsp;
       @if (showLocation()) {
         <span class="brand__city">{{ location() }}</span>
       }
@@ -398,9 +399,10 @@ export class BrandLogoComponent {
   protected readonly ariaLabel = computed<string>(() => {
     const translated = this.translatedLabel();
     // Sin traducción cargada, `stream` devuelve la propia clave.
-    const base =
-      this.label() || (translated && translated !== 'brand.name' ? translated : DEFAULT_LABEL);
-    // El nombre accesible sustituye al texto visible: el sello tiene que ir en él.
+    const name = translated && translated !== 'brand.name' ? translated : DEFAULT_LABEL;
+    // El nombre accesible sustituye al texto visible, así que lo contiene todo:
+    // la localidad (quien navega con la voz dice lo que lee) y el sello.
+    const base = this.label() || (this.showLocation() ? `${name} ${this.location()}` : name);
     const seal = this.seal();
     return seal ? `${base} · ${seal.value} ${seal.label}` : base;
   });

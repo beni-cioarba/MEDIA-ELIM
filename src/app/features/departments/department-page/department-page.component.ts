@@ -39,9 +39,13 @@ interface DeptNext {
   readonly dayLabel: string;
 }
 
-/** Instante de inicio (ms) de `YYYY-MM-DD` + `HH:MM`. */
+/**
+ * Instante de inicio (ms) de `YYYY-MM-DD` + `HH:MM`. Sin hora anunciada cuenta
+ * hasta el final del día: a medianoche se daba por empezado, y a las dos, por
+ * terminado.
+ */
 function startAt(date: string, time: string): number {
-  const [h, m] = (time.match(/(\d{1,2}):(\d{2})/)?.slice(1) ?? ['0', '0']).map(Number);
+  const [h, m] = (time.match(/(\d{1,2}):(\d{2})/)?.slice(1) ?? ['23', '59']).map(Number);
   const d = parseIsoDate(date);
   d.setHours(h, m, 0, 0);
   return d.getTime();

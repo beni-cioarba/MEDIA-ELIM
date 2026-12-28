@@ -34,7 +34,9 @@ describe('LangSwitcherComponent', () => {
     const { el } = await render('toggle');
     const buttons = el.querySelectorAll('button');
     expect(buttons).toHaveLength(1);
-    expect(buttons[0].getAttribute('aria-label')).toBe('Español');
+    // Con el código, que es lo que se ve en el teléfono: quien maneja la web
+    // con la voz dice lo que lee.
+    expect(buttons[0].getAttribute('aria-label')).toBe('Español (ES)');
     expect(buttons[0].getAttribute('lang')).toBe('es');
   });
 
@@ -45,7 +47,7 @@ describe('LangSwitcherComponent', () => {
     await fixture.whenStable();
     expect(language.used).toEqual(['es']);
     expect(el.querySelector('button')).toBe(button);
-    expect(button.getAttribute('aria-label')).toBe('Română');
+    expect(button.getAttribute('aria-label')).toBe('Română (RO)');
   });
 
   it('en el cajón enseña los dos y señala el activo; pulsar el activo no hace nada', async () => {

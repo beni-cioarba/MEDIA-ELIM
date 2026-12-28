@@ -1,0 +1,497 @@
+{
+  "id": "2026-12-24-seara",
+  "date": "2026-12-24",
+  "service": "seara",
+  "videos": [
+    {
+      "youtubeId": "L-Edv-DsdGw",
+      "durationS": 7445
+    }
+  ],
+  "sourceTitle": "Ajunul de Crăciun - Joi 24 Decembrie 2026",
+  "messages": [
+    {
+      "slug": "nasterea-lui-isus-hristos",
+      "kind": "predica",
+      "speaker": {
+        "personId": "samuel-bogdan",
+        "name": "Samuel Bogdan"
+      },
+      "startS": 5463,
+      "endS": 7242,
+      "title": {
+        "ro": "Nașterea lui Isus Hristos",
+        "es": "El nacimiento de Jesucristo"
+      },
+      "passages": ["LUK.2.8-20"],
+      "bigIdea": {
+        "ro": "Vestea adusă păstorilor este un mesaj al izbăvirii, al bucuriei și pentru toți: S-a născut un Mântuitor care a plătit ce noi nu puteam plăti. Cine o primește, ca păstorii, merge în grabă, o spune mai departe și trăiește o viață de laudă.",
+        "es": "La noticia que recibieron los pastores es un mensaje de liberación, de gozo y para todos: ha nacido un Salvador que pagó lo que nosotros no podíamos pagar. Quien la recibe, como los pastores, va enseguida, la cuenta y vive una vida de alabanza."
+      },
+      "summary": {
+        "ro": [
+          "Samuel Bogdan pornește de la Luca 2:8-20 și arată că nașterea Domnului Isus n-a fost o întâmplare, ci planul lui Dumnezeu, vestit încă din Geneza. Nici Betleemul n-a fost ales la întâmplare: în „casa pâinii” S-a născut Pâinea vieții, în locul unde se creșteau miei S-a născut Mielul lui Dumnezeu, iar în ținutul păstorilor, Păstorul cel bun.",
+          "Vestea îngerului vine la niște oameni simpli și cuprinde trei mesaje. Este un mesaj al izbăvirii, pentru că omul nu-și poate rezolva singur păcatul și are nevoie de un Mântuitor. Este un mesaj al bucuriei, o bucurie pe care împrejurările nu o pot lua, fiindcă vine din mântuire. Și este un mesaj pentru tot norodul: nimeni nu rămâne în afara lui.",
+          "Păstorii au luat în serios Cuvântul, s-au dus în grabă și au povestit și altora; nu școala i-a făcut martori, ci întâlnirea cu Isus. Maria a păstrat cuvintele în inima ei. Astăzi Domnul nu mai este un prunc în iesle: stă la dreapta Tatălui și mijlocește pentru noi.",
+          "Încheierea este o chemare la o viață de laudă și de închinare. Nu data nașterii este importantă, ci mântuirea adusă de El: pentru un om mântuit, sărbătoarea este în fiecare zi."
+        ],
+        "es": [
+          "Samuel Bogdan parte de Lucas 2:8-20 y muestra que el nacimiento del Señor Jesús no fue una casualidad, sino el plan de Dios, anunciado ya desde Génesis. Tampoco Belén se eligió al azar: en la «casa del pan» nació el Pan de vida, en el lugar donde se criaban corderos nació el Cordero de Dios, y en tierra de pastores, el buen Pastor.",
+          "La noticia del ángel llega a gente sencilla y contiene tres mensajes. Es un mensaje de liberación, porque el hombre no puede resolver por sí mismo su pecado y necesita un Salvador. Es un mensaje de gozo, un gozo que las circunstancias no pueden quitar porque viene de la salvación. Y es un mensaje para todo el pueblo: nadie queda fuera.",
+          "Los pastores tomaron en serio la Palabra, fueron enseguida y se lo contaron a otros; no los hizo testigos la escuela, sino el encuentro con Jesús. María guardó las palabras en su corazón. Hoy el Señor ya no es un niño en un pesebre: está a la diestra del Padre e intercede por nosotros.",
+          "El cierre es un llamado a una vida de alabanza y adoración. Lo importante no es la fecha del nacimiento, sino la salvación que Él trajo: para una persona salvada, cada día es fiesta."
+        ]
+      },
+      "outline": [
+        {
+          "t": 5463,
+          "title": { "ro": "Lectura", "es": "Lectura" },
+          "refs": ["LUK.2.8-20"],
+          "points": {
+            "ro": ["„Nu vă temeți, căci vă aduc o veste bună, care va fi o mare bucurie pentru tot norodul: astăzi, în cetatea lui David, vi s-a născut un Mântuitor, care este Hristos, Domnul.”"],
+            "es": ["«No temáis; porque he aquí os doy nuevas de gran gozo, que será para todo el pueblo: que os ha nacido hoy, en la ciudad de David, un Salvador, que es CRISTO el Señor»."]
+          }
+        },
+        {
+          "t": 5611,
+          "title": { "ro": "Un plan vestit din vechime", "es": "Un plan anunciado desde antiguo" },
+          "refs": ["GEN.3.15", "GEN.22.8", "PSA.14.1-3"],
+          "points": {
+            "ro": [
+              "Imediat după căderea omului, Dumnezeu vestește deja venirea Celui care va zdrobi capul șarpelui.",
+              "Când Avraam îl aduce pe Isaac, Dumnezeu pregătește animalul pentru jertfă: o imagine a jertfei Domnului Isus.",
+              "Dumnezeu Se uită din cer și nu găsește pe nimeni care să poată rezolva problema păcatului. De aceea a trebuit să vină Cineva din cer."
+            ],
+            "es": [
+              "Justo después de la caída, Dios anuncia ya la venida de Aquel que herirá a la serpiente en la cabeza.",
+              "Cuando Abraham lleva a Isaac, Dios provee el animal para el sacrificio: una imagen del sacrificio del Señor Jesús.",
+              "Dios mira desde el cielo y no encuentra a nadie capaz de resolver el problema del pecado. Por eso tuvo que venir Alguien del cielo."
+            ]
+          }
+        },
+        {
+          "t": 5835,
+          "title": { "ro": "Betleem: Pâinea vieții", "es": "Belén: el Pan de vida" },
+          "refs": ["LUK.2.4", "JHN.6.47-51"],
+          "points": {
+            "ro": [
+              "Betleem înseamnă „casa pâinii”, iar acolo S-a născut Cel care spune: „Eu sunt Pâinea vie, care s-a coborât din cer”.",
+              "Părinții au mâncat mană în pustie și au murit; cine mănâncă din pâinea aceasta va trăi în veac."
+            ],
+            "es": [
+              "Belén significa «casa del pan», y allí nació Aquel que dice: «Yo soy el pan vivo que descendió del cielo».",
+              "Los padres comieron el maná en el desierto y murieron; quien come de este pan vivirá para siempre."
+            ]
+          }
+        },
+        {
+          "t": 5914,
+          "title": { "ro": "Betleem: Mielul și Păstorul", "es": "Belén: el Cordero y el Pastor" },
+          "refs": ["JHN.1.29", "JHN.10.11"],
+          "points": {
+            "ro": [
+              "Unii cercetători ai Scripturii spun că la Betleem se creșteau miei pentru jertfele de la Templu; acolo Se naște „Mielul lui Dumnezeu, care ridică păcatul lumii”.",
+              "Într-un ținut al păstorilor Se naște Păstorul cel bun, care nu doar caută oaia și îi leagă rănile, ci Își dă viața pentru ea."
+            ],
+            "es": [
+              "Algunos estudiosos de la Escritura dicen que en Belén se criaban corderos para los sacrificios del templo; allí nace «el Cordero de Dios, que quita el pecado del mundo».",
+              "En tierra de pastores nace el buen Pastor, que no solo busca a la oveja y venda sus heridas, sino que da Su vida por ella."
+            ]
+          }
+        },
+        {
+          "t": 6043,
+          "title": { "ro": "O veste pentru oameni simpli", "es": "Una noticia para gente sencilla" },
+          "refs": ["LUK.2.8-10"],
+          "points": {
+            "ro": ["Îngerul vine la niște oameni umili, pe care societatea nu-i băga în seamă. Vestea lor răsună până astăzi și ne privește pe fiecare."],
+            "es": ["El ángel se presenta a gente humilde, a la que la sociedad no tenía en cuenta. Aquella noticia resuena hasta hoy y nos concierne a cada uno."]
+          }
+        },
+        {
+          "t": 6101,
+          "title": { "ro": "1 · Un mesaj al izbăvirii", "es": "1 · Un mensaje de liberación" },
+          "refs": ["LUK.2.11"],
+          "points": {
+            "ro": [
+              "Prin puterile noastre nu aveam nicio soluție pentru păcat și pentru vrăjmășia cu Dumnezeu: aveam nevoie de un Mântuitor.",
+              "Păcatul aduce teamă; de aceea prima vorbă a îngerului este „Nu vă temeți”.",
+              "Ce înseamnă sărbătoarea aceasta pentru tine: mâncare și colinde, sau vestea că ai fost izbăvit?"
+            ],
+            "es": [
+              "Con nuestras fuerzas no teníamos solución para el pecado ni para la enemistad con Dios: necesitábamos un Salvador.",
+              "El pecado trae temor; por eso la primera palabra del ángel es «No temáis».",
+              "¿Qué significa esta fiesta para ti: comida y villancicos, o la noticia de que has sido liberado?"
+            ]
+          }
+        },
+        {
+          "t": 6250,
+          "title": { "ro": "Datoria pe care n-o puteam plăti", "es": "La deuda que no podíamos pagar" },
+          "refs": [],
+          "points": {
+            "ro": [
+              "O ilustrație atribuită lui Spurgeon: un păstor îi duce un ajutor unei femei sărace, dar ea nu deschide, de teamă că este proprietarul venit după chirie.",
+              "Dacă ar fi trebuit să plătim noi pentru păcat, n-am fi avut cu ce. Domnul Isus a plătit pentru toate, o singură dată.",
+              "Cine crede că pentru el nu mai este iertare să audă vestea bună: a venit un Mântuitor."
+            ],
+            "es": [
+              "Una ilustración atribuida a Spurgeon: un pastor lleva ayuda a una mujer pobre, pero ella no abre por miedo a que sea el casero que viene a cobrar el alquiler.",
+              "Si hubiéramos tenido que pagar nosotros por el pecado, no habríamos tenido con qué. El Señor Jesús pagó por todos, una sola vez.",
+              "Quien piense que para él ya no hay perdón, que oiga la buena noticia: ha venido un Salvador."
+            ]
+          }
+        },
+        {
+          "t": 6370,
+          "title": { "ro": "2 · Un mesaj al bucuriei", "es": "2 · Un mensaje de gozo" },
+          "refs": ["LUK.2.10", "PSA.51.12", "PSA.23.4"],
+          "points": {
+            "ro": [
+              "Nu o bucurie trecătoare, cum o dă lumea. David, care avusese totul ca împărat, cere un singur lucru: „Dă-mi iarăși bucuria mântuirii Tale”.",
+              "Vor fi și momente grele, dar bucuria aceasta nu depinde de ele: vine din faptul că suntem mântuiți."
+            ],
+            "es": [
+              "No un gozo pasajero, como el que da el mundo. David, que como rey lo había tenido todo, pide una sola cosa: «Vuélveme el gozo de tu salvación».",
+              "Habrá también momentos difíciles, pero este gozo no depende de ellos: viene de que somos salvos."
+            ]
+          }
+        },
+        {
+          "t": 6546,
+          "title": { "ro": "3 · Un mesaj pentru toți", "es": "3 · Un mensaje para todos" },
+          "refs": ["LUK.2.10"],
+          "points": {
+            "ro": [
+              "„Pentru tot norodul” înseamnă pentru tot norodul: nu există om pentru care vestea aceasta să nu fie valabilă.",
+              "Isus n-a venit ca să rămână un copil: a crescut, ne-a dat o pildă și a mers la Calvar, ca să-i mântuiască pe toți cei ce cred."
+            ],
+            "es": [
+              "«Para todo el pueblo» significa para todo el pueblo: no hay nadie para quien esta noticia no valga.",
+              "Jesús no vino para quedarse en niño: creció, nos dio ejemplo y fue al Calvario para salvar a todos los que creen."
+            ]
+          }
+        },
+        {
+          "t": 6667,
+          "title": { "ro": "Păstorii: în grabă și fără să tacă", "es": "Los pastores: enseguida y sin callar" },
+          "refs": ["LUK.2.15-17"],
+          "points": {
+            "ro": [
+              "N-au spus „mergem mâine, acum avem treabă cu oile”: au luat în serios Cuvântul și s-au dus în grabă.",
+              "Apoi au spus mai departe ce văzuseră. Predicatorul îi numește primii misionari din Noul Testament.",
+              "Ce ne împiedică pe noi? Nu școala i-a făcut martori, ci o inimă schimbată."
+            ],
+            "es": [
+              "No dijeron «iremos mañana, ahora tenemos trabajo con las ovejas»: tomaron en serio la Palabra y fueron apresuradamente.",
+              "Después contaron lo que habían visto. El predicador los llama los primeros misioneros del Nuevo Testamento.",
+              "¿Qué nos lo impide a nosotros? No los hizo testigos la escuela, sino un corazón cambiado."
+            ]
+          }
+        },
+        {
+          "t": 6817,
+          "title": { "ro": "Uimire și cuvinte păstrate în inimă", "es": "Asombro y palabras guardadas en el corazón" },
+          "refs": ["LUK.2.18-19"],
+          "points": {
+            "ro": [
+              "Păstorii au trecut de la teamă la bucurie și la uimire. Să fim și noi uimiți de felul în care Dumnezeu ne-a scos din păcat.",
+              "Maria păstra cuvintele și se gândea la ele. Mai păstrăm noi Cuvântul în inimă?"
+            ],
+            "es": [
+              "Los pastores pasaron del temor al gozo y al asombro. Que también a nosotros nos asombre cómo Dios nos sacó del pecado.",
+              "María guardaba las palabras y las meditaba. ¿Guardamos nosotros la Palabra en el corazón?"
+            ]
+          }
+        },
+        {
+          "t": 6991,
+          "title": { "ro": "Nu mai este un prunc", "es": "Ya no es un niño" },
+          "refs": ["ROM.8.34"],
+          "points": {
+            "ro": ["Lumea Îl păstrează în iesle, dar Domnul Isus stă astăzi la dreapta Tatălui și mijlocește pentru noi, chiar acum."],
+            "es": ["El mundo lo deja en el pesebre, pero el Señor Jesús está hoy a la diestra del Padre e intercede por nosotros, ahora mismo."]
+          }
+        },
+        {
+          "t": 7047,
+          "title": { "ro": "O viață de laudă", "es": "Una vida de alabanza" },
+          "refs": ["LUK.2.20"],
+          "points": {
+            "ro": [
+              "Păstorii s-au întors la treburile lor, dar cu altă inimă: „slăvind și lăudând pe Dumnezeu”.",
+              "Nu data este importantă, ci mântuirea: pentru un om mântuit, fiecare zi este sărbătoare.",
+              "Rugăciunea de la sfârșit: „Doamne, Îți mulțumesc că Te-ai născut pentru mine”."
+            ],
+            "es": [
+              "Los pastores volvieron a sus tareas, pero con otro corazón: «glorificando y alabando a Dios».",
+              "Lo importante no es la fecha, sino la salvación: para una persona salvada, cada día es fiesta.",
+              "La oración final: «Señor, gracias porque naciste por mí»."
+            ]
+          }
+        }
+      ],
+      "quotes": [
+        {
+          "t": 5844,
+          "ro": "La casa pâinii S-a născut Pâinea vieții.",
+          "es": "En la casa del pan nació el Pan de vida."
+        },
+        {
+          "t": 6311,
+          "ro": "Dacă trebuia să plătim noi pentru păcatul nostru, noi nu aveam cu ce să plătim.",
+          "es": "Si hubiéramos tenido que pagar nosotros por nuestro pecado, no teníamos con qué pagar."
+        },
+        {
+          "t": 6801,
+          "ro": "Ce ne împiedică să spunem celorlalți despre Isus?",
+          "es": "¿Qué nos impide hablar a los demás de Jesús?"
+        },
+        {
+          "t": 7182,
+          "ro": "În viața ta și în viața mea ar trebui să fie sărbătoare în fiecare zi.",
+          "es": "En tu vida y en la mía debería ser fiesta todos los días."
+        }
+      ],
+      "takeaways": {
+        "ro": [
+          "Mulțumește-I Domnului că a plătit o datorie pe care tu n-o puteai plăti.",
+          "Dacă ai pierdut bucuria mântuirii, cere-o ca David: „Dă-mi iarăși”.",
+          "Ia Cuvântul în serios astăzi, ca păstorii: în grabă, nu mâine.",
+          "Spune-i cuiva din jurul tău, zilele acestea, ce a făcut Isus pentru tine.",
+          "Întoarce-te la treburile tale cu o inimă care laudă."
+        ],
+        "es": [
+          "Da gracias al Señor porque pagó una deuda que tú no podías pagar.",
+          "Si has perdido el gozo de la salvación, pídelo como David: «Vuélveme».",
+          "Toma en serio la Palabra hoy, como los pastores: enseguida, no mañana.",
+          "Cuéntale estos días a alguien cercano lo que Jesús hizo por ti.",
+          "Vuelve a tus tareas con un corazón que alaba."
+        ]
+      },
+      "questions": {
+        "ro": [
+          "Ce înseamnă pentru tine, concret, că S-a născut un Mântuitor?",
+          "Ce îți ia cel mai ușor bucuria mântuirii?",
+          "Care dintre cele trei mesaje ale îngerului ți-a vorbit cel mai mult?",
+          "Ce te împiedică să le vorbești altora despre Isus?",
+          "Ce cuvânt păstrezi în inimă din sărbătoarea aceasta?"
+        ],
+        "es": [
+          "¿Qué significa para ti, en concreto, que ha nacido un Salvador?",
+          "¿Qué es lo que más fácilmente te quita el gozo de la salvación?",
+          "¿Cuál de los tres mensajes del ángel te ha hablado más?",
+          "¿Qué te impide hablar a otros de Jesús?",
+          "¿Qué palabra guardas en el corazón de esta fiesta?"
+        ]
+      }
+    },
+    {
+      "slug": "ne-a-schimbat-viata",
+      "kind": "indemn",
+      "speaker": {
+        "personId": "ioan-lauran",
+        "name": "Ioan Lauran"
+      },
+      "startS": 1388,
+      "endS": 2017,
+      "title": {
+        "ro": "Ne-a schimbat nașterea Domnului viața?",
+        "es": "¿Nos ha cambiado la vida el nacimiento del Señor?"
+      },
+      "passages": ["LUK.1.26-38"],
+      "bigIdea": {
+        "ro": "Un copil schimbă viața unei familii; nașterea Domnului Isus ne-a schimbat-o pe a noastră? Dumnezeu ne-a cercetat trimițându-ne un Mântuitor, pe deplin om și pe deplin Dumnezeu, iar Maria ne arată răspunsul: „facă-mi-se după cuvintele Tale”.",
+        "es": "Un niño cambia la vida de una familia; ¿ha cambiado la nuestra el nacimiento del Señor Jesús? Dios nos visitó enviándonos un Salvador, plenamente hombre y plenamente Dios, y María nos muestra la respuesta: «hágase conmigo conforme a tu palabra»."
+      },
+      "summary": {
+        "ro": [
+          "Îndemn la o rugăciune de mulțumire. Ioan Lauran citește vestea adusă Mariei (Luca 1:26-35) și observă că orice naștere aduce bucurie, dar și schimbă viața. De aici, întrebarea: ne-a schimbat nașterea Domnului viețile? Cu cuvintele lui Zaharia, motivul mulțumirii este că Dumnezeu ne-a cercetat și ne-a dat un Mântuitor; inițiativa a fost a Lui.",
+          "În Noul Legământ, Dumnezeu Se ocupă direct de inima omului (Ieremia 31:31-33). Ca să ispășească păcatul, Mântuitorul trebuia să fie în aceeași persoană om fără păcat și pe deplin Dumnezeu: născut din femeie, zămislit de la Duhul Sfânt și având pe Dumnezeu ca Tată. Maria nu cere explicații, ci acceptă cu smerenie. Îndemnul se încheie cu dorința de a trăi în sfințenie, știind că suntem sub privirile Domnului."
+        ],
+        "es": [
+          "Exhortación a una oración de gratitud. Ioan Lauran lee el anuncio a María (Lucas 1:26-35) y observa que todo nacimiento trae gozo, pero también cambia la vida. De ahí la pregunta: ¿ha cambiado nuestras vidas el nacimiento del Señor? Con las palabras de Zacarías, el motivo de gratitud es que Dios nos visitó y nos dio un Salvador; la iniciativa fue Suya.",
+          "En el Nuevo Pacto, Dios trata directamente con el corazón del hombre (Jeremías 31:31-33). Para expiar el pecado, el Salvador tenía que ser en la misma persona hombre sin pecado y plenamente Dios: nacido de mujer, concebido del Espíritu Santo y con Dios por Padre. María no pide explicaciones, sino que acepta con humildad. La exhortación termina con el deseo de vivir en santidad, sabiendo que estamos bajo la mirada del Señor."
+        ]
+      },
+      "outline": [
+        {
+          "t": 1388,
+          "title": { "ro": "Lectura", "es": "Lectura" },
+          "refs": ["LUK.1.26-35"],
+          "points": {
+            "ro": ["„Duhul Sfânt Se va coborî peste tine, și puterea Celui Preaînalt te va umbri. De aceea, Sfântul care Se va naște din tine va fi chemat Fiul lui Dumnezeu.”"],
+            "es": ["«El Espíritu Santo vendrá sobre ti, y el poder del Altísimo te cubrirá con su sombra; por lo cual también el Santo Ser que nacerá, será llamado Hijo de Dios»."]
+          }
+        },
+        {
+          "t": 1501,
+          "title": { "ro": "O naștere schimbă viața", "es": "Un nacimiento cambia la vida" },
+          "refs": [],
+          "points": {
+            "ro": ["Părinții știu că, odată cu venirea unui copil, nimic nu mai este ca înainte. Domnul Isus n-a venit ca să ne lase cum am fost."],
+            "es": ["Los padres saben que, con la llegada de un hijo, nada vuelve a ser como antes. El Señor Jesús no vino para dejarnos como éramos."]
+          }
+        },
+        {
+          "t": 1553,
+          "title": { "ro": "Dumnezeu ne-a cercetat", "es": "Dios nos ha visitado" },
+          "refs": ["LUK.1.68-69", "LUK.1.77-79"],
+          "points": {
+            "ro": [
+              "„Binecuvântat este Domnul Dumnezeul lui Israel, pentru că a cercetat și a răscumpărat pe poporul Său.”",
+              "Fiecare rătăcea pe calea lui, iar inițiativa a plecat de la Dumnezeu."
+            ],
+            "es": [
+              "«Bendito el Señor Dios de Israel, que ha visitado y redimido a su pueblo».",
+              "Cada uno andaba errante por su camino, y la iniciativa partió de Dios."
+            ]
+          }
+        },
+        {
+          "t": 1658,
+          "title": { "ro": "De la ritual la inimă", "es": "Del ritual al corazón" },
+          "refs": ["JER.31.31-33"],
+          "points": {
+            "ro": [
+              "Boala omenirii, din Eden până azi, este dorința omului de a face voia lui, și nu voia lui Dumnezeu.",
+              "În Noul Legământ, Dumnezeu lucrează înăuntru: „Voi pune Legea Mea înăuntrul lor, o voi scrie în inima lor”.",
+              "Cel mai mare dar făcut omenirii este Domnul Isus."
+            ],
+            "es": [
+              "La enfermedad de la humanidad, desde el Edén hasta hoy, es el deseo de hacer la propia voluntad y no la de Dios.",
+              "En el Nuevo Pacto, Dios obra por dentro: «Daré mi ley en su mente, y la escribiré en su corazón».",
+              "El mayor regalo hecho a la humanidad es el Señor Jesús."
+            ]
+          }
+        },
+        {
+          "t": 1801,
+          "title": { "ro": "De ce S-a născut dintr-o fecioară", "es": "Por qué nació de una virgen" },
+          "refs": ["HEB.7.25-26", "PSA.51.5"],
+          "points": {
+            "ro": [
+              "Ca să ne ispășească păcatele, trebuia să fie, în aceeași persoană, om fără păcat și pe deplin Dumnezeu.",
+              "Om, pentru că S-a născut din femeie; fără păcat, pentru că a fost zămislit de la Duhul Sfânt; Dumnezeu, pentru că Îl are pe Dumnezeu ca Tată."
+            ],
+            "es": [
+              "Para expiar nuestros pecados tenía que ser, en la misma persona, hombre sin pecado y plenamente Dios.",
+              "Hombre, porque nació de mujer; sin pecado, porque fue concebido del Espíritu Santo; Dios, porque tiene a Dios por Padre."
+            ]
+          }
+        },
+        {
+          "t": 1943,
+          "title": { "ro": "Răspunsul Mariei", "es": "La respuesta de María" },
+          "refs": ["LUK.1.38"],
+          "points": {
+            "ro": [
+              "Maria nu cere o explicație, ci spune: „Iată, roaba Domnului; facă-mi-se după cuvintele tale!”",
+              "Avem curajul să rămânem sub călăuzirea Duhului și în lucrurile pe care nu le înțelegem?"
+            ],
+            "es": [
+              "María no pide una explicación, sino que dice: «He aquí la sierva del Señor; hágase conmigo conforme a tu palabra».",
+              "¿Tenemos el valor de seguir bajo la guía del Espíritu también en lo que no entendemos?"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "o-inima-intreaga-a-lui",
+      "kind": "indemn",
+      "speaker": {
+        "personId": "grigore-tomoiaga",
+        "name": "Grigore Tomoiagă"
+      },
+      "startS": 3204,
+      "endS": 3826,
+      "title": {
+        "ro": "O inimă întreagă a Lui",
+        "es": "Un corazón del todo Suyo"
+      },
+      "passages": ["PSA.95.1-7"],
+      "bigIdea": {
+        "ro": "Dumnezeu ne-a dat darul cel mai scump, pe Fiul Său. Darul pe care Îl așteaptă de la noi nu este o religie de sărbători, ci inima întreagă, adusă în închinare, ca magii.",
+        "es": "Dios nos dio el regalo más valioso, a Su Hijo. El regalo que espera de nosotros no es una religión de días festivos, sino el corazón entero, llevado en adoración, como los magos."
+      },
+      "summary": {
+        "ro": [
+          "Îndemn la închinare și la rugăciune pentru cei bolnavi și pentru cei dragi încă nemântuiți. Grigore Tomoiagă pornește de la magi: când au văzut steaua, n-au mai putut de bucurie, iar când au văzut Pruncul, I s-au închinat și I-au adus daruri. Domnul Își întinde privirile peste tot pământul și caută inimi întregi ale Lui (2 Cronici 16:9).",
+          "Uneori un bolnav trupește îl încurajează pe cel care îl vizitează, în timp ce un bolnav spiritual găsește mereu vina la alții. Dumnezeu nu ne-a trimis doar o stea sau un stâlp de foc: a venit Domnul Isus personal, iar apoi ne-a dat Mângâietorul. De aceea, darul potrivit este inima: „Fiule, dă-Mi inima ta”. Îndemnul se încheie cu Psalmul 95 și cu chemarea ca ce am cântat să nu rămână doar vorbe."
+        ],
+        "es": [
+          "Exhortación a la adoración y a la oración por los enfermos y por los seres queridos que aún no son salvos. Grigore Tomoiagă parte de los magos: al ver la estrella se regocijaron, y al ver al niño lo adoraron y le ofrecieron presentes. Los ojos del Señor recorren toda la tierra y buscan corazones del todo Suyos (2 Crónicas 16:9).",
+          "A veces un enfermo del cuerpo anima a quien lo visita, mientras que un enfermo espiritual siempre encuentra la culpa en los demás. Dios no nos envió solo una estrella o una columna de fuego: vino el Señor Jesús en persona, y después nos dio el Consolador. Por eso, el regalo que corresponde es el corazón: «Dame, hijo mío, tu corazón». La exhortación termina con el Salmo 95 y el llamado a que lo que hemos cantado no se quede en palabras."
+        ]
+      },
+      "outline": [
+        {
+          "t": 3204,
+          "title": { "ro": "Magii s-au închinat", "es": "Los magos adoraron" },
+          "refs": ["MAT.2.10-11"],
+          "points": {
+            "ro": ["„Când au văzut ei steaua, n-au mai putut de bucurie.” Apoi s-au închinat și și-au deschis vistieriile."],
+            "es": ["«Y al ver la estrella, se regocijaron con muy grande gozo». Después adoraron y abrieron sus tesoros."]
+          }
+        },
+        {
+          "t": 3297,
+          "title": { "ro": "Domnul Se uită la inimă", "es": "El Señor mira el corazón" },
+          "refs": ["2CH.16.9", "PHP.2.6-10"],
+          "points": {
+            "ro": [
+              "„Domnul Își întinde privirile peste tot pământul ca să sprijine pe aceia a căror inimă este întreagă a Lui.”",
+              "A venit la noi pe când eram păcătoși: S-a dezbrăcat pe Sine Însuși, a luat chip de rob și S-a făcut ascultător."
+            ],
+            "es": [
+              "«Los ojos de Jehová contemplan toda la tierra, para mostrar su poder a favor de los que tienen corazón perfecto para con él».",
+              "Vino a nosotros cuando éramos pecadores: se despojó a sí mismo, tomó forma de siervo y se hizo obediente."
+            ]
+          }
+        },
+        {
+          "t": 3452,
+          "title": { "ro": "Boala care nu se vede", "es": "La enfermedad que no se ve" },
+          "refs": [],
+          "points": {
+            "ro": ["Mergi să încurajezi un bolnav și te întorci tu încurajat; un bolnav spiritual este mereu nemulțumit, iar de vină sunt totdeauna alții."],
+            "es": ["Vas a animar a un enfermo y vuelves tú animado; un enfermo espiritual está siempre descontento, y la culpa es siempre de otros."]
+          }
+        },
+        {
+          "t": 3512,
+          "title": { "ro": "O relație, nu o religie", "es": "Una relación, no una religión" },
+          "refs": ["JHN.14.6", "JHN.14.16-18"],
+          "points": {
+            "ro": [
+              "Nu ajunge să fim botezați și trecuți într-un registru: Dumnezeu vrea o relație cu copiii Lui.",
+              "N-a trimis o stea, nici un nor: a venit El Însuși, iar când S-a înălțat nu ne-a lăsat orfani, ci ne-a dat Mângâietorul."
+            ],
+            "es": [
+              "No basta con estar bautizados y apuntados en un registro: Dios quiere una relación con Sus hijos.",
+              "No envió una estrella ni una nube: vino Él mismo, y al ascender no nos dejó huérfanos, sino que nos dio el Consolador."
+            ]
+          }
+        },
+        {
+          "t": 3636,
+          "title": { "ro": "Veniți să ne închinăm", "es": "Venid, adoremos" },
+          "refs": ["PRO.23.26", "PSA.95.1-7"],
+          "points": {
+            "ro": [
+              "Darul pe care Îl primește Dumnezeu: „Fiule, dă-Mi inima ta”.",
+              "„Veniți să ne închinăm și să ne smerim, să ne plecăm genunchiul înaintea Domnului, Făcătorului nostru!”",
+              "Rugăciune pentru cei bolnavi, trupește sau sufletește, și pentru cei dragi care nu sunt încă mântuiți."
+            ],
+            "es": [
+              "El regalo que Dios recibe: «Dame, hijo mío, tu corazón».",
+              "«Venid, adoremos y postrémonos; arrodillémonos delante de Jehová nuestro Hacedor».",
+              "Oración por los enfermos, del cuerpo o del alma, y por los seres queridos que aún no son salvos."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

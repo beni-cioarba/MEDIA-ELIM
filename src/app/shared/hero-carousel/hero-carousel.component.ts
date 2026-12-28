@@ -203,9 +203,11 @@ const FOCUS_Y: Readonly<Record<ImageFocus, string>> = {
                  fundido de la foto, hacía que en el teléfono la portada
                  pareciera descolocarse en cada cambio. Y una región
                  \`aria-live\` tiene que existir antes del cambio para que se
-                 anuncie: re-montada, los lectores de pantalla la perdían. -->
+                 anuncie: re-montada, los lectores de pantalla la perdían.
+                 Sólo habla cuando la foto la cambia la persona: con el pase
+                 automático interrumpiría la lectura cada seis segundos. -->
             @if (current(); as slide) {
-              <p class="hero__caption" aria-live="polite">{{ captionKey(slide) | translate }}</p>
+              <p class="hero__caption" [attr.aria-live]="userPaused() || hold() || reducedMotion ? 'polite' : 'off'">{{ captionKey(slide) | translate }}</p>
             }
           </div>
         </div>

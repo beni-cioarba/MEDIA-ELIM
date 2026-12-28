@@ -21,6 +21,7 @@ import { DocTocComponent, TocEntry } from '../../shared/doc-toc/doc-toc.componen
 import { DockActionsService } from '../../shared/floating-actions/dock-actions.service';
 import { DockOverlapService } from '../../shared/floating-actions/dock-overlap.service';
 import { IconComponent } from '../../shared/icon/icon.component';
+import { withShareLang } from '../../core/util/share-lang';
 import {
   CREDO_ANCHOR as ANCLA,
   CREDO_ARTICLE_COUNT,
@@ -348,8 +349,8 @@ export class CredoComponent {
    *
    * Sigue siendo un `<a href="#…">`: el menú contextual del navegador y la
    * navegación sin JavaScript no se pierden. Si el portapapeles falla o no
-   * está disponible (contexto no seguro), se deja pasar el clic y el enlace
-   * se comporta como siempre.
+   * está disponible (contexto no seguro), la dirección queda igualmente en la
+   * barra del navegador, lista para copiarla a mano.
    */
   /**
    * `href` del enlace permanente, **con la ruta delante**.
@@ -368,18 +369,20 @@ export class CredoComponent {
   }
 
   protected async copiarEnlace(evento: Event, anchor: string): Promise<void> {
-    const enlace = new URL(`#${anchor}`, location.href).href;
-    try {
-      await navigator.clipboard.writeText(enlace);
-    } catch {
-      return; // Sin portapapeles: el `<a>` hace su trabajo de siempre.
-    }
-
+    // Antes de esperar a nada: pasado el primer `await` el navegador ya ha
+    // seguido el enlace, y la página saltaba además de copiar.
     evento.preventDefault();
     // El ancla se actualiza igualmente, para que la barra de direcciones
     // coincida con lo que se acaba de copiar. Con la ruta entera: una URL
     // relativa se resolvería contra el `<base href="/">` y borraría la ruta.
     history.replaceState(history.state, '', `${location.pathname}${location.search}#${anchor}`);
+
+    const lang = this.translate.getCurrentLang() === 'es' ? 'es' : 'ro';
+    try {
+      await navigator.clipboard.writeText(withShareLang(location.href, lang));
+    } catch {
+      return;
+    }
 
     this.copiado.set(anchor);
     if (this.tiempoCopiado !== null) clearTimeout(this.tiempoCopiado);

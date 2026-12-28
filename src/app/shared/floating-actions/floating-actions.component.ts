@@ -43,8 +43,7 @@ import { DockOverlapService } from './dock-overlap.service';
       [class.dock--visible]="isVisible() && !footerVisible()"
       [class.dock--present]="presentation.isFullscreen()"
       [class.dock--on-photo]="onPhoto()"
-      role="complementary"
-      [attr.aria-hidden]="footerVisible()"
+      [attr.inert]="footerVisible() ? '' : null"
     >
       @if (canPresent()) {
         <button

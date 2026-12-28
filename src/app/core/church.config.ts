@@ -371,6 +371,8 @@ export interface Ministry {
   /** Sub-clave dentro de `leadership.ministries.*` (name, description). */
   readonly i18nKey: string;
   readonly icon: IconName;
+  /** Su página en `/departamente`, si la tiene: la portada enlaza a ella. */
+  readonly department?: DepartmentId;
 }
 
 /**
@@ -679,11 +681,11 @@ export const DEFAULT_CHURCH_CONFIG: ChurchConfig = {
   // aunque todavía no haya nombres de responsables.
   ministries: [
     { id: 'worship', i18nKey: 'worship', icon: 'music' },
-    { id: 'youth', i18nKey: 'youth', icon: 'sparkles' },
+    { id: 'youth', i18nKey: 'youth', icon: 'sparkles', department: 'youth' },
     { id: 'children', i18nKey: 'children', icon: 'heart' },
     { id: 'media', i18nKey: 'media', icon: 'image' },
-    { id: 'mission', i18nKey: 'mission', icon: 'share' },
-    { id: 'charity', i18nKey: 'charity', icon: 'heart' },
+    { id: 'mission', i18nKey: 'mission', icon: 'share', department: 'missions' },
+    { id: 'charity', i18nKey: 'charity', icon: 'heart', department: 'relief' },
     { id: 'prayer', i18nKey: 'prayer', icon: 'church' },
     { id: 'women', i18nKey: 'women', icon: 'users' },
   ],

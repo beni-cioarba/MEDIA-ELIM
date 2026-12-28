@@ -624,18 +624,10 @@
 
 /** Línea de metadatos separada por puntos medios. */
 .ui-meta {
-  display: flex;
-  flex-wrap: wrap;
+  @include dot-row;
   align-items: center;
-  gap: 0.35rem 0.5rem;
   font-size: var(--ui-fs-meta);
   color: var(--c-muted);
-
-  > * + *::before {
-    content: '·';
-    margin-inline-end: 0.5rem;
-    color: var(--c-faint);
-  }
 }
 
 /** Estado vacío: qué pasa, por qué y qué hacer. Nunca una caja en blanco. */

@@ -1,0 +1,327 @@
+{
+  "id": "2026-12-27-seara",
+  "date": "2026-12-27",
+  "service": "seara",
+  "videos": [
+    {
+      "youtubeId": "U7Icxo5gKvA",
+      "durationS": 7582
+    }
+  ],
+  "sourceTitle": "Slujbă de Seară - Duminică 27 Decembrie 2026",
+  "messages": [
+    {
+      "slug": "cand-il-pierdem-pe-isus",
+      "kind": "predica",
+      "speaker": {
+        "personId": "ilie-petrescu",
+        "name": "Ilie Petrescu"
+      },
+      "startS": 5740,
+      "endS": 7407,
+      "title": {
+        "ro": "Când Îl pierdem pe Isus",
+        "es": "Cuando perdemos a Jesús"
+      },
+      "passages": ["LUK.2.41-52"],
+      "bigIdea": {
+        "ro": "Iosif și Maria L-au pierdut pe Isus crezând că este cu ei. Și noi Îl putem pierde din neglijență sau din rutină; Îl regăsim întorcându-ne să-L căutăm acolo unde este, în casa Tatălui, și ascultând Cuvântul Lui.",
+        "es": "José y María perdieron a Jesús creyendo que estaba con ellos. También nosotros podemos perderlo por descuido o por rutina; lo volvemos a encontrar cuando regresamos a buscarlo donde está, en la casa del Padre, y escuchamos Su Palabra."
+      },
+      "summary": {
+        "ro": [
+          "Ilie Petrescu predică din Luca 2:41-52, singurul pasaj din Evanghelii despre copilăria lui Isus la doisprezece ani. Familia urca la Ierusalim după rânduiala Legii, iar Dumnezeu făgăduia că va păzi țara celor care vin înaintea Lui. Predicatorul aplică făgăduința la cei care vin la rugăciune și la repetiții: Domnul nu rămâne nepăsător față de casele lor.",
+          "Isus poate fi pierdut fără să ne dăm seama. Iosif și Maria au crezut că este cu tovarășii lor de drum; noi Îl putem pierde din neglijență, din rutină, stând în bancă cu mintea în altă parte, sau, ca galatenii, începând prin Duhul și sfârșind prin firea pământească. Hristos trebuie să aibă întâietate în toate, începând cu prima zi a săptămânii.",
+          "După trei zile, L-au găsit în Templu, ascultând și întrebând. Ascultarea este temelia înțelepciunii. Maria n-a înțeles tot, dar a păstrat cuvintele în inimă, iar Dumnezeu i le-a descoperit la vremea lor. Predica se încheie cu gospodarul din pildă, care nu obosește să cheme, nici măcar la ceasul al unsprezecelea: mai este o șansă pentru oricine."
+        ],
+        "es": [
+          "Ilie Petrescu predica sobre Lucas 2:41-52, el único pasaje de los Evangelios que habla de Jesús a los doce años. La familia subía a Jerusalén según lo establecido en la Ley, y Dios prometía guardar la tierra de los que se presentaban ante Él. El predicador aplica la promesa a quienes vienen a orar y a los ensayos: el Señor no es indiferente a sus hogares.",
+          "A Jesús se le puede perder sin darse cuenta. José y María creyeron que iba con sus compañeros de camino; nosotros podemos perderlo por descuido, por rutina, sentados en el banco con la mente en otra parte, o, como los gálatas, comenzando por el Espíritu y acabando por la carne. Cristo debe tener la preeminencia en todo, empezando por el primer día de la semana.",
+          "Tres días después lo hallaron en el templo, escuchando y preguntando. Escuchar es el fundamento de la sabiduría. María no lo entendió todo, pero guardó las palabras en su corazón, y Dios se las reveló a su tiempo. La predicación termina con el padre de familia de la parábola, que no se cansa de llamar ni siquiera a la hora undécima: todavía hay una oportunidad para cualquiera."
+        ]
+      },
+      "outline": [
+        {
+          "t": 5740,
+          "title": { "ro": "Lectura", "es": "Lectura" },
+          "refs": ["LUK.2.41-52"],
+          "points": {
+            "ro": ["„Au crezut că este cu tovarășii lor de călătorie și au mers cale de o zi și L-au căutat printre rudele și cunoscuții lor.”"],
+            "es": ["«Y pensando que estaba entre la compañía, anduvieron camino de un día; y le buscaban entre los parientes y los conocidos»."]
+          }
+        },
+        {
+          "t": 5868,
+          "title": { "ro": "Isus la doisprezece ani", "es": "Jesús a los doce años" },
+          "refs": ["LUK.1.3"],
+          "points": {
+            "ro": [
+              "Luca a cercetat cu de-amănuntul și este singurul evanghelist care povestește acest moment.",
+              "Predicatorul amintește că, la vârsta aceasta, băiatul evreu se pregătea să răspundă el însuși înaintea Legii."
+            ],
+            "es": [
+              "Lucas investigó con diligencia y es el único evangelista que relata este momento.",
+              "El predicador recuerda que, a esa edad, el muchacho judío se preparaba para responder por sí mismo ante la Ley."
+            ]
+          }
+        },
+        {
+          "t": 6249,
+          "title": { "ro": "De trei ori pe an la Ierusalim", "es": "Tres veces al año a Jerusalén" },
+          "refs": ["DEU.16.16", "EXO.34.23-24"],
+          "points": {
+            "ro": [
+              "Cine se înfățișa înaintea Domnului avea o făgăduință: „nimeni nu-ți va pofti țara”.",
+              "Pentru noi este libertate, dar cei care vin la rugăciune și la repetiții să știe că Dumnezeu nu stă nepăsător față de casele lor."
+            ],
+            "es": [
+              "Quien se presentaba delante del Señor tenía una promesa: «ninguno codiciará tu tierra».",
+              "Para nosotros hay libertad, pero quienes vienen a orar y a los ensayos deben saber que Dios no es indiferente a sus hogares."
+            ]
+          }
+        },
+        {
+          "t": 6431,
+          "title": { "ro": "Întâietate în toate", "es": "La preeminencia en todo" },
+          "refs": ["COL.1.18", "MAT.6.33"],
+          "points": {
+            "ro": [
+              "Hristos este Capul: autoritatea și locul întâi sunt ale Lui.",
+              "De aceea ne strângem în ziua întâi a săptămânii: cine începe cu Domnul are toate șansele să și sfârșească în prezența Lui."
+            ],
+            "es": [
+              "Cristo es la cabeza: la autoridad y el primer lugar son Suyos.",
+              "Por eso nos reunimos el primer día de la semana: quien empieza con el Señor tiene todas las posibilidades de terminarla en Su presencia."
+            ]
+          }
+        },
+        {
+          "t": 6536,
+          "title": { "ro": "Pierdut fără să bage de seamă", "es": "Perdido sin darse cuenta" },
+          "refs": ["LUK.2.43-46"],
+          "points": {
+            "ro": [
+              "Nu L-au pierdut din răutate, ci din neglijență, din lucruri mărunte: au crezut că este cu ceilalți.",
+              "Au mers o zi fără El, iar căutarea a ținut trei zile."
+            ],
+            "es": [
+              "No lo perdieron por maldad, sino por descuido, por cosas pequeñas: creyeron que iba con los demás.",
+              "Caminaron un día sin Él, y la búsqueda duró tres días."
+            ]
+          }
+        },
+        {
+          "t": 6712,
+          "title": { "ro": "„Unde ești?”", "es": "«¿Dónde estás tú?»" },
+          "refs": ["GEN.3.9"],
+          "points": {
+            "ro": ["În Eden, Dumnezeu îl întreba pe omul care se ascundea unde este. Aici omul Îl caută pe Isus, Cel care nu S-a ascuns niciodată de fața Tatălui."],
+            "es": ["En el Edén, Dios preguntaba al hombre que se escondía dónde estaba. Aquí es el hombre quien busca a Jesús, que nunca se escondió del rostro del Padre."]
+          }
+        },
+        {
+          "t": 6763,
+          "title": { "ro": "Pierdut prin rutină", "es": "Perdido por la rutina" },
+          "refs": ["GAL.4.19-20", "GAL.3.3"],
+          "points": {
+            "ro": [
+              "Poți să-L pierzi și în biserică: stai în bancă, dar mintea este în altă parte.",
+              "Galatenii au început prin Duhul și au amestecat lucrurile. Pavel suferă pentru ei „până ce va lua Hristos chip” în ei."
+            ],
+            "es": [
+              "También se le puede perder en la iglesia: estás en el banco, pero la mente está en otra parte.",
+              "Los gálatas comenzaron por el Espíritu y mezclaron las cosas. Pablo sufre por ellos «hasta que Cristo sea formado» en ellos."
+            ]
+          }
+        },
+        {
+          "t": 6923,
+          "title": { "ro": "Găsit în Templu, ascultând", "es": "Hallado en el templo, escuchando" },
+          "refs": ["LUK.2.46-47", "MAT.23.2-3"],
+          "points": {
+            "ro": [
+              "Isus îi asculta pe învățători și le punea întrebări. Ascultarea este temelia înțelepciunii.",
+              "Omul inteligent, căzut în groapă, știe să iasă din ea; omul înțelept nu cade în groapă."
+            ],
+            "es": [
+              "Jesús escuchaba a los maestros y les hacía preguntas. Escuchar es el fundamento de la sabiduría.",
+              "El inteligente, si cae en el hoyo, sabe salir de él; el sabio no cae en el hoyo."
+            ]
+          }
+        },
+        {
+          "t": 7071,
+          "title": { "ro": "Maria păstra cuvintele", "es": "María guardaba las palabras" },
+          "refs": ["LUK.2.50-51", "PSA.1.1-2"],
+          "points": {
+            "ro": [
+              "N-a înțeles totul, dar a păstrat în inimă, și a venit vremea când Dumnezeu i-a descoperit.",
+              "Dacă un cuvânt ți se potrivește, ia-l cu tine și cugetă la el zi și noapte."
+            ],
+            "es": [
+              "No lo entendió todo, pero lo guardó en su corazón, y llegó el momento en que Dios se lo reveló.",
+              "Si una palabra es para ti, llévatela y medita en ella de día y de noche."
+            ]
+          }
+        },
+        {
+          "t": 7154,
+          "title": { "ro": "În casa Tatălui", "es": "En la casa del Padre" },
+          "refs": ["LUK.2.49", "MAT.3.17"],
+          "points": {
+            "ro": ["Isus știa unde trebuie să fie: în casa Tatălui Său. Acolo Îl găsește cine L-a pierdut."],
+            "es": ["Jesús sabía dónde debía estar: en la casa de Su Padre. Allí lo encuentra quien lo ha perdido."]
+          }
+        },
+        {
+          "t": 7210,
+          "title": { "ro": "Ceasul al unsprezecelea", "es": "La hora undécima" },
+          "refs": ["MAT.20.1-7", "ISA.46.3-4"],
+          "points": {
+            "ro": [
+              "Gospodarul n-a obosit să iasă și să cheme: copil, adolescent, tânăr sau bătrân, chemarea este și pentru tine.",
+              "„Până la bătrânețea voastră Eu voi fi Același.” Și la ceasul al unsprezecelea mai este o șansă."
+            ],
+            "es": [
+              "El padre de familia no se cansó de salir a llamar: niño, adolescente, joven o anciano, la llamada es también para ti.",
+              "«Hasta la vejez yo mismo, y hasta las canas os soportaré yo». También a la hora undécima queda una oportunidad."
+            ]
+          }
+        }
+      ],
+      "quotes": [
+        {
+          "t": 6773,
+          "ro": "Pot să-L pierd în rutină pe Isus.",
+          "es": "Puedo perder a Jesús en la rutina."
+        },
+        {
+          "t": 6986,
+          "ro": "Ascultarea este fundamentul înțelepciunii.",
+          "es": "Escuchar es el fundamento de la sabiduría."
+        },
+        {
+          "t": 7129,
+          "ro": "Dacă ți se potrivește un cuvânt, ia-l și lasă-l să se lipească de inimă.",
+          "es": "Si una palabra es para ti, tómala y deja que se te pegue al corazón."
+        },
+        {
+          "t": 7301,
+          "ro": "La ceasul al unsprezecelea mai este șansă.",
+          "es": "A la hora undécima todavía hay una oportunidad."
+        }
+      ],
+      "takeaways": {
+        "ro": [
+          "Nu presupune că Isus este cu tine: caută-L în fiecare zi.",
+          "Dă-I Domnului ziua întâi și locul întâi.",
+          "Când observi că L-ai pierdut, întoarce-te din drum și caută-L în casa Tatălui.",
+          "Ascultă mai mult decât vorbești.",
+          "Păstrează în inimă și cuvântul pe care încă nu-l înțelegi."
+        ],
+        "es": [
+          "No des por hecho que Jesús va contigo: búscalo cada día.",
+          "Dale al Señor el primer día y el primer lugar.",
+          "Cuando notes que lo has perdido, da la vuelta y búscalo en la casa del Padre.",
+          "Escucha más de lo que hablas.",
+          "Guarda en el corazón también la palabra que aún no entiendes."
+        ]
+      },
+      "questions": {
+        "ro": [
+          "A fost o vreme când ai mers mai departe crezând că Isus este cu tine?",
+          "Ce lucruri mărunte te fac să-L neglijezi?",
+          "Unde s-a strecurat rutina în viața ta de credință?",
+          "Ce cuvânt păstrezi în inimă fără să-l înțelegi încă pe deplin?",
+          "Cui i-ai putea spune că mai este o șansă?"
+        ],
+        "es": [
+          "¿Hubo un tiempo en que seguiste adelante creyendo que Jesús iba contigo?",
+          "¿Qué cosas pequeñas te hacen descuidarlo?",
+          "¿Dónde se ha colado la rutina en tu vida de fe?",
+          "¿Qué palabra guardas en el corazón sin entenderla todavía del todo?",
+          "¿A quién podrías decirle que todavía hay una oportunidad?"
+        ]
+      }
+    },
+    {
+      "slug": "de-la-prunc-la-om-matur",
+      "kind": "indemn",
+      "speaker": {
+        "personId": "daniel-riza",
+        "name": "Daniel Riza"
+      },
+      "startS": 1380,
+      "endS": 1745,
+      "title": {
+        "ro": "De la prunc la om matur",
+        "es": "De niño a hombre maduro"
+      },
+      "passages": ["LUK.2.39-40"],
+      "bigIdea": {
+        "ro": "Pruncul Isus creștea și Se întărea. Și cel credincios este chemat să crească: de la lapte la hrană tare, de la prunc la ucenic matur al Domnului.",
+        "es": "El niño Jesús crecía y se fortalecía. También el creyente está llamado a crecer: de la leche al alimento sólido, de niño a discípulo maduro del Señor."
+      },
+      "summary": {
+        "ro": [
+          "Îndemn la rugăciune pornind de la Luca 2:40: „Iar Pruncul creștea și Se întărea”. Creșterea este firească, iar lipsa ei îngrijorează, atât la un copil, cât și în viața spirituală. Corintenii erau încă prunci în Hristos, iar zavistiile și certurile dintre ei o dovedeau.",
+          "Omul matur se hrănește cu hrană tare și știe să deosebească binele de rău; este un ucenic al Domnului, iar sfințirea lui continuă în fiecare zi. Rugăciunea este ca Dumnezeu să ne dea creștere acolo unde am rămas pe loc."
+        ],
+        "es": [
+          "Exhortación a la oración a partir de Lucas 2:40: «Y el niño crecía y se fortalecía». Crecer es lo natural, y la falta de crecimiento preocupa, tanto en un niño como en la vida espiritual. Los corintios eran todavía niños en Cristo, y los celos y contiendas entre ellos lo demostraban.",
+          "La persona madura se alimenta de alimento sólido y sabe distinguir el bien del mal; es un discípulo del Señor, y su santificación continúa cada día. La oración es que Dios nos dé crecimiento donde nos hemos quedado parados."
+        ]
+      },
+      "outline": [
+        {
+          "t": 1380,
+          "title": { "ro": "Lectura", "es": "Lectura" },
+          "refs": ["LUK.2.39-40"],
+          "points": {
+            "ro": ["„Iar Pruncul creștea și Se întărea; era plin de înțelepciune, și harul lui Dumnezeu era peste El.”"],
+            "es": ["«Y el niño crecía y se fortalecía, y se llenaba de sabiduría; y la gracia de Dios era sobre él»."]
+          }
+        },
+        {
+          "t": 1531,
+          "title": { "ro": "Când lipsește creșterea", "es": "Cuando falta el crecimiento" },
+          "refs": ["1CO.3.1-3"],
+          "points": {
+            "ro": [
+              "Un copil care nu crește îi îngrijorează pe părinți; la fel este și în viața spirituală.",
+              "Corintenii primeau încă lapte: zavistiile, certurile și dezbinările arătau că erau tot prunci."
+            ],
+            "es": [
+              "Un niño que no crece preocupa a sus padres; lo mismo ocurre en la vida espiritual.",
+              "Los corintios seguían con leche: los celos, contiendas y disensiones mostraban que aún eran niños."
+            ]
+          }
+        },
+        {
+          "t": 1616,
+          "title": { "ro": "Hrana celor maturi", "es": "El alimento de los maduros" },
+          "refs": ["HEB.5.13-14"],
+          "points": {
+            "ro": [
+              "Hrana tare este pentru cei a căror judecată s-a deprins să deosebească binele și răul.",
+              "A fi matur înseamnă a fi ucenic al Domnului Isus Hristos."
+            ],
+            "es": [
+              "El alimento sólido es para los que tienen los sentidos ejercitados en el discernimiento del bien y del mal.",
+              "Ser maduro significa ser discípulo del Señor Jesucristo."
+            ]
+          }
+        },
+        {
+          "t": 1692,
+          "title": { "ro": "O sfințire care continuă", "es": "Una santificación que continúa" },
+          "refs": [],
+          "points": {
+            "ro": ["Sfințirea nu se oprește la un moment dat. Să-I cerem lui Dumnezeu maturitatea care ne lipsește."],
+            "es": ["La santificación no se detiene en un momento dado. Pidamos a Dios la madurez que nos falta."]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -3,26 +3,31 @@ import {
   Component,
   ElementRef,
   HostListener,
-  Input,
   computed,
   inject,
+  input,
   signal,
 } from '@angular/core';
 
 import { TranslatePipe, TranslateService } from '@ngx-translate/core';
+import { A11yModule } from '@angular/cdk/a11y';
 import { OverlayModule } from '@angular/cdk/overlay';
 import { CalendarService } from '../../core/services/calendar.service';
 import { UpcomingEvent } from '../../core/church.config';
 
 /**
- * `CalendarSyncButtonComponent` — botón con menú emergente usando Angular CDK.
+ * `CalendarSyncButtonComponent` — botón con panel emergente usando Angular CDK.
+ *
+ * Es un **diálogo**, no un menú: dentro hay un resumen y texto, y un
+ * `role="menu"` sólo admite órdenes. El foco entra al abrirlo, no se escapa
+ * detrás con el tabulador y vuelve al botón al cerrarlo.
  */
 @Component({
     selector: 'app-calendar-sync-button',
-    imports: [TranslatePipe, OverlayModule],
+    imports: [TranslatePipe, A11yModule, OverlayModule],
     changeDetection: ChangeDetectionStrategy.OnPush,
     template: `
-    <div class="cal-sync" [class.cal-sync--icon-only]="iconOnly">
+    <div class="cal-sync" [class.cal-sync--icon-only]="iconOnly()">
       <button
         type="button"
         class="cal-sync__btn"
@@ -30,7 +35,7 @@ import { UpcomingEvent } from '../../core/church.config';
         cdkOverlayOrigin
         #trigger="cdkOverlayOrigin"
         [attr.aria-expanded]="open()"
-        [attr.aria-haspopup]="'menu'"
+        aria-haspopup="dialog"
         [attr.aria-label]="'calendar.add_to_calendar' | translate"
         [title]="'calendar.add_to_calendar' | translate"
       >
@@ -42,7 +47,7 @@ import { UpcomingEvent } from '../../core/church.config';
           <path d="M12 13v5M9.5 15.5h5"
             stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
         </svg>
-        @if (!iconOnly) {
+        @if (!iconOnly()) {
           <span class="cal-sync__label">{{ 'calendar.add_to_calendar_short' | translate }}</span>
         }
       </button>
@@ -56,7 +61,15 @@ import { UpcomingEvent } from '../../core/church.config';
         (backdropClick)="close()"
         (detach)="close()"
       >
-        <div class="cal-sync__panel" role="menu" (click)="$event.stopPropagation()">
+        <div
+          class="cal-sync__panel"
+          role="dialog"
+          aria-modal="true"
+          [attr.aria-label]="'calendar.sync_title' | translate"
+          cdkTrapFocus
+          cdkTrapFocusAutoCapture
+          (click)="$event.stopPropagation()"
+        >
           <header class="cal-sync__panel-header">
             <span class="cal-sync__panel-title">{{ 'calendar.sync_title' | translate }}</span>
             <button
@@ -108,7 +121,7 @@ import { UpcomingEvent } from '../../core/church.config';
 
           <!-- Acciones -->
           <div class="cal-sync__actions">
-            @if (event) {
+            @if (event()) {
               <a
                 class="cal-sync__action cal-sync__action--google"
                 [href]="googleUrl()"
@@ -190,11 +203,11 @@ import { UpcomingEvent } from '../../core/church.config';
 })
 export class CalendarSyncButtonComponent {
   /** Evento individual para sincronizar. Mutuamente excluyente con `events`. */
-  @Input() event: UpcomingEvent | null = null;
+  readonly event = input<UpcomingEvent | null>(null);
   /** Lote de eventos (vista global "añadir todos"). */
-  @Input() events: readonly UpcomingEvent[] | null = null;
+  readonly events = input<readonly UpcomingEvent[] | null>(null);
   /** Modo compacto: solo muestra el icono, sin etiqueta de texto. */
-  @Input() iconOnly = false;
+  readonly iconOnly = input(false);
 
   protected readonly previewLimit = 5;
   protected readonly open = signal<boolean>(false);
@@ -207,12 +220,13 @@ export class CalendarSyncButtonComponent {
 
   /** Eventos efectivos a procesar. */
   protected readonly targetEvents = computed<readonly UpcomingEvent[]>(() => {
-    if (this.event) return [this.event];
-    return this.events ?? [];
+    const one = this.event();
+    return one ? [one] : (this.events() ?? []);
   });
 
   protected googleUrl(): string {
-    return this.event ? this.cal.googleAddUrlForEvent(this.event) : '';
+    const one = this.event();
+    return one ? this.cal.googleAddUrlForEvent(one) : '';
   }
 
   toggle(e: MouseEvent): void {

@@ -76,7 +76,11 @@ export class PresentationService {
   constructor() {
     // Mantener la signal sincronizada con el estado real del navegador,
     // incluyendo cuando el usuario sale con la tecla Escape.
-    const onChange = () => this.nativeFullscreen.set(!!this.document.fullscreenElement);
+    // Sólo cuenta la página entera, que es lo que pide `enter()`. Un vídeo o
+    // una foto a pantalla completa también disparan el evento, y tomarlos por
+    // una presentación desmontaba la cabecera y el pie detrás del vídeo.
+    const onChange = () =>
+      this.nativeFullscreen.set(this.document.fullscreenElement === this.document.documentElement);
     this.document.addEventListener('fullscreenchange', onChange);
     this.document.addEventListener('webkitfullscreenchange', onChange);
   }

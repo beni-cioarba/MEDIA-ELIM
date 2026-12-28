@@ -14,7 +14,6 @@
       [class.is-now]="next.state === 'now'"
       [class.is-today]="next.state === 'today'"
       [routerLink]="links.weekly"
-      [attr.aria-label]="('home.hero.program_aria' | translate)"
     >
       <span class="hero-next__dot" aria-hidden="true"></span>
       <span class="hero-next__when">
@@ -28,6 +27,7 @@
       @if (next.inLabel; as inLabel) {
         <span class="hero-next__in">{{ 'home.hero.in' | translate: { time: inLabel } }}</span>
       }
+      <span class="u-sr-only">. {{ 'home.hero.program_aria' | translate }}</span>
       <app-icon class="hero-next__go" name="chevron-right" />
     </a>
   }
@@ -404,7 +404,7 @@
                 <a
                   class="fam-card"
                   [routerLink]="links.familyPrayer"
-                  [fragment]="familia.id"
+                  [fragment]="familia.anchor"
                   draggable="false"
                 >
                   <app-family-photo class="fam-card__photo" [family]="familia" sizes="18rem" />
@@ -556,7 +556,8 @@
 <!-- ===================================================================
      Departamentos: UNA fila, título a la izquierda y chips a la derecha.
      El subtítulo (una frase que no añadía datos) partía la fila en dos y
-     ahora queda en el `title` del rótulo. Los chips enlazan.
+     ahora queda en el `title` del rótulo. Cada chip lleva a la página de su
+     departamento; los que aún no la tienen, al organigrama.
      =================================================================== -->
 <section class="depts" [attr.aria-label]="'home.ministries.title' | translate">
   <div class="depts__inner">
@@ -567,7 +568,7 @@
     <ul class="depts__list" role="list">
       @for (ministry of featuredMinistries(); track ministry.id) {
         <li>
-          <a class="depts__chip" [routerLink]="links.leadership">
+          <a class="depts__chip" [routerLink]="ministry.path">
             {{ 'leadership.ministries.' + ministry.i18nKey + '.name' | translate }}
           </a>
         </li>

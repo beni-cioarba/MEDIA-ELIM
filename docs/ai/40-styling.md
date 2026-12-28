@@ -18,6 +18,11 @@
 
 ### Orden del cascade (no lo cambies)
 
+**Datos separados por «·»**: siempre con el mixin `dot-row` (`_mixins.scss`), no
+con un `·` escrito ni con `li + li::before`. Pone el punto en el margen y lo
+recorta al principio de cada renglón: al partirse la lista, ninguno empieza
+por un punto suelto.
+
 `_responsive.scss` y `_projection.scss` exponen **mixins** que
 `stage.component.scss` incluye **al final**:
 

@@ -231,6 +231,11 @@ apellido, `speakerInitials`) en una pastilla del mismo lenguaje que la marca
 del îndemn (mixin `speaker-monogram` de `_sermon-kind.scss`): en la tarjeta de
 la lista y en la cabecera del mensaje cuando no hay perfil con foto.
 
+**Filtros en la dirección** (28/12/2026): `?q=`, `?tip=predica|indemn`,
+`?predicator=` (id de persona, o el nombre si no tiene perfil) y `?carte=`
+(libro en USFM). Se escriben con `replaceState`, sin navegar: al volver de un
+mensaje, al recargar o al pasar el enlace se ve la misma lista.
+
 **Página del mensaje**: ≥ 1024 px, dos columnas: medios a la izquierda
 (`clamp(340px, 40 %, 600px)`, fija) con el vídeo y el **índice de minutos**
 (con desplazamiento propio; el apartado que suena se resalta con «Acum» y se
@@ -240,8 +245,10 @@ YouTube, imprimir, compartir), idea central (oro, serif), resumen (prosa a
 68 ch), esquema en línea de tiempo (minuto a la izquierda en columna de 84 px,
 título y pasajes en la misma línea, puntos), citas en rejilla, aplicación y
 preguntas en pareja, y «Tot în acest program». < 1024 px: una columna;
-cabecera, vídeo y notas; el vídeo **se queda fijo arriba sólo mientras suena**.
-**Imprimir** deja sólo las notas (apuntes en papel o PDF).
+cabecera, vídeo y notas; el vídeo **se queda fijo arriba sólo mientras suena** (salida `playing` del
+reproductor: en pausa o al terminar, se suelta).
+**Imprimir** deja sólo las notas (apuntes en papel o PDF), con la dirección de
+la página escrita bajo la cabecera.
 **Copiar y compartir**: «Copiază notițele» (cabecera) copia los apuntes
 enteros como texto con formato de WhatsApp (`*negrita*`, viñetas, minutos y
 enlace; `sermon-text.ts`, con pruebas); «Copiază schița» (junto al título del
@@ -269,6 +276,10 @@ Una fila por programa. Si un mensaje queda pendiente de confirmar, se anota aqu�
 
 | Fecha | Programa | Vídeo | Mensajes | Notas |
 | --- | --- | --- | --- | --- |
+| 27/12/2026 | Slujbă de seară | `U7Icxo5gKvA` | Predică «Când Îl pierdem pe Isus» (Ilie Petrescu, Luca 2:41-52, 1:35:40–2:03:27) · îndemn «De la prunc la om matur» (Daniel Riza, Luca 2:39-40, 23:00–29:05) | Un îndemn (Iacov 1:2-3, 47:58–56:24) espera la confirmación del orador |
+| 27/12/2026 | Slujbă de dimineață | `K1u1fYB8PQA` | Predică «Adevăruri mari de la oameni mici» (Pavel Negrușier, Luca 2:21-38, 1:34:29–2:12:06) · îndemn «Ce vrei să-ți fac?» (Daniel Danci, Marcu 9:14-25, 52:27–59:10) | Un îndemn (Luca 1:32-33, 22:51–31:06) espera la confirmación del orador |
+| 25/12/2026 | Slujbă de Crăciun | `QerEzj3T3uc` | Predică «Prioritățile adevăratei închinări» (Ionel Sidor, Matei 2:1-12, 1:25:56–1:52:31) · îndemn «Este Emanuel în inima ta?» (Vali Roman, Isaia 7:14, 45:00–59:10) | Un îndemn (Psalmul 73, 21:03–27:09) espera la confirmación del orador |
+| 24/12/2026 | Ajunul de Crăciun | `L-Edv-DsdGw` | Predică «Nașterea lui Isus Hristos» (Samuel Bogdan, Luca 2:8-20, 1:31:03–2:00:42) · îndemn «Ne-a schimbat nașterea Domnului viața?» (Ioan Lauran, Luca 1:26-38, 23:08–33:37) · îndemn «O inimă întreagă a Lui» (Grigore Tomoiagă, Psalmul 95:1-7, 53:24–1:03:46) | — |
 | 20/12/2026 | Slujbă de seară (concert de colinde) | `VIvI5iyCK00` | Predică «Iubirea venită din cer» (Iacob Miron, invitado, Galateni 4:4-5, 1:26:29–2:02:30) | Îndemn «O veste bună pentru toți» (Samuel Bogdan, Luca 2:10-14, 40:41–44:28) |
 | 20/12/2026 | Slujbă de dimineață | `Zi80-Il4JLI` | Predică «Oamenii de care Se folosește Dumnezeu» (Petrică Halas, Luca 1:26-38, 1:18:05–1:50:03) · îndemn «Cu mulțumiri înaintea lui Dumnezeu» (Otniel Bîrle, Filipeni 4:6-8, 43:32–49:34) | Îndemn «O inimă mai mulțumitoare» (David Copran, Psalmul 103:1-11, 16:38–22:16) |
 | 19/12/2026 | Concert de colinde pentru copii | `t43pFJ3h5GE` | Predică «Cel mai frumos dar» (David Pintilei, Isaia 9:6-7, 1:14:42–1:28:17) | Mensaje en español |

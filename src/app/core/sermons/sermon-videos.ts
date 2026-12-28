@@ -12,6 +12,38 @@ export interface SermonVideo {
 }
 
 export const SERMON_VIDEOS: Readonly<Record<string, SermonVideo>> = {
+  "U7Icxo5gKvA": {
+    "id": "2026-12-27-cand-il-pierdem-pe-isus",
+    "title": {
+      "ro": "Când Îl pierdem pe Isus",
+      "es": "Cuando perdemos a Jesús"
+    },
+    "count": 2
+  },
+  "K1u1fYB8PQA": {
+    "id": "2026-12-27-adevaruri-mari-de-la-oameni-mici",
+    "title": {
+      "ro": "Adevăruri mari de la oameni mici",
+      "es": "Grandes verdades de gente pequeña"
+    },
+    "count": 2
+  },
+  "QerEzj3T3uc": {
+    "id": "2026-12-25-prioritatile-adevaratei-inchinari",
+    "title": {
+      "ro": "Prioritățile adevăratei închinări",
+      "es": "Las prioridades de la verdadera adoración"
+    },
+    "count": 2
+  },
+  "L-Edv-DsdGw": {
+    "id": "2026-12-24-nasterea-lui-isus-hristos",
+    "title": {
+      "ro": "Nașterea lui Isus Hristos",
+      "es": "El nacimiento de Jesucristo"
+    },
+    "count": 3
+  },
   "VIvI5iyCK00": {
     "id": "2026-12-20-iubirea-venita-din-cer",
     "title": {

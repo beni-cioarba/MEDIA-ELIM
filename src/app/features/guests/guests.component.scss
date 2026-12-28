@@ -40,7 +40,8 @@
   justify-content: center;
   gap: 0.5rem;
   min-height: var(--gst-btn-h);
-  padding: 0 1.25rem;
+  // Relleno vertical: si el texto ocupa varias líneas, el botón crece con él.
+  padding: 0.4rem clamp(0.75rem, 4vw, 1.25rem);
   border: 1px solid transparent;
   border-radius: var(--r-pill);
   font-family: var(--font-sans);
@@ -583,11 +584,15 @@
 
 .gst-next__actions {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(10rem, 100%), 1fr));
+  // En el teléfono, uno por fila: «Adaugă duminica în calendar» no cabe a medias.
+  grid-template-columns: 1fr;
   gap: var(--sp-3);
 
+  @include between('sm', 'md') {
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  }
+
   @include from('md') {
-    grid-template-columns: 1fr;
     min-width: 13rem;
   }
 }

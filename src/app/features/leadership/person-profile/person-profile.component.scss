@@ -103,20 +103,12 @@
 
 // Cifras en una línea, separadas por un punto medio.
 .facts {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.25rem 0;
-  margin: 0.35rem 0 0;
+  @include dot-row(1.25rem, 0.25rem);
+  margin-block: 0.35rem 0;
   padding: 0;
   list-style: none;
   font-size: 0.8125rem;
   color: var(--c-muted);
-
-  li + li::before {
-    content: '·';
-    margin-inline: 0.5rem;
-    color: var(--c-faint);
-  }
 
   strong {
     font-variant-numeric: tabular-nums;
@@ -648,18 +640,20 @@
     font-size: 0.875rem;
   }
 
-  // Cifras en cápsulas: con puntos medios, al saltar de línea quedaban
-  // separadores huérfanos al principio de la línea.
+  // Cifras en cápsulas: aquí el borde ya separa, sin puntos medios.
   .facts {
     gap: 0.3rem;
+    margin-inline-start: 0;
+    clip-path: none;
 
     li {
+      margin-inline-start: 0;
       padding: 0.1rem 0.5rem;
       border: 1px solid var(--c-hairline-strong);
       border-radius: 999px;
     }
 
-    li + li::before {
+    li::before {
       content: none;
     }
   }

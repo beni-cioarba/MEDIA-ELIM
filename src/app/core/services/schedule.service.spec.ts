@@ -101,6 +101,21 @@ describe('ScheduleService · programa y ventana de culto', () => {
     expect(schedule.todayProgram()).toBeNull();
   });
 
+  it('el culto que se anuncia es el siguiente en cuanto termina el de hoy', () => {
+    const { schedule, clock } = setup('2026-11-19T20:45:00'); // jueves, en marcha
+    expect(schedule.featuredProgram()?.id).toBe('joi');
+    expect(schedule.nextService()).toMatchObject({ isLive: true, daysAway: 0 });
+    clock.set('2026-11-19T23:00:00'); // terminado: el domingo, no «hoy 20:30»
+    expect(schedule.featuredProgram()?.id).toBe('duminica');
+    expect(schedule.nextService()).toMatchObject({ daysAway: 3, time: '10:00' });
+  });
+
+  // El 28/03/2027 el reloj salta de las 2 a las 3: el día tiene 23 horas.
+  it('el domingo del cambio de hora el culto sigue siendo a su hora', () => {
+    const { schedule } = setup('2027-03-28T09:00:00');
+    expect(schedule.nextService()).toMatchObject({ time: '10:00', minutesUntil: 60 });
+  });
+
   // Nochebuena: el culto pasa a las 19:00 y no hay el del jueves a las 20:30.
   it('un evento con `replacesProgram` ocupa el lugar del culto de ese día', () => {
     const ajun = { ...event('ajun', '2026-11-19', '19:00'), replacesProgram: true } as UpcomingEvent;

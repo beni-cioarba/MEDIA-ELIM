@@ -5,6 +5,256 @@ import type { SermonEntry, SermonProgram } from './sermon.model';
 /** Todos los mensajes, más recientes primero (lo que pinta la lista, sin esquemas). */
 export const SERMON_ENTRIES: readonly SermonEntry[] = [
   {
+    "id": "2026-12-27-cand-il-pierdem-pe-isus",
+    "programId": "2026-12-27-seara",
+    "date": "2026-12-27",
+    "service": "seara",
+    "youtubeId": "U7Icxo5gKvA",
+    "part": null,
+    "kind": "predica",
+    "speaker": {
+      "personId": "ilie-petrescu",
+      "name": "Ilie Petrescu",
+      "profile": true
+    },
+    "startS": 5740,
+    "endS": 7407,
+    "title": {
+      "ro": "Când Îl pierdem pe Isus",
+      "es": "Cuando perdemos a Jesús"
+    },
+    "passages": [
+      "LUK.2.41-52"
+    ],
+    "bigIdea": {
+      "ro": "Iosif și Maria L-au pierdut pe Isus crezând că este cu ei. Și noi Îl putem pierde din neglijență sau din rutină; Îl regăsim întorcându-ne să-L căutăm acolo unde este, în casa Tatălui, și ascultând Cuvântul Lui.",
+      "es": "José y María perdieron a Jesús creyendo que estaba con ellos. También nosotros podemos perderlo por descuido o por rutina; lo volvemos a encontrar cuando regresamos a buscarlo donde está, en la casa del Padre, y escuchamos Su Palabra."
+    },
+    "sections": 11
+  },
+  {
+    "id": "2026-12-27-de-la-prunc-la-om-matur",
+    "programId": "2026-12-27-seara",
+    "date": "2026-12-27",
+    "service": "seara",
+    "youtubeId": "U7Icxo5gKvA",
+    "part": null,
+    "kind": "indemn",
+    "speaker": {
+      "personId": "daniel-riza",
+      "name": "Daniel Riza",
+      "profile": true
+    },
+    "startS": 1380,
+    "endS": 1745,
+    "title": {
+      "ro": "De la prunc la om matur",
+      "es": "De niño a hombre maduro"
+    },
+    "passages": [
+      "LUK.2.39-40"
+    ],
+    "bigIdea": {
+      "ro": "Pruncul Isus creștea și Se întărea. Și cel credincios este chemat să crească: de la lapte la hrană tare, de la prunc la ucenic matur al Domnului.",
+      "es": "El niño Jesús crecía y se fortalecía. También el creyente está llamado a crecer: de la leche al alimento sólido, de niño a discípulo maduro del Señor."
+    },
+    "sections": 4
+  },
+  {
+    "id": "2026-12-27-adevaruri-mari-de-la-oameni-mici",
+    "programId": "2026-12-27-dimineata",
+    "date": "2026-12-27",
+    "service": "dimineata",
+    "youtubeId": "K1u1fYB8PQA",
+    "part": null,
+    "kind": "predica",
+    "speaker": {
+      "personId": "pavel-negrusier",
+      "name": "Pavel Negrușier",
+      "profile": true
+    },
+    "startS": 5669,
+    "endS": 7926,
+    "title": {
+      "ro": "Adevăruri mari de la oameni mici",
+      "es": "Grandes verdades de gente pequeña"
+    },
+    "passages": [
+      "LUK.2.21-38"
+    ],
+    "bigIdea": {
+      "ro": "Iosif, Maria, Simeon și Ana nu au fost oameni mari în ochii lumii, dar au rămas în Scriptură pentru că au împlinit Cuvântul, au dus o viață sfântă, au așteptat făgăduința lui Dumnezeu și au vorbit despre Isus.",
+      "es": "José, María, Simeón y Ana no fueron grandes a los ojos del mundo, pero han quedado en la Escritura porque cumplieron la Palabra, vivieron una vida santa, esperaron la promesa de Dios y hablaron de Jesús."
+    },
+    "sections": 12
+  },
+  {
+    "id": "2026-12-27-ce-vrei-sa-ti-fac",
+    "programId": "2026-12-27-dimineata",
+    "date": "2026-12-27",
+    "service": "dimineata",
+    "youtubeId": "K1u1fYB8PQA",
+    "part": null,
+    "kind": "indemn",
+    "speaker": {
+      "name": "Daniel Danci"
+    },
+    "startS": 3147,
+    "endS": 3550,
+    "title": {
+      "ro": "Ce vrei să-ți fac?",
+      "es": "¿Qué quieres que te haga?"
+    },
+    "passages": [
+      "MRK.9.14-25"
+    ],
+    "bigIdea": {
+      "ro": "Tatălui care spune „dacă poți”, Isus îi răspunde că toate lucrurile sunt cu putință celui ce crede. Întrebarea pusă lui Bartimeu este și pentru noi: „Ce vrei să-ți fac?”",
+      "es": "Al padre que dice «si puedes», Jesús le responde que al que cree todo le es posible. La pregunta hecha a Bartimeo es también para nosotros: «¿Qué quieres que te haga?»"
+    },
+    "sections": 4
+  },
+  {
+    "id": "2026-12-25-prioritatile-adevaratei-inchinari",
+    "programId": "2026-12-25-seara",
+    "date": "2026-12-25",
+    "service": "seara",
+    "youtubeId": "QerEzj3T3uc",
+    "part": null,
+    "kind": "predica",
+    "speaker": {
+      "personId": "ionel-sidor",
+      "name": "Ionel Sidor",
+      "profile": true
+    },
+    "startS": 5156,
+    "endS": 6751,
+    "title": {
+      "ro": "Prioritățile adevăratei închinări",
+      "es": "Las prioridades de la verdadera adoración"
+    },
+    "passages": [
+      "MAT.2.1-12"
+    ],
+    "bigIdea": {
+      "ro": "Magii au venit de departe ca să se închine, iar drumul lor ne arată ce pune pe primul loc o închinare adevărată: sfințenia, călăuzirea lui Dumnezeu, smerenia și dorința ca Hristos, nu omul, să fie văzut.",
+      "es": "Los magos vinieron de lejos para adorar, y su camino nos muestra qué pone en primer lugar la verdadera adoración: la santidad, la guía de Dios, la humildad y el deseo de que se vea a Cristo, no al hombre."
+    },
+    "sections": 13
+  },
+  {
+    "id": "2026-12-25-este-emanuel-in-inima-ta",
+    "programId": "2026-12-25-seara",
+    "date": "2026-12-25",
+    "service": "seara",
+    "youtubeId": "QerEzj3T3uc",
+    "part": null,
+    "kind": "indemn",
+    "speaker": {
+      "personId": "vali-roman",
+      "name": "Vali Roman",
+      "profile": true
+    },
+    "startS": 2700,
+    "endS": 3550,
+    "title": {
+      "ro": "Este Emanuel în inima ta?",
+      "es": "¿Está Emanuel en tu corazón?"
+    },
+    "passages": [
+      "ISA.7.14"
+    ],
+    "bigIdea": {
+      "ro": "Emanuel înseamnă „Dumnezeu este cu noi”. Nicio sărbătoare n-are valoare fără Cel sărbătorit, așa că întrebarea serii este personală: S-a născut Isus și în inima mea?",
+      "es": "Emanuel significa «Dios con nosotros». Ninguna fiesta tiene valor sin Aquel a quien se celebra; por eso la pregunta de la noche es personal: ¿ha nacido Jesús también en mi corazón?"
+    },
+    "sections": 6
+  },
+  {
+    "id": "2026-12-24-nasterea-lui-isus-hristos",
+    "programId": "2026-12-24-seara",
+    "date": "2026-12-24",
+    "service": "seara",
+    "youtubeId": "L-Edv-DsdGw",
+    "part": null,
+    "kind": "predica",
+    "speaker": {
+      "personId": "samuel-bogdan",
+      "name": "Samuel Bogdan",
+      "profile": true
+    },
+    "startS": 5463,
+    "endS": 7242,
+    "title": {
+      "ro": "Nașterea lui Isus Hristos",
+      "es": "El nacimiento de Jesucristo"
+    },
+    "passages": [
+      "LUK.2.8-20"
+    ],
+    "bigIdea": {
+      "ro": "Vestea adusă păstorilor este un mesaj al izbăvirii, al bucuriei și pentru toți: S-a născut un Mântuitor care a plătit ce noi nu puteam plăti. Cine o primește, ca păstorii, merge în grabă, o spune mai departe și trăiește o viață de laudă.",
+      "es": "La noticia que recibieron los pastores es un mensaje de liberación, de gozo y para todos: ha nacido un Salvador que pagó lo que nosotros no podíamos pagar. Quien la recibe, como los pastores, va enseguida, la cuenta y vive una vida de alabanza."
+    },
+    "sections": 13
+  },
+  {
+    "id": "2026-12-24-ne-a-schimbat-viata",
+    "programId": "2026-12-24-seara",
+    "date": "2026-12-24",
+    "service": "seara",
+    "youtubeId": "L-Edv-DsdGw",
+    "part": null,
+    "kind": "indemn",
+    "speaker": {
+      "personId": "ioan-lauran",
+      "name": "Ioan Lauran",
+      "profile": true
+    },
+    "startS": 1388,
+    "endS": 2017,
+    "title": {
+      "ro": "Ne-a schimbat nașterea Domnului viața?",
+      "es": "¿Nos ha cambiado la vida el nacimiento del Señor?"
+    },
+    "passages": [
+      "LUK.1.26-38"
+    ],
+    "bigIdea": {
+      "ro": "Un copil schimbă viața unei familii; nașterea Domnului Isus ne-a schimbat-o pe a noastră? Dumnezeu ne-a cercetat trimițându-ne un Mântuitor, pe deplin om și pe deplin Dumnezeu, iar Maria ne arată răspunsul: „facă-mi-se după cuvintele Tale”.",
+      "es": "Un niño cambia la vida de una familia; ¿ha cambiado la nuestra el nacimiento del Señor Jesús? Dios nos visitó enviándonos un Salvador, plenamente hombre y plenamente Dios, y María nos muestra la respuesta: «hágase conmigo conforme a tu palabra»."
+    },
+    "sections": 6
+  },
+  {
+    "id": "2026-12-24-o-inima-intreaga-a-lui",
+    "programId": "2026-12-24-seara",
+    "date": "2026-12-24",
+    "service": "seara",
+    "youtubeId": "L-Edv-DsdGw",
+    "part": null,
+    "kind": "indemn",
+    "speaker": {
+      "personId": "grigore-tomoiaga",
+      "name": "Grigore Tomoiagă",
+      "profile": true
+    },
+    "startS": 3204,
+    "endS": 3826,
+    "title": {
+      "ro": "O inimă întreagă a Lui",
+      "es": "Un corazón del todo Suyo"
+    },
+    "passages": [
+      "PSA.95.1-7"
+    ],
+    "bigIdea": {
+      "ro": "Dumnezeu ne-a dat darul cel mai scump, pe Fiul Său. Darul pe care Îl așteaptă de la noi nu este o religie de sărbători, ci inima întreagă, adusă în închinare, ca magii.",
+      "es": "Dios nos dio el regalo más valioso, a Su Hijo. El regalo que espera de nosotros no es una religión de días festivos, sino el corazón entero, llevado en adoración, como los magos."
+    },
+    "sections": 5
+  },
+  {
     "id": "2026-12-20-iubirea-venita-din-cer",
     "programId": "2026-12-20-seara",
     "date": "2026-12-20",
@@ -961,6 +1211,10 @@ export const SERMON_ENTRIES: readonly SermonEntry[] = [
 
 /** Un `import()` literal por programa: el bundler hace un trozo por fichero y sólo se baja al abrirlo. */
 export const SERMON_PROGRAMS: Readonly<Record<string, () => Promise<SermonProgram>>> = {
+  '2026-12-27-seara': () => import('./data/2026-12-27-seara.json').then((m) => m.default as unknown as SermonProgram),
+  '2026-12-27-dimineata': () => import('./data/2026-12-27-dimineata.json').then((m) => m.default as unknown as SermonProgram),
+  '2026-12-25-seara': () => import('./data/2026-12-25-seara.json').then((m) => m.default as unknown as SermonProgram),
+  '2026-12-24-seara': () => import('./data/2026-12-24-seara.json').then((m) => m.default as unknown as SermonProgram),
   '2026-12-20-seara': () => import('./data/2026-12-20-seara.json').then((m) => m.default as unknown as SermonProgram),
   '2026-12-20-dimineata': () => import('./data/2026-12-20-dimineata.json').then((m) => m.default as unknown as SermonProgram),
   '2026-12-19-special': () => import('./data/2026-12-19-special.json').then((m) => m.default as unknown as SermonProgram),

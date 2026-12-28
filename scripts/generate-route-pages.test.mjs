@@ -9,11 +9,13 @@ import {
   churchJsonLd,
   deepMerge,
   escapeAttr,
+  impreunaDayPages,
   injectJsonLd,
   lookup,
   modulePages,
   pageKeys,
   readChurchData,
+  readEditionPlan,
   renderRobots,
   renderRoutePage,
   renderSitemap,
@@ -214,4 +216,13 @@ test('updateNgswHash pone el SHA-1 del index.html modificado', () => {
   assert.equal(manifest.hashTable['/index.html'], 'a9993e364706816aba3e25717850c26c9cd0d89d');
   assert.equal(manifest.hashTable['/main.js'], 'x');
   assert.throws(() => updateNgswHash({ hashTable: {} }, '/index.html', 'abc'));
+});
+
+// El 1 de enero sin la edición nueva dejaba la web sin `/impreuna/ziua/N/`, y
+// la comprobación de después de publicar fallaba en cada despliegue.
+test('Împreună: una página por día de la edición que sirve la app, sea el año que sea', async () => {
+  const plan = await readEditionPlan();
+  const pages = impreunaDayPages({ texts: { seo: { impreuna: { title: 'Împreună', description: 'd' } } }, plan });
+  assert.ok(pages.length >= 365, `${pages.length} días`);
+  assert.equal(pages[0].path, 'impreuna/ziua/1');
 });

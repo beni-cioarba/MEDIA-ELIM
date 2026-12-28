@@ -109,9 +109,6 @@
       "all": "Todo el equipo",
       "photo": "Foto: {{name}}"
     },
-    "ages": {
-      "open": "Ver la página: {{name}}"
-    },
     "directions": {
       "address": "Dirección",
       "open_maps": "Abrir en Google Maps",

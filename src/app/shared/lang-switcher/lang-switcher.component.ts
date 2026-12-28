@@ -44,11 +44,11 @@ const LANGUAGE_NAMES: Readonly<Record<AppLanguage, string>> = { ro: 'Română', 
           type="button"
           class="lang"
           [attr.lang]="code"
-          [attr.aria-label]="names[code]"
+          [attr.aria-label]="names[code] + ' (' + code.toUpperCase() + ')'"
           [title]="names[code]"
           (click)="use(code)"
         >
-          <span class="lang__name">{{ names[code] }}</span>
+          <span class="lang__name">{{ names[code] }}</span>&ngsp;
           <span class="lang__code">{{ code }}</span>
         </button>
       }

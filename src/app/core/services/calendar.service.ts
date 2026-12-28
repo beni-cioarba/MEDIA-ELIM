@@ -295,7 +295,8 @@ export class CalendarService {
       parts.push('');
       parts.push(event.verse);
     }
-    return parts.join('\\n');
+    // Saltos reales: `escape()` los convierte al formato del calendario.
+    return parts.join('\n');
   }
 
   /** Versión "para Google" — usa `\n` reales (los URL params los aceptan). */

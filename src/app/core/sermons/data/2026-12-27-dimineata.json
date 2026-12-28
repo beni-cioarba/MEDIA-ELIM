@@ -1,0 +1,351 @@
+{
+  "id": "2026-12-27-dimineata",
+  "date": "2026-12-27",
+  "service": "dimineata",
+  "videos": [
+    {
+      "youtubeId": "K1u1fYB8PQA",
+      "durationS": 7971
+    }
+  ],
+  "sourceTitle": "Slujba de dimineață - Duminică 27 decembrie 2026",
+  "messages": [
+    {
+      "slug": "adevaruri-mari-de-la-oameni-mici",
+      "kind": "predica",
+      "speaker": {
+        "personId": "pavel-negrusier",
+        "name": "Pavel Negrușier"
+      },
+      "startS": 5669,
+      "endS": 7926,
+      "title": {
+        "ro": "Adevăruri mari de la oameni mici",
+        "es": "Grandes verdades de gente pequeña"
+      },
+      "passages": ["LUK.2.21-38"],
+      "bigIdea": {
+        "ro": "Iosif, Maria, Simeon și Ana nu au fost oameni mari în ochii lumii, dar au rămas în Scriptură pentru că au împlinit Cuvântul, au dus o viață sfântă, au așteptat făgăduința lui Dumnezeu și au vorbit despre Isus.",
+        "es": "José, María, Simeón y Ana no fueron grandes a los ojos del mundo, pero han quedado en la Escritura porque cumplieron la Palabra, vivieron una vida santa, esperaron la promesa de Dios y hablaron de Jesús."
+      },
+      "summary": {
+        "ro": [
+          "Pavel Negrușier citește Luca 2:21-38, primele zile ale Pruncului, și se uită la oamenii simpli din jurul Lui. Explică cele trei rânduieli ale Legii din pasaj: tăierea împrejur în ziua a opta, când Pruncul primește Numele Isus, curățirea mamei și înfățișarea întâiului născut. Perechea de turturele era jertfa celor care nu-și puteau permite un miel: Domnul S-a născut într-o familie săracă, dar credincioasă.",
+          "De la Iosif și Maria învățăm să împlinim tot Cuvântul, nu doar poruncile care ne convin. De la Simeon învățăm o viață sfântă, în biserică, la locul de muncă și pe stradă, într-o lume în întuneric, și ce este frica de Domnul: nu să cauți cât de aproape te poți duce de păcat, ci să te îndepărtezi de el și să te apropii de Hristos.",
+          "Simeon ne învață și să așteptăm. După aproximativ patru sute de ani de tăcere, el s-a ținut de făgăduința lui Dumnezeu, a venit în Templu mânat de Duhul și, cu Pruncul în brațe, a fost un om împlinit. Ana, la o vârstă înaintată, Îl laudă pe Dumnezeu și le vorbește tuturor despre Isus. Predica se încheie cu o întrebare: când le-ai vorbit ultima dată altora despre El?"
+        ],
+        "es": [
+          "Pavel Negrușier lee Lucas 2:21-38, los primeros días del Niño, y se fija en la gente sencilla que lo rodea. Explica las tres disposiciones de la Ley que aparecen en el pasaje: la circuncisión al octavo día, cuando el Niño recibe el nombre de Jesús, la purificación de la madre y la presentación del primogénito. El par de tórtolas era la ofrenda de quienes no podían permitirse un cordero: el Señor nació en una familia pobre, pero fiel.",
+          "De José y María aprendemos a cumplir toda la Palabra, no solo los mandamientos que nos convienen. De Simeón aprendemos una vida santa, en la iglesia, en el trabajo y en la calle, en medio de un mundo en tinieblas, y qué es el temor del Señor: no buscar cuánto puedes acercarte al pecado, sino alejarte de él y acercarte a Cristo.",
+          "Simeón nos enseña también a esperar. Tras unos cuatrocientos años de silencio, se aferró a la promesa de Dios, vino al templo movido por el Espíritu y, con el Niño en brazos, fue un hombre pleno. Ana, de edad muy avanzada, alaba a Dios y habla de Jesús a todos. La predicación termina con una pregunta: ¿cuándo fue la última vez que hablaste de Él a otros?"
+        ]
+      },
+      "outline": [
+        {
+          "t": 5669,
+          "title": { "ro": "Lectura", "es": "Lectura" },
+          "refs": ["LUK.2.21-38"],
+          "points": {
+            "ro": ["„Când a venit ziua a opta, în care trebuia tăiat împrejur Pruncul, I-au pus numele ISUS, nume care fusese spus de înger înainte ca să fi fost El zămislit în pântece.”"],
+            "es": ["«Cumplidos los ocho días para circuncidar al niño, le pusieron por nombre JESÚS, el cual le había sido puesto por el ángel antes que fuese concebido»."]
+          }
+        },
+        {
+          "t": 5867,
+          "title": { "ro": "Oameni mici, lucruri mari", "es": "Gente pequeña, cosas grandes" },
+          "refs": [],
+          "points": {
+            "ro": ["Iosif, Maria, Simeon și Ana nu ieșeau în evidență în vremea lor. De ce au rămas în Scriptură și ce ne învață?"],
+            "es": ["José, María, Simeón y Ana no destacaban en su tiempo. ¿Por qué han quedado en la Escritura y qué nos enseñan?"]
+          }
+        },
+        {
+          "t": 6068,
+          "title": { "ro": "Ziua a opta și Numele Isus", "es": "El octavo día y el nombre de Jesús" },
+          "refs": ["GEN.17.11-12", "EXO.4.24-26", "LUK.2.21"],
+          "points": {
+            "ro": [
+              "Tăierea împrejur era semnul legământului cu Avraam. Cât de serioasă era porunca se vede în întâmplarea cu Moise și Sefora.",
+              "În aceeași zi copilul își primea numele. Pruncul primește Numele dat de înger: Isus."
+            ],
+            "es": [
+              "La circuncisión era la señal del pacto con Abraham. Lo serio que era el mandato se ve en el episodio de Moisés y Séfora.",
+              "Ese mismo día el niño recibía su nombre. El Niño recibe el nombre dado por el ángel: Jesús."
+            ]
+          }
+        },
+        {
+          "t": 6349,
+          "title": { "ro": "O jertfă de oameni săraci", "es": "Una ofrenda de gente pobre" },
+          "refs": ["LEV.12.1-8", "LUK.2.22-24", "NUM.18.16"],
+          "points": {
+            "ro": [
+              "La curățirea de după naștere se aducea un miel; cine nu putea aducea două turturele. Iosif și Maria au adus jertfa celor nevoiași.",
+              "Predicatorul amintește și răscumpărarea întâiului născut, rânduită în Lege. N-au spus „nu avem”, ci au împlinit ce se cerea."
+            ],
+            "es": [
+              "En la purificación después del parto se ofrecía un cordero; quien no podía llevaba dos tórtolas. José y María llevaron la ofrenda de los pobres.",
+              "El predicador recuerda también el rescate del primogénito, establecido en la Ley. No dijeron «no tenemos», sino que cumplieron lo que se pedía."
+            ]
+          }
+        },
+        {
+          "t": 6685,
+          "title": { "ro": "1 · Au împlinit tot Cuvântul", "es": "1 · Cumplieron toda la Palabra" },
+          "refs": ["LUK.2.39"],
+          "points": {
+            "ro": [
+              "Iosif și Maria au împlinit „tot ce poruncea Legea Domnului”.",
+              "Nu putem alege din Cuvânt doar poruncile care ne convin, iar pe celelalte să le tratăm cu ușurință.",
+              "Nu este suficient să avem Biblia în casă: Cuvântul trebuie trăit."
+            ],
+            "es": [
+              "José y María cumplieron «con todo lo prescrito en la ley del Señor».",
+              "No podemos elegir de la Palabra solo los mandamientos que nos convienen y tratar los demás a la ligera.",
+              "No basta con tener la Biblia en casa: la Palabra hay que vivirla."
+            ]
+          }
+        },
+        {
+          "t": 6790,
+          "title": { "ro": "2 · Simeon: o viață sfântă", "es": "2 · Simeón: una vida santa" },
+          "refs": ["LUK.2.25", "1PE.1.15-16"],
+          "points": {
+            "ro": [
+              "Una este să fii sfânt pe alocuri și alta să trăiești mereu sfânt: la locul de muncă, pe stradă, cu prietenii și în adunare.",
+              "Duhul Sfânt era peste el, iar Duhul nu îndeamnă niciodată la păcat."
+            ],
+            "es": [
+              "Una cosa es ser santo a ratos y otra vivir siempre en santidad: en el trabajo, en la calle, con los amigos y en la congregación.",
+              "El Espíritu Santo estaba sobre él, y el Espíritu nunca empuja al pecado."
+            ]
+          }
+        },
+        {
+          "t": 6970,
+          "title": { "ro": "Făclii într-o lume întunecată", "es": "Antorchas en un mundo oscuro" },
+          "refs": ["ISA.9.2", "GEN.6.9"],
+          "points": {
+            "ro": [
+              "Nici în vremea lui Simeon nu era ușor: „Poporul care umbla în întuneric…” Și totuși ardeau câteva făclii: Maria, Iosif, Simeon.",
+              "Oricât de rea ar fi lumea, se poate trăi sfânt: Noe umbla cu Dumnezeu între cei din vremea lui."
+            ],
+            "es": [
+              "Tampoco en tiempos de Simeón era fácil: «El pueblo que andaba en tinieblas…» Y, sin embargo, ardían algunas antorchas: María, José, Simeón.",
+              "Por malo que sea el mundo, se puede vivir en santidad: Noé caminó con Dios entre los de su tiempo."
+            ]
+          }
+        },
+        {
+          "t": 7101,
+          "title": { "ro": "Cu frica lui Dumnezeu", "es": "Con temor de Dios" },
+          "refs": ["LUK.2.25", "PRO.8.13", "GEN.39.9"],
+          "points": {
+            "ro": [
+              "„Frica de Domnul este urârea răului.” Iosif, în casa lui Potifar, întreabă: „Cum aș putea să fac eu un rău atât de mare?”",
+              "Noi căutăm linia de demarcație, să vedem până unde putem coborî. Frica de Domnul ne ține departe de ea și tot mai aproape de Hristos."
+            ],
+            "es": [
+              "«El temor de Jehová es aborrecer el mal». José, en casa de Potifar, pregunta: «¿cómo, pues, haría yo este grande mal?»",
+              "Nosotros buscamos la línea que separa, para ver hasta dónde podemos bajar. El temor del Señor nos mantiene lejos de ella y cada vez más cerca de Cristo."
+            ]
+          }
+        },
+        {
+          "t": 7294,
+          "title": { "ro": "3 · Simeon aștepta", "es": "3 · Simeón esperaba" },
+          "refs": ["LUK.2.25-26"],
+          "points": {
+            "ro": [
+              "Sunt așteptări care, chiar și când se împlinesc, nu ne împlinesc: alergăm imediat după altele.",
+              "Simeon aștepta mângâierea lui Israel, după vreo patru sute de ani de tăcere. S-a ținut de făgăduință, pentru că Dumnezeu împlinește ce promite."
+            ],
+            "es": [
+              "Hay expectativas que, aun cuando se cumplen, no nos llenan: enseguida corremos tras otras.",
+              "Simeón esperaba la consolación de Israel, tras unos cuatrocientos años de silencio. Se aferró a la promesa, porque Dios cumple lo que promete."
+            ]
+          }
+        },
+        {
+          "t": 7564,
+          "title": { "ro": "Cu Hristos în brațe", "es": "Con Cristo en brazos" },
+          "refs": ["LUK.2.27-30"],
+          "points": {
+            "ro": [
+              "A venit în Templu mânat de Duhul și acolo L-a întâlnit pe Isus.",
+              "„Acum, slobozește în pace pe robul Tău, Stăpâne”: ultima lui dorință era împlinită.",
+              "Când Îl ai pe Hristos în casă, în viață și în suflet, El aduce împlinirea."
+            ],
+            "es": [
+              "Vino al templo movido por el Espíritu, y allí encontró a Jesús.",
+              "«Ahora, Señor, despides a tu siervo en paz»: su último deseo estaba cumplido.",
+              "Cuando tienes a Cristo en casa, en la vida y en el alma, Él trae la plenitud."
+            ]
+          }
+        },
+        {
+          "t": 7721,
+          "title": { "ro": "4 · Ana vorbea despre Isus", "es": "4 · Ana hablaba de Jesús" },
+          "refs": ["LUK.2.36-38"],
+          "points": {
+            "ro": [
+              "Văduvă și înaintată în vârstă, slujea lui Dumnezeu cu post și cu rugăciuni, zi și noapte.",
+              "A început să-L laude pe Dumnezeu și să le vorbească tuturor despre Isus. Vorbim mult despre cum să facem misiune; suntem chemați s-o punem în practică, de luni până sâmbătă."
+            ],
+            "es": [
+              "Viuda y de edad muy avanzada, servía a Dios de noche y de día con ayunos y oraciones.",
+              "Daba gracias a Dios y hablaba de Jesús a todos. Hablamos mucho de cómo hacer misión; estamos llamados a ponerla en práctica, de lunes a sábado."
+            ]
+          }
+        },
+        {
+          "t": 7831,
+          "title": { "ro": "Rugăciunea de încheiere", "es": "Oración final" },
+          "refs": [],
+          "points": {
+            "ro": ["Lucruri mari de la oameni mici: N-ai vrea ca Dumnezeu să pună și în tine pasiunea lor?"],
+            "es": ["Cosas grandes de gente pequeña: ¿no querrías que Dios pusiera también en ti la pasión de ellos?"]
+          }
+        }
+      ],
+      "quotes": [
+        {
+          "t": 6732,
+          "ro": "Nu este suficient să avem Biblia în casă.",
+          "es": "No basta con tener la Biblia en casa."
+        },
+        {
+          "t": 6846,
+          "ro": "E diferență să fii sfânt pe locuri și să trăiești mereu sfânt.",
+          "es": "Hay diferencia entre ser santo a ratos y vivir siempre en santidad."
+        },
+        {
+          "t": 7487,
+          "ro": "Dumnezeu ce zice face. Dumnezeu ce promite împlinește.",
+          "es": "Lo que Dios dice, lo hace. Lo que Dios promete, lo cumple."
+        },
+        {
+          "t": 7800,
+          "ro": "Când a fost ultima dată când le-ai spus altora despre Isus?",
+          "es": "¿Cuándo fue la última vez que hablaste a otros de Jesús?"
+        }
+      ],
+      "takeaways": {
+        "ro": [
+          "Alege o poruncă pe care o tratezi cu ușurință și începe s-o împlinești.",
+          "Trăiește la fel de sfânt la locul de muncă și pe stradă ca în adunare.",
+          "Nu căuta cât de aproape poți ajunge de păcat, ci cât de aproape poți ajunge de Hristos.",
+          "Ține-te de făgăduința lui Dumnezeu și când răspunsul întârzie.",
+          "Vorbește-i cuiva despre Isus săptămâna aceasta."
+        ],
+        "es": [
+          "Elige un mandamiento que tratas a la ligera y empieza a cumplirlo.",
+          "Vive con la misma santidad en el trabajo y en la calle que en la congregación.",
+          "No busques cuánto puedes acercarte al pecado, sino cuánto puedes acercarte a Cristo.",
+          "Aférrate a la promesa de Dios también cuando la respuesta tarda.",
+          "Háblale de Jesús a alguien esta semana."
+        ]
+      },
+      "questions": {
+        "ro": [
+          "Ce porunci ești tentat să lași deoparte?",
+          "Unde îți este cel mai greu să trăiești sfânt: acasă, la lucru sau între prieteni?",
+          "Ce aștepți de la Dumnezeu de multă vreme?",
+          "Ce așteptări împlinite nu te-au împlinit?",
+          "Când ai vorbit ultima dată cuiva despre Isus?"
+        ],
+        "es": [
+          "¿Qué mandamientos estás tentado a dejar de lado?",
+          "¿Dónde te cuesta más vivir en santidad: en casa, en el trabajo o entre amigos?",
+          "¿Qué esperas de Dios desde hace mucho tiempo?",
+          "¿Qué expectativas cumplidas no te llenaron?",
+          "¿Cuándo fue la última vez que hablaste a alguien de Jesús?"
+        ]
+      }
+    },
+    {
+      "slug": "ce-vrei-sa-ti-fac",
+      "kind": "indemn",
+      "speaker": {
+        "name": "Daniel Danci"
+      },
+      "startS": 3147,
+      "endS": 3550,
+      "title": {
+        "ro": "Ce vrei să-ți fac?",
+        "es": "¿Qué quieres que te haga?"
+      },
+      "passages": ["MRK.9.14-25"],
+      "bigIdea": {
+        "ro": "Tatălui care spune „dacă poți”, Isus îi răspunde că toate lucrurile sunt cu putință celui ce crede. Întrebarea pusă lui Bartimeu este și pentru noi: „Ce vrei să-ți fac?”",
+        "es": "Al padre que dice «si puedes», Jesús le responde que al que cree todo le es posible. La pregunta hecha a Bartimeo es también para nosotros: «¿Qué quieres que te haga?»"
+      },
+      "summary": {
+        "ro": [
+          "Îndemn la rugăciune pentru nevoi. Daniel Danci citește despre tatăl care își aduce copilul la Isus și spune „dacă poți face ceva”. Răspunsul Domnului mută întrebarea de la putința Lui la credința omului, iar tatăl strigă: „Cred, Doamne! Ajută necredinței mele!” La fel, Bartimeu nu tace când I se spune să tacă și aude: „credința ta te-a mântuit”.",
+          "Predicatorul povestește și cum a trecut, împreună cu familia, printr-o încercare grea, în care s-au rugat și s-au ținut de cuvântul „Nu voi muri, ci voi trăi”. Încheie îndemnându-i pe toți să întindă mâna credinței și să se roage cu foc."
+        ],
+        "es": [
+          "Exhortación a la oración por las necesidades. Daniel Danci lee sobre el padre que lleva a su hijo a Jesús y dice «si puedes hacer algo». La respuesta del Señor traslada la pregunta de Su poder a la fe del hombre, y el padre clama: «Creo; ayuda mi incredulidad». Del mismo modo, Bartimeo no calla cuando le mandan callar y oye: «tu fe te ha salvado».",
+          "El predicador cuenta también cómo pasó con su familia por una prueba difícil, en la que oraron y se aferraron a la palabra «No moriré, sino que viviré». Termina animando a todos a extender la mano de la fe y a orar con fervor."
+        ]
+      },
+      "outline": [
+        {
+          "t": 3147,
+          "title": { "ro": "Dacă poți?", "es": "¿Si puedes?" },
+          "refs": ["MRK.9.22-24"],
+          "points": {
+            "ro": [
+              "„Toate lucrurile sunt cu putință celui ce crede!”",
+              "Tatăl nu ascunde ce îi lipsește: „Cred, Doamne! Ajută necredinței mele!”"
+            ],
+            "es": [
+              "«Al que cree todo le es posible».",
+              "El padre no esconde lo que le falta: «Creo; ayuda mi incredulidad»."
+            ]
+          }
+        },
+        {
+          "t": 3258,
+          "title": { "ro": "Bartimeu nu tace", "es": "Bartimeo no calla" },
+          "refs": ["MRK.10.46-52"],
+          "points": {
+            "ro": [
+              "„Isuse, Fiul lui David, ai milă de mine!” Când I se cere să tacă, strigă și mai tare.",
+              "Isus îl întreabă pe el și ne întreabă și pe noi: „Ce vrei să-ți fac?”"
+            ],
+            "es": [
+              "«¡Jesús, Hijo de David, ten misericordia de mí!» Cuando le mandan callar, clama todavía más.",
+              "Jesús le pregunta a él, y también a nosotros: «¿Qué quieres que te haga?»"
+            ]
+          }
+        },
+        {
+          "t": 3331,
+          "title": { "ro": "Credința în încercare", "es": "La fe en la prueba" },
+          "refs": ["PSA.118.17"],
+          "points": {
+            "ro": ["Într-o încercare grea a familiei lui, s-au rugat și s-au sprijinit pe cuvântul: „Nu voi muri, ci voi trăi și voi povesti lucrările Domnului”."],
+            "es": ["En una prueba difícil de su familia, oraron y se apoyaron en la palabra: «No moriré, sino que viviré, y contaré las obras de JAH»."]
+          }
+        },
+        {
+          "t": 3459,
+          "title": { "ro": "Întinde mâna credinței", "es": "Extiende la mano de la fe" },
+          "refs": ["MRK.11.24"],
+          "points": {
+            "ro": [
+              "„Orice lucru veți cere, când vă rugați, să credeți că l-ați și primit, și-l veți avea.”",
+              "Chemare la rugăciune cu foc pentru fiecare nevoie."
+            ],
+            "es": [
+              "«Todo lo que pidiereis orando, creed que lo recibiréis, y os vendrá».",
+              "Llamado a orar con fervor por cada necesidad."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

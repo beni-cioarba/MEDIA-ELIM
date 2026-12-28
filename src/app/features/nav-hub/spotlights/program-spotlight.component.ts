@@ -54,7 +54,7 @@ import { HubSectionComponent } from '../hub-section/hub-section.component';
             <ng-template>
               @for (familia of semana.families; track familia.id) {
                 <li class="ui-carousel__item">
-                  <a class="family" [routerLink]="familyPrayerPath" [fragment]="familia.id" draggable="false">
+                  <a class="family" [routerLink]="familyPrayerPath" [fragment]="familia.anchor" draggable="false">
                     <app-family-photo class="family__photo" [family]="familia" sizes="12rem" />
                     <span class="family__surname">{{ familia.surname }}</span>
                     <span class="family__given">{{ familia.names }}</span>

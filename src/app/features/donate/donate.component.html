@@ -46,8 +46,10 @@
          organigrama: casier y cenzori). -->
     <p class="trust">
       <app-icon name="check" />
-      <span>{{ 'donate.purposes.trust' | translate }}</span>
-      <a class="trust__link" [routerLink]="links.leadership">{{ 'donate.purposes.trust_link' | translate }}</a>
+      <span>
+        {{ 'donate.purposes.trust' | translate }}
+        <a class="trust__link" [routerLink]="links.leadership">{{ 'donate.purposes.trust_link' | translate }}</a>
+      </span>
     </p>
   </section>
 

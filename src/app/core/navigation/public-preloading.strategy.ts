@@ -1,7 +1,7 @@
 import { DOCUMENT } from '@angular/common';
 import { Injectable, inject } from '@angular/core';
 import { PreloadingStrategy, Route } from '@angular/router';
-import { Observable, of } from 'rxjs';
+import { Observable, catchError, of } from 'rxjs';
 
 /** Tope de espera al reposo del navegador antes de precargar igualmente. */
 const IDLE_TIMEOUT_MS = 4_000;
@@ -40,7 +40,9 @@ export class PublicPreloadingStrategy implements PreloadingStrategy {
   preload(route: Route, load: () => Observable<unknown>): Observable<unknown> {
     if (route.data?.['preload'] === false || this.saveData()) return of(null);
     return new Observable((subscriber) => {
-      const start = () => load().subscribe(subscriber);
+      // Una descarga que falla (red floja, publicación a mitad) no puede cortar
+      // la precarga de las demás: esa página se pedirá de nuevo al abrirla.
+      const start = () => load().pipe(catchError(() => of(null))).subscribe(subscriber);
       const view = this.view;
       if (!view) {
         start();

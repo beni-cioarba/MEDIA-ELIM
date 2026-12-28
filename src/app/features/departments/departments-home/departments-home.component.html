@@ -40,7 +40,7 @@
                 class="tile__img"
                 [src]="d.featured ? c.medium : c.thumb"
                 [attr.srcset]="c.thumb + ' 480w, ' + c.medium + ' 960w'"
-                [attr.sizes]="d.featured ? '(min-width: 1024px) 50vw, 100vw' : '(min-width: 1024px) 25vw, (min-width: 720px) 50vw, 8rem'"
+                [attr.sizes]="d.featured ? '(min-width: 1024px) 50vw, 100vw' : '(min-width: 1024px) 31vw, (min-width: 720px) ' + ($last ? '100vw' : '50vw') + ', 8rem'"
                 alt=""
                 loading="lazy"
                 decoding="async"

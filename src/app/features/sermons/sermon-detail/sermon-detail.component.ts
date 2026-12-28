@@ -22,6 +22,7 @@ import { APP_PATHS } from '../../../core/navigation/app-paths';
 import { BreadcrumbTailService } from '../../../core/navigation/breadcrumb-tail.service';
 import { SeoService } from '../../../core/seo/seo.service';
 import { PUBLIC_URL } from '../../../core/site';
+import { withShareLang } from '../../../core/util/share-lang';
 import { LanguageService } from '../../../core/services/language.service';
 import {
   Localized,
@@ -80,6 +81,8 @@ export class SermonDetailComponent {
 
   /** Segundo que está sonando (null = el vídeo no se ha puesto). */
   protected readonly now = signal<number | null>(null);
+  /** El vídeo suena ahora mismo: en el teléfono, sólo entonces se queda fijo arriba. */
+  protected readonly playing = signal(false);
   /** Índice del apartado que suena. */
   protected readonly active = computed(() => {
     const t = this.now();
@@ -117,6 +120,8 @@ export class SermonDetailComponent {
     () => SERMON_ENTRIES.filter((e) => e.speaker.personId === this.entry().speaker.personId).length,
   );
   protected readonly shareUrl = computed(() => `${PUBLIC_URL}${APP_PATHS.sermons}/${this.entry().id}`);
+  /** La misma, sin protocolo: es la que se lee en la hoja impresa. */
+  protected readonly printUrl = computed(() => this.shareUrl().replace(/^https?:\/\//, ''));
 
   protected readonly clock = formatClock;
   protected readonly initials = speakerInitials;
@@ -142,9 +147,9 @@ export class SermonDetailComponent {
   protected readonly copied = signal<string | null>(null);
   private copiedTimer: ReturnType<typeof setTimeout> | undefined;
 
-  /** Enlace a la página que arranca en el segundo `t`. */
+  /** Enlace a la página que arranca en el segundo `t`, en el idioma de quien lo copia. */
   protected linkAt(t: number): string {
-    return `${this.shareUrl()}?t=${Math.floor(t)}`;
+    return withShareLang(`${this.shareUrl()}?t=${Math.floor(t)}`, this.lang());
   }
 
   /** Copia los apuntes, el esquema o el enlace a un apartado (`t`). */
@@ -166,7 +171,7 @@ export class SermonDetailComponent {
                 takeaways: label('takeaways'),
                 questions: label('questions'),
               },
-              url: this.shareUrl(),
+              url: withShareLang(this.shareUrl(), this.lang()),
             },
             what === 'outline',
           );
@@ -183,6 +188,7 @@ export class SermonDetailComponent {
       this.entry();
       untracked(() => {
         this.now.set(null);
+        this.playing.set(false);
         this.tocList()?.nativeElement.scrollTo({ top: 0 });
       });
     });

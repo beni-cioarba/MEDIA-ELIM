@@ -70,6 +70,7 @@ export class LanguageService {
   async use(lang: AppLanguage): Promise<void> {
     await this.apply(lang);
     this.writeToStorage(this.current());
+    this.dropLangFromUrl();
     this.telemetry.event(`limba-${this.current()}`);
   }
 
@@ -109,6 +110,18 @@ export class LanguageService {
       const lang = event.newValue;
       if ((lang === 'es' || lang === 'ro') && lang !== this.current()) void this.apply(lang);
     });
+  }
+
+  /**
+   * El `?lang=` de un enlace compartido deja de mandar en cuanto se elige
+   * idioma: si se quedaba en la dirección, al recargar volvía el de antes.
+   */
+  private dropLangFromUrl(): void {
+    if (typeof window === 'undefined') return;
+    const url = new URL(window.location.href);
+    if (!url.searchParams.has('lang')) return;
+    url.searchParams.delete('lang');
+    window.history.replaceState(window.history.state, '', url);
   }
 
   private readFromUrl(): AppLanguage | null {

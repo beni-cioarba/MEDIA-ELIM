@@ -1,4 +1,4 @@
-<a class="u-skip-link" href="#main-content">{{ 'nav.skip_to_content' | translate }}</a>
+<a class="u-skip-link" [attr.href]="skipHref()" (click)="skipToContent($event)">{{ 'nav.skip_to_content' | translate }}</a>
 
 <header
   class="nav"
@@ -21,21 +21,52 @@
     <nav #desktopNav class="nav__desktop u-desktop-only" [attr.aria-label]="'nav.primary' | translate">
       <ul class="nav__list">
         @for (item of items; track item.id) {
-          <li class="nav__item" [class.nav__item--home]="item.id === 'home'">
+          <li
+            class="nav__item"
+            [class.nav__item--home]="item.id === 'home'"
+            (focusout)="onGroupFocusOut($event, item.id)"
+          >
             @if (isGroup(item)) {
               <button
                 type="button"
                 class="nav__link nav__link--group"
+                [id]="'nav-group-' + item.id"
                 [class.is-active]="activeIds().has(item.id)"
                 [attr.aria-expanded]="ui.openGroup() === item.id"
                 [attr.aria-controls]="'nav-panel-' + item.id"
-                (click)="ui.toggleGroup(item.id)"
+                (click)="clickGroup(item.id)"
                 (mouseenter)="hoverGroup(item.id)"
-                (focus)="hoverGroup(item.id)"
               >
                 <span class="nav__label">{{ item.labelKey | translate }}</span>
                 <app-icon class="nav__caret" name="chevron-down" />
               </button>
+
+              <!-- ===========================================================
+                   Panel del grupo, **justo detrás de su botón**: con el
+                   teclado, tras abrirlo, el siguiente tabulador entra en sus
+                   enlaces (al final de la cabecera había que recorrer antes
+                   todos los demás grupos). Se pinta a ancho completo porque
+                   su posición la marca la cabecera, no este elemento, así que
+                   no puede salirse de la pantalla. Y al no ser un menú ARIA
+                   admite contenido —la tira de álbumes, lo próximo del
+                   programa—, que es justo lo que un `role="menu"` prohíbe.
+
+                   **Diferido**: su plantilla, sus estilos y, sobre todo, sus
+                   datos (familias de la semana, plan de lectura, programa) no
+                   viajan en el arranque. Se descargan la primera vez que se
+                   abre un grupo —o antes, en reposo, si la barra de
+                   escritorio está a la vista: ver la precarga en el
+                   constructor del componente—.
+                   =========================================================== -->
+              @defer (when ui.openGroup() === item.id) {
+                @if (ui.openGroup() === item.id) {
+                  <app-nav-panel [group]="item" />
+                }
+              } @loading {
+                <!-- Sólo mientras baja el chunk (primer vistazo sin precarga):
+                     reserva la franja para que el panel no «salte» al llegar. -->
+                <div class="nav__panel-loading u-desktop-only" aria-hidden="true"></div>
+              }
             } @else if (isExternal(item)) {
               <a
                 class="nav__link"
@@ -115,30 +146,6 @@
       </button>
     </div>
   </div>
-
-  <!-- ===================================================================
-       Panel de grupo. Va dentro de la cabecera y a ancho completo: no
-       puede salirse de la pantalla porque ocupa toda la pantalla, así que
-       no hace falta overlay ni cálculo de posición. Y al no ser un menú
-       ARIA admite contenido —la tira de álbumes, lo próximo del programa—,
-       que es justo lo que un `role="menu"` prohíbe.
-
-       **Diferido**: su plantilla, sus estilos y, sobre todo, sus datos
-       (familias de la semana, plan de lectura, programa) no viajan en el
-       arranque. Se descargan la primera vez que se abre un grupo —o antes,
-       en reposo, si la barra de escritorio está a la vista: ver la
-       precarga en el constructor del componente—. Una vez cargado se queda,
-       y es el `@if` de dentro quien lo muestra y lo oculta.
-       =================================================================== -->
-  @defer (when openGroup() !== null) {
-    @if (openGroup(); as grupo) {
-      <app-nav-panel [group]="grupo" />
-    }
-  } @loading {
-    <!-- Sólo mientras baja el chunk (primer vistazo sin precarga): reserva
-         la franja para que el panel no «salte» al llegar. -->
-    <div class="nav__panel-loading u-desktop-only" aria-hidden="true"></div>
-  }
 </header>
 
 <!-- Velo sobre la página mientras hay un grupo abierto: separa el menú de lo

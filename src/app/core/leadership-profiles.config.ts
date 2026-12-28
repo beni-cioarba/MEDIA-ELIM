@@ -83,6 +83,9 @@ export const PERSON_PROFILES: Partial<Record<PersonId, PersonStory | null>> = {
   'otniel-birle': null,
   'calin-mic': null,
   'david-copran': null,
+  'ioan-lauran': null,
+  'vali-roman': null,
+  'ilie-petrescu': null,
 };
 
 /** ¿Tiene página propia? */

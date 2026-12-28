@@ -1,4 +1,5 @@
-import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@angular/core';
+import { Location } from '@angular/common';
+import { ChangeDetectionStrategy, Component, computed, effect, inject, signal } from '@angular/core';
 import { TranslateService } from '@ngx-translate/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { TranslatePipe } from '@ngx-translate/core';
@@ -56,11 +57,45 @@ export class SermonsComponent {
   protected readonly book = signal('');
 
   constructor() {
-    // `/predici?predicator=<personId>`: llega desde el perfil, ya filtrada.
-    const id = inject(ActivatedRoute).snapshot.queryParamMap.get('predicator');
-    const name = id && SERMON_ENTRIES.find((e) => e.speaker.personId === id)?.speaker.name;
-    if (name) this.speaker.set(name);
+    // Los filtros viven en la dirección: al volver de un mensaje, al recargar o
+    // al pasar el enlace se ve la misma lista. `?predicator=` admite la persona
+    // (llega así desde su perfil) o el nombre de quien no tiene perfil.
+    const params = inject(ActivatedRoute).snapshot.queryParamMap;
+    const speaker = params.get('predicator');
+    const entry = SERMON_ENTRIES.find((e) => speaker && (e.speaker.personId === speaker || e.speaker.name === speaker));
+    if (entry) this.speaker.set(entry.speaker.name);
+    this.kind.set(this.kinds.find((k) => k === params.get('tip')) ?? null);
+    const book = params.get('carte');
+    if (book && SERMON_ENTRIES.some((e) => e.passages.some((p) => parseRef(p).book === book))) this.book.set(book);
+    this.query.set(params.get('q') ?? '');
+
+    let first = true;
+    effect(() => {
+      const query = this.queryString();
+      // En la primera pasada la dirección ya es la que se acaba de leer.
+      if (first) {
+        first = false;
+        return;
+      }
+      // Con el estado del router: sin él, «atrás» perdía la altura de la página.
+      this.location.replaceState(this.base, query, this.location.getState());
+    });
   }
+
+  private readonly location = inject(Location);
+
+  /** Los filtros puestos, como `?…` de la dirección. */
+  private readonly queryString = computed(() => {
+    const params = new URLSearchParams();
+    const q = this.query().trim();
+    const kind = this.kind();
+    const name = this.speaker();
+    if (q) params.set('q', q);
+    if (kind) params.set('tip', kind);
+    if (name) params.set('predicator', SERMON_ENTRIES.find((e) => e.speaker.name === name)?.speaker.personId ?? name);
+    if (this.book()) params.set('carte', this.book());
+    return params.toString();
+  });
 
   protected readonly total = SERMON_ENTRIES.length;
   protected readonly kinds = (['predica', 'indemn'] as const).filter((k) => SERMON_ENTRIES.some((e) => e.kind === k));

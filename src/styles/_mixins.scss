@@ -102,6 +102,33 @@
   }
 }
 
+/**
+ * Datos en fila separados por un punto medio, que pueden partirse en varias
+ * líneas. El punto de cada dato vive en su margen izquierdo y la lista recorta
+ * esa franja, así ningún renglón empieza por un «·» suelto.
+ */
+@mixin dot-row($gap: 1.25rem, $row-gap: 0.35rem, $color: var(--c-faint)) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $row-gap 0;
+  margin-inline-start: calc(-1 * #{$gap});
+  clip-path: inset(-0.25rem -0.25rem -0.25rem #{$gap});
+
+  > * {
+    position: relative;
+    margin-inline-start: $gap;
+  }
+
+  > *::before {
+    content: '·';
+    position: absolute;
+    inset-inline-start: calc(-1 * #{$gap});
+    width: $gap;
+    text-align: center;
+    color: $color;
+  }
+}
+
 // ---------------------------------------------------------------------
 // Superficies
 // ---------------------------------------------------------------------

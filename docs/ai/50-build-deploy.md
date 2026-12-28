@@ -125,6 +125,14 @@ ampliado el 14/11/2026): tras el fallback,
   el resto salía por `404.html` con estado **404** y Google no las indexaba
   (sólo aparecía la portada, sin enlaces de sitio). **Toda página pública nueva
   entra en `ROUTE_PAGES`** (el test comprueba que sus claves existen en ro y es).
+- Días de Împreună (`/impreuna/ziua/N`): los de la edición de
+  `IMPREUNA_EDITION`, no los del año en curso (`readEditionPlan`). Con el año,
+  del 1 de enero a la edición nueva no habría páginas y la comprobación de
+  después de publicar fallaría.
+- **Ensayar una fecha**: `node scripts/generate-route-pages.mjs --today
+  2027-01-01` y `node scripts/e2e/smoke.mjs --date 2027-01-01T12:00:00`. En
+  local, antes hay que copiar `index.csr.html` a `404.html`, como hace el
+  despliegue: sin ella, la proyección no abre en la prueba.
 - Portada: título «Biserica Elim Arganda · Biserică penticostală română»,
   canónica y **JSON-LD** (`WebSite` + `Church`/`Organization`: nombre y
   alternativos, logo `icon-any-512.png`, dirección, teléfono, correo, mapa y

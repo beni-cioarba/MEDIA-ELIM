@@ -1,10 +1,11 @@
-import { ChangeDetectionStrategy, Component, computed, inject } from '@angular/core';
+import { ChangeDetectionStrategy, Component, DestroyRef, computed, effect, inject } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { TranslatePipe } from '@ngx-translate/core';
 import { Announcement, CHURCH_CONFIG } from '../../core/church.config';
 import { AnnouncementsService } from '../../core/services/announcements.service';
 import { ScheduleService } from '../../core/services/schedule.service';
+import { SeoService } from '../../core/seo/seo.service';
 import { APP_PATHS, blockPath } from '../../core/navigation/app-paths';
 import { PageSectionComponent } from '../../shared/page-section/page-section.component';
 import { ShareButtonComponent } from '../../shared/share-button/share-button.component';
@@ -74,6 +75,16 @@ export class AnnouncementsComponent {
   protected readonly notFound = computed<boolean>(
     () => this.requestedId() !== null && this.shown().length === 0 && this.archived() === null,
   );
+
+  constructor() {
+    // El enlace de un aviso se comparte: su título es el del aviso, no «Anunțuri».
+    const seo = inject(SeoService);
+    effect(() => {
+      const one = this.requestedId() === null ? null : (this.shown()[0] ?? this.archived());
+      seo.setOverride(one ? { title: one.title, description: one.lead } : null);
+    });
+    inject(DestroyRef).onDestroy(() => seo.setOverride(null));
+  }
 
   protected readonly links = {
     all: `/${APP_PATHS.announcements}`,

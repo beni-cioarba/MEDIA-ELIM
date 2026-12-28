@@ -3,6 +3,8 @@
  * Parcial SCSS compartido: @use './page-hero' as *;
  * ===================================================================== */
 
+@use 'ds' as *;
+
 /*
  * **Una sola rejilla para toda la app.**
  *
@@ -72,18 +74,10 @@
  * --------------------------------------------------------------------- */
 
 .page-hero__facts {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem 0.9rem;
-  margin: 0.9rem 0 0;
+  @include dot-row(1.75rem, 0.35rem, rgb(247 250 252 / 0.4));
+  margin-block: 0.9rem 0;
   padding: 0;
   list-style: none;
   font-size: 0.8125rem;
   color: rgb(247 250 252 / 0.72);
-}
-
-.page-hero__facts > li + li::before {
-  content: '·';
-  margin-inline-end: 0.9rem;
-  color: rgb(247 250 252 / 0.4);
 }

@@ -230,7 +230,7 @@ El panel tiene **dos zonas**, no dos filas:
   - `program` → «lo próximo» (culto, evento, lectura) + la semana entera +
     **las familias de la semana** en carrusel (`app-card-carousel`, tarjetas
     de 9,5 rem con la foto entera en 4:3 y «Apellido / nombres»; enlaza a
-    `#<id>` de su ficha). Con cinco caben y no se mueve; si la semana trae
+    `#<id>-<domingo>`, su ficha). Con cinco caben y no se mueve; si la semana trae
     más, avanza solo cada 4 s (pausa al apuntar, con foco, con
     `prefers-reduced-motion` o en cuanto se toca). Equilibra el panel: la
     columna de seis enlaces medía ~390 px y el destacado ~270.
@@ -263,11 +263,19 @@ figurativo se toma de un set profesional, no se dibuja a mano.
 
 ## Accesibilidad (ya resuelta, no la rompas)
 
-- `.u-skip-link` → `#main-content` (el `<main>` tiene `tabindex="-1"`).
+- `.u-skip-link` → `#main-content` (el `<main>` tiene `tabindex="-1"`). Lleva
+  delante la ruta actual y mueve el foco por código: con `<base href="/">`, un
+  `#ancla` a secas abre la portada.
+- **Cambio de página**: `MainLayoutComponent` escribe el título nuevo en una
+  región `role="status"` (en la carga inicial no: ya lo dice el navegador).
 - Escritorio: el panel de grupo es un **disclosure**, no un menú ARIA. El
   disparador es un `<button>` con `aria-expanded` + `aria-controls`; el panel
   es un `role="group"` con el nombre del grupo. Cierra con `Escape`, al pulsar
-  fuera, al navegar y al retirar el ratón (con 220 ms de gracia). **No le
+  fuera, al navegar y al retirar el ratón (con 220 ms de gracia). Va en el DOM
+  **justo detrás de su botón** (dentro de su `<li>`): el siguiente tabulador
+  entra en él. El foco no lo abre —se abre pulsando—, `Escape` devuelve el foco
+  al botón y salir con el tabulador lo cierra. Con ratón ya está abierto al
+  apuntar: el primer clic lo mantiene y el segundo lo cierra. **No le
   pongas `role="menu"`**: obliga a que todo lo de dentro sea un `menuitem` y
   prohíbe justo el contenido que el panel enseña.
 - Dentro del panel, los rótulos de sección son `<span>` con `id`, no
@@ -277,6 +285,10 @@ figurativo se toma de un set profesional, no se dibuja a mano.
   bloqueo de scroll del documento (`body.has-drawer-open`).
 - Última fila del cajón: «Instalează aplicația», sólo mientras no esté instalada (`79-install.md`).
 - La entrada activa marca `aria-current="page"` (ver `NavActiveService`).
+- **El nombre accesible contiene lo que se lee** (quien maneja la web con la
+  voz dice lo que ve): marca «Biserica Elim Arganda del Rey», idioma «Español
+  (ES)», pestañas con su rótulo corto. Un `aria-label` que diga otra cosa
+  distinta del texto visible es un fallo.
 
 ## Rendimiento
 

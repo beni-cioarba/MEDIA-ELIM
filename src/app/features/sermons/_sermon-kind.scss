@@ -58,5 +58,10 @@
   inset-inline-start: 0;
   width: 3px;
   border-radius: 0 3px 3px 0;
-  background: if($indemn, var(--c-hairline-strong), var(--c-primary));
+
+  @if $indemn {
+    background: var(--c-hairline-strong);
+  } @else {
+    background: var(--c-primary);
+  }
 }

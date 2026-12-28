@@ -233,7 +233,8 @@ nombre en la tarjeta que ya se titula «Cenzori».
 
 > `church.config.ts → ministries` es **otra cosa**: los 8 bloques de «dónde
 > puedes servir» de la portada, en clave de invitación. No los borres pensando
-> que duplican el organigrama.
+> que duplican el organigrama. Con `department`, el chip enlaza a la página de
+> ese departamento; sin él, al organigrama.
 
 ## Recetas
 

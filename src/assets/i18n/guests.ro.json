@@ -109,9 +109,6 @@
       "all": "Toată echipa",
       "photo": "Fotografie: {{name}}"
     },
-    "ages": {
-      "open": "Vezi pagina: {{name}}"
-    },
     "directions": {
       "address": "Adresa",
       "open_maps": "Deschide în Google Maps",

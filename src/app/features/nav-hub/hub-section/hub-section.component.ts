@@ -20,9 +20,9 @@ let siguienteId = 0;
     <section class="hs" [attr.aria-labelledby]="headingId">
       <header class="hs__head">
         <h2 class="hs__title" [id]="headingId">
-          {{ titleKey() | translate }}
+          <span>{{ titleKey() | translate }}</span>
           @if (meta(); as dato) {
-            <span class="hs__meta">· {{ dato }}</span>
+            <span class="hs__meta">{{ dato }}</span>
           }
         </h2>
         @if (link(); as destino) {
@@ -36,6 +36,8 @@ let siguienteId = 0;
     </section>
   `,
   styles: `
+    @use 'ds' as *;
+
     :host {
       display: block;
     }
@@ -49,7 +51,8 @@ let siguienteId = 0;
     }
 
     .hs__title {
-      margin: 0;
+      @include dot-row(1rem, 0.1rem);
+      margin-block: 0;
       font-size: 0.6875rem;
       font-weight: 800;
       letter-spacing: 0.14em;
@@ -65,6 +68,7 @@ let siguienteId = 0;
     }
 
     .hs__all {
+      @include tap-target(28px);
       display: inline-flex;
       flex: 0 0 auto;
       align-items: center;

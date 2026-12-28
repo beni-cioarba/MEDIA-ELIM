@@ -199,12 +199,16 @@ export class ScheduleService {
    * Quien consulta el rótulo para saber cuál de los dos casos está viendo
    * tiene `todayProgram()`, que sigue siendo la respuesta a «¿hay hoy?».
    *
-   * `weeklyProgram` ya viene rotado por cercanía, así que el primero es el
-   * más próximo. Sólo es `null` si no hay ningún servicio configurado.
+   * Sale de `nextService`, el mismo cálculo que la portada y la página de
+   * invitados: con el de hoy ya terminado, el que se anuncia es el siguiente.
+   * Sólo es `null` si no hay ningún servicio configurado.
    */
-  readonly featuredProgram = computed<WeeklyProgram | null>(
-    () => this.todayProgram() ?? this.weeklyProgram()[0] ?? null,
-  );
+  readonly featuredProgram = computed<WeeklyProgram | null>(() => {
+    const next = this.nextService();
+    if (!next) return null;
+    const sameDay = this.weeklyProgram().filter((p) => p.day === next.day);
+    return sameDay.find((p) => p.id === next.service.id) ?? sameDay[0] ?? null;
+  });
 
   /**
    * La semana en curso como calendario: siete días de lunes a domingo (la
@@ -258,7 +262,9 @@ export class ScheduleService {
           return view.sessions.map((session) => ({
             view: { ...view, title: session.title },
             time: session.time,
-            start: date.getTime() + parseTimeToMinutes(session.time) * 60_000,
+            // Con la hora del reloj, no sumando minutos desde medianoche: los
+            // dos domingos del cambio de hora el día no tiene 24 h.
+            start: new Date(date).setHours(0, parseTimeToMinutes(session.time)),
           }));
         })
         .filter((s) => now < s.start + MINUTOS_VENTANA * 60_000)

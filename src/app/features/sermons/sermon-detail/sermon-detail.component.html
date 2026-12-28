@@ -2,7 +2,7 @@
 @let e = entry();
 <article class="sd" [attr.lang]="lang()">
   <!-- Columna de medios: vídeo + índice. Fija en escritorio. -->
-  <aside class="sd__media" [class.sd__media--playing]="now() !== null">
+  <aside class="sd__media" [class.sd__media--playing]="playing()">
     <div class="sd__sticky">
       <app-sermon-player
         id="sermon-player"
@@ -14,6 +14,7 @@
         [cover]="!isMain()"
         [from]="startAt()"
         (time)="now.set($event)"
+        (playing)="playing.set($event)"
       >
         <div playerCover class="cover" [class.cover--indemn]="e.kind === 'indemn'">
           <span class="cover__kind">{{ 'sermons.kind.' + e.kind | translate }}</span>
@@ -121,6 +122,7 @@
         </li>
       </ul>
 
+      <p class="sd__print-url" aria-hidden="true">{{ printUrl() }}</p>
       <div class="sd__actions">
         <a class="sd__btn" [href]="youtube()" target="_blank" rel="noopener" [title]="'sermons.youtube_title' | translate">
           <app-icon name="external" />{{ 'sermons.youtube' | translate }}

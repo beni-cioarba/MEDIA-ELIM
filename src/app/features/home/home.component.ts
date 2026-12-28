@@ -1,9 +1,9 @@
 import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@angular/core';
-import { NOW_WINDOW_MIN, formatIn } from '../../core/util/countdown';
+import { formatIn } from '../../core/util/countdown';
 import { RouterLink } from '@angular/router';
 import { TranslatePipe, TranslateService } from '@ngx-translate/core';
 import { CHURCH_CONFIG, UpcomingEvent, WeeklyProgram } from '../../core/church.config';
-import { APP_PATHS, blockPath } from '../../core/navigation/app-paths';
+import { APP_PATHS, blockPath, departmentPath } from '../../core/navigation/app-paths';
 import { AnnouncementsService } from '../../core/services/announcements.service';
 import { BibleReadingService } from '../../core/services/bible-reading.service';
 import { CalendarService } from '../../core/services/calendar.service';
@@ -152,9 +152,6 @@ interface BoardCard {
 /** Ventana que llena la barra de avance de las tarjetas de evento. */
 const DIAS_CUENTA_ATRAS = 30;
 
-/** Minutos que un culto cuenta como «en marcha» desde su hora de inicio. */
-const HERO_NOW_WINDOW_MIN = NOW_WINDOW_MIN;
-
 interface HeroNext {
   readonly program: WeeklyProgram;
   readonly state: 'now' | 'today' | 'later';
@@ -211,24 +208,12 @@ export class HomeComponent {
    * Se recalcula con el reloj compartido (cada minuto), sin temporizador propio.
    */
   protected readonly heroNext = computed<HeroNext | null>(() => {
-    const today = this.schedule.todayProgram();
-    if (today) {
-      const ahora = new Date(this.clock.now());
-      const minuto = ahora.getHours() * 60 + ahora.getMinutes();
-      const inicios = [...today.time.matchAll(/(\d{1,2}):(\d{2})/g)].map(
-        (m) => Number(m[1]) * 60 + Number(m[2]),
-      );
-      if (inicios.some((i) => minuto >= i && minuto < i + HERO_NOW_WINDOW_MIN)) {
-        return { program: today, state: 'now', inLabel: null };
-      }
-      const siguiente = inicios.find((i) => i > minuto);
-      if (siguiente !== undefined) {
-        return { program: today, state: 'today', inLabel: formatIn(siguiente - minuto) };
-      }
-    }
-    const program =
-      this.schedule.weeklyProgram().find((p) => p.id !== today?.id) ?? today ?? null;
-    return program ? { program, state: 'later', inLabel: null } : null;
+    const next = this.schedule.nextService();
+    const program = this.schedule.featuredProgram();
+    if (!next || !program) return null;
+    if (next.isLive) return { program, state: 'now', inLabel: null };
+    if (next.daysAway === 0) return { program, state: 'today', inLabel: formatIn(next.minutesUntil) };
+    return { program, state: 'later', inLabel: null };
   });
 
   /** Rutas usadas en la plantilla — nunca literales sueltos. */
@@ -271,7 +256,10 @@ export class HomeComponent {
 
   /** Primeros ministerios a modo de aperitivo de la página de liderazgo. */
   protected readonly featuredMinistries = computed(() =>
-    this.config.ministries.slice(0, 6),
+    this.config.ministries.slice(0, 6).map((ministry) => ({
+      ...ministry,
+      path: ministry.department ? departmentPath(ministry.department) : this.links.leadership,
+    })),
   );
 
   /**

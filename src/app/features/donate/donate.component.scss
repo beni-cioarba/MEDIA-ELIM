@@ -164,14 +164,15 @@
 // Transparencia: una línea bajo los destinos.
 .trust {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.35rem 0.5rem;
+  gap: 0.5rem;
   margin: 0.75rem 0 0;
   font-size: 0.8125rem;
+  line-height: 1.5;
   color: var(--c-muted);
 
   app-icon {
+    flex: none;
+    margin-block-start: 0.15rem;
     font-size: 0.95rem;
     color: var(--c-gold-deep);
   }
