@@ -322,6 +322,130 @@
           }
         }
       ]
+    },
+    {
+      "slug": "o-mare-bucurie-in-incercari",
+      "kind": "indemn",
+      "speaker": {
+        "personId": "ionut-mitoseriu",
+        "name": "Ionuț Mitoșeriu"
+      },
+      "startS": 2878,
+      "endS": 3384,
+      "title": {
+        "ro": "O mare bucurie în încercări",
+        "es": "Sumo gozo en las pruebas"
+      },
+      "passages": ["JAS.1.2-3"],
+      "bigIdea": {
+        "ro": "Putem privi încercările ca o mare bucurie, pentru că Dumnezeu este cu noi în ele și le folosește ca să ne crească.",
+        "es": "Podemos tener las pruebas por sumo gozo, porque Dios está con nosotros en ellas y las usa para hacernos crecer."
+      },
+      "summary": {
+        "ro": [
+          "Dumnezeu are o vreme pentru toate, iar noi Îi datorăm recunoștință și în har, și în încercare. Iacov ne cere să privim ca o mare bucurie felurile de încercări: pare un paradox, dar Domnul a promis că este cu ai Săi. Chiar și tăcerea Lui poate fi un răspuns, iar El nu întârzie.",
+          "Suferința este o unealtă prin care Dumnezeu ne apropie de El, ne dezlipește inima de pământ și ne crește, ca lutul în mâna olarului. Vorbitorul mărturisește că în acest an a văzut mâna lui Dumnezeu în călătorii și în casa lui."
+        ],
+        "es": [
+          "Dios tiene un tiempo para todo, y le debemos gratitud tanto en la gracia como en la prueba. Santiago nos pide tener por sumo gozo las diversas pruebas: parece una paradoja, pero el Señor ha prometido estar con los suyos. Incluso su silencio puede ser una respuesta, y Él no se retrasa.",
+          "El sufrimiento es una herramienta con la que Dios nos acerca a Él, nos despega el corazón de la tierra y nos hace crecer, como el barro en manos del alfarero. El orador da testimonio de haber visto este año la mano de Dios en sus viajes y en su casa."
+        ]
+      },
+      "outline": [
+        {
+          "t": 2878,
+          "title": { "ro": "Recunoscători în orice vreme", "es": "Agradecidos en todo tiempo" },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Mulțumire pentru cei care au susținut în rugăciune lucrarea de misiune și ajutorare.",
+              "Dumnezeu are o vreme pentru toate: Îi suntem recunoscători și în încercare, și în bucurie."
+            ],
+            "es": [
+              "Gratitud a quienes han sostenido en oración la obra de misión y ayuda.",
+              "Dios tiene un tiempo para todo: le damos gracias tanto en la prueba como en la alegría."
+            ]
+          }
+        },
+        {
+          "t": 2955,
+          "title": { "ro": "O mare bucurie", "es": "Sumo gozo" },
+          "refs": ["JAS.1.2", "JOB.2.10", "PSA.34.7"],
+          "points": {
+            "ro": [
+              "„Să priviți ca o mare bucurie când treceți prin felurite încercări.”",
+              "Se poate, pentru că în încercare Domnul este cu ai Săi."
+            ],
+            "es": [
+              "«Tened por sumo gozo cuando os halléis en diversas pruebas».",
+              "Es posible, porque en la prueba el Señor está con los suyos."
+            ]
+          }
+        },
+        {
+          "t": 3018,
+          "title": { "ro": "Când Dumnezeu tace", "es": "Cuando Dios calla" },
+          "refs": ["ROM.8.18"],
+          "points": {
+            "ro": ["Tăcerea lui Dumnezeu poate fi un răspuns; El ascultă și nu întârzie în împlinirea promisiunilor Sale."],
+            "es": ["El silencio de Dios puede ser una respuesta; Él escucha y no se retrasa en cumplir sus promesas."]
+          }
+        },
+        {
+          "t": 3063,
+          "title": { "ro": "Mâna lui Dumnezeu anul acesta", "es": "La mano de Dios este año" },
+          "refs": [],
+          "points": {
+            "ro": [
+              "În călătoriile din acest an a văzut mâna lui Dumnezeu la plecare și la venire.",
+              "Mai important decât încercarea este să înțelegem voia lui Dumnezeu și să rămânem în ea."
+            ],
+            "es": [
+              "En los viajes de este año ha visto la mano de Dios al salir y al volver.",
+              "Más importante que la prueba es entender la voluntad de Dios y permanecer en ella."
+            ]
+          }
+        },
+        {
+          "t": 3143,
+          "title": { "ro": "Suferința, o unealtă", "es": "El sufrimiento, una herramienta" },
+          "refs": ["ROM.9.20-21"],
+          "points": {
+            "ro": [
+              "Sângele Domnului ne curățește; suferința ne zdrobește eul și ne aduce la picioarele Lui.",
+              "Suntem ca lutul în mâna olarului."
+            ],
+            "es": [
+              "La sangre del Señor nos limpia; el sufrimiento quebranta nuestro yo y nos lleva a sus pies.",
+              "Somos como el barro en manos del alfarero."
+            ]
+          }
+        },
+        {
+          "t": 3202,
+          "title": { "ro": "Dezlipiți de pământ", "es": "Despegados de la tierra" },
+          "refs": [],
+          "points": {
+            "ro": ["„Doamne, dezlipește-ne de acest pământ”: să se împlinească voia Lui, nu a noastră."],
+            "es": ["«Señor, despéganos de esta tierra»: que se cumpla su voluntad, no la nuestra."]
+          }
+        },
+        {
+          "t": 3259,
+          "title": { "ro": "O treaptă a creșterii", "es": "Un peldaño del crecimiento" },
+          "refs": ["JAS.1.3"],
+          "points": {
+            "ro": [
+              "Dorința ca în casa lui să se vadă mâna lui Dumnezeu a primit un sfat: „Așteaptă-te la probleme.”",
+              "Dumnezeu ne-a crescut prin încercări și a fost cu noi."
+            ],
+            "es": [
+              "Su deseo de que en su casa se viera la mano de Dios recibió un consejo: «Cuenta con que habrá problemas».",
+              "Dios nos ha hecho crecer por medio de las pruebas y ha estado con nosotros."
+            ]
+          }
+        }
+      ]
     }
   ]
 }

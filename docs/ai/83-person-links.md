@@ -67,3 +67,5 @@ preguntar al usuario. Un mensaje de Predici suyo va sin nombre
 | 23/12/2026 | Perfil para quien habla por primera vez en Predici (programas del 13 al 20/12) | `otniel-birle` |
 | 23/12/2026 | Miembro confirmado por el usuario (îndemn del 13/12). «Unde slujește» ya sólo sale con departamento, cargo o comité: a un miembro sin ellos le decía que sirve en la dirección | `calin-mic` |
 | 23/12/2026 | Îndemn del 20/12; bautizado en la iglesia en 2022 | `david-copran` |
+| 28/12/2026 | Predicación o îndemn del 24 al 27/12 | `ioan-lauran`, `vali-roman`, `ilie-petrescu`, `ionut-mitoseriu` |
+| 28/12/2026 | Îndemn del 25/12 (nombre confirmado por el usuario); bautizado en la iglesia en 2021 | `luca-marc` |

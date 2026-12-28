@@ -264,6 +264,129 @@
       }
     },
     {
+      "slug": "unul-mai-mare-decat-solomon",
+      "kind": "indemn",
+      "speaker": {
+        "name": "Claudiu Iștoc"
+      },
+      "startS": 1371,
+      "endS": 1866,
+      "title": {
+        "ro": "Unul mai mare decât Solomon",
+        "es": "Uno mayor que Salomón"
+      },
+      "passages": ["LUK.1.32-33"],
+      "bigIdea": {
+        "ro": "Făgăduința făcută lui David s-a împlinit parțial în Solomon și deplin în Isus: pacea, înțelepciunea și templul lui Solomon arătau spre El.",
+        "es": "La promesa hecha a David se cumplió en parte en Salomón y plenamente en Jesús: la paz, la sabiduría y el templo de Salomón apuntaban a Él."
+      },
+      "summary": {
+        "ro": [
+          "Îngerul Gavril Îl numește pe Isus Fiul Celui Preaînalt și urmaș al lui David: Dumnezeu adevărat și om adevărat, singurul care poate împărăți veșnic. Cuvintele lui trimit la făgăduința din 2 Samuel 7, împlinită parțial în Solomon și deplin în Domnul Isus.",
+          "Trei asemănări arată cu cât este Isus mai mare: pacea, înțelepciunea și templul. Pentru anul care vine avem nevoie de pacea Lui, de înțelepciunea de sus și de umplerea cu Duhul Sfânt."
+        ],
+        "es": [
+          "El ángel Gabriel llama a Jesús Hijo del Altísimo y descendiente de David: verdadero Dios y verdadero hombre, el único que puede reinar para siempre. Sus palabras remiten a la promesa de 2 Samuel 7, cumplida en parte en Salomón y plenamente en el Señor Jesús.",
+          "Tres semejanzas muestran cuánto mayor es Jesús: la paz, la sabiduría y el templo. Para el año que viene necesitamos su paz, la sabiduría de lo alto y la llenura del Espíritu Santo."
+        ]
+      },
+      "outline": [
+        {
+          "t": 1371,
+          "title": { "ro": "Lectura", "es": "Lectura" },
+          "refs": ["LUK.1.32-33"],
+          "points": {
+            "ro": ["„Va împărăți peste casa lui Iacov în veci, și Împărăția Lui nu va avea sfârșit.”"],
+            "es": ["«Y reinará sobre la casa de Jacob para siempre, y su reino no tendrá fin»."]
+          }
+        },
+        {
+          "t": 1409,
+          "title": { "ro": "Fiul lui Dumnezeu și fiul lui David", "es": "Hijo de Dios e hijo de David" },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Natura divină: poate domni veșnic și nimic nu-I scapă de sub control.",
+              "Natura umană: vine pe linia împărătească a lui David."
+            ],
+            "es": [
+              "Su naturaleza divina: puede reinar para siempre y nada escapa a su control.",
+              "Su naturaleza humana: viene del linaje real de David."
+            ]
+          }
+        },
+        {
+          "t": 1466,
+          "title": { "ro": "O făgăduință veche de o mie de ani", "es": "Una promesa de mil años atrás" },
+          "refs": ["2SA.7.12-13"],
+          "points": {
+            "ro": [
+              "Dumnezeu îi promite lui David, prin Natan, un scaun de domnie pe vecie.",
+              "Solomon o împlinește parțial; împlinirea deplină este Domnul Isus."
+            ],
+            "es": [
+              "Dios promete a David, por medio de Natán, un trono para siempre.",
+              "Salomón la cumple en parte; el cumplimiento pleno es el Señor Jesús."
+            ]
+          }
+        },
+        {
+          "t": 1541,
+          "title": { "ro": "1 · Pacea", "es": "1 · La paz" },
+          "refs": ["1CH.22.9", "ISA.9.6"],
+          "points": {
+            "ro": ["Pacea din vremea lui Solomon a fost trecătoare; a lui Isus, „Domn al păcii”, este veșnică."],
+            "es": ["La paz de los días de Salomón fue pasajera; la de Jesús, «Príncipe de Paz», es eterna."]
+          }
+        },
+        {
+          "t": 1598,
+          "title": { "ro": "2 · Înțelepciunea", "es": "2 · La sabiduría" },
+          "refs": ["MAT.12.42"],
+          "points": {
+            "ro": [
+              "Solomon a cerut înțelepciune, iar oamenii veneau de departe să-l asculte.",
+              "„Iată că aici este Unul mai mare decât Solomon.”"
+            ],
+            "es": [
+              "Salomón pidió sabiduría, y venían de lejos a escucharlo.",
+              "«He aquí más que Salomón en este lugar»."
+            ]
+          }
+        },
+        {
+          "t": 1679,
+          "title": { "ro": "3 · Templul", "es": "3 · El templo" },
+          "refs": ["1KI.8.10-11", "MAT.16.18", "1CO.6.19"],
+          "points": {
+            "ro": [
+              "Slava Domnului a umplut templul zidit de Solomon; Isus Își zidește Biserica.",
+              "Trupul nostru este templul Duhului Sfânt."
+            ],
+            "es": [
+              "La gloria del Señor llenó el templo que edificó Salomón; Jesús edifica su Iglesia.",
+              "Nuestro cuerpo es templo del Espíritu Santo."
+            ]
+          }
+        },
+        {
+          "t": 1747,
+          "title": { "ro": "Pentru anul care vine", "es": "Para el año que viene" },
+          "refs": ["1CO.1.24"],
+          "points": {
+            "ro": [
+              "În vremuri tulburi și înaintea hotărârilor avem nevoie de pacea Lui și de înțelepciunea de sus.",
+              "Să-I cerem lui Dumnezeu să ne umple cu Duhul Sfânt."
+            ],
+            "es": [
+              "En tiempos revueltos y ante las decisiones necesitamos su paz y la sabiduría de lo alto.",
+              "Pidamos a Dios que nos llene del Espíritu Santo."
+            ]
+          }
+        }
+      ]
+    },
+    {
       "slug": "ce-vrei-sa-ti-fac",
       "kind": "indemn",
       "speaker": {

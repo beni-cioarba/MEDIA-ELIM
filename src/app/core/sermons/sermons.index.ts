@@ -61,6 +61,34 @@ export const SERMON_ENTRIES: readonly SermonEntry[] = [
     "sections": 4
   },
   {
+    "id": "2026-12-27-o-mare-bucurie-in-incercari",
+    "programId": "2026-12-27-seara",
+    "date": "2026-12-27",
+    "service": "seara",
+    "youtubeId": "U7Icxo5gKvA",
+    "part": null,
+    "kind": "indemn",
+    "speaker": {
+      "personId": "ionut-mitoseriu",
+      "name": "Ionuț Mitoșeriu",
+      "profile": true
+    },
+    "startS": 2878,
+    "endS": 3384,
+    "title": {
+      "ro": "O mare bucurie în încercări",
+      "es": "Sumo gozo en las pruebas"
+    },
+    "passages": [
+      "JAS.1.2-3"
+    ],
+    "bigIdea": {
+      "ro": "Putem privi încercările ca o mare bucurie, pentru că Dumnezeu este cu noi în ele și le folosește ca să ne crească.",
+      "es": "Podemos tener las pruebas por sumo gozo, porque Dios está con nosotros en ellas y las usa para hacernos crecer."
+    },
+    "sections": 7
+  },
+  {
     "id": "2026-12-27-adevaruri-mari-de-la-oameni-mici",
     "programId": "2026-12-27-dimineata",
     "date": "2026-12-27",
@@ -87,6 +115,32 @@ export const SERMON_ENTRIES: readonly SermonEntry[] = [
       "es": "José, María, Simeón y Ana no fueron grandes a los ojos del mundo, pero han quedado en la Escritura porque cumplieron la Palabra, vivieron una vida santa, esperaron la promesa de Dios y hablaron de Jesús."
     },
     "sections": 12
+  },
+  {
+    "id": "2026-12-27-unul-mai-mare-decat-solomon",
+    "programId": "2026-12-27-dimineata",
+    "date": "2026-12-27",
+    "service": "dimineata",
+    "youtubeId": "K1u1fYB8PQA",
+    "part": null,
+    "kind": "indemn",
+    "speaker": {
+      "name": "Claudiu Iștoc"
+    },
+    "startS": 1371,
+    "endS": 1866,
+    "title": {
+      "ro": "Unul mai mare decât Solomon",
+      "es": "Uno mayor que Salomón"
+    },
+    "passages": [
+      "LUK.1.32-33"
+    ],
+    "bigIdea": {
+      "ro": "Făgăduința făcută lui David s-a împlinit parțial în Solomon și deplin în Isus: pacea, înțelepciunea și templul lui Solomon arătau spre El.",
+      "es": "La promesa hecha a David se cumplió en parte en Salomón y plenamente en Jesús: la paz, la sabiduría y el templo de Salomón apuntaban a Él."
+    },
+    "sections": 7
   },
   {
     "id": "2026-12-27-ce-vrei-sa-ti-fac",
@@ -141,6 +195,34 @@ export const SERMON_ENTRIES: readonly SermonEntry[] = [
       "es": "Los magos vinieron de lejos para adorar, y su camino nos muestra qué pone en primer lugar la verdadera adoración: la santidad, la guía de Dios, la humildad y el deseo de que se vea a Cristo, no al hombre."
     },
     "sections": 13
+  },
+  {
+    "id": "2026-12-25-cine-ne-a-luat-fericirea-mantuirii",
+    "programId": "2026-12-25-seara",
+    "date": "2026-12-25",
+    "service": "seara",
+    "youtubeId": "QerEzj3T3uc",
+    "part": null,
+    "kind": "indemn",
+    "speaker": {
+      "personId": "luca-marc",
+      "name": "Luca Marc",
+      "profile": true
+    },
+    "startS": 1263,
+    "endS": 1629,
+    "title": {
+      "ro": "Cine ne-a luat fericirea mântuirii?",
+      "es": "¿Quién nos ha quitado la alegría de la salvación?"
+    },
+    "passages": [
+      "PSA.73.1-28"
+    ],
+    "bigIdea": {
+      "ro": "Comparația ne fură fericirea. Asaf o regăsește când se apropie de Dumnezeu: nu ce avem, ci Domnul este fericirea noastră.",
+      "es": "La comparación nos roba la alegría. Asaf la recupera al acercarse a Dios: nuestra felicidad no es lo que tenemos, sino el Señor."
+    },
+    "sections": 6
   },
   {
     "id": "2026-12-25-este-emanuel-in-inima-ta",

@@ -18,7 +18,7 @@ export const SERMON_VIDEOS: Readonly<Record<string, SermonVideo>> = {
       "ro": "Când Îl pierdem pe Isus",
       "es": "Cuando perdemos a Jesús"
     },
-    "count": 2
+    "count": 3
   },
   "K1u1fYB8PQA": {
     "id": "2026-12-27-adevaruri-mari-de-la-oameni-mici",
@@ -26,7 +26,7 @@ export const SERMON_VIDEOS: Readonly<Record<string, SermonVideo>> = {
       "ro": "Adevăruri mari de la oameni mici",
       "es": "Grandes verdades de gente pequeña"
     },
-    "count": 2
+    "count": 3
   },
   "QerEzj3T3uc": {
     "id": "2026-12-25-prioritatile-adevaratei-inchinari",
@@ -34,7 +34,7 @@ export const SERMON_VIDEOS: Readonly<Record<string, SermonVideo>> = {
       "ro": "Prioritățile adevăratei închinări",
       "es": "Las prioridades de la verdadera adoración"
     },
-    "count": 2
+    "count": 3
   },
   "L-Edv-DsdGw": {
     "id": "2026-12-24-nasterea-lui-isus-hristos",

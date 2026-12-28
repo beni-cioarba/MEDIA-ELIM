@@ -261,6 +261,111 @@
       }
     },
     {
+      "slug": "cine-ne-a-luat-fericirea-mantuirii",
+      "kind": "indemn",
+      "speaker": {
+        "personId": "luca-marc",
+        "name": "Luca Marc"
+      },
+      "startS": 1263,
+      "endS": 1629,
+      "title": {
+        "ro": "Cine ne-a luat fericirea mântuirii?",
+        "es": "¿Quién nos ha quitado la alegría de la salvación?"
+      },
+      "passages": ["PSA.73.1-28"],
+      "bigIdea": {
+        "ro": "Comparația ne fură fericirea. Asaf o regăsește când se apropie de Dumnezeu: nu ce avem, ci Domnul este fericirea noastră.",
+        "es": "La comparación nos roba la alegría. Asaf la recupera al acercarse a Dios: nuestra felicidad no es lo que tenemos, sino el Señor."
+      },
+      "summary": {
+        "ro": [
+          "Suntem în sărbătoarea Nașterii Domnului și, totuși, părem tot mai nemulțumiți. Psalmul 73 arată de unde vine: Asaf se uita cu jind la fericirea celor răi. La fel ne fură și nouă bucuria comparația, mai ales pe rețelele de socializare.",
+          "Leacul lui Asaf este o decizie: să fie mereu cu Domnul. Fericirea lui nu stă în lucruri, ci în apropierea de Dumnezeu. Ca Habacuc, ne putem bucura chiar și când totul lipsește, iar bucuria aceasta îi poate atrage și pe alții la Domnul."
+        ],
+        "es": [
+          "Celebramos el Nacimiento del Señor y, sin embargo, parecemos cada vez más descontentos. El Salmo 73 muestra el origen: Asaf miraba con envidia la prosperidad de los impíos. Así nos roba también la alegría la comparación, sobre todo en las redes sociales.",
+          "El remedio de Asaf es una decisión: estar siempre con el Señor. Su felicidad no está en las cosas, sino en acercarse a Dios. Como Habacuc, podemos alegrarnos aun cuando todo falta, y esa alegría puede atraer a otros al Señor."
+        ]
+      },
+      "outline": [
+        {
+          "t": 1263,
+          "title": { "ro": "Unde este bucuria mântuirii?", "es": "¿Dónde está la alegría de la salvación?" },
+          "refs": [],
+          "points": {
+            "ro": ["Suntem în sărbătoare, dar tot mai nemulțumiți. Are bucuria mântuirii termen de expirare?"],
+            "es": ["Estamos de fiesta, pero cada vez más descontentos. ¿Tiene fecha de caducidad la alegría de la salvación?"]
+          }
+        },
+        {
+          "t": 1314,
+          "title": { "ro": "Comparația fură fericirea", "es": "La comparación roba la alegría" },
+          "refs": ["PSA.73.1-3"],
+          "points": {
+            "ro": [
+              "„Căci mă uitam cu jind la cei nesocotiți când vedeam fericirea celor răi.”",
+              "Ne uităm la ce au alții: familia, casa, mașina, și pe rețelele de socializare."
+            ],
+            "es": [
+              "«Porque tuve envidia de los arrogantes, viendo la prosperidad de los impíos».",
+              "Miramos lo que tienen otros: la familia, la casa, el coche, también en las redes sociales."
+            ]
+          }
+        },
+        {
+          "t": 1385,
+          "title": { "ro": "Soluția lui Asaf", "es": "La solución de Asaf" },
+          "refs": ["PSA.73.21-28"],
+          "points": {
+            "ro": [
+              "„Însă eu sunt totdeauna cu Tine”: este o decizie.",
+              "„Cât pentru mine, fericirea mea este să mă apropii de Dumnezeu.”",
+              "Fericirea nu este mașina nouă, casa mare sau familia perfectă, ci Domnul."
+            ],
+            "es": [
+              "«Con todo, yo siempre estuve contigo»: es una decisión.",
+              "«Pero en cuanto a mí, el acercarme a Dios es el bien».",
+              "La felicidad no es el coche nuevo, la casa grande o la familia perfecta, sino el Señor."
+            ]
+          }
+        },
+        {
+          "t": 1467,
+          "title": { "ro": "Veniți cu bucurie", "es": "Venid con alegría" },
+          "refs": [],
+          "points": {
+            "ro": ["Venim la biserică din obișnuință, ca dintr-o obligație? Răcirea vine puțin câte puțin."],
+            "es": ["¿Venimos a la iglesia por costumbre, como por obligación? El enfriamiento llega poco a poco."]
+          }
+        },
+        {
+          "t": 1500,
+          "title": { "ro": "Bucurie și când totul lipsește", "es": "Alegría aunque todo falte" },
+          "refs": ["HAB.3.17-18"],
+          "points": {
+            "ro": ["„Eu tot mă voi bucura în Domnul, mă voi bucura în Dumnezeul mântuirii mele!”"],
+            "es": ["«Con todo, yo me alegraré en Jehová, y me gozaré en el Dios de mi salvación»."]
+          }
+        },
+        {
+          "t": 1540,
+          "title": { "ro": "Ce văd oamenii în noi?", "es": "¿Qué ve la gente en nosotros?" },
+          "refs": [],
+          "points": {
+            "ro": [
+              "Un om amărât și nervos nu îi atrage pe alții. Să fim lumină, plini de bucuria mântuirii.",
+              "Să ne gândim mai mult la veșnicie: cine nu se bucură aici în prezența Domnului, ce va face în cer?"
+            ],
+            "es": [
+              "Una persona amargada y nerviosa no atrae a nadie. Seamos luz, llenos de la alegría de la salvación.",
+              "Pensemos más en la eternidad: quien no se alegra aquí en la presencia del Señor, ¿qué hará en el cielo?"
+            ]
+          }
+        }
+      ]
+    },
+    {
       "slug": "este-emanuel-in-inima-ta",
       "kind": "indemn",
       "speaker": {
