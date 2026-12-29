@@ -39,8 +39,9 @@ textos, enlaces, ids y que no queden textos huérfanos.
 
 **Nada se inventa**: una pregunta se publica si la respuesta la ha dado la
 iglesia o ya está en otra página. Las horas, la dirección y el pastor **no se
-escriben** en el texto: van como parámetro. Si el horario deja de ser el mismo de
-lunes a viernes, un test avisa (`schedule` lo da por hecho).
+escriben** en el texto: van como parámetro; los días de entre semana, también
+(`{{weekdays}}`, del programa). Si sus cultos dejan de tener todos la misma hora,
+un test avisa (`schedule` lo da por hecho).
 
 ## Decisiones
 

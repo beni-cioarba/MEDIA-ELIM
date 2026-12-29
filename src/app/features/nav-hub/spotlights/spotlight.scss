@@ -47,25 +47,49 @@
 .week {
   @extend %surface;
 
+  /* Una fila por día —el día a la izquierda; la hora y, debajo, el culto— y
+     desde `lg` una columna por día. Nunca una rejilla que salte de línea:
+     según cuántos cultos haya, la última fila quedaba con un hueco. */
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.75rem), 1fr));
+  grid-template-columns: max-content minmax(0, 1fr);
   margin: 0;
   padding: 0;
   overflow: hidden;
   list-style: none;
+
+  @include from('lg') {
+    grid-template-columns: none;
+    grid-auto-columns: minmax(0, 1fr);
+    grid-auto-flow: column;
+  }
 }
 
 .day {
-  display: flex;
-  flex-direction: column;
-  gap: 0.1rem;
-  padding: 0.8rem 0.95rem;
-  /* Filetes entre celdas sin dobles bordes: cada celda pinta el derecho y el
-     inferior por fuera, y el `overflow: hidden` de la lista recorta los que
-     caen sobre el borde exterior. */
-  box-shadow:
-    1px 0 0 var(--c-hairline),
-    0 1px 0 var(--c-hairline);
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
+  align-items: baseline;
+  gap: 0.05rem 1.25rem;
+  padding: 0.6rem 0.95rem;
+
+  /* Filete sólo entre días. */
+  & + & {
+    border-top: 1px solid var(--c-hairline);
+  }
+
+  @include from('lg') {
+    display: flex;
+    flex-direction: column;
+    grid-column: auto;
+    align-items: stretch;
+    gap: 0.1rem;
+    padding: 0.8rem 0.95rem;
+
+    & + & {
+      border-top: 0;
+      border-left: 1px solid var(--c-hairline);
+    }
+  }
 }
 
 .day__when {
@@ -87,6 +111,7 @@
   font-size: 0.8125rem;
   line-height: 1.35;
   color: var(--c-text);
+  grid-column: 2;
 }
 
 .day.is-today {

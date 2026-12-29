@@ -103,7 +103,7 @@ interface BoardCard {
    *  · `photo` — una foto de la vida de la iglesia (anuncios, eventos).
    *  · `data`  — el tono de la tarjeta con trama y **la agenda de la semana
    *    comprimida**. Se usa cuando el contenido de la sección ES una agenda:
-   *    una foto de archivo no explica qué se estudia el miércoles, y el dato
+   *    una foto de archivo no explica qué culto hay el jueves, y el dato
    *    bien puesto informa más que cualquier imagen de relleno.
    */
   readonly cover: 'photo' | 'data' | 'poster';
@@ -123,7 +123,7 @@ interface BoardCard {
   /**
    * Segunda línea sobre la foto (18 px en la referencia): la descripción del
    * elemento. Es la que convierte un título suelto en información —«Seară de
-   * tineret» no dice nada; «Studiu biblic pentru tineri, sala mare» sí—.
+   * tineret» no dice nada; «Cu trupa de laudă, în sala mare» sí—.
    */
   readonly description: string;
   /**

@@ -613,7 +613,7 @@
   // -------------------------------------------------------------------
   .stage.is-fullscreen {
     // La semana entera en una diapositiva, una fila por día a su altura
-    // natural (nunca se aplastan ni se recortan): 6 filas × ~8u + huecos
+    // natural (nunca se aplastan ni se recortan): hasta 6 filas × ~8u + huecos
     // caben bajo el rótulo con la escala de cartel (día y hora en `lead`,
     // título en `body`). Un título largo parte en dos líneas y sigue cabiendo.
     .weekly__list {
@@ -822,7 +822,7 @@
       padding-inline: var(--pj-sp-1);
     }
 
-    // Programa semanal: una fila por día que se reparten el alto (6 × ~12u)
+    // Programa semanal: una fila por día que se reparten el alto (5 × ~14u)
     // en una **subrejilla** DÍA | hora | título: la columna del día mide lo
     // que su nombre más largo («Duminică»), así nunca pisa la hora. A su
     // altura natural las filas ocupaban la mitad de arriba del lienzo.

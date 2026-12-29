@@ -54,14 +54,15 @@
 - **Categoría**: Iglesia pentecostal · **Web**: `https://elimarganda.com/`
 - **Dirección**: Av. de Madrid, 30, 28500 Arganda del Rey
 - **Teléfono**: +34 678 66 89 77
-- **Horario**: lun–vie 20:30 · dom 10:00 y 18:00 (`weekly.content.ts`). La hora
+- **Horario**: lun, mar, jue y vie 20:30 · dom 10:00 y 18:00 (`weekly.content.ts`;
+  sin culto el miércoles desde el 29/12/2026). La hora
   de cierre la pone la iglesia.
 - **Descripción** (máx. 750 caracteres):
 
   > Iglesia cristiana pentecostal rumana en Arganda del Rey. Somos una familia
   > que adora, sirve y crece junta, y toda persona es bienvenida. Nos reunimos
-  > los domingos a las 10:00 y a las 18:00, y de lunes a viernes a las 20:30:
-  > oración, estudio bíblico y encuentro de jóvenes los viernes. Los cultos son
+  > los domingos a las 10:00 y a las 18:00, y los lunes, martes, jueves y viernes
+  > a las 20:30: oración, enseñanza y encuentro de jóvenes los viernes. Los cultos son
   > en rumano, con traducción en directo al español, y se retransmiten por YouTube. En la web tienes el
   > programa, los anuncios, cómo llegar y una página de bienvenida si nos visitas
   > por primera vez.

@@ -104,8 +104,6 @@ export const GUEST_STEPS: readonly { readonly id: string; readonly icon: IconNam
 export const GUEST_TITLE_GLOSS_ES: Readonly<Record<string, string>> = {
   'Rugăciune și stăruință după Duhul Sfânt': 'Oración y búsqueda del Espíritu Santo',
   Rugăciune: 'Oración',
-  Învățătură: 'Enseñanza',
-  'Studiu biblic': 'Estudio bíblico',
   'Rugăciune și învățătură': 'Oración y enseñanza',
   'Seară de tineret': 'Noche de jóvenes',
   'Închinare și învățătură': 'Adoración y enseñanza',

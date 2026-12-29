@@ -381,6 +381,17 @@ Un álbum que hoy tiene una sola edición se convierte igual: se le añade
 Edita `weeklyProgram`. `day` usa la convención de `Date.getDay()`
 (0 = domingo). `ScheduleService` rota la lista para que hoy salga primero.
 
+**Quitar o añadir un culto** es borrar o escribir su entrada. Salen solos la
+semana (el día sin culto queda como «Fără serviciu»), el próximo culto, el menú,
+la proyección, el calendario de suscripción, la cifra «Servicii pe săptămână»
+(`church.config.ts → stats`) y los días de la respuesta «Când vă adunați?». A mano:
+
+1. `npm run pwa:install`: la lámina de instalación pinta el horario (un test lo
+   exige). Subir sólo las `program*`: las demás cambian por ruido de imagen.
+2. Lo que se dice con palabras: `faq.items.schedule`, la descripción de
+   `/media/program` en `{ro,es}.json` y `81-google.md` (ficha de Google).
+3. La glosa de `guests.config.ts` y las `repetiții`, si dependían de ese culto.
+
 **Excepciones mensuales** (`monthly`, 01/11/2026): el primer domingo de cada
 mes, a las 10:00 es **Cina Domnului** y a las 18:00 **Seară de tineret**:
 

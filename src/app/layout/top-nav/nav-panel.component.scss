@@ -424,7 +424,7 @@
   gap: 0.05rem;
   min-width: 0;
   // Filete separador a la izquierda en vez de bordes completos: marca la
-  // columna sin dibujar seis cajas. El primero no lo lleva porque la columna
+  // columna sin dibujar una caja por día. El primero no lo lleva porque la columna
   // ya empieza donde empieza el destacado.
   padding-inline-start: var(--sp-3);
   border-inline-start: 1px solid var(--c-hairline);
@@ -714,7 +714,7 @@
  *
  * El umbral **está medido, no elegido**: la columna de enlaces mide 374 px
  * fijos, así que a 1100 px al destacado le quedaban 617 y las miniaturas
- * caían a 106×60 px —un sello— mientras los seis días de la semana se
+ * caían a 106×60 px —un sello— mientras los días de la semana se
  * apretaban en columnas de 87 px. A 1280 el destacado recupera 761 px y a
  * 1512 llega a 969, que es donde las dos zonas se sostienen.
  *

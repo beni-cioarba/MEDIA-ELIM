@@ -108,7 +108,7 @@
       },
       "schedule": {
         "q": "¿Cuándo os reunís?",
-        "a": "Los domingos, a las {{sunday}}. De lunes a viernes, a las {{week}}: oración, estudio bíblico y, los viernes, la noche de jóvenes.",
+        "a": "Los domingos, a las {{sunday}}. Entre semana ({{weekdays}}), a las {{week}}: oración, enseñanza y, los viernes, la noche de jóvenes.",
         "k": "horario horas programa cultos reuniones días"
       },
       "directions": {

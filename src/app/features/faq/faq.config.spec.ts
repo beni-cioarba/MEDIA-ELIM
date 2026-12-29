@@ -5,6 +5,7 @@ import { APP_ROUTES } from '../../app.routes';
 import es from '../../../assets/i18n/faq.es.json';
 import ro from '../../../assets/i18n/faq.ro.json';
 import { splitColumns } from './faq.view';
+import { weekdayNames, weekdayServices } from './public/faq-params.service';
 
 type Pack = { readonly faq: Record<string, unknown> };
 
@@ -59,10 +60,16 @@ describe('Preguntas frecuentes · datos', () => {
     for (const id of [...HOME_FAQ, ...GUEST_FAQ]) expect(FAQ_INDEX.has(id), id).toBe(true);
   });
 
-  it('«de lunes a viernes, a las…»: los cinco días siguen teniendo la misma hora', () => {
-    const times = [1, 2, 3, 4, 5].map((day) => DEFAULT_CHURCH_CONFIG.weeklyProgram.find((p) => p.day === day)?.time);
+  it('«lunes, martes… a las…»: los cultos de entre semana siguen teniendo la misma hora', () => {
+    const times = weekdayServices(DEFAULT_CHURCH_CONFIG.weeklyProgram).map((p) => p.time);
     expect(new Set(times).size).toBe(1);
     expect(times[0]).toBeTruthy();
+  });
+
+  it('los días de entre semana salen del programa, en orden y en cada idioma', () => {
+    const program = ([4, 0, 1, 2] as const).map((day) => ({ ...DEFAULT_CHURCH_CONFIG.weeklyProgram[0], day }));
+    expect(weekdayNames(program, 'ro')).toBe('luni, marți și joi');
+    expect(weekdayNames(program, 'es')).toBe('lunes, martes y jueves');
   });
 });
 

@@ -58,7 +58,7 @@ en una ficha:
 ## Dos tipos de portada
 
 La referencia vende apps y siempre tiene una imagen que vale. Aquí no: una foto
-de la congregación no explica qué se estudia el miércoles. De ahí la segunda
+de la congregación no explica qué culto hay el jueves. De ahí la segunda
 variante, que es la única desviación de fondo respecto a la referencia.
 
 | Portada | Cuándo | Qué lleva |

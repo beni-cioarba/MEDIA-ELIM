@@ -108,7 +108,7 @@
       },
       "schedule": {
         "q": "Când vă adunați?",
-        "a": "Duminica, la {{sunday}}. De luni până vineri, la {{week}}: rugăciune, studiu biblic și, vineri, seara de tineret.",
+        "a": "Duminica, la {{sunday}}. În cursul săptămânii ({{weekdays}}), la {{week}}: rugăciune, învățătură și, vineri, seara de tineret.",
         "k": "orar ore program servicii slujbe culte zile"
       },
       "directions": {

@@ -56,16 +56,16 @@ describe('guests.view', () => {
   });
 
   describe('glossTitle', () => {
-    const glossary = { Învățătură: 'Enseñanza', 'Studiu biblic': 'Estudio bíblico', Rugăciune: 'Oración' };
+    const glossary = { 'Cina Domnului': 'Santa Cena', 'Seară de tineret': 'Noche de jóvenes', Rugăciune: 'Oración' };
 
     it('traduce un título y uno compuesto por partes', () => {
       expect(glossTitle('Rugăciune', glossary)).toBe('Oración');
-      expect(glossTitle('Învățătură · Studiu biblic', glossary)).toBe('Enseñanza · Estudio bíblico');
+      expect(glossTitle('Cina Domnului · Seară de tineret', glossary)).toBe('Santa Cena · Noche de jóvenes');
     });
 
     it('sin entrada (o a medias) no traduce nada', () => {
-      expect(glossTitle('Seară de tineret', glossary)).toBeNull();
-      expect(glossTitle('Învățătură · Ceva nou', glossary)).toBeNull();
+      expect(glossTitle('Închinare și învățătură', glossary)).toBeNull();
+      expect(glossTitle('Cina Domnului · Ceva nou', glossary)).toBeNull();
     });
   });
 

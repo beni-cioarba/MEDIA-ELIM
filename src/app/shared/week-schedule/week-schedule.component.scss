@@ -375,7 +375,7 @@
     }
 
     &.is-empty {
-      background: repeating-linear-gradient(-45deg, transparent 0 8px, var(--c-veil) 8px 9px);
+      background-image: repeating-linear-gradient(-45deg, transparent 0 8px, var(--c-veil) 8px 9px);
     }
   }
 

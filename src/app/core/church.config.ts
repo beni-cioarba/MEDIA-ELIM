@@ -355,6 +355,12 @@ export interface HeroSlide {
   readonly focus?: ImageFocus;
 }
 
+/**
+ * Cultos por semana: uno por hora del programa («10:00 & 18:00» son dos). Se
+ * cuentan para que la cifra no se quede atrás cuando cambia el horario.
+ */
+const WEEKLY_SERVICES = WEEKLY_PROGRAM.flatMap(({ time }) => time.match(/\d{1,2}:\d{2}/g) ?? []).length;
+
 /** Cifra destacada de la sección «quiénes somos». */
 export interface ChurchStat {
   readonly id: string;
@@ -672,7 +678,7 @@ export const DEFAULT_CHURCH_CONFIG: ChurchConfig = {
   // Cifras de la sección "quiénes somos". Son datos, no textos: las
   // etiquetas viven en `about.stats.*` de los ficheros i18n.
   stats: [
-    { id: 'services', i18nKey: 'services', value: '7', icon: 'calendar' },
+    { id: 'services', i18nKey: 'services', value: String(WEEKLY_SERVICES), icon: 'calendar' },
     { id: 'departments', i18nKey: 'departments', value: '8', icon: 'users' },
   ],
 

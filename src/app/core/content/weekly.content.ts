@@ -31,14 +31,6 @@ export const WEEKLY_PROGRAM: readonly WeeklyProgram[] = [
     description: '',
   },
   {
-    id: 'miercuri',
-    day: 3,
-    dayLabel: 'Miercuri',
-    time: '20:30',
-    title: 'Învățătură · Studiu biblic',
-    description: '',
-  },
-  {
     id: 'joi',
     day: 4,
     dayLabel: 'Joi',

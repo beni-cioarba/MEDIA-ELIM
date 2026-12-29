@@ -323,7 +323,7 @@ app-weekly-block {
 
   // Sin culto: rayado tenue, se lee «libre» sin texto que grite.
   &.is-empty {
-    background: repeating-linear-gradient(
+    background-image: repeating-linear-gradient(
       -45deg,
       transparent 0 8px,
       var(--c-veil) 8px 9px

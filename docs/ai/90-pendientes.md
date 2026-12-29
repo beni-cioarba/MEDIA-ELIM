@@ -98,6 +98,9 @@ Tableros propios de un área (no se duplican aquí): **Predici** →
 
 ## Cerrados
 
+- 29/12/2026 · Retirado del programa el culto de los miércoles (decisión de la
+  iglesia). Qué se actualiza solo y qué a mano: `20-content-i18n.md` § Cambiar el
+  programa semanal.
 - 28/12/2026 · Auditoría y repaso de la interfaz: lo aplicado está en
   `85-plan-maestro-2027.md` § Hecho en esta revisión (incluye el fallo que
   habría parado las publicaciones desde el 01/01/2027).

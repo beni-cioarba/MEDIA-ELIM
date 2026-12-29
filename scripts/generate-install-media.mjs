@@ -58,8 +58,9 @@ const svg = (name, extra = '') =>
 // ---------------------------------------------------------------------
 const ART = {
   welcome: () => `<img class="icon" src="${url('src/assets/pwa/icon-any-512.png')}" alt="">`,
+  // `--days`: cuántas filas se reparten la hoja (el domingo va aparte).
   program: (plate, lang, weekly) => `
-    <div class="sheet"><div class="sheet__rings"><i></i><i></i></div>
+    <div class="sheet" style="--days:${programRows(weekly, lang).filter((row) => !row.time.includes('·')).length}"><div class="sheet__rings"><i></i><i></i></div>
       ${programRows(weekly, lang)
         .map((row) => `<div class="row${row.time.includes('·') ? ' row--main' : ''}"><b>${row.day}</b><span>${row.time}</span></div>`)
         .join('')}
@@ -128,16 +129,19 @@ h1 span{display:block}
 .narrow .sheet{margin-top:-6px}
 .sheet__rings{position:absolute;top:-34px;left:0;right:0;display:flex;justify-content:space-between;padding:0 190px}
 .sheet__rings i{width:34px;height:92px;border-radius:17px;background:#1a365d}
-.row{display:flex;justify-content:space-between;align-items:baseline;gap:40px;padding:27px 20px;font-size:60px;line-height:1;border-bottom:3px solid #eef1f6;font-variant-numeric:tabular-nums}
+/* La hoja mide siempre lo mismo: con menos días, filas más altas. */
+.sheet{--rows-height:585px}
+.wide .sheet{--rows-height:475px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:40px;height:calc(var(--rows-height) / var(--days));padding:0 20px;font-size:60px;line-height:1;border-bottom:3px solid #eef1f6;font-variant-numeric:tabular-nums}
 .row:last-child{border:0}
 .row b{font-weight:700}
 .row span{font-weight:600;color:#4a5568}
-.row--main{margin-top:18px;border:0;border-radius:32px;background:#1a365d;color:#fff;padding:36px 40px}
+.row--main{align-items:baseline;height:auto;margin-top:18px;border:0;border-radius:32px;background:#1a365d;color:#fff;padding:36px 40px}
 .row--main b{font-size:56px}
 .row--main{gap:20px}
 .row--main span{color:#e3c766;font-weight:800;white-space:nowrap;font-size:50px}
 .wide .sheet{width:760px;padding:40px 46px 46px}
-.wide .row{font-size:52px;padding:20px 18px}
+.wide .row{font-size:52px;padding:0 18px}
 .wide .row--main{padding:28px 28px}
 .wide .row--main span{font-size:46px}
 .wide .row--main b{font-size:50px}

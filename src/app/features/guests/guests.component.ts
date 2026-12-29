@@ -309,7 +309,7 @@ export class GuestsComponent {
    * Qué culto se guarda en el calendario: el **domingo**, que es al que se
    * invita a quien viene por primera vez. Si lo próximo ya es un domingo
    * (hoy a las 18:00, por ejemplo), esa sesión; si no, la primera hora del
-   * domingo que viene (10:00). Un miércoles de estudio bíblico no es la
+   * domingo que viene (10:00). Un martes de oración no es la
    * primera visita que se le propone a nadie.
    */
   protected readonly calendarTarget = computed<{ iso: string; time: string; title: string } | null>(() => {

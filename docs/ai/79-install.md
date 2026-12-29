@@ -73,6 +73,7 @@ directo) y tres horizontales.
 
 - **Se cambian los textos en `scripts/lib/install-media.mjs`** y se regenera. Si
   el horario del culto cambia, el test lo exige (la lámina del programa lo pinta).
+  Las filas se reparten el alto de la hoja: con más o menos días, mide lo mismo.
 - **Límites de Chrome** (documentación + `installable_data_fetcher.cc`; lo que
   no cumple se descarta **sin avisar**): 320–3840 px, proporción ≤ 2,3, la misma
   en todas las de un formato, ≤ 8 en total (el recuento mezcla `narrow` y
