@@ -1,0 +1,194 @@
+@use 'ds' as *;
+
+/* Buscador de familias. Por debajo de `xl` va encima del feed, con los
+   resultados en una tarjeta; desde `xl` vive en la columna del índice y los
+   resultados se leen como él: el mismo hilo a la izquierda y la misma letra. */
+
+:host {
+  display: block;
+}
+
+.find__field {
+  position: relative;
+}
+
+.find__icon {
+  position: absolute;
+  top: 50%;
+  left: var(--sp-3);
+  font-size: 1.1rem;
+  color: var(--c-muted);
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.find__input {
+  width: 100%;
+  height: 2.75rem;
+  padding: 0 2.75rem 0 2.35rem;
+  border: 1px solid var(--c-hairline-strong);
+  border-radius: var(--r-pill);
+  background: var(--c-surface);
+  // 16 px reales: por debajo, iOS amplía la página al enfocar.
+  font: 500 max(16px, 1rem) / 1.2 var(--font-sans);
+  color: var(--c-text);
+
+  &::placeholder {
+    color: var(--c-muted);
+    opacity: 1;
+  }
+
+  &::-webkit-search-cancel-button {
+    display: none;
+  }
+
+  @include focus-ring(0);
+}
+
+.find__clear {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  font-size: 1rem;
+  color: var(--c-primary);
+  transform: translateY(-50%);
+  cursor: pointer;
+
+  @include focus-ring(-6px);
+}
+
+.find__status {
+  margin: var(--sp-2) 0 0;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--c-muted);
+  overflow-wrap: anywhere;
+
+  &:empty {
+    margin: 0;
+  }
+}
+
+.find__hint {
+  margin: var(--sp-1) 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  color: var(--c-muted);
+}
+
+.find__list {
+  margin: var(--sp-2) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.find__hit {
+  display: grid;
+  gap: 0.15rem;
+  color: var(--c-text);
+  text-decoration: none;
+  transition: background var(--mo-fast) var(--ea-standard);
+
+  &:hover {
+    background: var(--c-veil);
+  }
+
+  @include focus-ring(-2px);
+}
+
+.find__name {
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+/* Lo que coincide, como en el buscador de la cabecera: subrayado dorado. */
+mark {
+  background: none;
+  color: var(--c-primary-deep);
+  text-decoration: underline 2px var(--c-gold);
+  text-underline-offset: 3px;
+}
+
+.find__week {
+  font-size: 0.8125rem;
+  color: var(--c-muted);
+}
+
+@include until('xl') {
+  :host {
+    max-width: 28rem;
+    margin-block-end: clamp(1.75rem, 4vw, 2.5rem);
+  }
+
+  .find__status,
+  .find__hint {
+    padding-inline-start: var(--sp-3);
+  }
+
+  .find__list {
+    overflow: hidden;
+    border: 1px solid var(--c-hairline);
+    border-radius: var(--r-md);
+    background: var(--c-surface);
+  }
+
+  li + li .find__hit {
+    border-block-start: 1px solid var(--c-hairline);
+  }
+
+  .find__hit {
+    padding: var(--sp-3) var(--sp-4);
+  }
+}
+
+@include from('xl') {
+  .find {
+    display: flex;
+    flex-direction: column;
+    /* El mismo tope que el índice: lo que no cabe se desplaza por dentro. */
+    max-height: calc(100svh - var(--nav-height) - var(--sp-8));
+  }
+
+  .find__field,
+  .find__status,
+  .find__hint {
+    flex: none;
+  }
+
+  .find__input {
+    height: 2.5rem;
+    /* En una tableta a lo ancho también se escribe con el dedo. */
+    @media (hover: hover) {
+      font-size: 0.875rem;
+    }
+  }
+
+  .find__list {
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    border-inline-start: 1px solid var(--c-hairline);
+  }
+
+  .find__hit {
+    padding: 0.4rem 0.5rem 0.4rem 0.85rem;
+  }
+
+  .find__name {
+    font-size: 0.8438rem;
+  }
+
+  .find__week {
+    font-size: 0.75rem;
+  }
+}

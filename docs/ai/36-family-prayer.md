@@ -134,6 +134,32 @@ saturar la página, y un índice como el de la confesión de fe.
 - Ancla de ficha `<id>-<domingo>` (`PrayerFamilyView.anchor`): la rotación
   repetirá familias y el `id` a secas se duplicaría en el feed.
 
+## Buscador de familias (30/12/2026)
+
+Pedido del usuario: con 17 semanas y 81 familias, el índice sólo enseña las de
+la semana en la que se está; no había forma de llegar a una sin saber cuándo le
+tocó. `family-finder/` (`app-family-finder`):
+
+- **Dónde**: desde `xl`, fijo encima del índice; con algo escrito, los
+  resultados ocupan el sitio del índice. Por debajo de `xl` (el índice es una
+  hoja del dock y no se ve), encima de «Familiile săptămânii». Es una sola
+  instancia: la coloca la rejilla (`.fp__side`). El índice baja lo que ocupa el
+  campo con `--doc-toc-offset` (`shared/doc-toc`, 0 por defecto).
+- **Qué busca** (`family-search.ts`, pura y con pruebas): apellido y nombre de
+  los padres, en cualquier orden, sin diacríticos, desde el principio de la
+  palabra; «ana maria» = «anamaria». Las erratas sólo si nadie coincide
+  («Georgeana» → «Georgiana»). Primero quien lo lleva de apellido; el resto, de
+  la semana más reciente a la más antigua. También las semanas previstas
+  («Programată»).
+- **Los hijos no se buscan** (son menores), y el buscador de la cabecera sigue
+  sin encontrar familias: `78-search.md` § Privacidad.
+- **No filtra el feed**: da una lista de enlaces. Al elegir una (clic, o Intro
+  para la primera) se vacía, salta a la ficha y le pasa el foco. El salto es el
+  mismo que el de los enlaces compartidos (`llevarA`: pinta la semana, abre las
+  previstas si hace falta y `asentar`).
+- **Sin resultados**: dice que quizá aún no le ha tocado. La rotación va por
+  orden alfabético, así que es lo más probable.
+
 ## Añadir una semana (receta)
 
 1. Fotos: una por familia, con el nombre de la familia como nombre de fichero.
@@ -422,6 +448,7 @@ convierte en rutas de Windows); por eso el `base href` se lee de la compilación
 | `features/family-prayer/family-collage/` | Resumen proyectado: filas de igual altura + lista (`even-rows-layout.ts`, función pura) |
 | `features/family-prayer/family-card/` | Ficha (web + proyección, hoja global) |
 | `features/family-prayer/family-link/` | Enlace discreto de cada ficha (copiar / compartir) |
+| `features/family-prayer/family-finder/` | Buscador de familias (sobre el índice; en el móvil, sobre el feed) |
 | `features/family-prayer/family-photo/` | Foto entera + fondo difuminado / monograma |
 | `features/family-prayer/family-prayer-teaser/` | Acceso desde `/anunturi` |
 | `features/stage/blocks/family-block/` | Bloque del escenario (resumen o ficha según la diapositiva) |

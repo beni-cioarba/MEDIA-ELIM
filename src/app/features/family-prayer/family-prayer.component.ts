@@ -29,6 +29,7 @@ import { PageSectionComponent } from '../../shared/page-section/page-section.com
 import { ShareButtonComponent } from '../../shared/share-button/share-button.component';
 import { IconComponent } from '../../shared/icon/icon.component';
 import { FamilyCardComponent } from './public/family-card/family-card.component';
+import { FamilyFinderComponent } from './family-finder/family-finder.component';
 import { FamilyLinkComponent } from './family-link/family-link.component';
 import { FamilyPdfComponent } from './family-pdf/family-pdf.component';
 import { FamilySummaryComponent } from './family-summary/family-summary.component';
@@ -68,7 +69,9 @@ const ANCLA_SEMANA = 'saptamana-';
  * ── Índice ────────────────────────────────────────────────────────────
  * El de la confesión de fe (`app-doc-toc`): columna fija a la derecha desde
  * `xl` y, por debajo, una hoja que se abre desde el dock. Una entrada por
- * semana y, bajo la semana en la que se está, sus familias.
+ * semana y, bajo la semana en la que se está, sus familias. Encima va el
+ * buscador de familias (`FamilyFinderComponent`): con las familias de las demás
+ * semanas plegadas, es la forma de llegar a una sin saber cuándo le tocó.
  */
 @Component({
   selector: 'app-family-prayer',
@@ -83,6 +86,7 @@ const ANCLA_SEMANA = 'saptamana-';
     DocTocComponent,
     NearViewportDirective,
     FamilyCardComponent,
+    FamilyFinderComponent,
     FamilyLinkComponent,
     FamilySummaryComponent,
     FamilyPdfComponent,
@@ -97,6 +101,7 @@ export class FamilyPrayerComponent {
 
   private readonly params = toSignal(this.route.paramMap);
   private readonly toc = viewChild(DocTocComponent);
+  private readonly destroyRef = inject(DestroyRef);
 
   /** Domingo pedido en la URL, o `null` para empezar por la semana en curso. */
   protected readonly requested = computed<string | null>(() => this.params()?.get('week') ?? null);
@@ -230,6 +235,22 @@ export class FamilyPrayerComponent {
     if (week) this.pintar(week);
   }
 
+  // ── Buscador de familias ───────────────────────────────────────────
+
+  protected readonly busqueda = signal('');
+
+  /** También las previstas: quien se busca quiere saber cuándo le toca. */
+  protected readonly semanasParaBuscar = computed(() => [...this.previstas(), ...this.weeks()]);
+
+  /**
+   * Se vacía al elegir: vuelve el índice, ya con la familia marcada, y en el
+   * móvil se recoge la lista, que está encima del destino y lo movería.
+   */
+  protected alElegirFamilia(ancla: string): void {
+    this.busqueda.set('');
+    this.llevarA(ancla, true);
+  }
+
   // ── Panel del teléfono (índice desde el dock) ───────────────────────
 
   protected readonly panelAbierto = signal(false);
@@ -331,8 +352,6 @@ export class FamilyPrayerComponent {
   }
 
   constructor() {
-    const destroyRef = inject(DestroyRef);
-
     /*
      * Por debajo de `xl` el índice no ocupa pantalla: un botón del dock abre
      * la hoja (mismo patrón que la confesión de fe). Sólo si hay más de una
@@ -351,7 +370,7 @@ export class FamilyPrayerComponent {
           run: () => this.alternarPanel(),
         },
       ]);
-      destroyRef.onDestroy(() => {
+      this.destroyRef.onDestroy(() => {
         dock.clear();
         body.classList.remove('has-doc-panel');
       });
@@ -366,23 +385,44 @@ export class FamilyPrayerComponent {
      */
     afterNextRender(() => {
       const destino = this.destinoDelEnlace();
-      if (!destino) return;
-      const week = this.weeks().find((w) => w.presentedOn === this.semanaDeAncla().get(destino));
-      if (week) this.pintar(week);
-      // Una macrotarea: llega después de que Angular pinte la semana.
-      setTimeout(() => {
-        const toc = this.toc();
-        // Las previstas no están en el índice: salto directo.
-        if (toc && !this.esAnclaPrevista(destino)) toc.irA(destino);
-        else document.getElementById(destino)?.scrollIntoView({ behavior: 'instant' });
-        this.asentar(destino, destroyRef);
-      });
+      if (destino) this.llevarA(destino);
     });
   }
 
   /**
-   * Mantiene el destino de un enlace de entrada en su sitio mientras la
-   * página termina de llegar.
+   * Salta a una semana o a una ficha que puede no estar pintada todavía: por
+   * el enlace de entrada o desde el buscador. `enfocar` pasa el foco a la
+   * ficha, para quien venía de un resultado que ya no está en la página.
+   */
+  private llevarA(destino: string, enfocar = false): void {
+    const prevista = this.esAnclaPrevista(destino);
+    const week = this.weeks().find((w) => w.presentedOn === this.semanaDeAncla().get(destino));
+    if (prevista) this.previstasAbiertas.set(true);
+    if (week) this.pintar(week);
+    // Una macrotarea: llega después de que Angular pinte la semana.
+    setTimeout(() => {
+      const toc = this.toc();
+      // Pudo abrirse antes y volver a cerrarse a mano: la señal no cambia.
+      const plegable = prevista && document.getElementById(destino)?.closest('details');
+      if (plegable) plegable.open = true;
+      // Las previstas no están en el índice: salto directo.
+      if (toc && !prevista) toc.irA(destino);
+      else document.getElementById(destino)?.scrollIntoView({ behavior: 'instant' });
+      if (enfocar) this.enfocar(destino);
+      this.asentar(destino);
+    });
+  }
+
+  private enfocar(destino: string): void {
+    const el = document.getElementById(destino);
+    if (!el) return;
+    el.tabIndex = -1;
+    el.focus({ preventScroll: true });
+  }
+
+  /**
+   * Mantiene el destino de un salto en su sitio mientras la página termina de
+   * llegar.
    *
    * En una carga en frío, después del salto aún llegan las fuentes y las
    * fotos, y las fichas se remaquetan (`fitPhotoColumn`): el destino acababa
@@ -390,7 +430,7 @@ export class FamilyPrayerComponent {
    * documento cambia de alto se vuelve a alinear, **salvo que el usuario ya
    * se haya movido**: entonces manda él.
    */
-  private asentar(destino: string, destroyRef: DestroyRef): void {
+  private asentar(destino: string): void {
     const el = document.getElementById(destino);
     if (!el) return;
     const alinear = () => el.scrollIntoView({ behavior: 'instant', block: 'start' });
@@ -407,7 +447,7 @@ export class FamilyPrayerComponent {
       addEventListener(evento, soltar, { passive: true, once: true });
     }
     ro.observe(document.documentElement);
-    destroyRef.onDestroy(soltar);
+    this.destroyRef.onDestroy(soltar);
   }
 
   private esAnclaPrevista(ancla: string): boolean {

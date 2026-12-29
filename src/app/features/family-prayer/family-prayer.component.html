@@ -20,20 +20,30 @@
     </div>
   } @else {
     <div class="fp" [class.fp--toc]="conIndice()">
-      <!-- El índice va antes del feed en el marcado (orden de tabulación:
-           índice → semanas), aunque la rejilla lo pinte a la derecha. -->
+      <!-- Buscador e índice van antes del feed en el marcado (orden de
+           tabulación: buscador → índice → semanas), aunque la rejilla los
+           pinte a la derecha. Por debajo de `xl` el buscador queda encima del
+           feed y el índice es la hoja del dock. -->
       @if (conIndice()) {
-        <app-doc-toc
-          class="fp__toc"
-          [entries]="tocEntries()"
-          [label]="'family_prayer.toc.label' | translate"
-          [compactLabel]="'family_prayer.toc.compact' | translate"
-          [topLabel]="'family_prayer.toc.top' | translate"
-          [compactHidden]="!panelAbierto()"
-          [instantJump]="true"
-          (select)="alElegirDelIndice($event)"
-          (activeChange)="alCambiarActivo($event)"
-        />
+        <div class="fp__side" [class.fp__side--finding]="busqueda().trim()">
+          <app-family-finder
+            class="fp__finder"
+            [weeks]="semanasParaBuscar()"
+            [(query)]="busqueda"
+            (pick)="alElegirFamilia($event)"
+          />
+          <app-doc-toc
+            class="fp__toc"
+            [entries]="tocEntries()"
+            [label]="'family_prayer.toc.label' | translate"
+            [compactLabel]="'family_prayer.toc.compact' | translate"
+            [topLabel]="'family_prayer.toc.top' | translate"
+            [compactHidden]="!panelAbierto()"
+            [instantJump]="true"
+            (select)="alElegirDelIndice($event)"
+            (activeChange)="alCambiarActivo($event)"
+          />
+        </div>
       }
 
       <!-- El feed: todas las semanas desde el principio; el contenido de cada

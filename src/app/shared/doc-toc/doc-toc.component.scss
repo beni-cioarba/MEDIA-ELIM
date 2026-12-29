@@ -175,10 +175,12 @@
   position: sticky;
   // `relative` lo aporta ya `sticky`: el difuminado del final se posiciona
   // contra esta caja.
-  top: calc(var(--nav-height) + var(--sp-4));
+  // `--doc-toc-offset` lo pone la página que lleva algo fijo encima del índice
+  // (el buscador de familias): baja y se acorta lo que ocupe.
+  top: calc(var(--nav-height) + var(--sp-4) + var(--doc-toc-offset, 0rem));
   display: flex;
   flex-direction: column;
-  max-height: calc(100svh - var(--nav-height) - var(--sp-8));
+  max-height: calc(100svh - var(--nav-height) - var(--sp-8) - var(--doc-toc-offset, 0rem));
 }
 
 /*

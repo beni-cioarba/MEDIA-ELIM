@@ -382,6 +382,16 @@
     "ago_other": "Hace {{n}} semanas",
     "loading": "Cargando las familias de esta semana…",
     "feed_end": "Aquí empezó la oración por las familias · {{date}}",
+    "find": {
+      "label": "Buscar una familia",
+      "placeholder": "Buscar una familia…",
+      "clear": "Borrar la búsqueda",
+      "results_one": "1 familia encontrada",
+      "results_few": "{{n}} familias encontradas",
+      "results_other": "{{n}} familias encontradas",
+      "empty": "Ninguna familia con «{{query}}»",
+      "empty_hint": "Busca por el apellido o por el nombre de los padres. Si no aparece, quizá aún no le ha tocado: cada semana se añaden familias nuevas."
+    },
     "toc": {
       "label": "Semanas de oración",
       "compact": "Semana",

@@ -23,7 +23,7 @@
   align-items: start;
 }
 
-.fp__toc {
+.fp__side {
   grid-column: 2;
   grid-row: 1;
   /* Fuera del anclaje de scroll: va antes del feed en el DOM y está siempre
@@ -34,6 +34,30 @@
   /* La columna se estira al alto del feed: así el `sticky` del índice tiene
      recorrido de arriba abajo de la página. */
   align-self: stretch;
+}
+
+/* Buscador e índice, los dos fijos: el índice se apoya bajo el campo. Con algo
+   escrito, los resultados ocupan el sitio del índice. */
+@include from('xl') {
+  .fp__side {
+    --doc-toc-offset: 3.75rem;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .fp__finder {
+    position: sticky;
+    top: calc(var(--nav-height) + var(--sp-4));
+    min-height: var(--doc-toc-offset);
+  }
+
+  .fp__toc {
+    flex: 1;
+  }
+
+  .fp__side--finding .fp__toc {
+    display: none;
+  }
 }
 
 .fp__feed {

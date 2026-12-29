@@ -1,0 +1,62 @@
+<div class="find" role="search">
+  <div class="find__field">
+    <label class="u-sr-only" for="family-find">{{ 'family_prayer.find.label' | translate }}</label>
+    <app-icon class="find__icon" name="search" />
+    <input
+      #field
+      id="family-find"
+      class="find__input"
+      type="search"
+      enterkeyhint="go"
+      autocomplete="off"
+      autocapitalize="off"
+      spellcheck="false"
+      [value]="query()"
+      [placeholder]="'family_prayer.find.placeholder' | translate"
+      (input)="onInput($event)"
+      (keydown.enter)="onEnter($event)"
+      (keydown.escape)="query.set('')"
+    />
+    @if (query()) {
+      <button type="button" class="find__clear" [attr.aria-label]="'family_prayer.find.clear' | translate" (click)="clear()">
+        <app-icon name="close" />
+      </button>
+    }
+  </div>
+
+  <!-- Siempre en el documento: si apareciera con el resultado, el lector de
+       pantalla no lo anunciaría. -->
+  <p class="find__status" role="status">
+    @if (searching()) {
+      @if (hits().length > 0) {
+        {{ 'family_prayer.find.results' | plural: hits().length | translate: { n: hits().length } }}
+      } @else {
+        {{ 'family_prayer.find.empty' | translate: { query: query().trim() } }}
+      }
+    }
+  </p>
+
+  @if (searching()) {
+    @if (hits().length > 0) {
+      <ul class="find__list">
+        @for (hit of hits(); track hit.family.anchor) {
+          <li>
+            <a class="find__hit" [attr.href]="href(hit.family.anchor)" (click)="onPick($event, hit.family.anchor)">
+              <span class="find__name"
+                >@for (part of hit.name; track $index) {@if (part.hit) {<mark>{{ part.text }}</mark>} @else {{{ part.text }}}}</span
+              >
+              <span class="find__week">
+                @if (hit.week.status === 'upcoming') {
+                  {{ 'family_prayer.upcoming_chip' | translate }} ·
+                }
+                {{ prayer.formatShortRange(hit.week) }}
+              </span>
+            </a>
+          </li>
+        }
+      </ul>
+    } @else {
+      <p class="find__hint">{{ 'family_prayer.find.empty_hint' | translate }}</p>
+    }
+  }
+</div>

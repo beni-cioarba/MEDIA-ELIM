@@ -382,6 +382,16 @@
     "ago_other": "Acum {{n}} de săptămâni",
     "loading": "Se încarcă familiile acestei săptămâni…",
     "feed_end": "Aici a început rugăciunea pentru familii · {{date}}",
+    "find": {
+      "label": "Caută o familie",
+      "placeholder": "Caută o familie…",
+      "clear": "Șterge căutarea",
+      "results_one": "O familie găsită",
+      "results_few": "{{n}} familii găsite",
+      "results_other": "{{n}} de familii găsite",
+      "empty": "Nicio familie pentru „{{query}}”",
+      "empty_hint": "Caută după numele de familie sau după prenumele părinților. Dacă nu apare, poate încă nu i-a venit rândul: în fiecare săptămână se adaugă familii noi."
+    },
     "toc": {
       "label": "Săptămânile de rugăciune",
       "compact": "Săptămâna",

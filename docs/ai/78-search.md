@@ -74,7 +74,7 @@ desde dentro. Lo que **no** se indexa son las personas:
 | Contenido | Qué se encuentra | Qué no |
 | --- | --- | --- |
 | Botezuri | La página y cada botez por fecha (y quién predicó) | **Candidatos**: ni nombre, ni padres, ni testimonio. Edad y procedencia, **nunca** |
-| Rugăciune pentru familii | La página | Familias, hijos, motivos |
+| Rugăciune pentru familii | La página (dentro tiene su propio buscador, por apellido y nombre de los padres: `36-family-prayer.md`) | Familias, hijos, motivos |
 | Cauze de rugăciune | La página y las causas por intención | Nombres y la causa «Vindecare» (salud, RGPD art. 9) |
 | Anunțuri | Los vigentes: título, texto, programa | Listas de personas (`kind: 'people'`) |
 | Talantul | Fases, categorías, materiales | Personas de contacto y teléfonos |

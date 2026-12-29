@@ -55,6 +55,9 @@ app-family-card {
   border-radius: var(--r-lg);
   background: var(--c-surface);
   box-shadow: var(--e-1);
+
+  // Recibe el foco al llegar desde el buscador de familias.
+  @include focus-ring(0);
 }
 
 // El marco toma la proporción de la foto (`--frame`, acotada a 9:16 – 2:1 o
