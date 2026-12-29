@@ -63,6 +63,12 @@ export class ServiceCountdownService {
     const now = this.clock.now();
     const midnight = new Date(now);
     midnight.setHours(0, 0, 0, 0);
+    /**
+     * Instante de una hora de hoy. Con `setHours` y no sumando minutos a la
+     * medianoche: los domingos del cambio de hora el día tiene 23 o 25 horas y
+     * la suma se iba una hora.
+     */
+    const instantOf = (minutes: number): number => new Date(midnight).setHours(0, minutes);
     const starts = this.schedule.todayStarts();
 
     /**
@@ -75,11 +81,11 @@ export class ServiceCountdownService {
       const previous = starts.filter((start) => start < minutes).at(-1);
       return previous === undefined
         ? midnight.getTime()
-        : Math.min(at, midnight.getTime() + previous * 60_000 + SERVICE_DURATION_MS);
+        : Math.min(at, instantOf(previous) + SERVICE_DURATION_MS);
     };
 
     const make = (minutes: number, source: CountdownTarget['source']): CountdownTarget => {
-      const at = midnight.getTime() + minutes * 60_000;
+      const at = instantOf(minutes);
       return { at, time: toHHMM(minutes), source, showFrom: showFromFor(at, minutes) };
     };
 
@@ -91,7 +97,7 @@ export class ServiceCountdownService {
     }
 
     // El primer comienzo que aún no ha pasado (con el minuto de «acum»).
-    const next = starts.find((minutes) => midnight.getTime() + minutes * 60_000 + COUNTDOWN_AFTER_MS > now);
+    const next = starts.find((minutes) => instantOf(minutes) + COUNTDOWN_AFTER_MS > now);
     return next === undefined ? null : make(next, 'schedule');
   });
 }

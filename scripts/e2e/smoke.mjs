@@ -75,8 +75,13 @@ const PAGE_MS = 45_000;
 const PROJECTION_MS = 60_000;
 /** Arrancar o cerrar un navegador. */
 const BROWSER_MS = 20_000;
-/** Presupuesto de toda la prueba: agotado, no se empiezan más páginas. */
-const BUDGET_MS = 180_000;
+/**
+ * Presupuesto de toda la prueba: agotado, no se empiezan más páginas y lo que
+ * quede se avisa, sin impedir publicar. En GitHub tarda ~135 s con 93 páginas
+ * (29/12/2026) y cada predicación añade una. El paso de `deploy.yml` tiene que
+ * admitir más que `HARD_MS`.
+ */
+const BUDGET_MS = 300_000;
 /** Guardián: el proceso termina aquí aunque todo lo demás falle. */
 const HARD_MS = BUDGET_MS + 60_000;
 /** Intentos por tarea ante un **bloqueo** (los fallos de auditoría no se repiten). */
@@ -92,6 +97,9 @@ const OPERATOR_PATHS = ROBOTS_DISALLOW;
 // Avisos que la propia app escribe en consola al no haber internet en la prueba
 // (son de la app, no del navegador: no traen la dirección del recurso).
 const OFFLINE_NOTICES = [/^\[elim:youtube\]/];
+
+/** Fichas de predicación: misma plantilla, una más por mensaje. Van al final. */
+const SERMON_PAGE = /^\/predici\/\d{4}-/;
 
 // Colecciones de URL con datos (ver `sample`).
 const DATA_COLLECTIONS = ['/anunturi/', '/conducere/', '/botezuri/', '/rugaciune-pentru-familii/', '/impreuna/ziua/'];
@@ -126,11 +134,16 @@ console.log(`Prueba de humo: ${pages.length} páginas × ${VIEWPORTS.length} anc
 const links = new Set();
 const tasks = VIEWPORTS.flatMap((viewport) =>
   pages.map((path) => ({
+    path,
     where: `${path} [${viewport.name}]`,
     ms: PAGE_MS,
     run: (browser, progress) => checkPage(browser, path, viewport, progress),
   })),
 );
+// Si se acaba el tiempo, que se queden fuera las predicaciones más antiguas (no
+// cambian) y no el programa en el teléfono: antes iba todo el escritorio delante.
+const isSermon = (task) => SERMON_PAGE.test(task.path);
+tasks.sort((a, b) => isSermon(a) - isSermon(b) || (isSermon(a) ? b.path.localeCompare(a.path) : 0));
 // La proyección va la primera: es la tarea más larga y así no alarga el final.
 if (!args.only) tasks.unshift({ where: '/media/ecran [proyección]', ms: PROJECTION_MS, run: checkProjection });
 

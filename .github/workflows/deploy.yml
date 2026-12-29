@@ -62,6 +62,9 @@ jobs:
       # unitarios** (`ng test`, 177 a 16/11/2026). Si algo falla, no se publica.
       - name: Checks (i18n, projection sizes, script tests, unit tests)
         timeout-minutes: 4
+        env:
+          # La hora de la iglesia: en UTC no hay cambio de hora que probar.
+          TZ: Europe/Madrid
         run: npm run check
 
       # Proiectul Împreună: refresca la instantánea de vídeos del día desde la
@@ -144,7 +147,7 @@ jobs:
       # pinta, consola, claves sin traducir), todos los enlaces internos y
       # la proyección a 1080p. Si falla, no se publica. scripts/e2e/smoke.mjs.
       - name: Smoke test (pages, links, projection)
-        timeout-minutes: 5
+        timeout-minutes: 7
         env:
           PDF_BROWSER: chrome
         run: npm run e2e -- --dist dist/iglesia-redes/browser

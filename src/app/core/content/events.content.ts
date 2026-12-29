@@ -218,6 +218,30 @@ export const UPCOMING_EVENTS: readonly UpcomingEvent[] = [
     worshipLead: '',
   },
   {
+    // Fin de año y Año Nuevo: otra hora y otro culto. El viernes 1 no hay
+    // seară de tineret.
+    id: 'ajun_an_nou_2026_12_31',
+    date: '2026-12-31',
+    time: '19:00',
+    replacesProgram: true,
+    title: 'Ajunul Anului Nou',
+    description: 'Slujbă în ultima seară a anului',
+    verse: '',
+    preacher: 'Comitetul bisericii',
+    worshipLead: '',
+  },
+  {
+    id: 'anul_nou_2027_01_01',
+    date: '2027-01-01',
+    time: '18:00',
+    replacesProgram: true,
+    title: 'Anul Nou',
+    description: 'Slujbă de Anul Nou',
+    verse: '',
+    preacher: 'Virgil Popovici (Emanuel, Arganda del Rey)',
+    worshipLead: '',
+  },
+  {
     id: 'aniversare_25_2026_10_18',
     poster: 'assets/posters/aniversare-25-ani-2026.webp',
     date: '2026-10-18',

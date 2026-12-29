@@ -47,7 +47,7 @@ web: **no hace falta reescribir nada**. Lo que sigue son refuerzos.
 | --- | --- | --- | --- | --- |
 | P-33 · P-34 · P-35 | Plan de Citirea Bibliei (terminó el 26/12), edición 2027 de Împreună (la actual acaba el 31/12) y horario del 31/12 y el 01/01 | Comprobado | Datos de la iglesia. Antes de importar el plan bíblico, P-48 | Datos |
 | P-48 | El importador del plan bíblico no avisa si falta un día en el Excel: las lecturas siguientes se corren de fecha (`import-bible-plan.py:98-112`) | Comprobado | Exigir días consecutivos y siete por semana; decir la fila que falla | S |
-| P-49 | **El 28/03/2027 (cambio de hora) la cuenta atrás de la proyección va una hora mal**; igual el 31/10. Suma minutos desde medianoche y ese día no tiene 24 h (`service-countdown.service.ts:78,82,94`) | Comprobado | Fijar la hora con `setHours`, como ya hace la web, y pruebas con esos dos domingos | S |
+| P-49 ✅ 29/12/2026 | **El 28/03/2027 (cambio de hora) la cuenta atrás de la proyección va una hora mal**; igual el 31/10. Suma minutos desde medianoche y ese día no tiene 24 h (`service-countdown.service.ts:78,82,94`) | Comprobado | Fijar la hora con `setHours`, como ya hace la web, y pruebas con esos dos domingos | S |
 
 ## Fase 2 · Proyección: que un domingo no dependa de la suerte
 
@@ -126,5 +126,5 @@ No están pedidas. Si alguna gusta, pasa a `90-pendientes.md`.
 
 1. Esta semana: datos de fin de año (P-33, P-34, P-35), P-48 y P-55.
 2. Enero: P-50, P-52, P-53 y P-51, uno por domingo.
-3. Febrero: P-49 (tope: 28/03), P-56, P-57 y P-58.
+3. Febrero: P-56, P-57 y P-58.
 4. Después: fase 4 y, con el visto bueno, P-54.

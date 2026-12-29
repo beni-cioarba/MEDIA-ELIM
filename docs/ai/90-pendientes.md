@@ -50,9 +50,8 @@ Estados: `·` pendiente · `…` en curso · `⛔` bloqueado (espera a alguien) 
 | P-14 | Errores y analítica | Secreto `SENTRY_AUTH_TOKEN` en GitHub (sin él, errores minificados); activar *Prevent Storing of IP Addresses*; decidir quién recibe los avisos; verificar el correo de GoatCounter | Usuario | ⛔ | `77-analitica-errores.md` § 5 |
 | P-15 | Proiectul Împreună | Amintire zilnică 08:00: desplegar y probar en un móvil | Usuario (con el móvil) | ⛔ | `32-impreuna.md` § 7.4 |
 | P-16 | Proyección | Comprobar en el templo, un domingo, el primer arranque de la proyección (los bloques ya no van en el mismo chunk) | Usuario (en el templo) | ⛔ | `76-plan-maestro.md` § Fase 4 |
-| P-33 | Citirea Bibliei | **Termina el 26/12/2026**: Excel del plan nuevo. La web ya avisa sola de que ha terminado | Usuario (avisará cuando lo tenga) | ⛔ | `20-content-i18n.md` § Actualizar el plan de lectura bíblica |
-| P-34 | Proiectul Împreună | **Termina el 31/12/2026**: edición 2027. Buscado el 23/12 y el 29/12 (web del proyecto y su API, cultulpenticostal.ro, canal de YouTube y buscador): aún no hay plan publicado. La web ya enseña el cierre. Volver a mirar proiectulimpreuna.ro a primeros de enero | Cultul Penticostal | ⛔ | `32-impreuna.md` § Edición nueva |
-| P-35 | Programa | Horario del 31/12 y del 01/01 (el 1 la web anuncia «Seară de tineret» a las 20:30) y viernes de tineret hasta el 15/01. Hecho: cultos del 24, 25 y 27/12, con el título de cada predicación tomado del vídeo | Usuario | ⛔ | `20-content-i18n.md` § Añadir un evento futuro (`replacesProgram`) |
+| P-33 | Citirea Bibliei | **Terminó el 26/12/2026**: Excel del plan nuevo. La web ya avisa sola. Aplazado por el usuario (29/12/2026): no insistir hasta que lo diga | Usuario (avisará cuando lo tenga) | ⛔ | `20-content-i18n.md` § Actualizar el plan de lectura bíblica |
+| P-34 | Proiectul Împreună | **Termina el 31/12/2026**: edición 2027. Buscado el 23/12 y el 29/12 (web del proyecto y su API, cultulpenticostal.ro, canal de YouTube y buscador): aún no hay plan publicado. La web ya enseña el cierre. Cada año han seguido un plan distinto, así que no se puede adelantar. **A partir del 1/01** su entrada del día 1 trae la primera lectura: con los primeros días se identifica el plan | Cultul Penticostal | ⛔ | `32-impreuna.md` § Edición nueva |
 | P-38 | Contact | Clave de Web3Forms (`contact.form.accessKey`). Sin ella el formulario no se enseña; al ponerla, vuelve solo | Usuario (avisará cuando la tenga) | ⛔ | `20-content-i18n.md` § `church.config.ts` |
 | P-47 | Datos personales | Qué se enseña de las familias en páginas que lee Google, cuándo avisar de que Cauze lleva tiempo sin actualizar, y completar la página legal en consecuencia | Usuario | ⛔ | `85-plan-maestro-2027.md` § Decisiones |
 | P-54 | Panel | ¿Los ajustes de un domingo vuelven solos a los de siempre al día siguiente? | Usuario | ⛔ | `85-plan-maestro-2027.md` § Fase 2 |
@@ -80,7 +79,6 @@ el visto bueno del usuario**.
 | P-44 | Accesibilidad | Contrastes (confesión de fe, panel) y botón flotante sobre «Vezi tot» | · | `84-auditoria-2026-12.md` § Fase 4 |
 | P-45 | Mantenimiento | Vídeos propios a YouTube (126 MB en la web, repositorio en 485 MB) y dependencias (9 avisos de `npm audit`) | · | `84-auditoria-2026-12.md` § Fase 5 |
 | P-48 | Citirea Bibliei | El importador no avisa si falta un día en el Excel. Hacerlo **antes** de cargar el plan nuevo (P-33) | · | `85-plan-maestro-2027.md` § Fase 1 |
-| P-49 | Proyección | Cuenta atrás una hora mal los domingos de cambio de hora. **Tope: 28/03/2027** | · | `85-plan-maestro-2027.md` § Fase 1 |
 | P-50 | Panel | Flechas muertas tras pulsar un botón; la pausa sobrevive a los atajos | · | `85-plan-maestro-2027.md` § Fase 2 |
 | P-51 | Proyección | «Nueva ventana» tras recargar pisa la que se proyecta; lista sin diapositivas | · | `85-plan-maestro-2027.md` § Fase 2 |
 | P-52 | Proyección | Tiempo propio de los bautismos perdido; doble temporizador; posición por clave | · | `85-plan-maestro-2027.md` § Fase 2 |
@@ -98,6 +96,10 @@ Tableros propios de un área (no se duplican aquí): **Predici** →
 
 ## Cerrados
 
+- 29/12/2026 · P-49 · Cuenta atrás de la proyección: hora de reloj (`setHours`)
+  en vez de minutos desde medianoche; con pruebas para el 28/03 y el 31/10/2027.
+- 29/12/2026 · P-35 · Fin de año: 31/12 a las 19:00 y 1/01 a las 18:00, con
+  `replacesProgram` (el viernes 1 no hay seară de tineret).
 - 29/12/2026 · Retirado del programa el culto de los miércoles (decisión de la
   iglesia). Qué se actualiza solo y qué a mano: `20-content-i18n.md` § Cambiar el
   programa semanal.

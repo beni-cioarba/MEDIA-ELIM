@@ -316,6 +316,12 @@ YouTube y buscador, también para YouVersion) y otra vez el 29/12/2026: **sin
 publicar todavía**. Pueden tardar: la guía de lectura de 2025 en PDF está
 fechada el 27/01/2025.
 
+No sirve suponer que repetirán: 2024 empezó en Matei 1 (sólo Nuevo Testamento),
+2025 en Filipeni 1 con Psalmul 1, y 2026 en Matei 1 con el plan de YouVersion.
+Lo primero que se publica es la entrada y el vídeo del día 1 (el 31/12 a las
+22:15 UTC en YouTube); con cuatro o cinco días de lecturas ya se puede buscar
+qué plan es.
+
 **Edición nueva (p. ej. 2027)**, en diciembre, cuando publiquen el plan:
 1. Averiguar qué plan siguen (artículo de anuncio / primeras entradas de enero).
    Si es de YouVersion, su id; categoría de WordPress `proiectul-impreuna-2027`.
