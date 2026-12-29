@@ -1144,9 +1144,10 @@ export const FAMILY_PRAYER_WEEKS: readonly PrayerWeek[] = [
         ],
       },
       {
+        // El id conserva «georgeana»: va en los enlaces que ya se han compartido.
         id: 'hadarau-ioan-georgeana',
         surname: 'Hădărău',
-        names: 'Ioan și Georgeana',
+        names: 'Ioan și Georgiana',
         message: [
           'Dorința noastră ca familie este să rămânem în dragostea lui Dumnezeu revărsată peste noi, având parte de ocrotirea Lui zilnică și de iubirea Lui dăruită prin jertfa Domnului Isus Hristos, pentru care Îi mulțumim.',
         ],
