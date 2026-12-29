@@ -1,0 +1,208 @@
+@use 'ds' as *;
+@use '../departments' as dept;
+
+// =====================================================================
+// Cadena de oración por la misión: el billete con la próxima fecha y, al
+// lado, cómo se participa. Misma tarjeta que las reuniones fijas.
+// =====================================================================
+
+:host {
+  display: block;
+}
+
+.chain {
+  @include dept.ticket-card;
+}
+
+.body {
+  @include dept.ticket-body;
+  container: prayer-chain / inline-size;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0;
+  @include eyebrow;
+}
+
+.title {
+  @include dept.ticket-title;
+}
+
+.when {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.5rem;
+  margin: -0.35rem 0 0;
+  font-weight: 700;
+  color: var(--c-gold-deep);
+}
+
+.when__alt {
+  font-weight: 600;
+  color: var(--c-muted);
+}
+
+.lead {
+  max-width: 46rem;
+  margin: 0;
+  line-height: 1.55;
+  color: var(--c-text);
+}
+
+// Tres pasos en orden: en lista o, si la tarjeta da para ello, los tres en
+// una fila con el número encima. Nunca dos y uno suelto. Se mide la tarjeta y
+// no la ventana: con la columna lateral, a 1024 px es más estrecha que a 768.
+.steps {
+  display: grid;
+  gap: var(--sp-3) var(--sp-4);
+  margin: var(--sp-1) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.step {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  gap: var(--sp-3);
+  align-items: start;
+}
+
+@container prayer-chain (min-width: 35rem) {
+  .steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .step {
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start; // títulos a la misma altura aunque un texto sea más largo
+    gap: var(--sp-2);
+  }
+}
+
+.step__index {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: var(--c-primary-deep);
+  color: var(--c-gold);
+  font: 800 0.9375rem/1 var(--font-display);
+}
+
+.step__text {
+  display: grid;
+  gap: 0.1rem;
+}
+
+.step__title {
+  font-family: var(--font-display);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--c-primary-deep);
+}
+
+.step__desc {
+  font-size: var(--fs-sm);
+  line-height: 1.45;
+  color: var(--c-muted);
+}
+
+.verse {
+  max-width: 46rem;
+  margin: 0;
+  padding: var(--sp-3) var(--sp-4);
+  border-left: 3px solid var(--c-gold);
+  border-radius: 0 var(--r-lg) var(--r-lg) 0;
+  background: var(--c-gold-tint);
+}
+
+.verse__text {
+  margin: 0;
+  font-style: italic;
+  line-height: 1.5;
+  color: var(--c-primary-deep);
+}
+
+.verse__ref {
+  font-size: var(--fs-sm);
+  font-style: normal;
+  font-weight: 700;
+  color: var(--c-gold-deep);
+}
+
+.foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  padding-top: var(--sp-3);
+  border-top: 1px solid var(--c-hairline);
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0;
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  color: var(--c-muted);
+
+  &.is-open {
+    color: var(--c-success-text);
+  }
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+
+  @include until('sm') {
+    width: 100%;
+
+    > * {
+      flex: 1 1 100%;
+    }
+  }
+}
+
+.go {
+  @include dept.pill-navy;
+}
+
+.remind {
+  @include dept.pill-outline;
+}
+
+.after {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0;
+}
+
+.after__label {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: var(--ls-caps);
+  text-transform: uppercase;
+  color: var(--c-muted);
+}
+
+.after__chip {
+  padding: 0.25rem 0.6rem;
+  border: 1px solid var(--c-hairline-strong);
+  border-radius: var(--r-pill);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--c-primary-deep);
+}

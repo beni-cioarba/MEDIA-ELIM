@@ -2,6 +2,7 @@ import { DEPARTMENT_SLUGS, DepartmentId } from './navigation/app-paths';
 import { IconName } from './ui/icon-name';
 import type { HeroSlide } from './church.config';
 import { MeetingTopic, YOUTH_FRIDAY_PROGRAM } from './meeting-programs.config';
+import type { PrayerChain } from './prayer-chain';
 import { MonthlyRule } from './util/recurrence';
 
 /**
@@ -86,6 +87,25 @@ export interface DepartmentWeekly {
   readonly companion?: 'youth-meal';
   /** Tema de cada fecha, si se conoce (`meeting-programs.config.ts`). */
   readonly program?: readonly MeetingTopic[];
+}
+
+/**
+ * Cadena de oración por la misión (`kind: 'prayer-chain'`): fechas calculadas
+ * en `prayer-chain.ts`, inscripción en la página de quien la organiza. Textos
+ * en `departments.<id>.prayer_chain.*`.
+ */
+export interface DepartmentPrayerChain {
+  readonly kind: 'prayer-chain';
+  readonly chain: PrayerChain;
+}
+
+/**
+ * Materiales externos que le sirven al departamento (`kind: 'links'`). Se
+ * enlazan, no se copian. Textos en `departments.<id>.links.<key>.*`.
+ */
+export interface DepartmentLinks {
+  readonly kind: 'links';
+  readonly links: readonly { readonly key: string; readonly icon: IconName; readonly url: string }[];
 }
 
 /** Foto de una crónica: base de los `.webp` de `assets/drive-media/` y su tamaño real. */
@@ -264,6 +284,8 @@ export interface DepartmentStory {
 export type DepartmentModule =
   | DepartmentWeekly
   | DepartmentMonthly
+  | DepartmentPrayerChain
+  | DepartmentLinks
   | { readonly kind: 'stories'; readonly stories: readonly DepartmentStory[] }
   | { readonly kind: 'events' };
 
@@ -856,7 +878,29 @@ export const DEPARTMENTS: readonly DepartmentConfig[] = [
       { key: 'trips', icon: 'map-pin' },
       { key: 'news', icon: 'mail' },
     ],
-    modules: [{ kind: 'events' }],
+    modules: [
+      { kind: 'events' },
+      {
+        kind: 'prayer-chain',
+        chain: {
+          rule: { weekday: 5, nth: 3 },
+          start: '05:00',
+          end: '17:00',
+          romania: { start: '06:00', end: '18:00' },
+          opensDaysBefore: 2,
+          url: 'https://www.apme.ro/rugaciune-misionari/',
+        },
+      },
+      {
+        kind: 'links',
+        links: [
+          { key: 'calendar', icon: 'calendar', url: 'https://www.apme.ro/calendar-de-rugaciune/' },
+          { key: 'peoples', icon: 'globe', url: 'https://www.apme.ro/gne/' },
+          { key: 'kids', icon: 'family', url: 'https://www.apme.ro/calendarul-pentru-copii/' },
+          { key: 'trips', icon: 'map-pin', url: 'https://www.apme.ro/misiune-pe-termen-scurt/' },
+        ],
+      },
+    ],
   },
   {
     id: 'relief',

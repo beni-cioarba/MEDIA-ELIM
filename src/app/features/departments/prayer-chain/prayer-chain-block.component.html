@@ -1,0 +1,64 @@
+@if (view(); as v) {
+  @let b = base();
+  @let c = chain();
+  <section class="chain" aria-labelledby="prayer-chain-title">
+    <app-date-ticket [date]="v.day" [time]="c.start" />
+
+    <div class="body">
+      <p class="eyebrow">
+        <app-icon name="pray" />
+        {{ b + '.eyebrow' | translate }}
+      </p>
+      <h2 class="title" id="prayer-chain-title">{{ b + '.title' | translate }}</h2>
+      <p class="when">
+        {{ b + '.when' | translate: { start: c.start, end: c.end } }}
+        <span class="when__alt">{{ b + '.when_romania' | translate: c.romania }}</span>
+      </p>
+      <p class="lead">{{ b + '.lead' | translate }}</p>
+
+      <ol class="steps" role="list">
+        @for (step of steps; track step; let i = $index) {
+          <li class="step">
+            <span class="step__index" aria-hidden="true">{{ i + 1 }}</span>
+            <span class="step__text">
+              <span class="step__title">{{ b + '.steps.' + step + '.title' | translate }}</span>
+              <span class="step__desc">{{ b + '.steps.' + step + '.text' | translate }}</span>
+            </span>
+          </li>
+        }
+      </ol>
+
+      <blockquote class="verse">
+        <p class="verse__text">{{ b + '.verse.text' | translate }}</p>
+        <cite class="verse__ref">{{ b + '.verse.ref' | translate }}</cite>
+      </blockquote>
+
+      <div class="foot">
+        <p class="status" [class.is-open]="v.state !== 'soon'">
+          <app-icon [name]="v.state === 'soon' ? 'clock' : 'check'" />
+          {{ b + '.status.' + v.state | translate: { date: v.opens } }}
+        </p>
+        <div class="actions">
+          <a class="go" [href]="c.url" target="_blank" rel="noopener noreferrer">
+            {{ b + (v.state === 'soon' ? '.cta_info' : '.cta_join') | translate }}
+            <app-icon name="external" />
+            <span class="u-sr-only">({{ 'departments.new_tab' | translate }})</span>
+          </a>
+          <button type="button" class="remind" (click)="remind()">
+            <app-icon name="bell" />
+            {{ b + '.remind' | translate }}
+          </button>
+        </div>
+      </div>
+
+      @if (v.later.length) {
+        <p class="after">
+          <span class="after__label">{{ 'departments.ticket.after' | translate }}</span>
+          @for (range of v.later; track range) {
+            <span class="after__chip">{{ range }}</span>
+          }
+        </p>
+      }
+    </div>
+  </section>
+}

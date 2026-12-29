@@ -7,6 +7,7 @@ import { map } from 'rxjs/operators';
 import { CHURCH_CONFIG } from '../../../core/church.config';
 import { DepartmentMonthly, departmentById } from '../../../core/departments.config';
 import { APP_PATHS, blockPath } from '../../../core/navigation/app-paths';
+import { chainInstant, prayerChainEditions } from '../../../core/prayer-chain';
 import { ClockService } from '../../../core/services/clock.service';
 import { LanguageService } from '../../../core/services/language.service';
 import { ScheduleService } from '../../../core/services/schedule.service';
@@ -17,8 +18,10 @@ import { Weekday, nextMonthlyDates, nextWeeklyDates } from '../../../core/util/r
 import { HeroCarouselComponent } from '../../../shared/hero-carousel/hero-carousel.component';
 import { IconComponent } from '../../../shared/icon/icon.component';
 import { DeptSwitcherComponent } from '../dept-switcher/dept-switcher.component';
+import { LinksBlockComponent } from '../links/links-block.component';
 import { LEADERSHIP_LINK, departmentPeople } from '../department.view';
 import { MeetingBlockComponent } from '../meeting/meeting-block.component';
+import { PrayerChainBlockComponent } from '../prayer-chain/prayer-chain-block.component';
 import { StoriesBlockComponent } from '../stories/stories-block.component';
 import { YouthMealBlockComponent } from '../youth-meal/youth-meal-block.component';
 
@@ -82,6 +85,8 @@ function startAt(date: string, time: string): number {
     HeroCarouselComponent,
     NgTemplateOutlet,
     StoriesBlockComponent,
+    PrayerChainBlockComponent,
+    LinksBlockComponent,
   ],
   templateUrl: './department-page.component.html',
   styleUrl: './department-page.component.scss',
@@ -162,7 +167,7 @@ export class DepartmentPageComponent {
     const dept = this.dept();
     if (!dept) return null;
     const now = new Date(this.clock.now());
-    const candidates: { anchor: string; titleKey: string; title?: string; date: string; time: string }[] = [];
+    const candidates: { anchor: string; titleKey: string; title?: string; date: string; time: string; end?: number }[] = [];
     for (const m of dept.modules) {
       if (m.kind === 'weekly') {
         const program = this.config.weeklyProgram.find((p) => p.id === m.weeklyProgramId);
@@ -175,6 +180,17 @@ export class DepartmentPageComponent {
         for (const date of nextMonthlyDates(m.rule, now, 2)) {
           candidates.push({ anchor: `meet-${m.key}`, titleKey: `departments.${dept.id}.monthly.${m.key}.title`, date, time: m.time });
         }
+      } else if (m.kind === 'prayer-chain') {
+        // Dura el día entero: está «ahora» de la primera hora a la última.
+        for (const day of prayerChainEditions(m.chain, now, 1).flatMap((e) => e.days)) {
+          candidates.push({
+            anchor: 'prayer-chain',
+            titleKey: `departments.${dept.id}.prayer_chain.title`,
+            date: day,
+            time: m.chain.start,
+            end: chainInstant(day, m.chain.end),
+          });
+        }
       }
     }
     // Sus eventos (`upcomingEvents[].departments`): el chip también los anuncia.
@@ -184,7 +200,7 @@ export class DepartmentPageComponent {
     const nowMs = now.getTime();
     const upcoming = candidates
       .map((c) => ({ ...c, start: startAt(c.date, c.time) }))
-      .filter((c) => c.start + NOW_WINDOW_MIN * 60_000 > nowMs)
+      .filter((c) => (c.end ?? c.start + NOW_WINDOW_MIN * 60_000) > nowMs)
       .sort((a, b) => a.start - b.start)[0];
     if (!upcoming) return null;
     const minutes = Math.round((upcoming.start - nowMs) / 60_000);

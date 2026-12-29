@@ -88,6 +88,40 @@ function entriesOf(dept: DepartmentConfig, ctx: SearchContext): readonly SearchE
             body: [ctx.maybe(`${key}.lead`), story.place].filter(Boolean).join(' '),
           };
         });
+      case 'prayer-chain': {
+        const key = `${base}.prayer_chain`;
+        return [
+          {
+            id: `${dept.id}:prayer-chain`,
+            kind: 'program',
+            title: ctx.t(`${key}.title`),
+            altTitle: ctx.alt(`${key}.title`),
+            context: [name, 'APME'].join(' · '),
+            path,
+            fragment: 'prayer-chain',
+            icon: 'pray',
+            keywords: altName,
+            body: ctx.t(`${key}.lead`),
+          },
+        ];
+      }
+      case 'links':
+        return module.links.map((link): SearchEntry => {
+          const key = `${base}.links.${link.key}`;
+          return {
+            id: `${dept.id}:link:${link.key}`,
+            kind: 'department',
+            title: ctx.t(`${key}.title`),
+            altTitle: ctx.alt(`${key}.title`),
+            context: [name, 'APME'].join(' · '),
+            path,
+            fragment: 'links',
+            icon: link.icon,
+            keywords: altName,
+            body: ctx.t(`${key}.text`),
+            boost: 0.8,
+          };
+        });
       default:
         // `events`: ya los aporta `stage.search.ts`.
         return [];

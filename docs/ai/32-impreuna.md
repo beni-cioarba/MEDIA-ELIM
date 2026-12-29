@@ -312,7 +312,9 @@ YouTube sale de `YOUTUBE_API_KEY` o, si no, de `church.config.ts`.
 siguiente, `/impreuna` abre el último día con un aviso («Ediția 2026 s-a
 încheiat…»), sin «Azi», y el recordatorio y la franja de la portada desaparecen.
 El plan 2027 se buscó el 23/12/2026 (proiectulimpreuna.ro, cultulpenticostal.ro,
-YouTube y buscador, también para YouVersion): **sin publicar todavía**.
+YouTube y buscador, también para YouVersion) y otra vez el 29/12/2026: **sin
+publicar todavía**. Pueden tardar: la guía de lectura de 2025 en PDF está
+fechada el 27/01/2025.
 
 **Edición nueva (p. ej. 2027)**, en diciembre, cuando publiquen el plan:
 1. Averiguar qué plan siguen (artículo de anuncio / primeras entradas de enero).

@@ -22,7 +22,8 @@ propia y un mosaico de fotos dice más que una lista de filas.
 
 ```
 core/departments.config.ts      ⭐ DEPARTMENTS (estructura, módulos, crónicas) + YOUTH_MEAL_APP (la app hermana)
-core/util/monthly-recurrence.ts    «n-ésimo día de la semana del mes» (próximas fechas, BYDAY del .ics)
+core/prayer-chain.ts               Ediciones y estado de la cadena de oración (puro, con spec)
+core/util/recurrence.ts            «n-ésimo día de la semana del mes» (próximas fechas, BYDAY del .ics)
 assets/i18n/departments.{ro,es}.json  Paquete de textos largos (resolver en las rutas del módulo)
 assets/video/                      Vídeos propios + su portada (fuera de la caché de la PWA)
 features/departments/
@@ -33,6 +34,8 @@ features/departments/
   dept-switcher/                   Acceso rápido: pestañas de texto (sin iconos desde el 19/11/2026) fijas bajo la cabecera (36 px, `--dept-switcher-h`); «Toate» separada por un filete
   meeting/                         Reunión fija semanal o mensual (`app-meeting-block`) + hueco para su pieza propia
   ticket/                          Billete de la próxima fecha (`app-date-ticket`), común a las reuniones
+  prayer-chain/                    Cadena de oración por la misión (`app-prayer-chain-block`)
+  links/                           Materiales externos del departamento (`app-links-block`)
   stories/                         Crónicas: texto + reel vertical + mosaico (galería del visor) + resumen de predicación (sermon-notes)
   youth-meal/                      Invitación «Rămâi la masă» (texto + fotos, sin datos)
   departments-translations.resolver.ts  Carga el paquete de textos
@@ -137,12 +140,52 @@ Unión discriminada: cada `kind` es una pieza que la página sabe pintar.
   reel, mosaico). En el teléfono, reel y fotos en **una sola tira**
   deslizable de 17 rem. Sin fotos: tarjeta compacta que lo dice («fotos en
   breve»), sin rellenar con fotos de otra cosa.
+- `prayer-chain` → cadena de oración por la misión (abajo, «Misiune externă»).
+- `links` → materiales de otra casa: icono, título, qué es y enlace. **Se
+  enlazan, no se copian.** Textos en `departments.<id>.links.<key>`.
 - `events` → eventos futuros de `upcomingEvents` cuyo `departments`
   incluye el id. Sin eventos, no se pinta. Para asociar un evento:
   `departments: ['youth']` en `church.config.ts`.
 
 Pieza nueva (galería propia, documentos, inscripción…) = un `kind` más y su
 `@case` en `department-page.component.html`.
+
+## Misiune externă: APME (29/12/2026)
+
+[APME](https://www.apme.ro/) es la agencia de misión exterior del Cultul
+Penticostal. El módulo propio del departamento espera al cuestionario (P-10);
+mientras, la página ofrece lo que ya se puede hacer desde Arganda.
+
+**Lanțul de rugăciune** (`prayer-chain`): el **tercer viernes de cada mes y el
+sábado siguiente**, de 06:00 a 18:00 en Rumanía (05:00–17:00 en España), por
+turnos de 15 minutos. La inscripción se abre dos días antes en
+[su página](https://www.apme.ro/rugaciune-misionari/).
+
+- Las fechas se calculan (`core/prayer-chain.ts`); comprobadas con las que
+  publicó la agencia: 18–19/12/2026 y 15–16/01/2027. El sábado es «el día
+  después del viernes»: el tercer sábado puede caer antes (mayo de 2027).
+- Tres estados: lista sin abrir, abierta y cadena en marcha. Cambian el aviso,
+  el botón y el chip de la portada.
+- «Recuérdame apuntarme»: `.ics` mensual el **miércoles** en que se abre la
+  lista (`BYDAY=WE;BYMONTHDAY=13…19`), a las 20:00.
+- Si algún mes la agencia cambia de fecha, aquí no se entera: mirar su página.
+
+**Qué más hay en su web y qué se usa** (revisada el 29/12/2026):
+
+| Material | Aquí |
+| --- | --- |
+| Calendario de oración (un motivo por domingo, imagen y PowerPoint) | Enlazado |
+| Grupos étnicos no alcanzados (adoptar uno en oración) | Enlazado |
+| Calendario de los niños (fichas, vídeos, actividades) | Enlazado |
+| Viajes de corta duración y curso Kairos | Enlazado |
+| Lista de misioneros | No: muchos sirven en zonas hostiles y su web la excluye de los buscadores |
+| Donaciones, cuentas y proyecto Casa Misiunii | No: por dónde se dona lo decide la iglesia |
+| 3,5 % del impuesto (formulario 230) | No: sólo para quien tributa en Rumanía |
+| Noticias, editoriales, historia, equipo | No: es información de la agencia, no del departamento |
+
+Sus imágenes, carteles y textos son suyos: para mostrarlos aquí (por ejemplo
+el motivo de cada domingo) hay que pedirles permiso. Su `robots.txt` excluye a
+los asistentes automáticos: esa web se consulta a mano.
 
 ## Crónicas de Tineret (09/10/2026)
 

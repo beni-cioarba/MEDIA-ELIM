@@ -88,3 +88,90 @@
     }
   }
 }
+
+// ---------------------------------------------------------------------
+// Tarjeta con billete (`app-date-ticket` + cuerpo): reuniones fijas y
+// cadena de oración.
+// ---------------------------------------------------------------------
+@mixin ticket-card {
+  display: grid;
+  overflow: hidden;
+  border: 1px solid var(--c-hairline);
+  border-radius: var(--r-xl);
+  background:
+    radial-gradient(90% 120% at 100% 0%, var(--c-gold-tint), transparent 55%),
+    var(--c-surface);
+  box-shadow: var(--e-2);
+
+  @include from('md') {
+    grid-template-columns: 9.5rem minmax(0, 1fr);
+  }
+}
+
+@mixin ticket-body {
+  display: grid;
+  gap: var(--sp-3);
+  padding: var(--sp-5);
+  min-width: 0;
+
+  @include until('sm') {
+    padding: var(--sp-4);
+  }
+}
+
+@mixin ticket-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  font-weight: 800;
+  letter-spacing: var(--ls-h3);
+  color: var(--c-primary-deep);
+}
+
+/** Base de los botones de esas tarjetas. */
+@mixin pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 2.5rem;
+  padding: 0 1rem;
+  border-radius: var(--r-pill);
+  font: 700 0.875rem/1 var(--font-display);
+  text-decoration: none;
+  cursor: pointer;
+
+  @include focus-ring(2px);
+}
+
+@mixin pill-navy {
+  @include pill;
+  border: 0;
+  background: var(--c-primary-deep);
+  color: #fff;
+  transition: background var(--mo-fast) var(--ea-standard);
+
+  app-icon {
+    color: var(--c-gold);
+  }
+
+  @media (hover: hover) {
+    &:hover {
+      background: var(--c-primary);
+    }
+  }
+}
+
+@mixin pill-outline {
+  @include pill;
+  border: 1px solid var(--c-hairline-strong);
+  background: var(--c-surface);
+  color: var(--c-primary-deep);
+  transition: border-color var(--mo-fast) var(--ea-standard);
+
+  @media (hover: hover) {
+    &:hover {
+      border-color: var(--c-primary);
+    }
+  }
+}

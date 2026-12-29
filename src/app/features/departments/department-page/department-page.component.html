@@ -193,6 +193,16 @@
                 }
               </div>
             }
+            @case ('prayer-chain') {
+              <div class="block__anchor" id="prayer-chain">
+                <app-prayer-chain-block [department]="d.id" [module]="module" />
+              </div>
+            }
+            @case ('links') {
+              <div class="block__anchor" id="links">
+                <app-links-block [department]="d.id" [module]="module" />
+              </div>
+            }
             @case ('events') {
               @if (events().length > 0) {
                 <section class="block block__anchor" id="events" aria-labelledby="dept-events">

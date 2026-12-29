@@ -16,6 +16,12 @@ export interface RecurringEntry {
   readonly durationMin: number;
   readonly title: string;
   readonly description: string;
+  /** Enlace del evento; si falta, la web de la iglesia. */
+  readonly url?: string;
+  /** Lugar; si falta, la iglesia. `null` = sin lugar (algo que se hace en línea). */
+  readonly location?: string | null;
+  /** Antelación del aviso (`TRIGGER` de iCalendar); si falta, 3 h antes. */
+  readonly alarm?: string;
 }
 
 /** Evento de día completo para `CalendarService.downloadAllDay`. */
@@ -116,12 +122,15 @@ export class CalendarService {
   /**
    * Descarga una reunión fija (semanal o mensual) como un único evento
    * recurrente (`RRULE`): se añade una vez y el calendario la repite solo,
-   * sin fecha de fin. Avisa 3 h antes.
+   * sin fecha de fin. Avisa 3 h antes, salvo que `alarm` diga otra cosa.
    */
   downloadRecurring(entry: RecurringEntry): void {
     const start = this.combineDateAndTime(entry.firstDate, entry.time);
     const end = new Date(start.getTime() + entry.durationMin * 60_000);
-    const location = this.t('calendar.location_default', 'Biserica Elim Arganda del Rey');
+    const location =
+      entry.location === undefined
+        ? this.t('calendar.location_default', 'Biserica Elim Arganda del Rey')
+        : entry.location;
     const lines = [
       'BEGIN:VCALENDAR',
       'VERSION:2.0',
@@ -135,14 +144,14 @@ export class CalendarService {
       `DTEND:${this.formatLocal(end)}`,
       `RRULE:${entry.rrule}`,
       `SUMMARY:${this.escape(entry.title)}`,
-      `LOCATION:${this.escape(location)}`,
+      ...(location ? [`LOCATION:${this.escape(location)}`] : []),
       `DESCRIPTION:${this.escape(entry.description)}`,
-      `URL:${this.escape(this.config.publicUrl)}`,
+      `URL:${this.escape(entry.url ?? this.config.publicUrl)}`,
       'STATUS:CONFIRMED',
       'BEGIN:VALARM',
       'ACTION:DISPLAY',
       `DESCRIPTION:${this.escape(entry.title)}`,
-      'TRIGGER:-PT3H',
+      `TRIGGER:${entry.alarm ?? '-PT3H'}`,
       'END:VALARM',
       'END:VEVENT',
       'END:VCALENDAR',

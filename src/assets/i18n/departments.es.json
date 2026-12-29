@@ -560,6 +560,63 @@
           "text": "Lo que Dios hace allí, contado a la iglesia por quienes sirven."
         }
       },
+      "prayer_chain": {
+        "eyebrow": "Oración · cada mes",
+        "title": "Cadena de oración por la misión",
+        "when": "El tercer viernes y el sábado siguiente, {{start}}–{{end}}",
+        "when_romania": "({{start}}–{{end}}, hora de Rumanía)",
+        "lead": "Dos días al mes, quienes se apuntan oran por turnos de un cuarto de hora por los misioneros y por los pueblos a los que el evangelio aún no ha llegado. La cadena la organiza la Agencia Pentecostal de Misión Exterior de Rumanía (APME) y la inscripción se hace en su página, en rumano.",
+        "steps": {
+          "choose": {
+            "title": "Elige un cuarto de hora",
+            "text": "La lista se abre dos días antes. Las horas son las de Rumanía: en España es una hora menos."
+          },
+          "email": {
+            "title": "Recibes un correo",
+            "text": "Trae un enlace para anular y, 15 minutos antes de tu hora, te llega un recordatorio."
+          },
+          "pray": {
+            "title": "Oras allí donde estés",
+            "text": "Al terminar recibes un último correo para confirmar que has orado."
+          }
+        },
+        "verse": {
+          "text": "«Entonces me invocaréis, y vendréis y oraréis a mí, y yo os oiré.»",
+          "ref": "Jeremías 29:12"
+        },
+        "status": {
+          "soon": "La inscripción se abre el {{date}}",
+          "open": "Inscripción abierta",
+          "live": "La cadena de oración está en marcha"
+        },
+        "cta_join": "Apúntate en apme.ro",
+        "cta_info": "Ver la página en apme.ro",
+        "remind": "Recuérdame apuntarme",
+        "reminder": {
+          "title": "Apúntate a la cadena de oración por la misión",
+          "text": "Ya está abierta la lista de la cadena de oración del viernes y el sábado. Elige un cuarto de hora en apme.ro (las horas son las de Rumanía)."
+        }
+      },
+      "links": {
+        "title": "Más de APME",
+        "lead": "Materiales y proyectos de la Agencia Pentecostal de Misión Exterior de Rumanía, en su página (en rumano).",
+        "calendar": {
+          "title": "Calendario de oración",
+          "text": "Un motivo de oración para cada domingo, listo para descargar como imagen o PowerPoint."
+        },
+        "peoples": {
+          "title": "Pueblos no alcanzados",
+          "text": "Elige un grupo étnico y adóptalo en oración."
+        },
+        "kids": {
+          "title": "El calendario de los niños",
+          "text": "Fichas, vídeos cortos y actividades sobre los países donde sirven los misioneros, para tres edades. Gratis."
+        },
+        "trips": {
+          "title": "Viajes de corta duración",
+          "text": "Para bautizados desde los 18 años, con la recomendación de su iglesia. El curso Kairos es obligatorio."
+        }
+      },
       "verse": {
         "text": "«…y me seréis testigos en Jerusalén, en toda Judea, en Samaria, y hasta lo último de la tierra.»",
         "ref": "Hechos 1:8"
@@ -820,6 +877,7 @@
       "compact_hint": "Solo los títulos; abres la que quieras leer"
     },
     "partner": "En colaboración con {{name}}",
+    "new_tab": "se abre en una pestaña nueva",
     "watch_full": "Ver el programa completo",
     "watch_src": "directo",
     "watch_cta": "Abrir en YouTube",

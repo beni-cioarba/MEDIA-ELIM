@@ -560,6 +560,63 @@
           "text": "Ce face Dumnezeu acolo, povestit bisericii de cei care slujesc."
         }
       },
+      "prayer_chain": {
+        "eyebrow": "Rugăciune · în fiecare lună",
+        "title": "Lanțul de rugăciune pentru misiune",
+        "when": "A treia vineri și sâmbăta următoare, {{start}}–{{end}}",
+        "when_romania": "({{start}}–{{end}}, ora României)",
+        "lead": "Două zile pe lună, cei înscriși se roagă pe rând, câte un sfert de oră, pentru misionari și pentru popoarele la care Evanghelia nu a ajuns încă. Lanțul este organizat de Agenția Penticostală de Misiune Externă (APME), iar înscrierea se face pe pagina lor.",
+        "steps": {
+          "choose": {
+            "title": "Alege un sfert de oră",
+            "text": "Lista se deschide cu două zile înainte. Orele de acolo sunt ale României: în Spania este cu o oră mai puțin."
+          },
+          "email": {
+            "title": "Primești un email",
+            "text": "Vine cu un link de anulare, iar cu 15 minute înainte de ora ta primești o reamintire."
+          },
+          "pray": {
+            "title": "Te rogi acolo unde ești",
+            "text": "La sfârșit primești un ultim email, ca să confirmi că te-ai rugat."
+          }
+        },
+        "verse": {
+          "text": "„Voi Mă veți chema, și veți pleca; Mă veți ruga, și vă voi asculta.”",
+          "ref": "Ieremia 29:12"
+        },
+        "status": {
+          "soon": "Înscrierile se deschid {{date}}",
+          "open": "Înscrierile sunt deschise",
+          "live": "Lanțul de rugăciune este în desfășurare"
+        },
+        "cta_join": "Înscrie-te pe apme.ro",
+        "cta_info": "Vezi pagina pe apme.ro",
+        "remind": "Amintește-mi să mă înscriu",
+        "reminder": {
+          "title": "Înscrie-te la lanțul de rugăciune pentru misiune",
+          "text": "S-a deschis lista pentru lanțul de rugăciune de vineri și sâmbătă. Alege un sfert de oră pe apme.ro (orele sunt ale României)."
+        }
+      },
+      "links": {
+        "title": "Mai mult de la APME",
+        "lead": "Materiale și proiecte ale Agenției Penticostale de Misiune Externă, pe pagina lor.",
+        "calendar": {
+          "title": "Calendarul de rugăciune",
+          "text": "Câte un motiv de rugăciune pentru fiecare duminică, gata de descărcat ca imagine sau PowerPoint."
+        },
+        "peoples": {
+          "title": "Popoare neatinse cu Evanghelia",
+          "text": "Alege un grup etnic și adoptă-l în rugăciune."
+        },
+        "kids": {
+          "title": "Calendarul copiilor",
+          "text": "Fișe, videoclipuri scurte și activități despre țările în care slujesc misionarii, pe trei categorii de vârstă. Gratuit."
+        },
+        "trips": {
+          "title": "Călătorii pe termen scurt",
+          "text": "Pentru cei botezați, de la 18 ani, cu recomandarea bisericii. Cursul Kairos este obligatoriu."
+        }
+      },
       "verse": {
         "text": "„…și-Mi veți fi martori în Ierusalim, în toată Iudeea, în Samaria și până la marginile pământului.”",
         "ref": "Faptele Apostolilor 1:8"
@@ -820,6 +877,7 @@
       "compact_hint": "Doar titlurile; deschizi ce vrei să citești"
     },
     "partner": "În colaborare cu {{name}}",
+    "new_tab": "se deschide într-o filă nouă",
     "watch_full": "Urmărește programul integral",
     "watch_src": "live",
     "watch_cta": "Deschide pe YouTube",
