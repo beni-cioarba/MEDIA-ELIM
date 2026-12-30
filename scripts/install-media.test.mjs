@@ -10,6 +10,7 @@ import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { test } from 'node:test';
 import sharp from 'sharp';
 import { CHROME_LIMITS, LANGS, MAX_PLATE_BYTES, PLATES, SIZES, manifestFile, plateFile, renderManifest, sourceDigest } from './lib/install-media.mjs';
+import { ICON_DIR, LAYOUT, tabIcon, tile } from './lib/brand-symbol.mjs';
 import { loadTsModule } from './lib/load-ts-module.mjs';
 
 const read = (path) => readFileSync(path, 'utf8').replace(/\r\n/g, '\n');
@@ -73,6 +74,32 @@ test('los dos manifiestos describen la misma app', () => {
     manifests.ro.shortcuts.map((s) => s.url),
   );
   assert.deepEqual(manifests.ro.related_applications.map((app) => app.url), LANGS.map((l) => `${PUBLIC_URL}${manifestFile(l)}`));
+});
+
+test('los iconos son los que dibuja scripts/lib/brand-symbol.mjs', async () => {
+  const hint = 'Icono tocado a mano o sin regenerar: npm run pwa:icons';
+  assert.equal(read(`src/${ICON_DIR}/app.svg`), tile(LAYOUT.any), hint);
+  assert.equal(read(`src/${ICON_DIR}/tab.svg`), tabIcon(), hint);
+  for (const [file, side] of [['tab-96.png', 96], ['apple-touch-180.png', 180], ['badge-impreuna-96.png', 96]]) {
+    const { width, height } = await sharp(`src/${ICON_DIR}/${file}`).metadata();
+    assert.deepEqual([width, height], [side, side], file);
+  }
+});
+
+test('toda la web usa la carpeta de iconos vigente', () => {
+  // Chrome no vuelve a pedir un icono con la misma dirección: al cambiar el
+  // dibujo cambia la carpeta, y nadie puede quedarse apuntando a la anterior.
+  const users = ['src/index.html', 'src/app/layout/install-invite/install-invite.component.html', 'src/app/shared/install-app/install-sheet.component.html'];
+  for (const file of users) {
+    const paths = read(file).match(/assets\/pwa\/v\d+\/[\w.-]+/g) ?? [];
+    assert.ok(paths.length, `${file}: sin icono de la app`);
+    for (const path of paths) {
+      assert.ok(path.startsWith(`${ICON_DIR}/`), `${file}: ${path} no es de ${ICON_DIR}`);
+      assert.ok(existsSync(`src/${path}`), `${file}: no existe ${path}`);
+    }
+  }
+  const versions = readdirSync('src/assets/pwa').filter((name) => /^v\d+$/.test(name));
+  assert.deepEqual(versions, [ICON_DIR.split('/').pop()], 'queda una carpeta de iconos anterior');
 });
 
 test('las láminas pintan el horario y los textos de hoy', () => {

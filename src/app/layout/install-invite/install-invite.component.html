@@ -2,15 +2,16 @@
   <aside
     #card
     class="invite"
-    [class.invite--welcome]="card.kind === 'welcome'"
     aria-labelledby="invite-title"
     (keydown.escape)="invite.dismiss()"
   >
     <header class="invite__head">
-      <img class="invite__app" src="assets/pwa/icon-any-192.png" alt="" width="56" height="56" />
+      <img class="invite__app" src="assets/pwa/v2/app.svg" alt="" width="56" height="56" />
       <div class="invite__text">
         <h2 class="invite__title" id="invite-title">{{ copy() + '.title' | translate: { device: (device | translate) } }}</h2>
-        <p class="invite__lead">{{ copy() + '.lead' | translate: { device: (device | translate) } }}</p>
+        <!-- En la bienvenida el título ya es el nombre de la app: debajo, lo que
+             cuesta. En los demás avisos el título es el mensaje: debajo, de quién es. -->
+        <p class="invite__meta">{{ (named() ? 'install.invite.meta' : 'install.invite.app') | translate }}</p>
       </div>
       <button
         type="button"
@@ -23,7 +24,9 @@
       </button>
     </header>
 
-    @if (card.kind === 'welcome') {
+    <p class="invite__lead">{{ copy() + '.lead' | translate: { device: (device | translate) } }}</p>
+
+    @if (card.kind === 'welcome' && !inApp) {
       <ul class="invite__gains" role="list">
         @for (gain of gains; track gain.key) {
           <li class="invite__gain">
@@ -36,15 +39,13 @@
 
     <div class="invite__actions">
       @if (card.kind === 'open') {
-        <button type="button" class="invite__cta" (click)="invite.dismiss()">
-          <app-icon name="check" />
-          <span>{{ 'install.open.ok' | translate }}</span>
-        </button>
+        <button type="button" class="invite__cta" (click)="invite.dismiss()">{{ 'install.open.ok' | translate }}</button>
       } @else {
         <button type="button" class="invite__cta" aria-haspopup="dialog" (click)="install()">
           <app-icon name="install-app" />
           <span>{{ (native() ? 'install.invite.cta' : 'install.invite.cta_steps') | translate }}</span>
         </button>
+        <!-- «Ahora no» es la cruz. Aquí, sólo lo que dice algo más que eso. -->
         @if (unknown()) {
           <button type="button" class="invite__link" (click)="invite.alreadyHave()">
             {{ 'install.invite.have' | translate }}
@@ -53,10 +54,6 @@
         @if (card.final) {
           <button type="button" class="invite__link" (click)="invite.never()">
             {{ 'install.invite.never' | translate }}
-          </button>
-        } @else {
-          <button type="button" class="invite__link" (click)="invite.dismiss()">
-            {{ 'install.invite.dismiss' | translate }}
           </button>
         }
       }

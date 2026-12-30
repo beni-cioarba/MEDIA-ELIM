@@ -42,6 +42,7 @@ import { appendFile, readFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { setTimeout as sleep } from 'node:timers/promises';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { ICON_DIR } from './lib/brand-symbol.mjs';
 import { loadTsModule } from './lib/load-ts-module.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -129,7 +130,7 @@ export function buildMessage({
   if (fasting && fastingTheme) lines.push(`🙏 ${fastingTheme}`);
   if (eve) lines.push(`🙏 ${copy.eve}`);
   const body = lines.join('\n');
-  const icon = new URL('assets/pwa/shortcut-impreuna-192.png', site).href;
+  const icon = new URL(`${ICON_DIR}/shortcut-impreuna-192.png`, site).href;
   const buttons = [{ id: 'read', text: `📖 ${copy.read}`, url: readUrl }];
   if (video) buttons.push({ id: 'video', text: `▶ ${copy.watch}`, url: `https://www.youtube.com/watch?v=${video}` });
 
@@ -147,7 +148,7 @@ export function buildMessage({
     web_buttons: buttons,
     chrome_web_icon: icon,
     firefox_icon: icon,
-    chrome_web_badge: new URL('assets/pwa/badge-impreuna-96.png', site).href,
+    chrome_web_badge: new URL(`${ICON_DIR}/badge-impreuna-96.png`, site).href,
     ...(image ? { chrome_web_image: image } : {}),
     web_push_topic: WEB_PUSH_TOPIC,
     ttl: TTL_S,
@@ -181,7 +182,7 @@ export function buildBibleMessage({
 }) {
   const title = interpolate(copy.title, { day: church.day, days: church.days });
   const body = [`📖 ${church.passage}`, detail].filter(Boolean).join(' · ');
-  const icon = new URL('assets/pwa/icon-any-192.png', site).href;
+  const icon = new URL(`${ICON_DIR}/icon-any-192.png`, site).href;
   return {
     app_id: appId,
     name: `Citirea Bibliei · ${date} · ${lang}${testSubscription ? ' · prueba' : ''}`,
@@ -196,7 +197,7 @@ export function buildBibleMessage({
     ],
     chrome_web_icon: icon,
     firefox_icon: icon,
-    chrome_web_badge: new URL('assets/pwa/badge-impreuna-96.png', site).href,
+    chrome_web_badge: new URL(`${ICON_DIR}/badge-impreuna-96.png`, site).href,
     web_push_topic: BIBLE_WEB_PUSH_TOPIC,
     ttl: TTL_S,
     priority: 10,

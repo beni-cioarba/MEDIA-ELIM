@@ -32,7 +32,7 @@ Estado tras la reestructuración de navegación + design system.
 - `LoggerService` con ámbito, cableado en `YouTubeService` y `CalendarService`.
 - Logotipo web pasado a WebP de 384 px: **423 kB → 9 kB** (después retirado del
   todo: la iglesia es el wordmark `app-brand-logo`, INEB es SVG en el bundle y el
-  icono de la app se genera desde el emblema — `45-design-system.md` → «Marca»).
+  icono de la app se genera desde un símbolo vectorial — `45-design-system.md` → «Marca»).
 
 ### Iteración 3 — proyección legible a distancia
 
@@ -90,8 +90,8 @@ Estado tras la reestructuración de navegación + design system.
 - **Tres piezas y un solo uso para cada una** (`45-design-system.md` → «Marca»):
   wordmark `app-brand-logo` para la iglesia en la UI; **emblema** (disco interior
   del sello institucional) sólo en el icono de la app, generado con
-  `npm run pwa:icons` sobre baldosa navy (un PNG para `any` + `maskable`, Apple
-  180, favicon PNG + ICO 16/32/48); **INEB** como `app-ineb-logo`, SVG
+  `npm run pwa:icons` sobre baldosa navy (sustituido el 30/12/2026 por el símbolo
+  vectorial); **INEB** como `app-ineb-logo`, SVG
   autocontenido copiado tal cual de la app administrativa con su hoja de marca.
 - Retirados `assets/logo-elim.png/webp` y `logo-ineb.png` y el campo
   `CHURCH_CONFIG.logo`: no queda ninguna imagen de marca en `assets/`.

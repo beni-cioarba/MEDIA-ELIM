@@ -142,11 +142,11 @@ las dos apps se reconocen como hermanas.
 | Pieza | Qué es | Dónde vive | Dónde se usa |
 | --- | --- | --- | --- |
 | **Wordmark ELIM** | `ELIM` sobre `ARGANDA DEL REY`, tipográfico | `shared/brand-logo/` (`app-brand-logo`) | **Toda** representación de la iglesia dentro de la interfaz: cabecera, pie, escenario proyectable, panel de control |
-| **Emblema** | Paloma, cruz y llama sobre disco claro (disco interior del sello institucional) | `scripts/assets-src/emblema-elim.png` (máster, no se publica) → `assets/pwa/*` + `favicon.ico` | **Sólo iconos de la app**: favicon, PWA, Apple touch. Nunca dentro de una página |
+| **Símbolo** | Paloma con la cruz recortada y cinta dorada, plano, en vectorial | `scripts/lib/brand-symbol.mjs` → `assets/pwa/v2/*` + `favicon.ico` | **Sólo como icono de la app**: pestaña, PWA, Apple touch, aviso y hoja de instalar, imagen de compartir. Nunca como adorno de una página |
 | **Marca INEB** | Placa TECH + «IN» + «EB», SVG autocontenido | `shared/ineb-logo/` (`app-ineb-logo` + `README.md` = hoja de marca) | Entidad asociada: franja legal del pie, enlace a ineb.es |
 
 Regla para la IA (y para cualquiera): **¿la iglesia dentro de la UI? →
-`app-brand-logo`. ¿Icono de la app? → `npm run pwa:icons` (emblema). ¿INEB? →
+`app-brand-logo`. ¿Icono de la app? → `npm run pwa:icons` (símbolo). ¿INEB? →
 `app-ineb-logo`.** Nada de PNG a mano, nada de copiar marcado, nada de
 «actualizar» colores. Si aparece la necesidad de un cuarto uso, se añade aquí
 antes de tocar código.
@@ -227,25 +227,52 @@ Motivos para no volver a una imagen (no lo revirtáis sin uno mejor):
 configurar. Los metadatos (manifest, `apple-touch-icon`, favicon) apuntan a los
 iconos generados, no a un logotipo.
 
-### Emblema: sólo en los iconos de la app
+### Símbolo: sólo en los iconos de la app
 
-El emblema es el **disco interior** del sello institucional (el sello completo,
-con el anillo «Departament Administrativ», es de la app administrativa y no se
-usa aquí). Vive como máster en `scripts/assets-src/emblema-elim.png` (674 px,
-recorte al 69,5 % del sello original de 970 px, con máscara circular) y
-`npm run pwa:icons` (`scripts/generate-pwa-icons.mjs`, con `sharp`) genera
-**una pieza por uso** (revisión del 29/09/2026; antes un solo PNG
-`any maskable`, desaconsejado por Chrome):
+Rediseño del 30/12/2026. El icono anterior era el disco interior del sello
+institucional reducido: relieve, sombra, anillo y baldosa, cuatro capas para un
+dibujo alto y estrecho que ocupaba un tercio del ancho. A 16 px era una mancha.
 
-| Salida | Tamaño | Qué es | Para |
-| --- | --- | --- | --- |
-| `icon-any-{512,192}.png` | 512 / 192 | Squircle (radio 22 %, esquinas transparentes), degradado navy 600→900 + brillo frío, emblema al 70 % con sombra | manifest `any`: escritorio y diálogo de instalar |
-| `icon-maskable-{512,192}.png` | 512 / 192 | A sangre, emblema al 62 % (dentro del círculo de seguridad del 80 %) | manifest `maskable`: Android recorta con su máscara |
-| `icon-monochrome-512.png` | 512 | Silueta blanca de paloma + cruz + llama, **extraída píxel a píxel** del emblema (lo que no es el disco blanco ni el filete) | manifest `monochrome`: iconos temáticos de Android 13+ |
-| `icon-180.png` | 180 | A sangre, emblema al 72 % | `apple-touch-icon` (iOS redondea solo) |
-| `favicon-32.png`, `src/favicon.ico` (16/32/48) | 16–48 | El emblema a color **a sangre**, esquinas transparentes | pestaña. Probadas: baldosa navy con disco al 84 % (a 16 px, mancha) y silueta blanca (alta y fina, una raya); el disco entero es lo que se reconoce en pestañas claras y oscuras |
-| `shortcut-{announcements,weekly,live,donate}-192.png` | 192 | Squircle navy + icono de trazo blanco (trazados de `icon-registry.ts`) | atajos del manifiesto (pulsación larga) |
-| `og-image.jpg` | 1200×630 | Fondo del icono + emblema + «Biserica Elim · Arganda del Rey» | `og:image` / `twitter:image` en `index.html` |
+Ahora es un **símbolo vectorial** con las tres piezas del sello (paloma, cruz y
+cinta), redibujadas con pocos nodos. Los criterios son los de las guías de Apple
+y Android y los de los sistemas de marca que funcionan a cualquier tamaño:
+
+- **Una idea, dos colores, sin relieve**: blanco y oro sobre navy. Ni sombras ni
+  degradados ni texto: el nombre lo pone el sistema debajo.
+- **La cruz es un hueco** en el cuerpo de la paloma, no un color encima: vale
+  sobre cualquier fondo y en una sola tinta.
+- **Dos dibujos, no uno encogido**: `full` (≥ 64 px, cuatro plumas y cruz) y
+  `small` (16–48 px: tres plumas, huecos y cinta más anchos, sin cruz, que a
+  16 px medía un píxel y medio).
+- **Centrado por la caja del dibujo**, no por su círculo: por el círculo se veía
+  caído hacia la izquierda.
+
+`npm run pwa:icons` (`scripts/generate-pwa-icons.mjs`, con `sharp`) genera una
+pieza por uso en `src/assets/pwa/v2/`:
+
+| Salida | Dibujo y alto | Para |
+| --- | --- | --- |
+| `app.svg` | `full` 68 %, esquinas 22,5 % | aviso y hoja de instalar, láminas |
+| `icon-any-{48,96,192,512}.png` | el mismo | manifest `any`: escritorio, barra de tareas y diálogo de instalar |
+| `icon-maskable-{192,512}.png` | `full` 58 %, a sangre (dentro del círculo de seguridad del 80 %) | manifest `maskable`: Android recorta con su máscara |
+| `icon-monochrome-512.png` | silueta blanca, 56 % | manifest `monochrome`: iconos temáticos de Android 13+ |
+| `apple-touch-180.png` | `full` 66 %, a sangre | iPhone y iPad (iOS redondea solo) |
+| `tab.svg` | `small` 82 %, esquinas 20 % | pestaña; con el sistema en oscuro la baldosa se aclara |
+| `tab-96.png`, `src/favicon.ico` (16/32/48) | el mismo | navegadores sin SVG y resultado de Google |
+| `shortcut-*-192.png`, `badge-impreuna-96.png` | baldosa navy + icono de trazo | atajos del manifiesto y avisos de Împreună |
+| `assets/pwa/icon-any-512.png` | copia con **dirección fija** | OneSignal, ficha de Google y JSON-LD |
+| `og-image.jpg`, `og-square.jpg` | símbolo + nombre | enlace compartido |
+
+**La carpeta lleva versión** (`ICON_DIR` en `brand-symbol.mjs`). Chrome no vuelve
+a pedir un icono que conserva la dirección, así que las apps instaladas se
+quedarían con el viejo. Al cambiar el dibujo: subir el número, regenerar
+(`pwa:icons` y `pwa:install`), borrar la carpeta anterior y cambiar las rutas de
+`index.html`, el aviso y la hoja. `install-media.test.mjs` falla si algo se queda
+atrás. En **iPhone** el icono ya colocado no cambia: hay que quitarlo y volver a
+añadirlo.
+
+El sello institucional sigue en `scripts/assets-src/emblema-elim.png` como
+referencia del dibujo; no se publica ni se usa para generar nada.
 
 Manifiesto: `id`, nombre «Biserica Elim Arganda», descripción al día,
 `theme_color` = fondo de la cabecera (`#faf9f6`; en `index.html` también la
@@ -255,7 +282,7 @@ Chrome; `79-install.md`). Los manifiestos (ro / es) se **generan**: `npm run pwa
 instalabilidad. iOS: `apple-mobile-web-app-status-bar-style: default` (la
 cabecera es clara; con `black-translucent` la barra salía blanco sobre blanco).
 
-Nunca se edita un PNG a mano: si cambia el emblema, se sustituye el máster y se
+Nunca se edita un PNG a mano: se cambia el trazado en `brand-symbol.mjs` y se
 regenera. Las capturas se rehacen a mano cuando cambie la portada (Playwright a
 390×844 y 1280×800, a WebP).
 

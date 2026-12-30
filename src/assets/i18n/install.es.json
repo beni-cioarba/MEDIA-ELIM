@@ -11,6 +11,8 @@
     "copy_link": "Copiar enlace",
     "link_copied": "Enlace copiado",
     "invite": {
+      "meta": "Gratis, sin cuenta",
+      "app": "La app de Elim Arganda",
       "cta": "Instalar la app",
       "cta_steps": "Ver cómo se instala",
       "dismiss": "Ahora no",
@@ -55,16 +57,16 @@
       "desktop": "ordenador"
     },
     "welcome": {
-      "title": "Elim Arganda también es una app",
-      "lead": "Puedes instalarla en tu {{device}}: todo es más fácil y rápido que desde el navegador.",
+      "title": "La app de Elim Arganda",
+      "lead": "El programa, los anuncios, los directos y la lectura del día, en tu {{device}}.",
       "gain": {
         "tap": "Se abre con un toque",
-        "full": "A pantalla completa, sin navegador",
+        "full": "A pantalla completa, sin barras",
         "reading": "La lectura del día, con aviso a las 8:00"
       }
     },
     "inapp": {
-      "title": "Elim Arganda también es una app",
+      "title": "La app de Elim Arganda",
       "lead": "Desde aquí no se puede instalar: abre la página en tu navegador y la tendrás en tu {{device}}."
     },
     "open": {

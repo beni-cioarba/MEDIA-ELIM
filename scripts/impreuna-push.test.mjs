@@ -22,6 +22,7 @@ import {
   sendNotification,
   uuidV5,
 } from './impreuna-push.mjs';
+import { ICON_DIR } from './lib/brand-symbol.mjs';
 import { loadTsModule } from './lib/load-ts-module.mjs';
 
 const plan = loadTsModule('src/app/core/impreuna/impreuna-plan.ts');
@@ -101,8 +102,8 @@ test('buildMessage: día normal con vídeo, comprimido y con todo a mano', async
     ],
   );
   assert.equal(m.chrome_web_image, 'https://i.ytimg.com/vi/IQjsyn26RTY/sddefault.jpg');
-  assert.equal(m.chrome_web_icon, 'https://elimarganda.com/assets/pwa/shortcut-impreuna-192.png');
-  assert.equal(m.chrome_web_badge, 'https://elimarganda.com/assets/pwa/badge-impreuna-96.png');
+  assert.equal(m.chrome_web_icon, `https://elimarganda.com/${ICON_DIR}/shortcut-impreuna-192.png`);
+  assert.equal(m.chrome_web_badge, `https://elimarganda.com/${ICON_DIR}/badge-impreuna-96.png`);
   assert.equal(m.idempotency_key, uuidV5('impreuna/2026-11-13/ro'));
   assert.equal(m.web_push_topic, WEB_PUSH_TOPIC);
   assert.equal(m.ttl, TTL_S);

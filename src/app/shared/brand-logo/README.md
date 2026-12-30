@@ -9,7 +9,7 @@ documento y el código no coinciden, manda el código.
 > propios tokens: debe sustituirse por esta carpeta). Un cambio en la marca se hace en una app y se
 > copia la carpeta entera a la otra; nunca se retoca sólo en un sitio.
 >
-> **Sistema de marca completo** (qué pieza va en cada sitio: wordmark, emblema del icono de la
+> **Sistema de marca completo** (qué pieza va en cada sitio: wordmark, símbolo del icono de la
 > app, marca INEB): `docs/ai/45-design-system.md` → «Marca».
 
 ---
@@ -23,7 +23,7 @@ La marca es **tipográfica**: no hay dibujo, hay dos líneas de texto con una re
 | **Nombre** | «ELIM» en versales | Playfair Display **600**, tracking 0,16 em | Tinta (navy o papel, según el fondo) |
 | **Localidad** | «ARGANDA DEL REY» en versales, al ancho exacto del nombre | Inter **600**, tracking 0,06 em | Acento oro (profundo o claro, según el fondo) |
 
-El **emblema** (paloma, cruz y llama sobre disco claro) **no forma parte del wordmark**: sólo vive
+El **símbolo** (paloma con la cruz recortada y cinta dorada) **no forma parte del wordmark**: sólo vive
 en el icono de la app (favicon, PWA, Apple), generado con `npm run pwa:icons`. No se coloca al lado
 del nombre ni dentro de una página.
 
@@ -135,7 +135,7 @@ sola con la marca.
   forma de la marca. Si la app no carga las fuentes, cárgalas.
 - No cambiar el tracking ni la proporción 0,289 de la localidad.
 - No escribir el wordmark a mano en un componente: se importa `app-brand-logo`.
-- No poner el emblema junto al nombre, ni una imagen PNG/WebP de la marca.
+- No poner el símbolo junto al nombre dentro de una página, ni una imagen PNG/WebP de la marca.
 - No usar la forma completa por debajo de 24 px: `showLocation = false`.
 - No traducir «Elim» ni «Arganda del Rey»: son constantes de identidad (por eso no están en
   `i18n/*.json`). Lo que sí se traduce es el nombre accesible («Iglesia Elim» / «Biserica Elim»).
@@ -260,5 +260,5 @@ localidad a 0,289 S con tracking 0,06 em (justificada sólo como ajuste fino) �
 Antes convivían tres marcas: este wordmark en la cabecera, un `logo-elim.webp` (texto blanco con
 llama dorada, sólo válido sobre oscuro) en el pie y otro en el escenario. Se unificó en el wordmark
 por peso (0 kB), nitidez a cualquier escala, dos tintas sin dos ficheros y lectura por buscadores y
-lectores de pantalla. Las imágenes se retiraron; el símbolo de la iglesia (paloma, cruz y llama)
-sobrevive como **emblema del icono de la app**, tomado del disco interior del sello institucional.
+lectores de pantalla. Las imágenes se retiraron; el símbolo de la iglesia (paloma, cruz y cinta)
+vive en el **icono de la app**, redibujado en vectorial a partir del sello institucional.

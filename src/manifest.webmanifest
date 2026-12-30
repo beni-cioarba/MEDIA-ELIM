@@ -18,31 +18,43 @@
   ],
   "icons": [
     {
-      "src": "assets/pwa/icon-any-192.png",
+      "src": "assets/pwa/v2/icon-any-48.png",
+      "sizes": "48x48",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/pwa/v2/icon-any-96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/pwa/v2/icon-any-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "assets/pwa/icon-any-512.png",
+      "src": "assets/pwa/v2/icon-any-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "assets/pwa/icon-maskable-192.png",
+      "src": "assets/pwa/v2/icon-maskable-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "maskable"
     },
     {
-      "src": "assets/pwa/icon-maskable-512.png",
+      "src": "assets/pwa/v2/icon-maskable-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
     },
     {
-      "src": "assets/pwa/icon-monochrome-512.png",
+      "src": "assets/pwa/v2/icon-monochrome-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "monochrome"
@@ -56,7 +68,7 @@
       "url": "./anunturi",
       "icons": [
         {
-          "src": "assets/pwa/shortcut-announcements-192.png",
+          "src": "assets/pwa/v2/shortcut-announcements-192.png",
           "sizes": "192x192",
           "type": "image/png"
         }
@@ -69,7 +81,7 @@
       "url": "./impreuna",
       "icons": [
         {
-          "src": "assets/pwa/shortcut-impreuna-192.png",
+          "src": "assets/pwa/v2/shortcut-impreuna-192.png",
           "sizes": "192x192",
           "type": "image/png"
         }
@@ -82,7 +94,7 @@
       "url": "./media/program",
       "icons": [
         {
-          "src": "assets/pwa/shortcut-weekly-192.png",
+          "src": "assets/pwa/v2/shortcut-weekly-192.png",
           "sizes": "192x192",
           "type": "image/png"
         }
@@ -95,7 +107,7 @@
       "url": "./media/transmisiuni",
       "icons": [
         {
-          "src": "assets/pwa/shortcut-live-192.png",
+          "src": "assets/pwa/v2/shortcut-live-192.png",
           "sizes": "192x192",
           "type": "image/png"
         }
@@ -108,7 +120,7 @@
       "url": "./doneaza",
       "icons": [
         {
-          "src": "assets/pwa/shortcut-donate-192.png",
+          "src": "assets/pwa/v2/shortcut-donate-192.png",
           "sizes": "192x192",
           "type": "image/png"
         }

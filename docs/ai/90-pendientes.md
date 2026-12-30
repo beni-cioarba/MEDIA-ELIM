@@ -94,6 +94,9 @@ Tableros propios de un área (no se duplican aquí): **Predici** →
 
 ## Cerrados
 
+- 30/12/2026 · Icono de la app rediseñado en vectorial (pestaña, instalación,
+  iPhone, compartir) y aviso de instalar en tarjeta clara →
+  `45-design-system.md` § Símbolo · `79-install.md` § Avisos.
 - 30/12/2026 · Repaso de la interfaz de toda la web, también en teléfono →
   `47-design-language.md` § Repaso del 30/12/2026.
 - 30/12/2026 · P-42 · `/media/*` ya no salta ni empieza en blanco: el hueco de

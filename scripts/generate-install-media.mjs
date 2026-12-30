@@ -11,7 +11,7 @@
  * HTML y CSS con las tipografías de la web (`@fontsource-variable/*`),
  * fotografiado con el Chrome instalado (`playwright-core`) y comprimido con
  * `sharp`. Marca según `docs/ai/45-design-system.md`: wordmark tipográfico con
- * las proporciones de `app-brand-logo`; el emblema, sólo dentro del icono.
+ * las proporciones de `app-brand-logo`; el símbolo, sólo dentro del icono.
  *
  * Fotos: las que ya publica la web, de espaldas o de lejos (hay menores: nada
  * de primeros planos). Sin fechas: una lámina no caduca.
@@ -24,6 +24,7 @@ import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { ICON_DIR } from './lib/brand-symbol.mjs';
 import { LANGS, MAX_PLATE_BYTES, PLATES, SIZES, manifestFile, plateFile, programRows, renderManifest, sourceDigest } from './lib/install-media.mjs';
 import { loadTsModule } from './lib/load-ts-module.mjs';
 
@@ -57,7 +58,7 @@ const svg = (name, extra = '') =>
 // Ilustraciones: una por lámina, en un lienzo de 1080 de ancho.
 // ---------------------------------------------------------------------
 const ART = {
-  welcome: () => `<img class="icon" src="${url('src/assets/pwa/icon-any-512.png')}" alt="">`,
+  welcome: () => `<img class="icon" src="${url(`src/${ICON_DIR}/app.svg`)}" alt="">`,
   // `--days`: cuántas filas se reparten la hoja (el domingo va aparte).
   program: (plate, lang, weekly) => `
     <div class="sheet" style="--days:${programRows(weekly, lang).filter((row) => !row.time.includes('·')).length}"><div class="sheet__rings"><i></i><i></i></div>
@@ -72,7 +73,7 @@ const ART = {
   reading: (plate, lang) => `
     <div class="phone"><div class="phone__screen">
       <div class="phone__clock">8:00</div>
-      <div class="notice"><img src="${url('src/assets/pwa/shortcut-impreuna-192.png')}" alt="">
+      <div class="notice"><img src="${url(`src/${ICON_DIR}/shortcut-impreuna-192.png`)}" alt="">
         <div><b>${plate.notice[lang][0]}</b><span>${plate.notice[lang][1]}</span></div></div>
       <div class="phone__note">${plate.note[lang]}</div>
     </div></div>`,
@@ -102,13 +103,11 @@ h1 span{display:block}
 .t-photo{background:#0d1f35}
 .t-photo::before{content:'';position:absolute;inset:0;background:url('${url('src/assets/drive-media/fanfara_2026.webp')}') 64% 100%/auto 78% no-repeat}
 .t-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#0d1f35 21%,rgba(13,31,53,.72) 36%,rgba(26,54,93,.12) 62%,rgba(13,31,53,.62) 100%)}
-.t-navy{background:radial-gradient(90% 60% at 15% 0%,#2c5282 0%,transparent 70%),linear-gradient(160deg,#1a365d,#0d1f35)}
-.t-blue{background:radial-gradient(80% 55% at 85% 30%,#4a6f9c 0%,transparent 70%),linear-gradient(170deg,#24466f,#122844)}
-.t-gold{background:radial-gradient(100% 60% at 20% 0%,#f8edc4 0%,transparent 70%),linear-gradient(165deg,#e3c766,#c9a032)}
-.t-paper{background:radial-gradient(90% 55% at 85% 0%,#f8edc4 0%,transparent 65%),linear-gradient(180deg,#faf9f6,#eef1f6)}
-/* Rayos suaves desde abajo: profundidad sin imagen. */
-.t-navy::before,.t-blue::before,.t-gold::before{content:'';position:absolute;left:50%;top:62%;width:2600px;height:2600px;margin:-1300px;background:repeating-conic-gradient(from 6deg,rgba(255,255,255,.055) 0 10deg,transparent 10deg 22deg);-webkit-mask:radial-gradient(circle,#000 0,transparent 62%)}
-.t-gold::before{background:repeating-conic-gradient(from 6deg,rgba(255,255,255,.2) 0 10deg,transparent 10deg 22deg)}
+/* Fondos lisos, como las superficies de la web. */
+.t-navy{background:#1a365d}
+.t-blue{background:#24466f}
+.t-gold{background:#d4af37}
+.t-paper{background:#faf9f6}
 /* Vertical */
 .narrow .copy{position:absolute;top:118px;left:0;right:0}
 .narrow .art{position:absolute;left:0;right:0;top:860px;bottom:0;display:grid;justify-items:center;align-items:start}
@@ -120,12 +119,12 @@ h1 span{display:block}
 .wide .art{position:absolute;right:90px;top:0;bottom:0;width:840px;display:grid;place-items:center}
 .wide .t-photo::before,.wide.t-photo::before{background-size:cover;background-position:50% 70%}
 .wide.t-photo::after{background:linear-gradient(90deg,#0d1f35 20%,rgba(13,31,53,.7) 46%,rgba(13,31,53,.18) 100%)}
-.wide.t-navy::before,.wide.t-blue::before,.wide.t-gold::before{left:74%;top:50%}
 /* Icono */
-.icon{width:470px;height:470px;filter:drop-shadow(0 40px 60px rgba(0,0,0,.55))}
+/* El filo claro separa la baldosa navy de la foto oscura. */
+.icon{width:470px;height:470px;border-radius:22.5%;box-shadow:0 0 0 5px rgba(255,255,255,.9),0 24px 48px rgba(0,0,0,.35)}
 .narrow .icon{margin-top:170px}
 /* Programa */
-.sheet{position:relative;width:820px;padding:54px 60px 62px;border-radius:64px;background:#fff;color:#122844;box-shadow:0 50px 110px -20px rgba(90,64,8,.55)}
+.sheet{position:relative;width:820px;padding:54px 60px 62px;border-radius:64px;background:#fff;color:#122844;box-shadow:0 30px 60px -20px rgba(90,64,8,.45)}
 .narrow .sheet{margin-top:-6px}
 .sheet__rings{position:absolute;top:-34px;left:0;right:0;display:flex;justify-content:space-between;padding:0 190px}
 .sheet__rings i{width:34px;height:92px;border-radius:17px;background:#1a365d}
@@ -147,19 +146,19 @@ h1 span{display:block}
 .wide .row--main b{font-size:50px}
 /* Tarjetas */
 .cards{position:relative;width:100%;height:1000px}
-.card{position:absolute;display:flex;align-items:center;gap:40px;width:780px;padding:38px 44px;border-radius:52px;background:#fff;color:#122844;font-size:72px;box-shadow:0 36px 70px -18px rgba(0,0,0,.55)}
-.card i{display:grid;place-items:center;width:136px;height:136px;border-radius:38px;background:linear-gradient(140deg,#24466f,#122844);color:#fff}
+.card{position:absolute;display:flex;align-items:center;gap:40px;width:780px;padding:38px 44px;border-radius:52px;background:#fff;color:#122844;font-size:72px;box-shadow:0 24px 48px -18px rgba(0,0,0,.45)}
+.card i{display:grid;place-items:center;width:136px;height:136px;border-radius:38px;background:#1a365d;color:#fff}
 .card i svg{width:78px;height:78px}
 .card b{font-weight:700;letter-spacing:-.02em}
 .card--0{left:70px;top:0;transform:rotate(-3deg)}
 .card--1{right:50px;top:232px;transform:rotate(2deg)}
 .card--2{left:60px;top:470px;transform:rotate(-1.5deg)}
 .card--3{right:70px;top:704px;transform:rotate(2.5deg)}
-.card--1 i,.card--3 i{background:linear-gradient(140deg,#e3c766,#bf9a2b);color:#122844}
+.card--1 i,.card--3 i{background:#d4af37;color:#122844}
 /* Teléfono */
-.phone{width:760px;height:1300px;padding:26px;border-radius:116px;background:linear-gradient(140deg,#2d3748,#0b1320);box-shadow:0 60px 120px -20px rgba(13,31,53,.6),inset 0 0 0 4px rgba(255,255,255,.14)}
+.phone{width:760px;height:1300px;padding:26px;border-radius:116px;background:#122844;box-shadow:0 60px 120px -20px rgba(13,31,53,.6),inset 0 0 0 4px rgba(255,255,255,.14)}
 .narrow .phone{margin-top:-70px}
-.phone__screen{height:100%;border-radius:92px;padding:120px 34px 0;background:radial-gradient(110% 60% at 80% 0%,#4a6f9c,transparent 70%),linear-gradient(180deg,#1a365d,#0d1f35);color:#fff;text-align:center}
+.phone__screen{height:100%;border-radius:92px;padding:120px 34px 0;background:#1a365d;color:#fff;text-align:center}
 .phone__clock{font:700 230px/1 'Plus Jakarta Sans';letter-spacing:-.04em;font-variant-numeric:tabular-nums}
 .notice{display:flex;align-items:center;gap:30px;margin-top:70px;padding:34px 32px;border-radius:52px;background:rgba(255,255,255,.96);color:#122844;text-align:left}
 .notice img{width:128px;height:128px}
@@ -175,7 +174,7 @@ h1 span{display:block}
 .player::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,31,53,.3),rgba(13,31,53,0) 40%,rgba(13,31,53,.6))}
 .player__chip{position:absolute;z-index:1;left:38px;top:38px;display:flex;align-items:center;gap:20px;padding:18px 34px;border-radius:99px;background:#fff;color:#122844;font-size:48px;font-weight:800;letter-spacing:.02em}
 .player__chip i{width:30px;height:30px;border-radius:50%;background:#c53030}
-.player__play{position:absolute;z-index:1;inset:0;margin:auto;display:grid;place-items:center;width:200px;height:200px;top:40%;border-radius:50%;background:linear-gradient(140deg,#e3c766,#d4af37);color:#122844;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.player__play{position:absolute;z-index:1;inset:0;margin:auto;display:grid;place-items:center;width:200px;height:200px;top:40%;border-radius:50%;background:#d4af37;color:#122844;box-shadow:0 20px 60px rgba(0,0,0,.5)}
 .player__play svg{width:112px;height:112px;margin-left:10px}
 .player__play .solid{fill:currentColor}
 .player__bar{position:absolute;z-index:1;left:44px;right:44px;bottom:44px;height:16px;border-radius:8px;background:rgba(255,255,255,.4)}

@@ -11,6 +11,7 @@
  * Docs: `docs/ai/79-install.md`.
  */
 import { createHash } from 'node:crypto';
+import { ICON_DIR } from './brand-symbol.mjs';
 
 /** Idiomas de la web; el primero es el de por defecto (`manifest.webmanifest`). */
 export const LANGS = ['ro', 'es'];
@@ -168,7 +169,7 @@ export function manifestFile(lang) {
 }
 
 const icon = (name, size, purpose) => ({
-  src: `assets/pwa/${name}-${size}.png`,
+  src: `${ICON_DIR}/${name}-${size}.png`,
   sizes: `${size}x${size}`,
   type: 'image/png',
   ...(purpose ? { purpose } : {}),
@@ -209,6 +210,9 @@ export function buildManifest(lang, publicUrl) {
     background_color: '#1a365d',
     categories: ['lifestyle', 'social', 'education'],
     icons: [
+      // 48: el dibujo de tamaño pequeño, para la barra de tareas de escritorio.
+      icon('icon-any', 48, 'any'),
+      icon('icon-any', 96, 'any'),
       icon('icon-any', 192, 'any'),
       icon('icon-any', 512, 'any'),
       icon('icon-maskable', 192, 'maskable'),

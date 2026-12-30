@@ -127,7 +127,8 @@ src/app/
 src/assets/i18n/{es,ro}.json  ⭐ Todos los textos visibles
 src/assets/pwa/               Icono de la app generado (no editar a mano: `npm run pwa:icons`); `install/` = láminas de instalación (`npm run pwa:install`)
 scripts/                      Utilidades Node (imágenes, icono de la app, YouTube, `sync-impreuna.mjs`, `impreuna-push.mjs`, `generate-bible-verses.mjs`)
-  assets-src/emblema-elim.png Máster del emblema (674 px, no se publica)
+  lib/brand-symbol.mjs        ⭐ Símbolo vectorial del icono de la app y carpeta con versión
+  assets-src/emblema-elim.png Sello institucional, referencia del dibujo (no se publica)
 .github/workflows/            Deploy a Pages + cron de datos de YouTube + aviso diario de Împreună (`impreuna-push.yml`)
 src/push/onesignal/           Service worker de OneSignal (ámbito propio `/push/onesignal/`, asset de angular.json)
 ```
@@ -183,7 +184,7 @@ src/push/onesignal/           Service worker de OneSignal (ámbito propio `/push
 | «La semana en curso (lunes → domingo) en una página» | `<app-week-schedule>` (`shared/week-schedule/`): calendario de 7 columnas con ancho, filas en estrecho. Lo usan Contact (con la franja del próximo culto) y la portada bajo los avisos (`[showNext]="false"`) |
 | «Una página larga que hay que poder recorrer» · «Índice / cuprins» | `<app-doc-toc>` (`shared/doc-toc/`): le pasas las entradas ya traducidas y él pone la columna fija, el seguimiento del apartado activo y el plegable de móvil. El anfitrión escucha `(select)` para preparar el destino. Decisiones 34-38 de `docs/ai/47-design-language.md` |
 | «Módulo de gestión nuevo (consola)»                 | `host: { class: 'ui-dense ui-dark' }` + `ui-toolbar` + `ui-panel` — `docs/ai/47-design-language.md` |
-| «¿Qué logo pongo aquí?» · «Cambia el icono de la app» · «Logo de INEB» | `docs/ai/45-design-system.md` → «Marca» (wordmark `app-brand-logo` / emblema → `npm run pwa:icons` / `app-ineb-logo`; hoja de marca INEB en `shared/ineb-logo/README.md`) |
+| «¿Qué logo pongo aquí?» · «Cambia el icono de la app» · «Logo de INEB» | `docs/ai/45-design-system.md` → «Marca» (wordmark `app-brand-logo` / símbolo → `npm run pwa:icons` / `app-ineb-logo`; hoja de marca INEB en `shared/ineb-logo/README.md`) |
 | «Pantalla completa de la proyección desde el panel» | Botón «Pantalla completa» del panel (`ProjectionWindowService.toggleFullscreen`, gesto delegado) — `docs/ai/30-presentation.md` |
 | «¿Se ve bien en móvil?» · «Hazlo responsive»        | `scripts/responsive-audit.snippet.js` en 320 · 375 · 768 · 1024 · 1280 — regla en `docs/ai/40-styling.md` → Responsive |
 | «Mejorar rendimiento / carga» · «Nuevo módulo grande» | `docs/ai/76-plan-maestro.md` (auditoría y fases 0-5, con su estado; `75-plan-evolucion.md` es el plan anterior, sólo histórico) |

@@ -59,7 +59,7 @@ export class InstallInviteComponent {
   /** Los textos llegan con la tarjeta: hasta entonces no se pinta. */
   protected readonly ready = signal(false);
 
-  private readonly inApp = this.pwa.env.platform.endsWith('-inapp');
+  protected readonly inApp = this.pwa.env.platform.endsWith('-inapp');
 
   /** «Ya la tengo» sólo donde el navegador no lo sabe; si lo sabe, sobra. */
   protected readonly unknown = computed(() => this.pwa.state() === 'unknown' && !this.inApp);
@@ -74,6 +74,9 @@ export class InstallInviteComponent {
     if (this.inApp) return 'install.inapp';
     return card?.kind === 'reminder' ? `install.reminder.${card.topic}` : `install.${card?.kind ?? 'welcome'}`;
   });
+
+  /** ¿El título es el nombre de la app? (bienvenida y navegadores integrados). */
+  protected readonly named = computed(() => this.inApp || this.invite.card()?.kind === 'welcome');
 
   constructor() {
     inject(InstallCensusService).start();

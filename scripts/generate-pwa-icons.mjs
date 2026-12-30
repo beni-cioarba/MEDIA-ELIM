@@ -1,159 +1,53 @@
 // Genera TODOS los iconos de la app (pestaña, instalación, pantalla de inicio,
-// atajos) a partir del **emblema** de la iglesia
-// (`scripts/assets-src/emblema-elim.png`, 674×674, fondo transparente: paloma,
-// cruz y llama sobre disco claro con filete navy).
+// atajos) y las imágenes de vista previa, a partir del símbolo vectorial de
+// `lib/brand-symbol.mjs`. Cada uso tiene su pieza, como piden Chrome, Android e
+// iOS:
 //
-// Revisión del 29/09/2026 («profesional y futurista»). Cada uso tiene su pieza,
-// como piden Chrome, Android e iOS (antes un mismo PNG hacía de todo):
+//  · app.svg              → el icono dentro de la web (aviso y hoja de instalar).
+//  · tab.svg              → la pestaña, nítida a cualquier densidad y con la
+//                            baldosa más clara en navegadores oscuros.
+//  · tab-96.png + favicon.ico (16/32/48) → la pestaña donde no se admite
+//                            SVG, y el resultado de Google (96 = múltiplo de 48).
+//  · icon-any-*           → instalación en escritorio y diálogo de instalar:
+//                            baldosa de esquinas redondeadas, transparente fuera.
+//                            A 48 px, con el dibujo pequeño: es lo que enseñan la
+//                            barra de tareas y el menú Inicio.
+//  · icon-maskable-*      → Android recorta con su propia forma: a sangre y el
+//                            símbolo dentro del círculo de seguridad.
+//  · icon-monochrome-512  → iconos temáticos de Android 13+: una sola tinta.
+//  · apple-touch-180      → iPhone y iPad: a sangre (iOS redondea solo).
+//  · shortcut-*-192       → atajos del manifiesto (pulsación larga).
+//  · badge-impreuna-96    → insignia de la amintire zilnică (web push) para la
+//                            barra de estado de Android.
 //
-//  · icon-any-{192,512}   → instalación en escritorio y diálogo de instalar.
-//                            Baldosa de esquinas redondeadas (squircle 22 %)
-//                            con degradado navy, brillo frío y el emblema con
-//                            sombra suave. Esquinas transparentes: en Windows y
-//                            macOS no sale un cuadrado duro.
-//  · icon-maskable-{192,512} → Android recorta con su propia máscara (círculo,
-//                            gota…): fondo a sangre y el emblema al 62 %, bien
-//                            dentro del círculo de seguridad (80 %).
-//  · icon-monochrome-512  → iconos temáticos de Android 13+: silueta blanca de
-//                            paloma + cruz + llama, extraída píxel a píxel del
-//                            propio emblema (lo que no es el disco blanco).
-//  · icon-180             → apple-touch-icon: a sangre (iOS redondea solo).
-//  · favicon-32 + favicon-96 + favicon.ico (16/32/48) → la pestaña y el
-//                            resultado de Google (96 = múltiplo de 48): el emblema a color a
-//                            sangre (antes, el disco al 84 % sobre navy: una
-//                            mancha). Ver la nota en `main()`.
-//  · shortcut-*-192       → atajos del manifiesto (pulsación larga): baldosa
-//                            navy con un icono de trazo blanco (los de la app).
-//  · badge-impreuna-96    → insignia de la amintire zilnică (web push): el
-//                            libro abierto en blanco sobre transparente, para
-//                            la barra de estado de Android.
+// La carpeta lleva versión (`ICON_DIR`): si se cambia un dibujo, se sube.
+// `assets/pwa/icon-any-512.png` conserva su dirección de siempre porque la usan
+// servicios de fuera (OneSignal y los datos de la iglesia que lee Google).
 //
-// Todo se rasteriza desde el máster de 674 px. Se ejecuta con
-// `npm run pwa:icons` (usa `sharp`, ya en devDependencies). Los PNG se
-// versionan; el máster no se publica.
+// Se ejecuta con `npm run pwa:icons`. Los ficheros se versionan.
 import { mkdir, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
+import { BRAND, ICON_DIR, LAYOUT, monochrome, symbol, tabIcon, tile } from './lib/brand-symbol.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
-const SRC = resolve(here, 'assets-src', 'emblema-elim.png');
-const OUT_DIR = resolve(here, '..', 'src', 'assets', 'pwa');
+const PWA_DIR = resolve(here, '..', 'src', 'assets', 'pwa');
+const OUT_DIR = resolve(here, '..', 'src', ICON_DIR);
 const FAVICON_ICO = resolve(here, '..', 'src', 'favicon.ico');
 const ABOUT_DIR = resolve(here, '..', 'src', 'assets', 'about');
 const PHOTO = resolve(ABOUT_DIR, 'biserica_adunata_2026-1600.webp');
 
-/** Paleta (`_tokens.scss`): navy 600 → 900 del degradado y oro (filete). */
-const NAVY_TOP = '#24466f';
-const NAVY_BOTTOM = '#0d1f35';
-const GOLD = '#d4af37';
-
-// ---------------------------------------------------------------------
-// Piezas
-// ---------------------------------------------------------------------
-
-/** Fondo: degradado navy + brillo frío arriba a la izquierda (SVG → PNG). */
-function background(size, radius) {
-  const r = radius * size;
-  return Buffer.from(`
-    <svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}">
-      <defs>
-        <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stop-color="${NAVY_TOP}"/>
-          <stop offset="1" stop-color="${NAVY_BOTTOM}"/>
-        </linearGradient>
-        <!-- Brillo frío arriba a la izquierda (no dorado: el oro sobre el
-             navy se mezclaba en un verde oliva sucio). -->
-        <radialGradient id="glow" cx="0.18" cy="0.05" r="0.8">
-          <stop offset="0" stop-color="#9db8dc" stop-opacity="0.38"/>
-          <stop offset="1" stop-color="#9db8dc" stop-opacity="0"/>
-        </radialGradient>
-        <radialGradient id="shade" cx="0.2" cy="1" r="0.8">
-          <stop offset="0" stop-color="#3b82f6" stop-opacity="0.14"/>
-          <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
-        </radialGradient>
-      </defs>
-      <rect width="${size}" height="${size}" rx="${r}" fill="url(#g)"/>
-      <rect width="${size}" height="${size}" rx="${r}" fill="url(#glow)"/>
-      <rect width="${size}" height="${size}" rx="${r}" fill="url(#shade)"/>
-    </svg>`);
-}
-
-/** El emblema a un diámetro dado, con sombra suave debajo (profundidad). */
-async function emblemWithShadow(size, diameter) {
-  const d = Math.round(diameter);
-  const emblem = await sharp(SRC).resize(d, d).png().toBuffer();
-  const blur = Math.max(1, Math.round(d * 0.045));
-  const shadow = await sharp(
-    Buffer.from(
-      `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}">
-        <circle cx="${size / 2}" cy="${size / 2 + d * 0.035}" r="${d / 2}" fill="#000" fill-opacity="0.45"/>
-      </svg>`,
-    ),
-  )
-    .blur(blur)
-    .png()
-    .toBuffer();
-  return { emblem, shadow };
-}
-
-/** Icono completo: fondo + sombra + emblema centrado. */
-async function launcher(size, { radius, ratio }) {
-  const { emblem, shadow } = await emblemWithShadow(size, size * ratio);
-  return sharp(background(size, radius))
-    .composite([
-      { input: shadow, left: 0, top: 0 },
-      { input: emblem, gravity: 'center' },
-    ])
-    .png({ compressionLevel: 9 })
-    .toBuffer();
-}
+/** Navy 900: el velo de las imágenes de vista previa. */
+const NAVY_DEEP = '#0d1f35';
 
 /**
- * Silueta del emblema (paloma + cruz + llama) en blanco sobre transparente:
- * los píxeles que se separan del blanco del disco, sin el filete del borde.
- * Devuelve el recorte ajustado al dibujo.
+ * Rasteriza un SVG. Se dibuja a cuatro veces su tamaño y se reduce: los bordes
+ * de las piezas pequeñas salen más limpios que pintándolas directamente.
  */
-async function glyph() {
-  const { data, info } = await sharp(SRC).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
-  const { width, height } = info;
-  const out = Buffer.alloc(width * height * 4);
-  const cx = width / 2;
-  const cy = height / 2;
-  // Radio interior del disco: fuera de él está el filete navy del borde.
-  const inner = width * 0.43;
-  for (let y = 0; y < height; y++) {
-    for (let x = 0; x < width; x++) {
-      const i = (y * width + x) * 4;
-      const inside = Math.hypot(x - cx, y - cy) < inner;
-      const a = data[i + 3];
-      // «Tinta» = cuánto se aleja del blanco del disco (navy, negro y oro).
-      const ink = Math.max(255 - data[i], 255 - data[i + 1], 255 - data[i + 2]);
-      const alpha = inside && a > 0 ? Math.max(0, Math.min(255, (ink - 45) * 3.2)) : 0;
-      out[i] = 255;
-      out[i + 1] = 255;
-      out[i + 2] = 255;
-      out[i + 3] = Math.round((alpha * a) / 255);
-    }
-  }
-  return sharp(out, { raw: { width, height, channels: 4 } }).trim({ threshold: 1 }).png().toBuffer();
-}
-
-/** La silueta encajada (alto `ratio` del lado) y centrada en un lienzo. */
-async function glyphOn(size, ratio, base) {
-  const g = await glyph();
-  const h = Math.round(size * ratio);
-  const fitted = await sharp(g).resize({ height: h, width: h, fit: 'inside' }).png().toBuffer();
-  return sharp(base).composite([{ input: fitted, gravity: 'center' }]).png({ compressionLevel: 9 }).toBuffer();
-}
-
-/** Lienzo transparente o baldosa navy lisa (para favicon y monocromo). */
-function canvas(size, fill, radius = 0) {
-  return Buffer.from(
-    `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}">
-      ${fill ? `<rect width="${size}" height="${size}" rx="${radius * size}" fill="${fill}"/>` : ''}
-    </svg>`,
-  );
+async function png(svg, size) {
+  const big = await sharp(Buffer.from(svg), { density: 288 }).resize(size * 4, size * 4).png().toBuffer();
+  return sharp(big).resize(size, size, { kernel: 'lanczos3' }).png({ compressionLevel: 9, palette: true, quality: 100 }).toBuffer();
 }
 
 /**
@@ -166,12 +60,7 @@ function shortcut(size, paths) {
   return sharp(
     Buffer.from(`
       <svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}">
-        <defs>
-          <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stop-color="${NAVY_TOP}"/><stop offset="1" stop-color="${NAVY_BOTTOM}"/>
-          </linearGradient>
-        </defs>
-        <rect width="${size}" height="${size}" rx="${size * 0.22}" fill="url(#g)"/>
+        <rect width="${size}" height="${size}" rx="${size * LAYOUT.any.radius}" fill="${BRAND.navy}"/>
         <svg x="${o}" y="${o}" width="${s}" height="${s}" viewBox="0 0 24 24" fill="none"
              stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
           ${paths.map((d) => `<path d="${d}"/>`).join('')}
@@ -238,33 +127,26 @@ const kb = (buf) => `${(buf.length / 1024).toFixed(1)} kB`;
 
 async function main() {
   await mkdir(OUT_DIR, { recursive: true });
-  const write = async (name, png) => {
-    await writeFile(resolve(OUT_DIR, name), png);
-    console.log(`${name.padEnd(26)} ${kb(png)}`);
+  const write = async (name, data, dir = OUT_DIR) => {
+    await writeFile(resolve(dir, name), data);
+    console.log(`${name.padEnd(30)} ${kb(Buffer.from(data))}`);
   };
 
-  // Instalación y pantalla de inicio.
-  for (const size of [512, 192]) {
-    await write(`icon-any-${size}.png`, await launcher(size, { radius: 0.225, ratio: 0.7 }));
-    await write(`icon-maskable-${size}.png`, await launcher(size, { radius: 0, ratio: 0.62 }));
-  }
-  await write('icon-180.png', await launcher(180, { radius: 0, ratio: 0.72 }));
-  await write('icon-monochrome-512.png', await glyphOn(512, 0.56, canvas(512, null)));
+  // Dentro de la web y en la pestaña.
+  await write('app.svg', tile(LAYOUT.any));
+  await write('tab.svg', tabIcon());
+  const tab = (size) => png(tile(LAYOUT.tab), size);
+  await write('tab-96.png', await tab(96));
+  const frames = await Promise.all([16, 32, 48].map(async (size) => ({ size, png: await tab(size) })));
+  await write('favicon.ico', ico(frames), dirname(FAVICON_ICO));
 
-  // Pestaña: el emblema a color, a sangre (todo el cuadro, esquinas
-  // transparentes). Se probaron la baldosa navy con el disco al 84 % (a 16 px,
-  // una mancha) y la silueta blanca (alta y fina: una raya); el disco entero
-  // con la paloma navy y la llama dorada es lo que se reconoce en pestañas
-  // claras y oscuras, y rima con el icono instalado.
-  const fav = (size) => sharp(SRC).resize(size, size).png({ compressionLevel: 9 }).toBuffer();
-  await write('favicon-32.png', await fav(32));
-  // Google pinta el favicon junto a cada resultado y pide un múltiplo de
-  // 48 px: con sólo 32 y el .ico (48) se veía blando en pantallas 2×/3×.
-  await write('favicon-96.png', await fav(96));
-  const frames = await Promise.all([16, 32, 48].map(async (size) => ({ size, png: await fav(size) })));
-  const icoBuf = ico(frames);
-  await writeFile(FAVICON_ICO, icoBuf);
-  console.log(`${'favicon.ico (16/32/48)'.padEnd(26)} ${kb(icoBuf)}`);
+  // Instalación y pantalla de inicio.
+  await write('icon-any-48.png', await tab(48));
+  for (const size of [96, 192, 512]) await write(`icon-any-${size}.png`, await png(tile(LAYOUT.any), size));
+  for (const size of [192, 512]) await write(`icon-maskable-${size}.png`, await png(tile(LAYOUT.maskable), size));
+  await write('icon-monochrome-512.png', await png(monochrome(), 512));
+  await write('apple-touch-180.png', await png(tile(LAYOUT.apple), 180));
+  await write('icon-any-512.png', await png(tile(LAYOUT.any), 512), PWA_DIR);
 
   // Atajos del manifiesto.
   for (const [id, paths] of Object.entries(SHORTCUT_ICONS)) {
@@ -279,8 +161,8 @@ async function main() {
   await churchPhotos();
   // La misma, en su cuadrado central: la que se propone a Google (JSON-LD).
   const large = sharp(await ogImage(2)).extract({ left: 570, top: 0, width: 1260, height: 1260 });
-  await write('og-square.jpg', await large.resize(1200, 1200).jpeg({ quality: 84, mozjpeg: true }).toBuffer());
-  await write('og-image.jpg', await sharp(await ogImage()).jpeg({ quality: 86, mozjpeg: true }).toBuffer());
+  await write('og-square.jpg', await large.resize(1200, 1200).jpeg({ quality: 84, mozjpeg: true }).toBuffer(), PWA_DIR);
+  await write('og-image.jpg', await sharp(await ogImage()).jpeg({ quality: 86, mozjpeg: true }).toBuffer(), PWA_DIR);
 }
 
 /**
@@ -299,7 +181,7 @@ async function churchPhotos() {
 
 /**
  * Imagen de vista previa para redes (1200×630): la congregación bajo un velo
- * navy, con el emblema y el nombre **centrados**. Todo lo que importa cabe en
+ * navy, con el símbolo y el nombre **centrados**. Todo lo que importa cabe en
  * el cuadrado central de 630 px: WhatsApp y Google la recortan a cuadrado, y
  * con el nombre a la derecha se leía «Biserica E» (25/11/2026). Tipografía del
  * sistema (sharp rasteriza el SVG sin las webfonts).
@@ -308,38 +190,29 @@ async function ogImage(scale = 1) {
   const W = 1200 * scale;
   const H = 630 * scale;
   const photo = await sharp(PHOTO).extract({ left: 0, top: 90, width: 1600, height: 840 }).resize(W, H).toBuffer();
-  const D = 270 * scale;
-  const top = 72 * scale;
   const veil = Buffer.from(`
     <svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 1200 630">
       <defs>
         <radialGradient id="v" cx="0.5" cy="0.5" r="0.62">
-          <stop offset="0" stop-color="${NAVY_BOTTOM}" stop-opacity="0.94"/>
-          <stop offset="0.5" stop-color="${NAVY_BOTTOM}" stop-opacity="0.86"/>
-          <stop offset="1" stop-color="${NAVY_TOP}" stop-opacity="0.5"/>
+          <stop offset="0" stop-color="${NAVY_DEEP}" stop-opacity="0.94"/>
+          <stop offset="0.5" stop-color="${NAVY_DEEP}" stop-opacity="0.86"/>
+          <stop offset="1" stop-color="${BRAND.navy}" stop-opacity="0.5"/>
         </radialGradient>
         <linearGradient id="b" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0.55" stop-color="${NAVY_BOTTOM}" stop-opacity="0"/>
-          <stop offset="1" stop-color="${NAVY_BOTTOM}" stop-opacity="0.75"/>
+          <stop offset="0.55" stop-color="${NAVY_DEEP}" stop-opacity="0"/>
+          <stop offset="1" stop-color="${NAVY_DEEP}" stop-opacity="0.75"/>
         </linearGradient>
       </defs>
       <rect width="1200" height="630" fill="url(#v)"/>
       <rect width="1200" height="630" fill="url(#b)"/>
+      ${symbol({ height: 268, cx: 600, cy: 210 })}
       <g text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">
         <text x="600" y="446" font-size="84" font-weight="700" fill="#ffffff">Biserica Elim</text>
-        <rect x="556" y="474" width="88" height="5" rx="2.5" fill="${GOLD}"/>
+        <rect x="556" y="474" width="88" height="5" rx="2.5" fill="${BRAND.gold}"/>
         <text x="603" y="536" font-size="38" font-weight="600" letter-spacing="7" fill="#f3e3a6">ARGANDA DEL REY</text>
       </g>
     </svg>`);
-  const { emblem, shadow } = await emblemWithShadow(D * 2, D);
-  return sharp(photo)
-    .composite([
-      { input: veil, left: 0, top: 0 },
-      { input: shadow, left: W / 2 - D, top: Math.round(top - D / 2) },
-      { input: emblem, left: (W - D) / 2, top },
-    ])
-    .png({ compressionLevel: 9 })
-    .toBuffer();
+  return sharp(photo).composite([{ input: veil, left: 0, top: 0 }]).png({ compressionLevel: 9 }).toBuffer();
 }
 
 main().catch((err) => {

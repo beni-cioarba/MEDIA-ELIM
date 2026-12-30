@@ -8,7 +8,7 @@ import { of } from 'rxjs';
 /**
  * Marca de la iglesia ELIM — el **wordmark** tipográfico: «ELIM» sobre
  * «ARGANDA DEL REY». Es la única representación de la iglesia dentro de la
- * interfaz (el emblema sólo vive en el icono de la app; ver el README).
+ * interfaz (el símbolo sólo vive en el icono de la app; ver el README).
  *
  * **Autocontenido a propósito**, como `app-ineb-logo`: paleta y tipografías
  * propias con valores de marca literales, sin tokens de la app ni mixins. La

@@ -11,6 +11,8 @@
     "copy_link": "Copiază linkul",
     "link_copied": "Link copiat",
     "invite": {
+      "meta": "Gratuită, fără cont",
+      "app": "Aplicația Elim Arganda",
       "cta": "Instalează aplicația",
       "cta_steps": "Vezi cum se instalează",
       "dismiss": "Nu acum",
@@ -55,16 +57,16 @@
       "desktop": "calculator"
     },
     "welcome": {
-      "title": "Elim Arganda e și aplicație",
-      "lead": "O poți instala pe {{device}}: totul e mai ușor și mai rapid decât din browser.",
+      "title": "Aplicația Elim Arganda",
+      "lead": "Programul, anunțurile, transmisiunile și citirea zilei, direct pe {{device}}.",
       "gain": {
         "tap": "Se deschide dintr-o atingere",
-        "full": "Pe tot ecranul, fără browser",
+        "full": "Pe tot ecranul, fără bare",
         "reading": "Citirea zilei, cu amintire la 8:00"
       }
     },
     "inapp": {
-      "title": "Elim Arganda e și aplicație",
+      "title": "Aplicația Elim Arganda",
       "lead": "De aici nu se poate instala: deschide pagina în browserul tău și o ai pe {{device}}."
     },
     "open": {

@@ -21,14 +21,15 @@
   <meta name="theme-color" content="#faf9f6" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0d1f35" media="(prefers-color-scheme: dark)">
 
-  <!-- Iconos (todos generados con `npm run pwa:icons` desde el emblema; ver
-       docs/ai/45-design-system.md → Marca): pestaña (silueta sobre navy),
-       apple-touch a sangre y, en el manifiesto, any / maskable / monochrome y
-       los iconos de los atajos. -->
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/pwa/favicon-32.png">
+  <!-- Iconos (todos generados con `npm run pwa:icons` desde el símbolo vectorial;
+       ver docs/ai/45-design-system.md → Marca). La pestaña usa el SVG, nítido a
+       cualquier densidad; los PNG y el .ico son para quien no lo admite. La
+       carpeta lleva versión: sin una dirección nueva, las apps ya instaladas y
+       las pestañas seguirían con el icono anterior. -->
+  <link rel="icon" href="favicon.ico?v=2" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="assets/pwa/v2/tab.svg" sizes="any">
   <!-- 96 px (múltiplo de 48, lo que pide Google para el icono del resultado). -->
-  <link rel="icon" type="image/png" sizes="96x96" href="assets/pwa/favicon-96.png">
-  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="96x96" href="assets/pwa/v2/tab-96.png">
   <link rel="manifest" href="manifest.webmanifest">
   <script>
     // Manifiesto del idioma elegido, antes de que el navegador lo pida (la
@@ -43,7 +44,7 @@
       }
     })();
   </script>
-  <link rel="apple-touch-icon" href="assets/pwa/icon-180.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/pwa/v2/apple-touch-180.png">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <!-- `default` (texto oscuro): la cabecera es clara; con `black-translucent`
        la hora y la batería salían en blanco sobre blanco. -->

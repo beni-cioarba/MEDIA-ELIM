@@ -86,8 +86,9 @@ directo) y tres horizontales.
 - **Nada prometido de más**: la lámina de la lectura dice que el aviso lo
   activa cada uno. Los textos no dicen «teléfono»: también salen en tableta y
   escritorio.
-- Marca: wordmark con las proporciones de `app-brand-logo`; el emblema sólo
-  dentro del icono de la app.
+- Marca: wordmark con las proporciones de `app-brand-logo`; el símbolo sólo
+  dentro del icono de la app, con un filo claro sobre foto (la baldosa es navy).
+- **Fondos lisos**, un color por lámina: sin rayos ni brillos (sólo el velo de la foto).
 
 ## Un manifiesto por idioma
 
@@ -160,8 +161,14 @@ consentimiento.
 
 ## Avisos (teléfono y tableta)
 
-Tarjeta baja, **no modal**: no roba el foco ni bloquea. Se cierra con la cruz,
-«Ahora no» o `Esc`. Tres formas:
+Tarjeta baja, **no modal**: no roba el foco ni bloquea. Se cierra con la cruz
+(«ahora no») o `Esc`. Como la ficha de una tienda (30/12/2026): icono, nombre y
+precio; una frase; tres ventajas en filas; **un solo botón**, a todo el ancho.
+Superficie clara, igual que nuestra hoja: sobre navy el icono navy desaparecía.
+Un enlace debajo sólo si dice algo que la cruz no dice («Ya la tengo», «No me lo
+recuerdes más»). En pantallas de menos de 620 px de alto se van las ventajas;
+en apaisado quedan cabecera y botón. Mide entre el 17 % y el 55 % del alto. Tres
+formas:
 
 | Aviso | A quién | Cuándo | Qué dice |
 | --- | --- | --- | --- |
@@ -172,7 +179,7 @@ Tarjeta baja, **no modal**: no roba el foco ni bloquea. Se cierra con la cruz,
 | Última respuesta | Siguiente recordatorio |
 | --- | --- |
 | La dejó pasar | 3 · 7 · 14 · 30 · 60 días, habiendo vuelto |
-| «Ahora no», cruz o diálogo cancelado | 14 · 30 · 60 · 90 días, habiendo vuelto dos días |
+| Cruz, `Esc` o diálogo cancelado | 14 · 30 · 60 · 90 días, habiendo vuelto dos días |
 | Abrió los pasos | 7 días |
 | «No me lo recuerdes más» (desde el tercer «no») | Un año |
 | «Ya la tengo» (sólo si el navegador no lo sabe) | 180 días |

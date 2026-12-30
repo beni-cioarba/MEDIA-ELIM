@@ -503,14 +503,14 @@ de producción: `ngsw.json` lleva `freshness` y `version.json` no está en
 - La franja legal es una **rejilla con áreas** (≥ lg: ©/meta | acciones | INEB;
   < lg: © / meta + INEB / acciones), no un flex que envuelve.
 - `npm run pwa:icons` regenera el icono de la app y sus derivados desde el
-  **emblema** (`scripts/assets-src/emblema-elim.png`, máster de 674 px que no se
-  publica) con `sharp`: iconos `any` / `maskable` / `monochrome`, Apple 180,
-  favicon, iconos de los atajos y `og-image.jpg`. Receta y proporciones en
+  **símbolo vectorial** (`scripts/lib/brand-symbol.mjs`) con `sharp`: iconos
+  `any` / `maskable` / `monochrome`, Apple 180, pestaña, iconos de los atajos y
+  `og-image.jpg`. Proporciones y carpeta con versión en
   `docs/ai/45-design-system.md` → «Marca».
 
 > No hay imagen de marca en `assets/`: la iglesia es el wordmark tipográfico
 > (`app-brand-logo`) y INEB es SVG en el bundle (`app-ineb-logo`). Si cambia el
-> emblema, se sustituye el máster y se regenera; nunca se retoca un PNG.
+> símbolo, se edita su trazado y se regenera; nunca se retoca un PNG.
 
 ## Scripts de `scripts/`
 
@@ -520,7 +520,7 @@ de producción: `ngsw.json` lleva `freshness` y `version.json` no está en
 | `generate-events-calendar.mjs` | `src/assets/calendars/elim-events.ics` (suscripción de Evenimente) desde `church.config.ts`: eventos + programa semanal. En prestart, prebuild y deploy («Calendario de suscripción») |
 | `lib/load-ts-module.mjs` | Carga en Node un `.ts` de la app (transpila con `typescript`, imports sin extensión, `@angular/core` sustituido): leer un config sin expresiones regulares |
 | `optimize-images.js`     | `src/assets/drive-media/*.{jpg,png}` → `.webp` 1600px + `-thumb.webp` 480px |
-| `generate-pwa-icons.mjs` | Icono de la app (PWA, Apple, favicon PNG + ICO) desde el emblema |
+| `generate-pwa-icons.mjs` | Icono de la app (PWA, Apple, pestaña SVG + PNG + ICO) desde `lib/brand-symbol.mjs` |
 | `generate-install-media.mjs` | Láminas de instalación y manifiestos por idioma (`79-install.md`); datos en `lib/install-media.mjs` |
 | `responsive-audit.snippet.js` | **No es de Node**: se pega en la consola del navegador. Informe de scroll horizontal, desbordes, solapes y `nowrap` recortados en el ancho actual (`docs/ai/40-styling.md` → Responsive) |
 | `check-projection-sizes.mjs` | Guardia del presupuesto de legibilidad: falla si un `font-size` en `--pj-u` baja de 3,2u o la escala `--pj-fs-*` de su suelo (`npm run check:projection`, en CI) |

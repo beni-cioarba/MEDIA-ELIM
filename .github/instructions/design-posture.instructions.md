@@ -76,7 +76,7 @@ Tres piezas, cada una con un único uso (detalle en `docs/ai/45-design-system.md
   oscuro: papel + oro; los oros no se cruzan). Forma completa nunca bajo 24 px
   (`showLocation="false"` por debajo). No reescribas el wordmark ni insertes una
   imagen de marca; «Elim» y «Arganda del Rey» no se traducen.
-- **El icono de la app** (favicon, PWA, Apple) → el emblema sobre baldosa navy,
+- **El icono de la app** (favicon, PWA, Apple) → el símbolo sobre baldosa navy,
   generado con `npm run pwa:icons`. Nunca dentro de una página, nunca un PNG
   retocado a mano.
 - **INEB** → `app-ineb-logo` (`src/app/shared/ineb-logo/`, con su hoja de marca en

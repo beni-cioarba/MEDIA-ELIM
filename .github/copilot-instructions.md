@@ -94,7 +94,7 @@ npm start                 # ng serve
 npm run build             # producción
 npm test                  # Vitest, en modo observación
 npm run check             # i18n + proyección + Drive + tests de scripts + tests unitarios (puertas de calidad; prebuild y CI)
-npm run pwa:icons         # regenera el icono de la app (PWA, Apple, favicon) desde el emblema
+npm run pwa:icons         # regenera el icono de la app (PWA, Apple, pestaña) desde el símbolo vectorial
 node scripts/optimize-images.js   # webp hero+thumb para la galería
 python scripts/import-bible-plan.py <xlsx>   # regenera el plan de lectura bíblica desde el Excel
 ```
