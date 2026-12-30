@@ -20,14 +20,9 @@
 
   display: grid;
   gap: clamp(1.5rem, 3.5vh, 2.25rem);
-  padding-block: clamp(1.25rem, 3vh, 2rem) clamp(2rem, 5vh, 3rem);
+  padding-block: var(--page-top) clamp(2rem, 5vh, 3rem);
 }
 
-.eyebrow {
-  @include lead-eyebrow;
-
-  margin-bottom: 0.35rem;
-}
 
 // ---------------------------------------------------------------------
 // Cabecera
@@ -46,22 +41,11 @@
 }
 
 .intro__title {
-  margin: 0;
-  font-family: var(--font-display);
-  font-size: clamp(1.6rem, 1.2rem + 1.2vw, 2.15rem);
-  font-weight: 800;
-  letter-spacing: -0.02em;
-  line-height: 1.1;
-  color: var(--c-primary);
+  @include page-title;
 }
 
 .intro__sub {
-  margin: 0.35rem 0 0;
-  max-width: 62ch;
-  font-size: 0.9375rem;
-  line-height: 1.5;
-  color: var(--c-muted);
-  text-wrap: pretty;
+  @include page-lead;
 }
 
 // Cifras: cuatro celdas con divisor; número arriba, rótulo debajo.
@@ -85,7 +69,7 @@
   }
 
   dt {
-    font-size: 0.6875rem;
+    font-size: var(--fs-2xs);
     font-weight: 600;
     color: var(--c-muted);
     white-space: nowrap;
@@ -278,8 +262,8 @@
 // ---------------------------------------------------------------------
 // Conducerea y comité: tarjetas con la foto entera a todo el ancho
 // ---------------------------------------------------------------------
-// Filas de `--cols` tarjetas iguales; la última fila incompleta se centra (7
-// de la conducerea = 4 + 3 o 3 + 3 + 1, sin huecos colgando a la derecha).
+// Filas de `--cols` tarjetas iguales, siempre desde la izquierda: la última
+// de una fila incompleta, centrada, parecía un cargo distinto de los demás.
 // Las columnas dependen del ancho del bloque (consulta de contenedor), no de
 // la ventana: así vale igual dentro de cualquier maqueta.
 .tiles-wrap {
@@ -292,7 +276,6 @@
 
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
   gap: var(--gap);
   margin: 0;
   padding: 0;
@@ -335,13 +318,15 @@
 }
 
 .tile__body {
+  position: relative;
   display: grid;
-  grid-template-rows: auto auto 1fr;
+  align-content: start;
   gap: 0.1rem;
   padding: 0.55rem 0.7rem 0.65rem;
 }
 
 .tile__name {
+  min-height: 1.5rem;
   font-family: var(--font-display);
   font-size: 0.9rem;
   font-weight: 700;
@@ -355,30 +340,29 @@
   color: var(--c-muted);
 }
 
-// Marca de «tiene perfil»: al pie de la tarjeta (fila 1fr), así en una fila
-// de tarjetas las marcas quedan alineadas aunque los cargos ocupen 1 o 2
-// líneas. Es lo que distingue, sin leer nada más, qué tarjetas se abren.
+// Marca de «tiene perfil»: una flecha junto al nombre. Con el rótulo «Vezi
+// profilul» en cada tarjeta, la misma frase se leía quince veces.
+.tile:has(.tile__more) .tile__name {
+  padding-inline-end: 1.1rem;
+}
+
 .tile__more {
-  display: inline-flex;
-  align-self: end;
-  align-items: center;
-  gap: 0.25rem;
-  margin-top: 0.4rem;
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: var(--c-primary);
+  position: absolute;
+  top: 0.7rem;
+  right: 0.55rem;
+  font-size: 0.85rem;
+  color: var(--c-faint);
+  transition:
+    translate 140ms ease,
+    color 140ms ease;
 
-  app-icon {
-    font-size: 0.9rem;
-    transition: translate 140ms ease;
-
-    @include motion-reduce {
-      transition: none;
-    }
+  @include motion-reduce {
+    transition: none;
   }
 }
 
-.tile:has(.lead-stretch[href]:hover) .tile__more app-icon {
+.tile:has(.lead-stretch[href]:hover) .tile__more {
+  color: var(--c-primary);
   translate: 2px 0;
 }
 
@@ -440,7 +424,7 @@
   }
 
   .tile__titles {
-    font-size: 0.6875rem;
+    font-size: var(--fs-2xs);
   }
 }
 
@@ -680,7 +664,7 @@
 
 .area__count {
   font-family: var(--font-sans);
-  font-size: 0.6875rem;
+  font-size: var(--fs-2xs);
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -784,6 +768,7 @@
 
 // Con perfil: navy y subrayado al pasar. Sin perfil: texto, no promete clic.
 .who__name[href] {
+  @include tap-target(24px);
   color: var(--c-primary);
 
   &:hover {
@@ -793,7 +778,7 @@
 }
 
 .who__role {
-  font-size: 0.6875rem;
+  font-size: var(--fs-2xs);
   font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -949,7 +934,7 @@
     text-align: center;
 
     dt {
-      font-size: 0.625rem;
+      font-size: var(--fs-2xs);
     }
 
     dd {
@@ -1002,7 +987,7 @@
   }
 
   .tile__titles {
-    font-size: 0.6875rem;
+    font-size: var(--fs-2xs);
   }
 
   .tiles--compact {
@@ -1011,7 +996,7 @@
     }
 
     .tile__titles {
-      font-size: 0.625rem;
+      font-size: var(--fs-2xs);
     }
   }
 

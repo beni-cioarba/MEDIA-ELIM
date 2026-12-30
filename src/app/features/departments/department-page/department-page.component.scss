@@ -1,5 +1,4 @@
 @use 'ds' as *;
-@use '../departments' as dept;
 @use '../../../shared/styles/buttons' as *;
 @use '../../../shared/styles/hero-content';
 
@@ -26,10 +25,7 @@
 // Sin fotos (Misiune externă): la misma portada en navy con retícula, halo
 // dorado y el icono del departamento en grande como marca de agua.
 .dept__carousel--plain ::ng-deep .hero {
-  background:
-    radial-gradient(70% 90% at 85% 20%, rgb(212 175 55 / 0.18), transparent 60%),
-    radial-gradient(60% 80% at 10% 100%, rgb(66 153 225 / 0.16), transparent 60%),
-    linear-gradient(150deg, var(--c-primary-deep), var(--c-primary-darkest));
+  background: var(--c-primary-deep);
 }
 
 .hero-mark {
@@ -55,13 +51,11 @@
   background: var(--c-primary-darkest);
   list-style: none;
 
+  // Teléfono: uno por fila, rótulo a la izquierda y dato a la derecha. A
+  // media pantalla, «Dum. 3 ian. · 18:00» salía cortado.
   @include until('sm') {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-
-    // Número impar de datos: el último ocupa la fila, sin celda vacía.
-    .fact:last-child:nth-child(odd) {
-      grid-column: 1 / -1;
-    }
+    grid-template-columns: minmax(0, 1fr);
+    padding-block: 0.35rem;
   }
 }
 
@@ -77,12 +71,24 @@
   }
 
   @include until('sm') {
+    padding: 0.5rem 0;
+
     & + & {
+      border-top: 1px solid rgb(255 255 255 / 0.1);
       border-left: 0;
     }
 
-    &:nth-child(even) {
-      border-left: 1px solid rgb(255 255 255 / 0.1);
+    .fact__text {
+      flex: 1;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .fact__value {
+      flex: none;
+      max-width: 70%;
     }
   }
 
@@ -104,7 +110,7 @@
 }
 
 .fact__label {
-  font-size: 0.6875rem;
+  font-size: var(--fs-2xs);
   font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -200,6 +206,13 @@
   margin: 0;
   padding: 0;
   list-style: none;
+
+  // Cuatro: dos y dos. En una columna de 770 px salían tres y una suelta.
+  @include from('sm') {
+    &:has(> :nth-child(4):last-child) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
 }
 
 .pillar {
@@ -218,7 +231,7 @@
     position: absolute;
     inset: auto 0 0 0;
     height: 2px;
-    background: linear-gradient(90deg, var(--c-gold), transparent);
+    background: var(--c-gold);
     transform: scaleX(0);
     transform-origin: left;
     transition: transform var(--mo-base) var(--ea-standard);
@@ -382,9 +395,9 @@
 }
 
 .event__month {
-  font-size: 0.625rem;
+  font-size: var(--fs-2xs);
   font-weight: 700;
-  letter-spacing: 0.1em;
+  letter-spacing: var(--ls-caps);
   color: var(--c-gold);
 }
 
@@ -456,12 +469,9 @@
   position: relative;
   overflow: hidden;
   border-color: transparent;
-  background:
-    radial-gradient(80% 80% at 100% 0%, rgb(212 175 55 / 0.18), transparent 60%),
-    linear-gradient(160deg, var(--c-primary-deep), var(--c-primary-darkest));
+  background: var(--c-primary-deep);
   color: rgb(247 250 252 / 0.8);
 
-  @include dept.gold-edge;
   @include focus-ring(2px);
 
   .card__kicker {
@@ -549,25 +559,21 @@
 }
 
 .card--verse {
-  margin: 0;
-  border-left: 3px solid var(--c-gold);
-  background: var(--c-surface-accent);
+  gap: 0;
+  border-width: 0;
+  border-radius: 0;
+  background: none;
   box-shadow: none;
+
+  @include quote;
 }
 
 .verse__text {
-  margin: 0;
-  font-family: var(--font-serif);
-  font-size: 1.05rem;
-  font-style: italic;
-  line-height: 1.5;
-  color: var(--c-primary-deep);
+  @include quote-text;
 }
 
 .verse__ref {
-  font-size: var(--fs-sm);
-  font-weight: 700;
-  color: var(--c-gold-deep);
+  @include quote-ref;
 }
 
 .join__title {

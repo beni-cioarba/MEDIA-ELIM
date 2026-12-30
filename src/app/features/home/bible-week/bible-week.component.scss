@@ -128,7 +128,7 @@
 }
 
 .bw__weekday {
-  font-size: 0.6875rem;
+  font-size: var(--fs-2xs);
   font-weight: 800;
   letter-spacing: 0.08em;
   line-height: 1.2;
@@ -147,9 +147,9 @@
   border-radius: var(--r-pill);
   background: var(--c-gold-deep);
   color: var(--c-on-primary);
-  font-size: 0.625rem;
+  font-size: var(--fs-2xs);
   font-weight: 800;
-  letter-spacing: 0.12em;
+  letter-spacing: var(--ls-caps);
   line-height: 1.35;
 }
 
@@ -270,7 +270,7 @@
 }
 
 .bw__next-label {
-  font-size: 0.6875rem;
+  font-size: var(--fs-2xs);
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;

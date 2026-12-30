@@ -92,7 +92,10 @@ export type WeekDay = 0 | 1 | 2 | 3 | 4 | 5 | 6;
 export interface WeeklyProgram {
   readonly id: string;
   readonly day: WeekDay;
-  /** Etiqueta del día tal como aparece (ej: "Luni", "Duminică"). */
+  /**
+   * El día en rumano («Luni», «Duminică»), como sale en la proyección. La web
+   * lo dice en su idioma: `ScheduleService.dayName(day)`.
+   */
   readonly dayLabel: string;
   /** Hora en formato libre (ej: "20:30" sau "10:00 & 18:00"). */
   readonly time: string;

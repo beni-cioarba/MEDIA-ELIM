@@ -28,7 +28,7 @@ import { HubSectionComponent } from '../hub-section/hub-section.component';
         @for (dia of week(); track dia.id) {
           <li class="day" [class.is-today]="dia.id === todayId()">
             <span class="day__when">
-              {{ dia.id === todayId() ? ('nav_hub.today' | translate) : dia.dayLabel }}
+              {{ dia.id === todayId() ? ('nav_hub.today' | translate) : schedule.dayName(dia.day) }}
             </span>
             <span class="day__time">{{ dia.time }}</span>
             <span class="day__what">{{ dia.title }}</span>
@@ -46,6 +46,7 @@ import { HubSectionComponent } from '../hub-section/hub-section.component';
         >
           <app-card-carousel
             labelKey="family_prayer.week_title"
+            class="families"
             itemWidth="clamp(9.5rem, 38vw, 12rem)"
             gap="0.75rem"
             [autoplayMs]="4500"
@@ -55,7 +56,7 @@ import { HubSectionComponent } from '../hub-section/hub-section.component';
               @for (familia of semana.families; track familia.id) {
                 <li class="ui-carousel__item">
                   <a class="family" [routerLink]="familyPrayerPath" [fragment]="familia.anchor" draggable="false">
-                    <app-family-photo class="family__photo" [family]="familia" sizes="12rem" />
+                    <app-family-photo class="family__photo" [family]="familia" sizes="(min-width: 1024px) 20rem, 12rem" />
                     <span class="family__surname">{{ familia.surname }}</span>
                     <span class="family__given">{{ familia.names }}</span>
                   </a>
@@ -70,7 +71,7 @@ import { HubSectionComponent } from '../hub-section/hub-section.component';
   styleUrl: './spotlight.scss',
 })
 export class ProgramSpotlightComponent {
-  private readonly schedule = inject(ScheduleService);
+  protected readonly schedule = inject(ScheduleService);
   protected readonly prayer = inject(FamilyPrayerService);
 
   protected readonly week = this.schedule.weeklyProgram;

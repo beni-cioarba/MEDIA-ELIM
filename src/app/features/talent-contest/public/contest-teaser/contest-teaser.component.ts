@@ -113,9 +113,9 @@ import { PluralPipe } from '../../../../shared/plural.pipe';
       align-items: center;
       gap: 0.5rem;
       margin: 0;
-      font-size: 0.68rem;
+      font-size: var(--fs-2xs);
       font-weight: 700;
-      letter-spacing: 0.16em;
+      letter-spacing: var(--ls-caps);
       text-transform: uppercase;
       color: var(--c-gold-deep);
     }

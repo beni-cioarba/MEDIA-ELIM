@@ -275,6 +275,36 @@ import { withShareLang } from '../../core/util/share-lang';
         }
       }
 
+      // En la franja de la migaja: sin caja, al tono de los enlaces vecinos.
+      // El área de toque (40 px) crece con un pseudoelemento, no con relleno.
+      :host(.share--quiet) .share-btn {
+        position: relative;
+        gap: 0.35rem;
+        padding: 0.15rem 0;
+        border: 0;
+        background: none;
+        font-size: 0.78rem;
+        color: var(--c-muted);
+
+        &::after {
+          content: '';
+          position: absolute;
+          inset: 50% -0.5rem auto;
+          height: 40px;
+          transform: translateY(-50%);
+        }
+
+        &:hover {
+          color: var(--c-primary);
+          transform: none;
+        }
+
+        .share-btn__icon {
+          width: 1rem;
+          height: 1rem;
+        }
+      }
+
       .share-modal {
         // El elemento dialog trae estilos de agente de usuario (margin: auto,
         // width: fit-content, max-width: calc(100% - 6px - 2em), borde) que hay
@@ -503,7 +533,10 @@ export class ShareButtonComponent {
   }
 
   protected get shareTitle(): string {
-    return this.title ?? this.translate.instant('app.title');
+    // El título de la página (lo pone el SEO de cada ruta) dice más que el
+    // nombre de la iglesia: es el asunto del correo que se comparte.
+    const page = typeof document === 'undefined' ? '' : document.title;
+    return this.title ?? (page || this.translate.instant('app.title'));
   }
 
   protected get shareText(): string {

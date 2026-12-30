@@ -27,7 +27,7 @@ core/util/recurrence.ts            «n-ésimo día de la semana del mes» (próx
 assets/i18n/departments.{ro,es}.json  Paquete de textos largos (resolver en las rutas del módulo)
 assets/video/                      Vídeos propios + su portada (fuera de la caché de la PWA)
 features/departments/
-  _departments.scss                Mixins de la línea: tech-grid, gold-edge, cta-gold, cta-glass
+  _departments.scss                Mixins de la línea: billete (ticket-*) y piezas comunes
   department.view.ts               Responsables derivados del organigrama
   departments-home/                Portada /departamente
   department-page/                 Página de un departamento
@@ -304,8 +304,7 @@ los asistentes automáticos: esa web se consulta a mano.
     portada y álbum de la galería (antes «La sonrisa en una caja» y «La
     Sonrisa de la Caja»); entradilla 2026 reescrita; en 2024 los títulos de
     los puntos sin horas (se partían en «9:00– / 14:00»).
-  - Pendiente fuera del módulo: `about.es.json` dice «Una sonrisa en una
-    caja» (página Cine suntem).
+
 - **Portada de Ajutorare** (27/11/2026): carrusel de cuatro, una por edición. La primera, el
   cort de 2026 (`zambetul_2026_cort_portada`: fotograma 0:06,5 de IMG_5088
   en 4K que eligió el usuario, el más nítido de ese segundo, enfoque suave;
@@ -617,9 +616,9 @@ inicio). URL en un sitio:
 
 ## Diseño (línea propia, no catálogo)
 
-Navy y oro con dos gestos «de producto tecnológico» contenidos:
-retícula de 1 px al 4–5 % sobre navy (`tech-grid`, se desvanece) y filete de
-luz dorada en el borde superior (`gold-edge`). Verde = «hoy / ahora» (el
+Navy y oro en superficies lisas (la retícula y el filete de luz del principio se
+quitaron el 30/12/2026: `47-design-language.md` § Repaso del 30/12/2026).
+Verde = «hoy / ahora» (el
 mismo `color-mix(--c-success 62 %, #fff)` de la portada y de la barra de
 pestañas). Medidas: portada `clamp(26rem, 64svh, 38rem)` (27 rem en
 teléfono), lateral 21 rem fijo con `sticky` desde `lg`, pilares en rejilla

@@ -1,9 +1,7 @@
 {
   "about": {
-    "eyebrow": "Cine suntem",
     "lead": "Ne unește credința în Isus Hristos și dorința de a sluji orașului nostru.",
     "story": {
-      "eyebrow": "2001 – 2026",
       "title": "Povestea noastră",
       "subtitle": "De la o scânteie la o biserică vie: 25 de ani de har.",
       "chapters": {
@@ -153,7 +151,6 @@
       "image_alt": "Biserica adunată în sală, în timpul unui serviciu"
     },
     "pillars": {
-      "eyebrow": "Lucrarea Bisericii",
       "title": "Ce facem",
       "subtitle": "Nu sunt lozinci alese de noi: sunt cele cinci lucrări pe care Mărturisirea de credință le dă Bisericii, în articolul 16, cu numele lor.",
       "items": {
@@ -182,7 +179,6 @@
       "ref_long": "Art. {{n}} din Mărturisirea de credință"
     },
     "credo": {
-      "eyebrow": "Mărturisirea de credință",
       "title": "În ce credem",
       "subtitle": "Împărtășim Mărturisirea de credință a Cultului Creștin Penticostal. Nu e un text de arhivă: este ce credem și ce predicăm duminică de duminică.",
       "cta": "Citește mărturisirea completă ({{count}} articole)"

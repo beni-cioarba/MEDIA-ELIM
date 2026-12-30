@@ -33,6 +33,9 @@
 
   <!-- Mensaje cuando no hay live ni vídeos -->
   @if (!youtube.liveStream() && youtube.recentStreams().length === 0) {
+    @if (!presentation.isFullscreen()) {
+      <h2 class="streams__title">{{ 'streams.title' | translate }}</h2>
+    }
     <p class="broadcasts__empty">{{ 'streams.empty' | translate }}</p>
   }
 

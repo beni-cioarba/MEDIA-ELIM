@@ -208,7 +208,7 @@
 .nav__aside-title {
   margin: 0;
   font-family: var(--font-sans);
-  font-size: 0.6875rem;
+  font-size: var(--fs-2xs);
   font-weight: 700;
   letter-spacing: var(--ls-caps);
   text-transform: uppercase;
@@ -436,7 +436,7 @@
 }
 
 .nav__week-when {
-  font-size: 0.6875rem;
+  font-size: var(--fs-2xs);
   font-weight: 700;
   letter-spacing: var(--ls-caps);
   text-transform: uppercase;
@@ -651,7 +651,7 @@
 
 .nav__visit-label {
   display: block;
-  font-size: 0.6875rem;
+  font-size: var(--fs-2xs);
   font-weight: 700;
   letter-spacing: var(--ls-caps);
   text-transform: uppercase;

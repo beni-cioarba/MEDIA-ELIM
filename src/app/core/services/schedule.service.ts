@@ -494,6 +494,17 @@ export class ScheduleService {
   }
 
   /**
+   * Nombre del día de un culto en el idioma de la web («Joi», «Jueves»). El
+   * `dayLabel` de los datos está siempre en rumano: es el de la proyección.
+   */
+  dayName(day: number): string {
+    const lang = this.translate.getCurrentLang() ?? this.translate.getFallbackLang() ?? 'ro';
+    // El 1/11/2026 es domingo: sumando el día de la semana sale su nombre.
+    const name = new Intl.DateTimeFormat(lang, { weekday: 'long' }).format(new Date(2026, 10, 1 + day));
+    return name.charAt(0).toLocaleUpperCase(lang) + name.slice(1);
+  }
+
+  /**
    * Fecha corta localizada (ej: «26 sept.»). Para listas de columna estrecha,
    * donde la fecha larga se come el ancho del título y lo deja truncado a
    * tres letras: ahí el dato que importa es el título, y la fecha sólo tiene

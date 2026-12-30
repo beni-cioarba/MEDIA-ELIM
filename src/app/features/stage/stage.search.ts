@@ -47,7 +47,7 @@ export const STAGE_SEARCH: SearchProvider = (ctx) => {
       id: `weekly:${service.id}`,
       kind: 'program',
       title: service.title,
-      context: `${service.dayLabel} · ${service.time}`,
+      context: `${schedule.dayName(service.day)} · ${service.time}`,
       path: blockPath('weekly'),
       icon: 'calendar',
       keywords: [

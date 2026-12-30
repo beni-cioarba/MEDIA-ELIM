@@ -4,8 +4,8 @@
  *
  * Va en un `<p>` a propósito (agrupa enlaces en un párrafo semántico), así
  * que hereda el `max-width: var(--w-prose)` global de `_base.scss`. Aquí lo
- * anulamos: es una fila de controles, no prosa, y debe poder centrarse en
- * todo el ancho de la sección.
+ * anulamos: es una fila de controles, no prosa. Empieza donde empieza el
+ * texto de su sección.
  * ===================================================================== */
 
 @use 'ds' as *;
@@ -14,11 +14,10 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   gap: var(--sp-3);
   max-width: none;
-  margin: var(--sp-8) auto 0;
-  text-align: center;
+  margin: var(--sp-8) 0 0;
 }
 
 /* Cuando es lo único que contiene la sección, el margen superior sobra. */

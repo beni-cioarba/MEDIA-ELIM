@@ -307,6 +307,14 @@ export class FamilyCardComponent {
       const wrapWidth = Math.max(minWidth, Math.min(total * WRAP_MAX_SHARE, maxPhotoHeight * frame, qualityCap));
       card.style.setProperty('--fcard-photo-w', `${Math.round(wrapWidth)}px`);
       card.classList.add('fcard--wrap');
+      // Si el texto no llega a pasar por debajo, la foto dejaba una franja
+      // blanca a sus pies: mejor las dos columnas, con la foto entera y
+      // centrada sobre su propio fondo difuminado.
+      const media = card.querySelector('.fcard__media')?.getBoundingClientRect();
+      const last = card.querySelector('.fcard__inner')?.lastElementChild?.getBoundingClientRect();
+      if (media && last && last.left >= media.right && last.bottom - media.bottom > rem) {
+        card.classList.remove('fcard--wrap');
+      }
     } else {
       card.style.setProperty('--fcard-photo-w', `${Math.ceil(width)}px`);
     }

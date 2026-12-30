@@ -49,6 +49,10 @@
   // 1 · Unidad y escala
   // -------------------------------------------------------------------
   .stage.is-fullscreen {
+    // Los titulares, con su espaciado de siempre: el aire extra entre
+    // palabras es de la web.
+    --ws-titles: 0em;
+
     --pj-u: min(1vh, 0.5625vw);
     // Distancia al borde de la PANTALLA de las piezas de esquina (cuenta
     // atrás, reloj, firma + «În direct»): pegadas al borde, lo mínimo para

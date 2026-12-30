@@ -39,7 +39,7 @@ import { PersonAvatarComponent } from '../../leadership/public/person-avatar.com
 import { SERMON_ENTRIES } from '../../../core/sermons/sermons.index';
 import { SERMON_VIDEOS } from '../../../core/sermons/sermon-videos';
 import { isPersonId } from '../../../core/leadership.config';
-import { ShareButtonComponent } from '../../../shared/share-button/share-button.component';
+
 import { embedThumb, embedUrl } from '../../../shared/viewer/core/viewer-document.model';
 import { GalleryViewerService } from '../../../shared/viewer/gallery/gallery-viewer.service';
 import { SermonPlayerComponent } from '../sermon-player/sermon-player.component';
@@ -60,7 +60,7 @@ import { PluralPipe } from '../../../shared/plural.pipe';
 @Component({
   selector: 'app-sermon-detail',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [TranslatePipe, PluralPipe, RouterLink, IconComponent, ShareButtonComponent, SermonPlayerComponent, PersonAvatarComponent],
+  imports: [TranslatePipe, PluralPipe, RouterLink, IconComponent, SermonPlayerComponent, PersonAvatarComponent],
   templateUrl: './sermon-detail.component.html',
   styleUrl: './sermon-detail.component.scss',
 })

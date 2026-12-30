@@ -93,9 +93,9 @@
 }
 
 .day__when {
-  font-size: 0.6875rem;
+  font-size: var(--fs-2xs);
   font-weight: 700;
-  letter-spacing: 0.1em;
+  letter-spacing: var(--ls-caps);
   text-transform: uppercase;
   color: var(--c-muted);
 }
@@ -115,7 +115,7 @@
 }
 
 .day.is-today {
-  background: linear-gradient(150deg, var(--c-primary), var(--c-primary-deep));
+  background: var(--c-primary);
 
   .day__when {
     color: var(--c-gold);
@@ -133,6 +133,12 @@
 // ---------------------------------------------------------------------
 // Program · familias (dentro del carrusel compartido)
 // ---------------------------------------------------------------------
+/* Tres o cuatro familias llenan la fila: al tamaño del teléfono quedaban
+   cuatro fotos pequeñas en medio de la página. */
+.families {
+  --carousel-item-max: 24rem;
+}
+
 .family {
   display: flex;
   flex-direction: column;
@@ -174,14 +180,17 @@
   list-style: none;
 }
 
+/* Son seis: 2 × 3 en el teléfono, 3 × 2 en la tableta y una fila en
+   escritorio. Con la rejilla automática la última fila quedaba coja. */
 .albums {
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr));
-}
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 
-/* Teléfono: dos columnas; una sola dejaba cinco fotos a toda pantalla. */
-@include until('sm') {
-  .albums {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  @include from('sm') {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  @include from('lg') {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
   }
 }
 
@@ -378,9 +387,9 @@
 }
 
 .visit__label {
-  font-size: 0.625rem;
+  font-size: var(--fs-2xs);
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: var(--ls-caps);
   text-transform: uppercase;
   color: var(--c-muted);
 }

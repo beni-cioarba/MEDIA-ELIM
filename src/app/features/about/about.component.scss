@@ -281,7 +281,7 @@
   padding: 0.1rem 0.5rem;
   border: 1px solid var(--c-hairline-strong);
   border-radius: var(--r-pill);
-  font-size: 0.6875rem;
+  font-size: var(--fs-2xs);
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -474,12 +474,7 @@
 }
 
 .milestone__ref {
-  margin-top: 0.4rem;
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--c-gold-deep);
+  @include quote-ref;
 }
 
 .milestone__note {
@@ -639,7 +634,7 @@
   font-family: var(--font-display);
   font-size: 0.78rem;
   font-weight: 700;
-  letter-spacing: 0.16em;
+  letter-spacing: var(--ls-caps);
   color: var(--c-gold-deep);
 }
 
@@ -801,7 +796,7 @@
 }
 
 .visit-fact__label {
-  font-size: 0.6875rem;
+  font-size: var(--fs-2xs);
   font-weight: 700;
   letter-spacing: var(--ls-caps);
   text-transform: uppercase;
@@ -842,7 +837,7 @@
   padding: 0.15rem 0.5rem;
   border: 1px solid var(--c-hairline-strong);
   border-radius: var(--r-pill);
-  font-size: 0.6875rem;
+  font-size: var(--fs-2xs);
   font-weight: 700;
   letter-spacing: 0.04em;
   font-variant-numeric: tabular-nums;

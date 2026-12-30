@@ -76,7 +76,7 @@ export class MobileNavComponent {
   private readonly document = inject(DOCUMENT);
   private readonly navActive = inject(NavActiveService);
   private readonly summaries = inject(NavSummaryService);
-  private readonly schedule = inject(ScheduleService);
+  protected readonly schedule = inject(ScheduleService);
   protected readonly pwa = inject(PwaInstallService);
   protected readonly installer = inject(InstallLauncher);
 

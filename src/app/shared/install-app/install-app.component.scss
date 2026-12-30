@@ -35,7 +35,7 @@ $gold: #d4af37;
   overflow: visible;
   border: 0;
   border-radius: var(--r-pill);
-  background: linear-gradient(135deg, var(--c-gold-soft) 0%, $gold 55%, #b8922a 100%);
+  background: var(--c-gold);
   box-shadow:
     0 6px 18px -6px rgba($gold, 0.65),
     inset 0 1px 0 rgba(255, 255, 255, 0.45);

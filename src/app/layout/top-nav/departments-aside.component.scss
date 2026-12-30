@@ -22,7 +22,7 @@
   overflow: hidden;
   isolation: isolate;
   border-radius: var(--r-md);
-  background: linear-gradient(150deg, var(--c-primary-deep), var(--c-primary-darkest));
+  background: var(--c-primary-deep);
   text-decoration: none;
 
   @include focus-ring(3px);

@@ -1,6 +1,5 @@
 {
   "sermons": {
-    "eyebrow": "Media · Iglesia Elim",
     "title": "Predicaciones",
     "lead": "Cada predicación con sus apuntes: la idea central, el esquema con el minuto del vídeo, los pasajes bíblicos y preguntas para reflexionar.",
     "count_one": "1 mensaje",
@@ -14,6 +13,10 @@
     "book_all": "Todos los libros",
     "empty": "Ningún mensaje coincide con la búsqueda.",
     "clear": "Quitar filtros",
+    "more": "Mostrar más",
+    "more_left_one": "Queda un mensaje",
+    "more_left_few": "Quedan {{n}} mensajes",
+    "more_left_other": "Quedan {{n}} mensajes",
     "kind": {
       "predica": "Predicación",
       "indemn": "Exhortación"

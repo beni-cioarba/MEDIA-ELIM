@@ -28,7 +28,7 @@ import { HubSectionComponent } from '../hub-section/hub-section.component';
               <span class="visit__icon" aria-hidden="true"><app-icon name="clock" /></span>
               <span class="visit__text">
                 <span class="visit__label">{{ 'nav.panel_service' | translate }}</span>
-                <span class="visit__value">{{ culto.dayLabel }} · {{ culto.time }}</span>
+                <span class="visit__value">{{ schedule.dayName(culto.day) }} · {{ culto.time }}</span>
               </span>
             </li>
           }
@@ -56,7 +56,8 @@ import { HubSectionComponent } from '../hub-section/hub-section.component';
   styleUrl: './spotlight.scss',
 })
 export class ChurchSpotlightComponent {
-  protected readonly nextService = inject(ScheduleService).featuredProgram;
+  protected readonly schedule = inject(ScheduleService);
+  protected readonly nextService = this.schedule.featuredProgram;
   protected readonly location = inject(CHURCH_CONFIG).location;
   protected readonly contactPath = `/${APP_PATHS.contact}`;
 }

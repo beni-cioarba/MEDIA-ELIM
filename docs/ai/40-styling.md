@@ -336,12 +336,10 @@ Ahora (`gallery-block.component.*`, con su hoja global propia —salió de
   - Miniaturas 3:2 sin recorte (142×95), que crecen con el carril
     (`clamp(6.5rem, 40%, 10rem)`). El carril no lleva relleno lateral: su
     borde derecho coincide con el del botón «siguiente».
-  - **Dock**: se sentaba encima del último evento. La cabecera lleva su propio
-    «compartir» (`app-share-button`, como control redondo) y la galería
-    informa a `DockOverlapService` (`'gallery'`) mientras su cuerpo llega a
-    la franja inferior de 96 px: el dock se retira y vuelve al bajar. Por
-    debajo de 1025 px la galería no alcanza esa esquina: no hay botón propio
-    y el dock sigue.
+  - **Dock**: se sentaba encima del último evento. La galería informa a
+    `DockOverlapService` (`'gallery'`) mientras su cuerpo llega a la franja
+    inferior de 96 px: el dock se retira y vuelve al bajar. No lleva botón de
+    compartir propio: ya está en las migas.
   - `app-icon` mide `1em`: se dimensiona con `font-size`, no con `width`.
   - **Velo del escenario** (nov. 2026): dos capas, el degradado inferior y una
     esquina radial tras el rótulo; con fotos blancas (candidatos) la fecha en

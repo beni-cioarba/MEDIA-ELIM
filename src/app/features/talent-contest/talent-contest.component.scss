@@ -3,11 +3,10 @@
 // =====================================================================
 // Talantul în Negoț — página para participantes
 // ---------------------------------------------------------------------
-// Línea visual propia (el usuario pidió «profesional y futurista», fuera de
-// la guía): marca navy + oro, superficies oscuras con rejilla técnica y halo
-// (cabecera y cierre), cifras tabulares grandes, filetes finos y tarjetas de
-// cristal. Entre medias, secciones claras y densas, en la columna común de
-// la web (`--page-max` + `--page-gutter`), alineadas con la cabecera.
+// Línea visual propia: marca navy + oro, superficies oscuras lisas con una
+// rejilla técnica muy tenue (cabecera y cierre), cifras tabulares grandes y
+// filetes finos. Entre medias, secciones claras y densas, en la columna común
+// de la web (`--page-max` + `--page-gutter`), alineadas con la cabecera.
 // =====================================================================
 
 :host {
@@ -22,23 +21,7 @@
   isolation: isolate;
   overflow: hidden;
   color: var(--c-on-primary);
-  background:
-    radial-gradient(ellipse 60% 70% at 85% 0%, rgba(212, 175, 55, 0.2) 0%, transparent 60%),
-    radial-gradient(ellipse 50% 60% at 0% 100%, rgba(80, 130, 220, 0.18) 0%, transparent 60%),
-    linear-gradient(160deg, var(--c-primary-darkest) 0%, var(--c-primary-deep) 55%, var(--c-primary) 100%);
-
-  // Rejilla técnica: líneas de 1 px cada 44 px, desvanecidas hacia los bordes.
-  &::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    background-image:
-      linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
-    background-size: 44px 44px;
-    mask-image: radial-gradient(ellipse 80% 70% at 60% 30%, #000 30%, transparent 85%);
-  }
+  background: var(--c-primary-deep);
 }
 
 // ---------------------------------------------------------------------
@@ -67,22 +50,17 @@
     font-size: 1.1rem;
   }
 
-  &:hover {
-    transform: translateY(-1px);
-  }
-
   &:focus-visible {
     @include focus-ring(3px);
   }
 }
 
 .tn-btn--gold {
-  background: linear-gradient(135deg, var(--c-gold-soft) 0%, var(--c-gold) 45%, var(--c-gold-deep) 100%);
+  background: var(--c-gold);
   color: var(--c-primary-darkest);
-  box-shadow: 0 10px 28px -12px rgba(212, 175, 55, 0.65);
 
   &:hover {
-    box-shadow: 0 14px 34px -12px rgba(212, 175, 55, 0.8);
+    background: var(--c-gold-soft);
   }
 }
 
@@ -113,7 +91,6 @@
 .tn-btn--primary {
   background: var(--c-primary);
   color: var(--c-on-primary);
-  box-shadow: 0 10px 24px -14px rgba(15, 30, 60, 0.6);
 
   &:hover {
     background: var(--c-primary-deep);
@@ -176,9 +153,9 @@
   border: 1px solid rgba(212, 175, 55, 0.35);
   border-radius: var(--r-pill);
   background: rgba(212, 175, 55, 0.08);
-  font-size: 0.72rem;
+  font-size: var(--fs-xs);
   font-weight: 700;
-  letter-spacing: 0.16em;
+  letter-spacing: var(--ls-caps);
   text-transform: uppercase;
   color: var(--c-gold-soft);
 }
@@ -208,18 +185,11 @@
 .tn-hero__title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(2.5rem, 1.6rem + 4vw, 4.75rem);
-  font-weight: 700;
-  line-height: 1.02;
+  font-size: clamp(2.25rem, 1.6rem + 2.8vw, 3.75rem);
+  font-weight: 800;
+  line-height: 1.04;
   letter-spacing: -0.025em;
-  // `background-clip: text` recorta a la caja de línea: sin este margen, la
-  // coma de la «ț» (Negoț) quedaba cortada.
-  padding-bottom: 0.12em;
-  // Blanco que se funde en oro: el «talento» que se pone a producir.
-  background: linear-gradient(100deg, #fff 0%, #fff 45%, var(--c-gold-soft) 80%, var(--c-gold) 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: #fff;
 }
 
 .tn-hero__lead {
@@ -250,25 +220,14 @@
   padding: clamp(1.25rem, 2.5vw, 1.75rem);
   border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: var(--r-lg);
-  background: linear-gradient(160deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.03));
-  backdrop-filter: blur(14px);
-  box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.6);
-
-  // Filete de luz en el borde superior.
-  &::before {
-    content: '';
-    position: absolute;
-    inset: -1px 12% auto;
-    height: 1px;
-    background: linear-gradient(90deg, transparent, var(--c-gold-soft), transparent);
-  }
+  background: rgba(255, 255, 255, 0.05);
 }
 
 .tn-count__label {
   margin: 0;
-  font-size: 0.72rem;
+  font-size: var(--fs-xs);
   font-weight: 700;
-  letter-spacing: 0.16em;
+  letter-spacing: var(--ls-caps);
   text-transform: uppercase;
   color: var(--c-gold-soft);
 }
@@ -306,10 +265,7 @@
   line-height: 0.95;
   letter-spacing: -0.03em;
   font-variant-numeric: tabular-nums;
-  background: linear-gradient(180deg, #fff 10%, var(--c-gold-soft) 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: var(--c-gold);
 }
 
 .tn-count__unit {
@@ -361,7 +317,7 @@
   }
 
   dt {
-    font-size: 0.72rem;
+    font-size: var(--fs-xs);
     line-height: 1.3;
     color: rgba(247, 250, 252, 0.6);
   }
@@ -379,7 +335,7 @@
   font-family: var(--font-sans);
   font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.16em;
+  letter-spacing: var(--ls-caps);
   text-transform: uppercase;
   color: rgba(247, 250, 252, 0.6);
 }
@@ -409,7 +365,7 @@
   }
 
   &[data-status='done']:not(:last-child)::before {
-    background: linear-gradient(180deg, var(--c-gold), var(--c-gold-deep));
+    background: var(--c-gold);
   }
 }
 
@@ -432,7 +388,7 @@
     }
 
     &[data-status='done']:not(:last-child)::before {
-      background: linear-gradient(90deg, var(--c-gold), var(--c-gold-deep));
+      background: var(--c-gold);
     }
   }
 }
@@ -483,7 +439,7 @@
   border-radius: var(--r-pill);
   background: rgba(212, 175, 55, 0.18);
   font-family: var(--font-sans);
-  font-size: 0.66rem;
+  font-size: var(--fs-2xs);
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -559,9 +515,9 @@
 
 .tn-head__eyebrow {
   margin: 0 0 0.4rem;
-  font-size: 0.72rem;
+  font-size: var(--fs-xs);
   font-weight: 700;
-  letter-spacing: 0.16em;
+  letter-spacing: var(--ls-caps);
   text-transform: uppercase;
   color: var(--c-gold-deep);
 }
@@ -569,8 +525,8 @@
 .tn-head__title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(1.55rem, 1.2rem + 1.4vw, 2.2rem);
-  font-weight: 700;
+  font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2rem);
+  font-weight: 800;
   line-height: 1.12;
   letter-spacing: -0.015em;
   color: var(--c-primary);
@@ -824,8 +780,8 @@ $parts: (
     position: absolute;
     inset: 0 0 auto;
     height: 2px;
-    background: linear-gradient(90deg, var(--c-gold), transparent);
-    transform: scaleX(0.18);
+    background: var(--c-gold);
+    transform: scaleX(0);
     transform-origin: left;
     transition: transform var(--mo-slow, 0.4s) var(--ea-standard);
   }
@@ -836,6 +792,42 @@ $parts: (
 
     &::after {
       transform: scaleX(1);
+    }
+  }
+}
+
+// Teléfono: una sola superficie con filetes y el número a la izquierda. Ocho
+// tarjetas sueltas eran una pantalla y media.
+@include until('sm') {
+  .tn-benefits {
+    gap: 0;
+    overflow: hidden;
+    border: 1px solid var(--c-hairline);
+    border-radius: var(--r-md);
+    background: var(--c-surface);
+  }
+
+  .tn-benefit {
+    display: grid;
+    grid-template-columns: 1.75rem minmax(0, 1fr);
+    padding: 0.75rem 1rem;
+    border: 0;
+    border-radius: 0;
+
+    & + & {
+      border-top: 1px solid var(--c-hairline);
+    }
+
+    &:hover {
+      transform: none;
+    }
+
+    .tn-benefit__title {
+      margin-top: 0;
+    }
+
+    .tn-benefit__text {
+      grid-column: 2;
     }
   }
 }
@@ -1053,7 +1045,7 @@ $parts: (
 }
 
 .tn-resource__kind {
-  font-size: 0.7rem;
+  font-size: var(--fs-xs);
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -1211,14 +1203,14 @@ $parts: (
   padding: var(--sp-4) clamp(1rem, 3vw, 1.5rem);
   border: 1px solid rgba(255, 255, 255, 0.16);
   border-radius: var(--r-lg);
-  background: linear-gradient(160deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.03));
+  background: rgba(255, 255, 255, 0.06);
 }
 
 .tn-enroll__label {
   margin: 0;
   font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.14em;
+  letter-spacing: var(--ls-caps);
   text-transform: uppercase;
   color: var(--c-gold-soft);
 }
@@ -1294,13 +1286,12 @@ $parts: (
 // WhatsApp, la vía que más se usa: en oro, como el botón principal de la página.
 .tn-enroll__btn--wa {
   border-color: transparent;
-  background: linear-gradient(135deg, var(--c-gold-soft) 0%, var(--c-gold) 45%, var(--c-gold-deep) 100%);
+  background: var(--c-gold);
   color: var(--c-primary-darkest);
 
   &:hover {
     border-color: transparent;
-    background: linear-gradient(135deg, var(--c-gold-soft) 0%, var(--c-gold) 45%, var(--c-gold-deep) 100%);
-    box-shadow: 0 10px 24px -12px rgba(212, 175, 55, 0.8);
+    background: var(--c-gold-soft);
   }
 }
 

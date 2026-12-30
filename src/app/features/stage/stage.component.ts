@@ -11,6 +11,7 @@ import {
   input,
   signal,
 } from '@angular/core';
+import { NgTemplateOutlet } from '@angular/common';
 import { ActivatedRoute } from '@angular/router';
 import { PAGE_PREVIEW } from '../../core/navigation/page-preview';
 import { BaptismsService } from '../../core/services/baptisms.service';
@@ -18,6 +19,7 @@ import { FamilyPrayerService } from '../../core/services/family-prayer.service';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { TranslatePipe } from '@ngx-translate/core';
 import { CHURCH_CONFIG } from '../../core/church.config';
+import { PRESENTATION_BLOCKS } from '../../core/presentation/blocks';
 import { PresentationService } from '../../core/presentation.service';
 import { YouTubeService } from '../../core/youtube.service';
 import { CarouselService } from '../../core/services/carousel.service';
@@ -100,6 +102,7 @@ interface StageSlide extends Omit<PresentationSlide, 'block'> {
 @Component({
     selector: 'app-stage',
     imports: [
+        NgTemplateOutlet,
         TranslatePipe,
         SlideProgressDirective,
         ServiceCountdownComponent,
@@ -155,6 +158,12 @@ export class StageComponent implements OnInit {
   protected readonly display = inject(PresentationDisplayService);
 
   protected readonly fullscreen = this.presentation.isFullscreen;
+
+  /** Clave del título de cada bloque, para el hueco de carga de la web. */
+  protected readonly blockTitles: Readonly<Record<string, string>> = {
+    ...Object.fromEntries(PRESENTATION_BLOCKS.map((block) => [block.id, block.titleKey])),
+    location: 'location.title',
+  };
 
   /**
    * Bloques del panel completo de la web (`/media`): los proyectables en su

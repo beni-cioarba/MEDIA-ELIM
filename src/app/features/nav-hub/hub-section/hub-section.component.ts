@@ -53,9 +53,9 @@ let siguienteId = 0;
     .hs__title {
       @include dot-row(1rem, 0.1rem);
       margin-block: 0;
-      font-size: 0.6875rem;
+      font-size: var(--fs-2xs);
       font-weight: 800;
-      letter-spacing: 0.14em;
+      letter-spacing: var(--ls-caps);
       text-transform: uppercase;
       color: var(--c-gold-deep);
     }

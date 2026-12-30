@@ -21,6 +21,43 @@
   border-top: 1px solid var(--c-hairline);
 }
 
+// Plegado del teléfono: el botón sólo existe cuando hay algo que plegar.
+.sermon__toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 2.75rem;
+  padding-inline: var(--sp-4);
+  border: 1px solid var(--c-hairline-strong);
+  border-radius: var(--r-pill);
+  background: var(--c-surface);
+  font: 600 var(--fs-sm) / 1.2 var(--font-sans);
+  color: var(--c-primary);
+  cursor: pointer;
+
+  @include focus-ring(2px);
+
+  app-icon {
+    transition: transform var(--mo-fast) var(--ea-standard);
+  }
+
+  &[aria-expanded='true'] app-icon {
+    transform: rotate(180deg);
+  }
+}
+
+@container (max-width: 559.98px) {
+  .sermon__toggle {
+    display: flex;
+  }
+
+  .is-folded .part,
+  .is-folded .close {
+    display: none;
+  }
+}
+
 // ---------------------------------------------------------------------
 // Cabecera: antetítulo + título + entradilla | «Vezi predica»
 // ---------------------------------------------------------------------
@@ -48,17 +85,13 @@
   align-items: center;
   gap: 0.4rem;
   margin: 0;
-  letter-spacing: 0.1em;
+  letter-spacing: var(--ls-caps);
 }
 
 .sermon__passage {
+  margin-inline-start: 0.35rem;
   color: var(--c-muted);
   letter-spacing: 0.04em;
-
-  &::before {
-    content: '·';
-    margin-right: 0.4rem;
-  }
 }
 
 .sermon__title {
@@ -186,7 +219,7 @@
   @include focus-ring(2px);
 
   app-icon {
-    font-size: 0.65rem;
+    font-size: var(--fs-2xs);
   }
 }
 
@@ -340,7 +373,7 @@
       display: block;
       margin-bottom: 0.15rem;
       font-family: var(--font-sans);
-      font-size: 0.6875rem;
+      font-size: var(--fs-2xs);
       font-weight: 700;
       letter-spacing: 0.04em;
       text-transform: uppercase;
@@ -513,7 +546,7 @@
   gap: var(--sp-4);
   padding: var(--sp-5);
   border-radius: var(--r-lg);
-  background: linear-gradient(160deg, var(--c-primary-deep), var(--c-primary-darkest));
+  background: var(--c-primary-deep);
   color: var(--c-on-band);
   box-shadow: inset 0 0 0 1px rgb(212 175 55 / 0.3);
 

@@ -63,7 +63,6 @@ el visto bueno del usuario**.
 
 | Id | Área | Qué falta | Est. | Detalle |
 | --- | --- | --- | --- | --- |
-| P-20 | Cine suntem | `about.es.json` dice «Una sonrisa en una caja»; el nombre en español es «Sonrisa en una caja» (como el cartel y Ajutorare) | · | `39-departments.md` § Auditoría de Ajutorare |
 | P-21 | SEO / prerender | Las páginas con datos (anuncios, perfiles, días de Împreună, predicaciones) ya responden 200 (529), pero su HTML llega sin contenido: prerender al menos de predicaciones y perfiles | · | `84-auditoria-2026-12.md` § Fase 4 · `50-build-deploy.md` § Enlaces profundos |
 | P-22 | SEO | JSON-LD `Event` de eventos y programa semanal; URL propia para el español (`/es/…` + `hreflang`) | · | `70-roadmap.md` § 6 · `81-google.md` |
 | P-23 | Calidad | Tests de `PresentationSyncService`, `CalendarService`, `BibleReadingService`, `youtube-title` y `UiStore` (`Schedule`, `PresentationBlocks` y `Carousel` ya tienen) | · | `84-auditoria-2026-12.md` § Fase 5 |
@@ -74,8 +73,7 @@ el visto bueno del usuario**.
 | P-29 | Diseño | Migración de pantallas a primitivas `ui-*`: sólo cuando el usuario pida seguir la guía (`AGENTS.md`) | ? | `47-design-language.md` § Pendiente |
 | P-30 | Baja | Rotación manual de la clave de YouTube | · | `70-roadmap.md` § prioridad baja |
 | P-31 | Otro repo (ADM-TINERET) | El pie enlaza `/admin` contra su regla 7; `og:url`/`og:image` a la URL antigua de GitHub Pages | · | `39-departments.md` § Auditoría de ADM-TINERET |
-| P-42 | Rendimiento | Salto visual al arrancar en `/media/*` (CLS 0,338 en `/media/program`) | · | `84-auditoria-2026-12.md` § Fase 3 |
-| P-43 | Rendimiento | Precarga de la foto de portada en páginas que no la usan; 1 MB de fotos de familias en la portada sin scroll | · | `84-auditoria-2026-12.md` § Fase 3 |
+| P-43 | Rendimiento | 1 MB de fotos de familias en la portada sin scroll: hace falta una variante intermedia (~640 px). La precarga sobrante ya está quitada | · | `84-auditoria-2026-12.md` § Fase 3 |
 | P-44 | Accesibilidad | Contrastes (confesión de fe, panel) y botón flotante sobre «Vezi tot» | · | `84-auditoria-2026-12.md` § Fase 4 |
 | P-45 | Mantenimiento | Vídeos propios a YouTube (126 MB en la web, repositorio en 485 MB) y dependencias (9 avisos de `npm audit`) | · | `84-auditoria-2026-12.md` § Fase 5 |
 | P-48 | Citirea Bibliei | El importador no avisa si falta un día en el Excel. Hacerlo **antes** de cargar el plan nuevo (P-33) | · | `85-plan-maestro-2027.md` § Fase 1 |
@@ -87,7 +85,7 @@ el visto bueno del usuario**.
 | P-56 | YouTube | «En directo» pegado y lista vacía cuando falla la consulta | · | `85-plan-maestro-2027.md` § Fase 3 |
 | P-57 | Rendimiento | Descarga nocturna innecesaria en los móviles; apuntes de Predici fuera de la instalación | · | `85-plan-maestro-2027.md` § Fase 3 |
 | P-58 | Scripts | Importadores que vacían la carpeta antes de generar; fechas del sitemap; `.ics` de eventos con dos horas | · | `85-plan-maestro-2027.md` § Fase 3 |
-| P-59 | Predici | Lista por meses y mensajes relacionados; no recargar mientras se escucha | · | `85-plan-maestro-2027.md` § Fase 4 |
+| P-59 | Predici | Mensajes relacionados; no recargar mientras se escucha (la lista por tandas ya está) | · | `85-plan-maestro-2027.md` § Fase 4 |
 | P-60 | Experiencia | «Atrás» con el cajón o el visor abierto; claves un instante al cambiar de idioma; responsables que promete la FAQ | · | `85-plan-maestro-2027.md` § Fase 4 |
 
 Tableros propios de un área (no se duplican aquí): **Predici** →
@@ -96,6 +94,11 @@ Tableros propios de un área (no se duplican aquí): **Predici** →
 
 ## Cerrados
 
+- 30/12/2026 · Repaso de la interfaz de toda la web, también en teléfono →
+  `47-design-language.md` § Repaso del 30/12/2026.
+- 30/12/2026 · P-42 · `/media/*` ya no salta ni empieza en blanco: el hueco de
+  carga lleva el título → `50-build-deploy.md` § Prerender.
+- 30/12/2026 · P-20 · «Sonrisa en una caja» en Cine suntem.
 - 29/12/2026 · P-49 · Cuenta atrás de la proyección: hora de reloj (`setHours`)
   en vez de minutos desde medianoche; con pruebas para el 28/03 y el 31/10/2027.
 - 29/12/2026 · P-35 · Fin de año: 31/12 a las 19:00 y 1/01 a las 18:00, con

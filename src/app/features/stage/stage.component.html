@@ -7,6 +7,7 @@
   [attr.role]="landmark() ? 'main' : null"
   [class.is-fullscreen]="fullscreen()"
   [class.stage--bleed]="bleed()"
+  [class.stage--single]="!fullscreen() && !!selectedBlock()"
   [attr.data-solo-pages]="soloPages()"
 >
   <!-- Título de la página en la web. Los bloques traen el suyo como `h2`
@@ -52,84 +53,84 @@
                 @defer (on immediate) {
                   <app-announcement-block [announcement]="slide.announcement ?? null" [part]="slide.page ?? null" />
                 } @placeholder {
-                  <div class="slide__loading" aria-hidden="true"></div>
+                  <ng-container [ngTemplateOutlet]="loading" [ngTemplateOutletContext]="{ $implicit: slide.block }" />
                 }
               }
               @case ('socials') {
                 @defer (on immediate) {
                   <app-socials-block />
                 } @placeholder {
-                  <div class="slide__loading" aria-hidden="true"></div>
+                  <ng-container [ngTemplateOutlet]="loading" [ngTemplateOutletContext]="{ $implicit: slide.block }" />
                 }
               }
               @case ('streams') {
                 @defer (on immediate) {
                   <app-streams-block />
                 } @placeholder {
-                  <div class="slide__loading" aria-hidden="true"></div>
+                  <ng-container [ngTemplateOutlet]="loading" [ngTemplateOutletContext]="{ $implicit: slide.block }" />
                 }
               }
               @case ('gallery') {
                 @defer (on immediate) {
                   <app-gallery-block />
                 } @placeholder {
-                  <div class="slide__loading" aria-hidden="true"></div>
+                  <ng-container [ngTemplateOutlet]="loading" [ngTemplateOutletContext]="{ $implicit: slide.block }" />
                 }
               }
               @case ('weekly') {
                 @defer (on immediate) {
                   <app-weekly-block [rehearsals]="selectedBlock() === 'weekly'" />
                 } @placeholder {
-                  <div class="slide__loading" aria-hidden="true"></div>
+                  <ng-container [ngTemplateOutlet]="loading" [ngTemplateOutletContext]="{ $implicit: slide.block }" />
                 }
               }
               @case ('upcoming') {
                 @defer (on immediate) {
                   <app-upcoming-block [events]="slide.events ?? null" [page]="slide.page ?? null" />
                 } @placeholder {
-                  <div class="slide__loading" aria-hidden="true"></div>
+                  <ng-container [ngTemplateOutlet]="loading" [ngTemplateOutletContext]="{ $implicit: slide.block }" />
                 }
               }
               @case ('bible') {
                 @defer (on immediate) {
                   <app-bible-block />
                 } @placeholder {
-                  <div class="slide__loading" aria-hidden="true"></div>
+                  <ng-container [ngTemplateOutlet]="loading" [ngTemplateOutletContext]="{ $implicit: slide.block }" />
                 }
               }
               @case ('causes') {
                 @defer (on immediate) {
                   <app-causes-block />
                 } @placeholder {
-                  <div class="slide__loading" aria-hidden="true"></div>
+                  <ng-container [ngTemplateOutlet]="loading" [ngTemplateOutletContext]="{ $implicit: slide.block }" />
                 }
               }
               @case ('talent') {
                 @defer (on immediate) {
                   <app-talent-block />
                 } @placeholder {
-                  <div class="slide__loading" aria-hidden="true"></div>
+                  <ng-container [ngTemplateOutlet]="loading" [ngTemplateOutletContext]="{ $implicit: slide.block }" />
                 }
               }
               @case ('impreuna') {
                 @defer (on immediate) {
                   <app-impreuna-block />
                 } @placeholder {
-                  <div class="slide__loading" aria-hidden="true"></div>
+                  <ng-container [ngTemplateOutlet]="loading" [ngTemplateOutletContext]="{ $implicit: slide.block }" />
                 }
               }
               @case ('website') {
                 @defer (on immediate) {
                   <app-website-block />
                 } @placeholder {
-                  <div class="slide__loading" aria-hidden="true"></div>
+                  <ng-container [ngTemplateOutlet]="loading" [ngTemplateOutletContext]="{ $implicit: slide.block }" />
                 }
               }
               @case ('families') {
                 @defer (on immediate) {
                   <app-family-block [week]="slide.prayerWeek ?? null" [family]="slide.family ?? null" />
                 } @placeholder {
-                  <div class="slide__loading" aria-hidden="true"></div>
+                  <ng-container [ngTemplateOutlet]="loading" [ngTemplateOutletContext]="{ $implicit: slide.block }" />
                 }
               }
               @case ('baptism') {
@@ -140,14 +141,14 @@
                     [candidates]="slide.candidates ?? []"
                   />
                 } @placeholder {
-                  <div class="slide__loading" aria-hidden="true"></div>
+                  <ng-container [ngTemplateOutlet]="loading" [ngTemplateOutletContext]="{ $implicit: slide.block }" />
                 }
               }
               @case ('location') {
                 @defer (on immediate) {
                   <app-location-block />
                 } @placeholder {
-                  <div class="slide__loading" aria-hidden="true"></div>
+                  <ng-container [ngTemplateOutlet]="loading" [ngTemplateOutletContext]="{ $implicit: slide.block }" />
                 }
               }
             }
@@ -290,9 +291,11 @@
     </div>
   }
 
-  <!-- Pie con versículo: sólo en la web. Proyectado ocupaba ~10u de alto
-       en cada diapositiva; ese sitio es del contenido. -->
-  @if (!fullscreen()) {
+  <!-- Pie con versículo: sólo en el panel completo de la web. Proyectado
+       ocupaba ~10u de alto en cada diapositiva; en la página de un bloque se
+       repetía el mismo versículo en siete páginas, entre el contenido y el
+       pie de la web. -->
+  @if (!fullscreen() && !selectedBlock()) {
     <footer class="bar">
       <p class="bar__verse">
         <span class="bar__verse-text">{{ 'common.quote_open' | translate }}{{ 'verse.stage_text' | translate }}{{ 'common.quote_close' | translate }}</span>
@@ -312,3 +315,14 @@
     </div>
   }
 </div>
+
+<!-- Hueco de un bloque mientras llega su chunk. En la web lleva ya su título, en
+     el sitio y con la talla del definitivo: el HTML publicado de `/media/*` sale
+     con él y la página no empieza en blanco. Proyectando va vacío. -->
+<ng-template #loading let-block>
+  <div class="slide__loading" aria-hidden="true">
+    @if (!fullscreen()) {
+      <span class="slide__loading-title">{{ blockTitles[block] | translate }}</span>
+    }
+  </div>
+</ng-template>

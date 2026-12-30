@@ -31,7 +31,7 @@
             <span class="quick__next-label">
               {{ (isToday() ? 'nav_hub.today' : 'nav.panel_service') | translate }}
             </span>
-            <span class="quick__next-value">{{ culto.dayLabel }} · {{ culto.time }}</span>
+            <span class="quick__next-value">{{ schedule.dayName(culto.day) }} · {{ culto.time }}</span>
           </span>
           <app-icon class="quick__next-go" name="chevron-right" />
         </a>

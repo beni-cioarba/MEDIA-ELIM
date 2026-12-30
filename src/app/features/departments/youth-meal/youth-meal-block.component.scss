@@ -19,9 +19,7 @@
   gap: var(--sp-4) var(--sp-5);
   padding: var(--sp-5);
   border-top: 1px solid var(--c-hairline);
-  background:
-    linear-gradient(100deg, var(--c-gold-tint), transparent 70%),
-    var(--c-bg);
+  background: var(--c-bg);
 
   @container (max-width: 479.98px) {
     padding: var(--sp-4);

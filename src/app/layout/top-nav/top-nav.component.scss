@@ -274,7 +274,7 @@
   bottom: 0;
   height: 2px;
   border-radius: 2px;
-  background: linear-gradient(90deg, var(--c-gold), var(--c-gold-deep));
+  background: var(--c-gold);
   transform: scaleX(0);
   transform-origin: center;
   transition: transform var(--mo-base) var(--ea-standard);

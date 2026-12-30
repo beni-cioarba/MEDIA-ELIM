@@ -4,7 +4,7 @@
     class="gst-hero__img"
     [src]="heroImage.src"
     [srcset]="heroImage.srcset"
-    sizes="100vw"
+    sizes="(max-width: 45rem) 60rem, 100vw"
     [alt]="'guests.hero.image_alt' | translate"
     width="1600"
     height="1066"
@@ -190,7 +190,6 @@
             [attr.href]="pagePath() + '#gst-' + section.id"
             (click)="goTo($event, 'gst-' + section.id)"
           >
-            <app-icon [name]="section.icon" />
             {{ 'guests.sections.' + section.id + '.chip' | translate }}
           </a>
         </li>
@@ -201,7 +200,6 @@
   <!-- ═════════ Ce te așteaptă ═════════ -->
   <section class="gst-sec" id="gst-expect" tabindex="-1" aria-labelledby="gst-expect-title">
     <div class="gst-sec__head">
-      <p class="gst-sec__eyebrow">{{ 'guests.sections.expect.chip' | translate }}</p>
       <h2 class="gst-sec__title" id="gst-expect-title">{{ 'guests.sections.expect.title' | translate }}</h2>
       <p class="gst-sec__lead">{{ 'guests.sections.expect.lead' | translate }}</p>
     </div>
@@ -228,7 +226,6 @@
   <section class="gst-sec" id="gst-program" tabindex="-1" aria-labelledby="gst-program-title">
     <div class="gst-sec__head gst-sec__head--row">
       <div>
-        <p class="gst-sec__eyebrow">{{ 'guests.sections.program.chip' | translate }}</p>
         <h2 class="gst-sec__title" id="gst-program-title">{{ 'guests.sections.program.title' | translate }}</h2>
         <p class="gst-sec__lead">{{ 'guests.sections.program.lead' | translate }}</p>
       </div>
@@ -243,7 +240,6 @@
   <!-- ═════════ Cine suntem ═════════ -->
   <section class="gst-sec gst-about" id="gst-about" tabindex="-1" aria-labelledby="gst-about-title">
     <div class="gst-about__text">
-      <p class="gst-sec__eyebrow">{{ 'guests.sections.about.chip' | translate }}</p>
       <h2 class="gst-sec__title" id="gst-about-title">{{ 'home.welcome.title' | translate }}</h2>
       <p class="gst-about__body">{{ 'home.welcome.body' | translate }}</p>
       <p class="gst-about__body gst-about__body--warm">{{ 'home.welcome.body_2' | translate }}</p>
@@ -279,7 +275,6 @@
   <section class="gst-sec" id="gst-people" tabindex="-1" aria-labelledby="gst-people-title">
     <div class="gst-sec__head gst-sec__head--row">
       <div>
-        <p class="gst-sec__eyebrow">{{ 'guests.sections.people.chip' | translate }}</p>
         <h2 class="gst-sec__title" id="gst-people-title">{{ 'guests.sections.people.title' | translate }}</h2>
         <p class="gst-sec__lead">{{ 'guests.sections.people.lead' | translate }}</p>
       </div>
@@ -321,7 +316,6 @@
        invita a escribir o a guardar el contacto. -->
   <section class="gst-sec gst-first" id="gst-first" tabindex="-1" aria-labelledby="gst-first-title">
     <div class="gst-sec__head">
-      <p class="gst-sec__eyebrow">{{ 'guests.sections.first.chip' | translate }}</p>
       <h2 class="gst-sec__title" id="gst-first-title">{{ 'guests.first.title' | translate }}</h2>
       <p class="gst-sec__lead">{{ 'guests.first.lead' | translate }}</p>
     </div>
@@ -385,7 +379,6 @@
   <!-- ═════════ Pentru fiecare vârstă ═════════ -->
   <section class="gst-sec" id="gst-ages" tabindex="-1" aria-labelledby="gst-ages-title">
     <div class="gst-sec__head">
-      <p class="gst-sec__eyebrow">{{ 'guests.sections.ages.chip' | translate }}</p>
       <h2 class="gst-sec__title" id="gst-ages-title">{{ 'guests.sections.ages.title' | translate }}</h2>
       <p class="gst-sec__lead">{{ 'guests.sections.ages.lead' | translate }}</p>
     </div>
@@ -413,7 +406,6 @@
     <section class="gst-sec" id="gst-events" tabindex="-1" aria-labelledby="gst-events-title">
       <div class="gst-sec__head gst-sec__head--row">
         <div>
-          <p class="gst-sec__eyebrow">{{ 'guests.sections.events.chip' | translate }}</p>
           <h2 class="gst-sec__title" id="gst-events-title">{{ 'guests.sections.events.title' | translate }}</h2>
           <p class="gst-sec__lead">{{ 'guests.sections.events.lead' | translate }}</p>
         </div>
@@ -448,7 +440,6 @@
   <!-- ═════════ Cum ajungi ═════════ -->
   <section class="gst-sec gst-where" id="gst-directions" tabindex="-1" aria-labelledby="gst-directions-title">
     <div class="gst-where__text">
-      <p class="gst-sec__eyebrow">{{ 'guests.sections.directions.chip' | translate }}</p>
       <h2 class="gst-sec__title" id="gst-directions-title">{{ 'guests.sections.directions.title' | translate }}</h2>
       <p class="gst-sec__lead">{{ 'guests.sections.directions.lead' | translate }}</p>
       <div class="gst-where__address">
@@ -475,7 +466,6 @@
   <!-- ═════════ Întrebări frecvente ═════════ -->
   <section class="gst-sec gst-faq-sec" id="gst-faq" tabindex="-1" aria-labelledby="gst-faq-title">
     <div class="gst-sec__head">
-      <p class="gst-sec__eyebrow">{{ 'guests.sections.faq.chip' | translate }}</p>
       <h2 class="gst-sec__title" id="gst-faq-title">{{ 'guests.sections.faq.title' | translate }}</h2>
       <p class="gst-sec__lead">{{ 'guests.sections.faq.lead' | translate }}</p>
       <a class="gst-link" [routerLink]="links.faq">

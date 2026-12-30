@@ -35,9 +35,9 @@ $lead-transition:
 /** Etiqueta superior en versalitas. */
 @mixin lead-eyebrow {
   margin: 0;
-  font-size: 0.6875rem;
+  font-size: var(--fs-2xs);
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: var(--ls-caps);
   text-transform: uppercase;
   color: var(--c-muted);
 }
@@ -139,9 +139,9 @@ $lead-transition:
   align-items: center;
   gap: 0.6rem;
   margin: 0 0 0.6rem;
-  font-size: 0.6875rem;
+  font-size: var(--fs-2xs);
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: var(--ls-caps);
   text-transform: uppercase;
   color: var(--c-muted);
 

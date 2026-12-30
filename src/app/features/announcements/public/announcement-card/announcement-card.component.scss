@@ -99,7 +99,7 @@ app-announcement-card {
   margin-top: 0.25rem;
   font-size: var(--fs-xs);
   font-weight: 800;
-  letter-spacing: 0.18em;
+  letter-spacing: var(--ls-caps);
   text-transform: uppercase;
   color: var(--c-gold-soft);
 }
@@ -134,7 +134,7 @@ app-announcement-card {
   color: var(--c-gold-deep);
   font-size: var(--fs-xs);
   font-weight: 800;
-  letter-spacing: 0.16em;
+  letter-spacing: var(--ls-caps);
   text-transform: uppercase;
 }
 
@@ -214,7 +214,7 @@ app-announcement-card {
   font-family: var(--font-sans);
   font-size: var(--fs-xs);
   font-weight: 800;
-  letter-spacing: 0.16em;
+  letter-spacing: var(--ls-caps);
   text-transform: uppercase;
   color: var(--c-gold-deep);
 }

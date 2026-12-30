@@ -1,5 +1,5 @@
 import { TestBed } from '@angular/core/testing';
-import { provideTranslateService } from '@ngx-translate/core';
+import { TranslateService, provideTranslateService } from '@ngx-translate/core';
 import { CHURCH_CONFIG, DEFAULT_CHURCH_CONFIG, UpcomingEvent, WeeklyProgram } from '../church.config';
 import { fakeClock } from '../testing/fake-clock';
 import { ScheduleService } from './schedule.service';
@@ -145,5 +145,18 @@ describe('ScheduleService · programa y ventana de culto', () => {
   ])('%s → %s (%s)', (now, expected) => {
     const { schedule } = setup(now, []);
     expect(schedule.enVentanaDeCulto()).toBe(expected);
+  });
+});
+
+describe('ScheduleService · nombre del día', () => {
+  afterEach(() => TestBed.resetTestingModule());
+
+  it('sale en el idioma de la web, no en el de los datos (rumano)', () => {
+    const { schedule } = setup('2026-11-16T09:00:00');
+    const translate = TestBed.inject(TranslateService);
+    translate.use('ro');
+    expect([0, 1, 5].map((day) => schedule.dayName(day))).toEqual(['Duminică', 'Luni', 'Vineri']);
+    translate.use('es');
+    expect([0, 3, 6].map((day) => schedule.dayName(day))).toEqual(['Domingo', 'Miércoles', 'Sábado']);
   });
 });

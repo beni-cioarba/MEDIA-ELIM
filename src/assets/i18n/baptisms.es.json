@@ -1,6 +1,5 @@
 {
   "baptisms": {
-    "eyebrow": "Bautismos · Iglesia Elim",
     "title": "El bautismo del Nuevo Testamento",
     "lead": "«Porque somos sepultados juntamente con él para muerte por el bautismo, a fin de que como Cristo resucitó de los muertos, así también nosotros andemos en vida nueva.» — Romanos 6:4. Aquí guardamos, en orden, cada bautismo de la iglesia y a quienes dieron este paso.",
     "stats": {
@@ -24,11 +23,9 @@
     "candidates_count_other": "{{count}} candidatos",
     "open_register": "Ver en el registro",
     "photos": "Fotografías",
-    "cands_kicker": "Quienes dieron el paso",
     "cands_title": "Candidatos al bautismo",
     "filter_year": "Filtrar por año",
     "all": "Todos",
-    "reg_kicker": "El más reciente primero",
     "reg_title": "Registro de bautismos",
     "reg_note": "Cada bautismo con todos sus candidatos, la transmisión en directo y las fotos. Toca un nombre para ver su perfil.",
     "pending_title": "La lista de candidatos se añadirá pronto",

@@ -148,7 +148,7 @@ export class NavSummaryService {
         const today = this.schedule.todayProgram()?.id === service.id;
         return {
           kicker: { key: today ? 'nav_hub.today' : 'nav.panel_service' },
-          value: `${service.dayLabel} · ${service.time}`,
+          value: `${this.schedule.dayName(service.day)} · ${service.time}`,
           meta: service.title,
           // Sólo hoy: «hay culto hoy a las…» es lo único que merece marca.
           badge: today ? service.time : undefined,
@@ -287,7 +287,7 @@ export class NavSummaryService {
     const today = this.schedule.todayProgram()?.id === meeting.id;
     return {
       kicker: { key: today ? 'nav_hub.today' : 'departments.meets' },
-      value: `${meeting.dayLabel} · ${meeting.time}`,
+      value: `${this.schedule.dayName(meeting.day)} · ${meeting.time}`,
       meta: meeting.title,
       badge: today ? meeting.time : undefined,
       live: today,

@@ -31,13 +31,13 @@
 // datos se centran en vertical a su lado (filas 1fr arriba y abajo).
 .hero {
   display: grid;
-  grid-template-columns: clamp(9rem, 6rem + 8vw, 14rem) minmax(0, 1fr) auto;
+  grid-template-columns: clamp(9rem, 6rem + 8vw, 14rem) minmax(0, 1fr);
   grid-template-rows: 1fr auto auto 1fr;
   grid-template-areas:
-    'photo .    actions'
-    'photo id   actions'
-    'photo body actions'
-    'photo .    actions';
+    'photo .'
+    'photo id'
+    'photo body'
+    'photo .';
   overflow: hidden;
   border: 1px solid var(--c-hairline);
   border-radius: $lead-radius;
@@ -116,26 +116,7 @@
   }
 }
 
-.hero__actions {
-  grid-area: actions;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 0.5rem;
-  padding: clamp(1rem, 2.5vw, 1.5rem) clamp(1rem, 2.5vw, 1.5rem) 0 0;
-}
-
-// Botón «Distribuie» propio (el de la web lleva fondo ocre).
-.action {
-  @include lead-button;
-
-  app-icon {
-    font-size: 1rem;
-  }
-}
-
-// Pastor: navy liso, como su tarjeta del índice. «Distribuie» y «Copiar»
-// heredan la versión clara de los tokens que ya consumen.
+// Pastor: navy liso, como su tarjeta del índice.
 .hero--pastor {
   --c-focus: var(--c-focus-on-dark); // superficie oscura: anillo de foco en oro claro
   border-color: var(--c-primary);
@@ -160,28 +141,6 @@
     color: var(--c-on-band-muted);
   }
 
-  .action {
-    border-color: rgb(255 255 255 / 0.3);
-    background: transparent;
-    color: var(--c-on-primary);
-
-    &:hover {
-      background: rgb(255 255 255 / 0.1);
-    }
-
-    &:focus-visible {
-      outline-color: var(--c-on-primary);
-    }
-  }
-
-  .hero__actions {
-    --c-text: var(--c-on-primary);
-    --c-muted: var(--c-on-band-muted);
-    --c-primary: var(--c-on-primary);
-    --c-primary-soft: var(--c-on-primary);
-    --c-hairline: rgb(255 255 255 / 0.24);
-    --c-veil: rgb(255 255 255 / 0.1);
-  }
 }
 
 // ---------------------------------------------------------------------
@@ -256,29 +215,16 @@
 
 // Versículo: Playfair sólo aquí (regla de tipografía: versículos y marca).
 .verse {
-  max-width: 70ch;
-  margin: 1rem 0 0;
-  padding: 0.25rem 0 0.25rem 1rem;
-  border-inline-start: 3px solid var(--c-primary);
+  @include quote;
+  margin-top: 1rem;
 }
 
 .verse__text {
-  margin: 0;
-  font-family: var(--font-serif);
-  font-size: 1.1rem;
-  font-style: italic;
-  line-height: 1.5;
-  color: var(--c-primary);
-  text-wrap: pretty;
+  @include quote-text;
 }
 
 .verse__ref {
-  margin-top: 0.3rem;
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--c-muted);
+  @include quote-ref;
 }
 
 // Explicaciones: rejilla de notas, sin marco propio (ya están en un panel).
@@ -347,7 +293,7 @@
 }
 
 .serves__area-name {
-  font-size: 0.6875rem;
+  font-size: var(--fs-2xs);
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -355,6 +301,7 @@
 }
 
 .serves__dept {
+  @include tap-target(24px);
   border-radius: 4px;
   font-size: 0.875rem;
   font-weight: 600;
@@ -507,7 +454,7 @@
 .act__kind {
   @include kind.kind-badge;
   padding: 0 5px;
-  font-size: 0.625rem;
+  font-size: var(--fs-2xs);
 
   &--indemn {
     @include kind.kind-badge-indemn;
@@ -581,7 +528,7 @@
 }
 
 .pager__dir {
-  font-size: 0.6875rem;
+  font-size: var(--fs-2xs);
   font-weight: 600;
 }
 
@@ -609,16 +556,15 @@
 }
 
 @include until('md') {
-  // Foto entera a la izquierda (más pequeña) con el nombre al lado; resumen,
-  // cifras y acciones debajo a todo el ancho. Antes la foto iba arriba en
+  // Foto entera a la izquierda (más pequeña) con el nombre al lado; resumen
+  // y cifras debajo, a todo el ancho. Antes la foto iba arriba en
   // 16:10 y se cortaba media foto.
   .hero {
     grid-template-columns: 7.5rem minmax(0, 1fr);
     grid-template-rows: none;
     grid-template-areas:
       'photo id'
-      'body  body'
-      'actions actions';
+      'body  body';
   }
 
   .hero__id {
@@ -627,13 +573,7 @@
   }
 
   .hero__body {
-    padding: 0.75rem 0.9rem 0.5rem;
-  }
-
-  .hero__actions {
-    flex-direction: row;
-    align-items: center;
-    padding: 0 0.9rem 0.9rem;
+    padding: 0.75rem 0.9rem 0.9rem;
   }
 
   .hero__summary {

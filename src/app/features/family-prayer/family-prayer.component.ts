@@ -38,14 +38,18 @@ import { PluralPipe } from '../../shared/plural.pipe';
 /** Prefijo del `id` de cada semana en el documento (`#saptamana-2026-09-20`). */
 const ANCLA_SEMANA = 'saptamana-';
 
+/** Semanas que se ven enteras al bajar: la que se anuncia y la anterior. */
+const SEMANAS_DESPLEGADAS = 2;
+
 /**
  * «Rugăciune pentru familii» — las familias por las que ora la iglesia, semana
  * a semana.
  *
  * ── Un feed, no una página y un archivo ───────────────────────────────
- * Arriba la semana que se anuncia y, al seguir bajando, las anteriores, una
- * detrás de otra: resumen (quiénes) + una ficha por familia. Es la misma
- * ficha que se proyecta el domingo.
+ * Arriba la semana que se anuncia y, al seguir bajando, la anterior: resumen
+ * (quiénes) + una ficha por familia. Es la misma ficha que se proyecta el
+ * domingo. Las demás van plegadas, una fila por semana con sus apellidos:
+ * todas abiertas, con 17 semanas, eran 87.000 px en el teléfono (30/12/2026).
  *
  *  - `/rugaciune-pentru-familii`           → empieza arriba, en la actual.
  *  - `/rugaciune-pentru-familii/<domingo>` → el mismo feed, colocado en esa
@@ -54,17 +58,13 @@ const ANCLA_SEMANA = 'saptamana-';
  * ── Carga progresiva ──────────────────────────────────────────────────
  * Cada semana son ~5 fichas con foto y una medición de maquetación
  * (`FamilyCardComponent.fitPhotoColumn`); con un año de semanas serían
- * cientos. Por eso **sólo se pinta lo que está cerca de la pantalla**: cada
- * semana existe desde el principio (su `id`, su cabecera y un esqueleto con
- * el alto aproximado) y su contenido se pinta cuando le falta pantalla y
- * media para aparecer (`appNearViewport`, un único observador para todo).
+ * cientos. Por eso **sólo se pinta lo que hace falta**: la semana anterior
+ * empieza como un esqueleto con su alto aproximado y se pinta cuando le falta
+ * pantalla y media para aparecer (`appNearViewport`); una plegada, al abrirse.
  *
- * Tener todas las semanas en el documento desde el principio (y no ir
- * añadiéndolas al final, el «scroll infinito» clásico) es a propósito: la
+ * Todas están en el documento desde el principio, cada una con su `id`: la
  * barra de desplazamiento dice la verdad, el índice puede saltar a cualquier
- * semana y **el pie de la web sigue siendo alcanzable**. Lo que se pinta ya
- * no se despinta; al subir, el anclaje de scroll del navegador mantiene la
- * vista quieta cuando un esqueleto pasa a su alto real.
+ * semana y **el pie de la web sigue siendo alcanzable**.
  *
  * ── Índice ────────────────────────────────────────────────────────────
  * El de la confesión de fe (`app-doc-toc`): columna fija a la derecha desde
@@ -109,6 +109,17 @@ export class FamilyPrayerComponent {
   /** Todas las semanas publicadas: la actual y, debajo, las anteriores. */
   protected readonly weeks = this.prayer.feed;
 
+  /** Las que se despliegan solas al bajar… */
+  protected readonly recientes = computed(() => this.weeks().slice(0, SEMANAS_DESPLEGADAS));
+
+  /** …y las que van plegadas, una fila cada una. */
+  protected readonly anteriores = computed(() => this.weeks().slice(SEMANAS_DESPLEGADAS));
+
+  /** «Biru · Cifor · Marc»: por quiénes se oró esa semana, cada apellido una vez. */
+  protected apellidos(week: PrayerWeekView): string {
+    return [...new Set(week.families.map((family) => family.surname))].join(' · ');
+  }
+
   /**
    * La URL pide una semana que no existe. Una semana prevista sí existe: su
    * enlace abre «Săptămânile următoare» y lleva a ella (se comparte antes de
@@ -125,7 +136,7 @@ export class FamilyPrayerComponent {
 
   /**
    * Semanas ya pintadas. Empieza con la primera (lo que se ve al entrar) y
-   * la pedida en la URL; el resto entra al acercarse a la pantalla.
+   * la pedida en la URL. De las plegadas dice también cuáles están abiertas.
    */
   private readonly pintadas = signal<ReadonlySet<string>>(
     new Set(
@@ -142,6 +153,18 @@ export class FamilyPrayerComponent {
   protected pintar(week: PrayerWeekView): void {
     if (this.estaPintada(week)) return;
     this.pintadas.update((previas) => new Set(previas).add(week.presentedOn));
+  }
+
+  /**
+   * Abrir o cerrar una semana a mano. Al cerrarla se quita su contenido: sus
+   * fichas, escondidas, contarían como «ya leídas» para el índice.
+   */
+  protected alAlternarSemana(week: PrayerWeekView, event: Event): void {
+    if ((event.target as HTMLDetailsElement).open) {
+      this.pintar(week);
+      return;
+    }
+    this.pintadas.update((previas) => new Set([...previas].filter((d) => d !== week.presentedOn)));
   }
 
   // ── Semanas previstas ──────────────────────────────────────────────
@@ -198,7 +221,8 @@ export class FamilyPrayerComponent {
   /**
    * Una entrada por semana (número + fechas) y, bajo la activa, sus familias.
    * Desplegar sólo la activa mantiene el índice corto aunque haya un año de
-   * semanas: el resto de familias está a un toque, al llegar a su semana.
+   * semanas: el resto de familias está a un toque, al llegar a su semana. Las
+   * de una semana plegada no se enseñan: sus fichas aún no están.
    */
   protected readonly tocEntries = computed<readonly TocEntry[]>(() => {
     const activa = this.semanaActiva() ?? this.weeks()[0]?.presentedOn;
@@ -209,7 +233,7 @@ export class FamilyPrayerComponent {
         badge: String(week.number),
         label: this.prayer.formatShortRange(week),
       },
-      ...(week.presentedOn === activa
+      ...(week.presentedOn === activa && this.estaPintada(week)
         ? week.families.map((family) => ({ id: family.anchor, level: 2 as const, label: family.fullName }))
         : []),
     ]);

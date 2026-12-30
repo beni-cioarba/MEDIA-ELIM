@@ -133,7 +133,6 @@
         <button type="button" class="sd__btn" (click)="copy('notes')" [title]="'sermons.copy_notes_title' | translate">
           <app-icon [name]="copied() === 'notes' ? 'check' : 'copy'" />{{ (copied() === 'notes' ? 'sermons.copied' : 'sermons.copy_notes') | translate }}
         </button>
-        <app-share-button class="sd__share" [url]="shareUrl()" [title]="l(m.title)" />
       </div>
       <!-- Aviso para lectores de pantalla de lo que se acaba de copiar. -->
       <p class="u-sr-only" aria-live="polite">{{ copied() ? ('sermons.copied' | translate) : '' }}</p>

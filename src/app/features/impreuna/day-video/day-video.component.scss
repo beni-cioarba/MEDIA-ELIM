@@ -75,9 +75,7 @@
   padding: var(--sp-6);
   text-align: center;
   color: var(--c-on-band-muted);
-  background:
-    radial-gradient(80% 90% at 50% 0%, rgb(212 175 55 / 0.12), transparent 60%),
-    var(--c-primary-darkest);
+  background: var(--c-primary-deep);
 
   p {
     max-width: 36ch;

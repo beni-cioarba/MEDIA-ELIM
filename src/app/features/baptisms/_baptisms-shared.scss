@@ -15,10 +15,7 @@ $water: rgb(79, 143, 216);
   isolation: isolate;
   overflow: hidden;
   color: var(--c-on-primary);
-  background:
-    radial-gradient(ellipse 55% 75% at 80% 10%, rgba(212, 175, 55, 0.16) 0%, transparent 60%),
-    radial-gradient(ellipse 60% 70% at 10% 110%, rgba(79, 143, 216, 0.32) 0%, transparent 62%),
-    linear-gradient(160deg, var(--c-primary-darkest) 0%, var(--c-primary-deep) 55%, var(--c-primary) 100%);
+  background: var(--c-primary-deep);
 }
 
 /**
@@ -57,9 +54,9 @@ $water: rgb(79, 143, 216);
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.06);
   color: var(--c-gold-soft);
-  font-size: 0.72rem;
+  font-size: var(--fs-xs);
   font-weight: 800;
-  letter-spacing: 0.14em;
+  letter-spacing: var(--ls-caps);
   text-transform: uppercase;
 
   app-icon {
@@ -71,9 +68,9 @@ $water: rgb(79, 143, 216);
 @mixin kicker {
   margin: 0;
   color: var(--c-gold-deep);
-  font-size: 0.72rem;
+  font-size: var(--fs-xs);
   font-weight: 800;
-  letter-spacing: 0.16em;
+  letter-spacing: var(--ls-caps);
   text-transform: uppercase;
 }
 
@@ -97,19 +94,18 @@ $water: rgb(79, 143, 216);
       font-size: 1.05rem;
     }
 
-    &:hover {
-      transform: translateY(-1px);
-    }
-
     &:focus-visible {
       @include focus-ring(3px);
     }
   }
 
   .bz-btn--gold {
-    background: linear-gradient(135deg, var(--c-gold-soft) 0%, var(--c-gold) 50%, var(--c-gold-deep) 100%);
+    background: var(--c-gold);
     color: var(--c-primary-darkest);
-    box-shadow: 0 8px 24px rgba(212, 175, 55, 0.25);
+
+    &:hover {
+      background: var(--c-gold-soft);
+    }
   }
 
   .bz-btn--ghost {

@@ -82,7 +82,7 @@ el templo antes del domingo. Orden propuesto: de arriba abajo.
 
 | Id | Qué | Certeza | Solución | Esfuerzo |
 | --- | --- | --- | --- | --- |
-| P-59 | Predici: 45 mensajes de seis semanas en una sola lista | Comprobado | Por meses, con «ver más»; mensajes relacionados y búsqueda por pasaje citado | M |
+| P-59 | Predici: 45 mensajes de seis semanas en una sola lista | **Hecho el 30/12/2026**, por tandas de seis cultos | Quedan los mensajes relacionados y la búsqueda por pasaje citado | M |
 | P-59 | Una versión nueva puede recargar la página mientras se oye una predicación | Por comprobar | No recargar mientras suene algo o se escriba | S |
 | P-60 | «Atrás» con el cajón o el visor abierto sale de la página en vez de cerrarlo | Por comprobar | `CloseWatcher` o entrada de historial, como en Distribuir | M |
 | P-60 | Cambiar de español a rumano enseña un instante claves sin traducir en páginas con paquete propio | Por comprobar | Cargar los paquetes antes de activar el idioma | S |

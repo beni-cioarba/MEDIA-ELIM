@@ -50,9 +50,6 @@
   }
 }
 
-.bz-eyebrow {
-  @include bz.eyebrow;
-}
 
 .bz-hero__title {
   margin: 0.55rem 0 0;
@@ -119,7 +116,7 @@
     }
 
     dt {
-      font-size: 0.55rem;
+      font-size: var(--fs-2xs);
       letter-spacing: 0.03em;
       white-space: nowrap;
     }
@@ -145,9 +142,9 @@
 
   dt {
     color: var(--c-on-band-muted);
-    font-size: 0.66rem;
+    font-size: var(--fs-2xs);
     font-weight: 700;
-    letter-spacing: 0.14em;
+    letter-spacing: var(--ls-caps);
     text-transform: uppercase;
   }
 
@@ -283,7 +280,7 @@
   border-radius: 999px;
   background: var(--c-gold);
   color: var(--c-primary-darkest);
-  font-size: 0.7rem;
+  font-size: var(--fs-xs);
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -316,9 +313,9 @@
 .bz-feature__kicker {
   margin: 0;
   color: var(--c-gold-soft);
-  font-size: 0.68rem;
+  font-size: var(--fs-2xs);
   font-weight: 800;
-  letter-spacing: 0.16em;
+  letter-spacing: var(--ls-caps);
   text-transform: uppercase;
 }
 
@@ -389,12 +386,9 @@
   margin-bottom: clamp(0.75rem, 1.4vw, 1rem);
 }
 
-.bz-kicker {
-  @include bz.kicker;
-}
 
 .bz-head__title {
-  margin: 0.2rem 0 0;
+  margin: 0;
   color: var(--c-primary);
   font-family: var(--font-display);
   font-size: clamp(1.35rem, 2.2vw, 1.85rem);
@@ -478,7 +472,7 @@
 
 .bz-chip__n {
   color: var(--c-muted);
-  font-size: 0.74rem;
+  font-size: var(--fs-xs);
 }
 
 // ---------------------------------------------------------------------
@@ -668,7 +662,7 @@
   // Opaco, sin desenfoque: 70+ tarjetas con `backdrop-filter` son lo que
   // hacía pesado el desplazamiento.
   background: rgba(10, 26, 48, 0.72);
-  font-size: 0.66rem;
+  font-size: var(--fs-2xs);
   font-weight: 700;
   letter-spacing: 0.03em;
   font-variant-numeric: tabular-nums;
@@ -682,7 +676,7 @@
   border-radius: 999px;
   background: var(--c-gold);
   color: var(--c-primary-darkest);
-  font-size: 0.62rem;
+  font-size: var(--fs-2xs);
   font-weight: 800;
   letter-spacing: 0.05em;
   text-transform: uppercase;
@@ -826,9 +820,9 @@
 
 .bz-entry__ordinal {
   color: var(--c-gold-deep);
-  font-size: 0.72rem;
+  font-size: var(--fs-xs);
   font-weight: 800;
-  letter-spacing: 0.14em;
+  letter-spacing: var(--ls-caps);
   font-variant-numeric: tabular-nums;
 }
 
@@ -895,7 +889,7 @@
   border-radius: 999px;
   background: var(--c-veil);
   color: var(--c-primary);
-  font-size: 0.72rem;
+  font-size: var(--fs-xs);
   font-weight: 700;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
@@ -1138,5 +1132,5 @@
   padding: 1.1rem 1.25rem;
   border: 1.5px dashed rgba(212, 175, 55, 0.6);
   border-radius: 1rem;
-  background: linear-gradient(135deg, var(--c-gold-tint), transparent 70%);
+  background: var(--c-surface);
 }

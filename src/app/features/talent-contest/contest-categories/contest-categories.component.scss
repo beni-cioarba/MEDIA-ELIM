@@ -55,7 +55,7 @@
     position: absolute;
     inset: 0 auto 0 0;
     width: 3px;
-    background: linear-gradient(180deg, var(--c-gold-soft), var(--c-gold-deep));
+    background: var(--c-gold);
     transform: scaleY(0);
     transform-origin: top;
     transition: transform var(--mo-base) var(--ea-standard);
@@ -146,9 +146,9 @@
   gap: var(--sp-2);
   margin: var(--sp-2) 0 0;
   font-family: var(--font-sans);
-  font-size: 0.72rem;
+  font-size: var(--fs-xs);
   font-weight: 700;
-  letter-spacing: 0.14em;
+  letter-spacing: var(--ls-caps);
   text-transform: uppercase;
   color: var(--c-gold-deep);
 }

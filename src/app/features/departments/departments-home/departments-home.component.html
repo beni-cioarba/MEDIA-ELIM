@@ -3,7 +3,6 @@
   <header class="head">
     <div class="head__inner">
       <div class="head__text">
-        <p class="head__eyebrow">{{ 'departments.home.eyebrow' | translate }}</p>
         <h1 class="head__title" id="depts-title">{{ 'nav.departments' | translate }}</h1>
         <p class="head__lead">{{ 'departments.home.lead' | translate }}</p>
       </div>
@@ -54,10 +53,10 @@
             <span class="tile__body">
               <span class="tile__name">{{ 'departments.' + d.id + '.name' | translate }}</span>
               <span class="tile__tagline">{{ 'departments.' + d.id + '.tagline' | translate }}</span>
-              @if (tile.meeting) {
-                <span class="tile__chip" [class.is-live]="tile.meetingId === todayId()">
+              @if (tile.meeting; as meeting) {
+                <span class="tile__chip" [class.is-live]="meeting.id === todayId()">
                   <app-icon name="calendar" />
-                  {{ tile.meeting }}
+                  {{ schedule.dayName(meeting.day) }} · {{ meeting.time }}
                 </span>
               }
             </span>

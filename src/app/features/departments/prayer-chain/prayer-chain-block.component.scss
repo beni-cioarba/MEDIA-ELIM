@@ -113,26 +113,16 @@
 }
 
 .verse {
-  max-width: 46rem;
-  margin: 0;
-  padding: var(--sp-3) var(--sp-4);
-  border-left: 3px solid var(--c-gold);
-  border-radius: 0 var(--r-lg) var(--r-lg) 0;
-  background: var(--c-gold-tint);
+  @include quote;
 }
 
 .verse__text {
-  margin: 0;
-  font-style: italic;
-  line-height: 1.5;
-  color: var(--c-primary-deep);
+  @include quote-text;
 }
 
 .verse__ref {
-  font-size: var(--fs-sm);
-  font-style: normal;
-  font-weight: 700;
-  color: var(--c-gold-deep);
+  display: block;
+  @include quote-ref;
 }
 
 .foot {

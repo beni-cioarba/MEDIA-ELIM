@@ -39,7 +39,10 @@ import { TranslatePipe } from '@ngx-translate/core';
       /* Ritmo vertical de producto: secciones más juntas. Antes cada bloque
          flotaba en aire muerto; ahora la página se recorre, no se pasea. */
       .section {
-        padding-block: clamp(2rem, 4.5vh, 3.25rem);
+        /* Bajo una cabecera de página («page-hero») el aire de arriba lo pone
+           la cabecera, que es del mismo color: con los dos sumados quedaba un
+           hueco de más de 80 px antes del contenido. */
+        padding-block: var(--section-top, clamp(2rem, 4.5vh, 3.25rem)) clamp(2rem, 4.5vh, 3.25rem);
         padding-inline: var(--page-gutter);
       }
 

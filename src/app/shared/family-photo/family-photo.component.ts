@@ -89,9 +89,7 @@ import { PrayerFamilyView } from '../../core/services/family-prayer.service';
     :host(.is-empty) {
       display: grid;
       place-items: center;
-      background:
-        radial-gradient(circle at 30% 25%, rgba(212, 175, 55, 0.18), transparent 60%),
-        var(--c-primary);
+      background: var(--c-primary-deep);
     }
 
     /* Discreto: acompaña al nombre, no compite con él (a un tercio del marco

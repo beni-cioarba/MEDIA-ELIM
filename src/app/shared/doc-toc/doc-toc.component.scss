@@ -118,7 +118,7 @@
 .toc__badge {
   flex: none;
   min-width: 1.15rem;
-  font-size: 0.6875rem;
+  font-size: var(--fs-2xs);
   font-weight: 700;
   font-variant-numeric: tabular-nums;
   text-align: end;
@@ -298,7 +298,7 @@
 
   .toc__summary-label {
     flex: none;
-    font-size: 0.6875rem;
+    font-size: var(--fs-2xs);
     font-weight: 700;
     letter-spacing: var(--ls-caps);
     text-transform: uppercase;

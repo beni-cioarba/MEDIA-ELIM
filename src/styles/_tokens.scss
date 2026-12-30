@@ -224,6 +224,11 @@ $type-scale: (
   'body': 1rem,
   'sm': 0.875rem,
   'xs': 0.75rem,
+  // **El suelo.** Rótulos en versalitas, meses de una ficha de fecha y poco
+  // más: 11 px en el teléfono y 11,7 en escritorio. Medido el 30/12/2026,
+  // había textos de 8 a 10 px repartidos por veinte hojas, cada uno con su
+  // valor a mano. Nada de la web baja de aquí.
+  '2xs': 0.6875rem,
 );
 
 // ---------------------------------------------------------------------
@@ -251,7 +256,10 @@ $tracking: (
   'section': -0.003em,
   'body': 0,
   'meta': 0.01em,
-  'caps': 0.12em,
+  // Versalitas pequeñas. Iba a 0,12 em (y hasta 0,2 a mano en algunas hojas):
+  // un rótulo de 11 px tan abierto se lee letra a letra y se parte en el
+  // teléfono.
+  'caps': 0.07em,
 );
 
 // ---------------------------------------------------------------------

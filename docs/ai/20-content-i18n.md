@@ -18,7 +18,7 @@ ChurchConfig {
   socials: SocialLink[],          // id, i18nKey, handle, url, icon, gradient
   mediaGalleryUrl,
   mediaEvents: MediaEvent[],      // id, i18nKey, image, thumb, gradient, driveUrl
-  weeklyProgram: WeeklyProgram[], // id, day (0=Dom…6=Sáb), dayLabel, time, title, description
+  weeklyProgram: WeeklyProgram[], // id, day (0=Dom…6=Sáb), dayLabel (rumano, sólo proyección; en la web, schedule.dayName(day)), time, title, description
   upcomingEvents: UpcomingEvent[],// id, date 'YYYY-MM-DD', time, title, description, verse?, preacher?, worshipLead?
   announcements: Announcement[],  // id, title, date?, time?, place?, lead, sections[], footnote?, publishedOn?, expiresOn — ver 35-announcements.md
   location: ChurchLocation,       // address, city, mapsShareUrl, mapsQuery

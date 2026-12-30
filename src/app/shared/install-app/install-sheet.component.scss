@@ -50,9 +50,7 @@ $hair: rgba(247, 250, 252, 0.14);
   border: 1px solid rgba($gold, 0.24);
   border-block-end: 0;
   border-radius: 1.5rem 1.5rem 0 0;
-  background:
-    radial-gradient(120% 50% at 100% 0%, rgba($gold, 0.13), transparent 60%),
-    linear-gradient(180deg, #1a365d, #0d1f35);
+  background: var(--c-primary-deep);
   box-shadow:
     0 -1px 0 rgba(255, 255, 255, 0.06) inset,
     0 -18px 48px -12px rgba(0, 0, 0, 0.55);
@@ -216,7 +214,7 @@ $hair: rgba(247, 250, 252, 0.14);
   width: 1.6rem;
   height: 1.6rem;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--c-gold-soft), $gold);
+  background: var(--c-gold);
   color: #0d1f35;
   font: 700 0.8rem/1 var(--font-display);
   font-variant-numeric: tabular-nums;
@@ -278,7 +276,7 @@ $hair: rgba(247, 250, 252, 0.14);
 
 .sheet__btn--primary {
   border-color: transparent;
-  background: linear-gradient(135deg, var(--c-gold-soft), $gold);
+  background: var(--c-gold);
   color: #0d1f35;
 
   &:hover {

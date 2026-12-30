@@ -18,7 +18,6 @@ import { CausesBoardComponent } from './public/causes-board/causes-board.compone
   template: `
     <header class="page-hero">
       <div class="page-hero__inner">
-        <p class="page-hero__eyebrow">{{ 'prayer_causes.eyebrow' | translate }}</p>
         <h1 class="page-hero__title">{{ 'prayer_causes.title' | translate }}</h1>
         <p class="page-hero__lead">{{ 'prayer_causes.lead' | translate }}</p>
       </div>

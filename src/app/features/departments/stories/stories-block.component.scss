@@ -1,5 +1,4 @@
 @use 'ds' as *;
-@use '../departments' as dept;
 
 // =====================================================================
 // «Din viața tineretului» (09/10/2026). Crónica completa: texto | medios
@@ -223,9 +222,18 @@
     @include visually-hidden;
   }
 
-  // La cabecera oculta deja su hueco de rejilla: se compensa arriba.
+  // Con la cabecera oculta, sin su fila de rejilla: dejaba un hueco arriba.
   .story {
-    padding-top: var(--sp-1);
+    grid-template-areas: 'cover' 'media' 'text' 'sermon';
+
+    @container (min-width: 560px) {
+      grid-template-areas: 'cover' 'text' 'media' 'sermon';
+    }
+
+    @container (min-width: 1100px) {
+      grid-template-areas: 'cover cover' 'text media' 'sermon sermon';
+      grid-template-rows: auto 1fr auto;
+    }
   }
 
   .brief__body {
@@ -401,7 +409,7 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.35rem;
+  gap: 0.35rem 0.9rem;
   margin: 0;
   font-size: var(--fs-sm);
   color: var(--c-muted);
@@ -418,9 +426,6 @@
   white-space: nowrap;
 }
 
-.story__sep {
-  margin-inline: 0.2rem;
-}
 
 .story__lead {
   margin: 0;
@@ -474,25 +479,14 @@
 }
 
 .verse {
-  margin: 0;
-  padding: var(--sp-3) var(--sp-4);
-  border-left: 3px solid var(--c-gold);
-  border-radius: 0 var(--r-md) var(--r-md) 0;
-  background: var(--c-surface-accent);
+  @include quote;
 
   blockquote {
-    margin: 0;
-    font-family: var(--font-serif);
-    font-style: italic;
-    line-height: 1.5;
-    color: var(--c-primary-deep);
+    @include quote-text;
   }
 
   figcaption {
-    margin-top: 0.3rem;
-    font-size: var(--fs-sm);
-    font-weight: 700;
-    color: var(--c-gold-deep);
+    @include quote-ref;
   }
 }
 
@@ -518,7 +512,7 @@
   padding: 0.4rem;
   padding-right: var(--sp-3);
   border-radius: var(--r-md);
-  background: linear-gradient(160deg, var(--c-primary-deep), var(--c-primary-darkest));
+  background: var(--c-primary-deep);
   color: #fff;
   text-decoration: none;
   box-shadow: inset 0 0 0 1px rgb(212 175 55 / 0.3);
@@ -604,7 +598,7 @@
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  font-size: 0.6875rem;
+  font-size: var(--fs-2xs);
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -719,6 +713,16 @@
     padding: var(--sp-4);
     border-radius: var(--r-lg);
   }
+
+  // Sin portada, su fila vacía seguía sumando un hueco de rejilla y la tarjeta
+  // tenía el doble de aire arriba que a los lados.
+  &:not(:has(> .story__cover)) {
+    padding-top: calc(var(--sp-5) - var(--sp-4));
+
+    @container (max-width: 559.98px) {
+      padding-top: 0;
+    }
+  }
 }
 
 // Portada (`StoryPhoto.cover`): arriba, a sangre dentro de la tarjeta (llega
@@ -802,8 +806,6 @@
   background: var(--c-primary-darkest);
   box-shadow: var(--e-2);
 
-  @include dept.gold-edge(15%);
-
   // Con columnas, fijo bajo la cabecera y las pestañas de departamentos
   // mientras se recorre un mosaico más alto que él (mismo tope que la
   // columna lateral de la página).
@@ -827,7 +829,7 @@
   border-radius: var(--r-xs);
   background: var(--c-gold);
   color: var(--c-on-gold);
-  font-size: 0.625rem;
+  font-size: var(--fs-2xs);
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -1060,18 +1062,9 @@
   min-height: 7rem;
   padding: var(--sp-4);
   overflow: hidden;
-  background:
-    radial-gradient(80% 80% at 100% 0%, rgb(212 175 55 / 0.2), transparent 60%),
-    linear-gradient(160deg, var(--c-primary-deep), var(--c-primary-darkest));
+  background: var(--c-primary-deep);
   color: var(--c-gold);
   text-align: center;
-
-  &::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    @include dept.tech-grid(1.25rem, 0.05);
-  }
 
   > app-icon {
     font-size: 2.5rem;

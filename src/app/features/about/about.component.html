@@ -13,7 +13,6 @@
 -->
 <header class="page-hero">
   <div class="page-hero__inner">
-    <p class="page-hero__eyebrow">{{ 'about.eyebrow' | translate }}</p>
     <h1 class="page-hero__title">{{ 'about.title' | translate }}</h1>
     <p class="page-hero__lead">{{ 'about.lead' | translate }}</p>
 
@@ -33,7 +32,6 @@
      estos años agrupado en columnas y, para cerrar, el versículo del
      aniversario. Datos en `about-story.data.ts`. -->
 <app-page-section
-  eyebrowKey="about.story.eyebrow"
   titleKey="about.story.title"
   subtitleKey="about.story.subtitle"
 >
@@ -195,7 +193,6 @@
 <!-- Identidad -->
 <app-page-section
   tinted
-  eyebrowKey="about.pillars.eyebrow"
   titleKey="about.pillars.title"
   subtitleKey="about.pillars.subtitle"
 >
@@ -234,7 +231,6 @@
 
 <!-- Confesión de fe (avance; el documento completo está en /credo) -->
 <app-page-section
-  eyebrowKey="about.credo.eyebrow"
   titleKey="about.credo.title"
   subtitleKey="about.credo.subtitle"
 >
@@ -313,7 +309,7 @@
     @if (schedule.featuredProgram(); as culto) {
       <li class="visit-fact">
         <span class="visit-fact__label">{{ 'about.visit_when' | translate }}</span>
-        <span class="visit-fact__value">{{ culto.dayLabel }} · {{ culto.time }}</span>
+        <span class="visit-fact__value">{{ schedule.dayName(culto.day) }} · {{ culto.time }}</span>
         <span class="visit-fact__extra">{{ culto.title }}</span>
       </li>
     }

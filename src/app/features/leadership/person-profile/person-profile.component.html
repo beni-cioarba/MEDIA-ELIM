@@ -63,17 +63,6 @@
         }
       </ul>
     </div>
-
-    <div class="hero__actions">
-      <!-- Compartir nativo sólo donde existe (móvil); copiar, siempre. -->
-      @if (canShare) {
-        <button type="button" class="action" (click)="share()">
-          <app-icon name="share" />
-          {{ 'share.button_label' | translate }}
-        </button>
-      }
-      <app-copy-button [value]="url()" [label]="card().name" />
-    </div>
   </header>
 
   <!-- ================= Cuerpo =================

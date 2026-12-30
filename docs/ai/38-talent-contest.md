@@ -82,7 +82,8 @@ features/talent-contest/
 ## Diseño
 
 Línea propia, «profesional y futurista» (pedido explícito, fuera de la guía):
-superficies oscuras con rejilla técnica y halo oro (cabecera y cierre),
+superficies oscuras lisas (cabecera y cierre; la rejilla técnica y el halo se
+quitaron el 30/12/2026 al unificar el aspecto de la web),
 tarjeta de cristal con la cuenta atrás, cifras tabulares, línea de fases que
 se enciende hasta la fase que toca, barra de 100 puntos proporcional al peso
 de cada apartado. Entre medias, secciones claras y densas en la columna común

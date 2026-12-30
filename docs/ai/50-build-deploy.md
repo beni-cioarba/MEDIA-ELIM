@@ -183,6 +183,14 @@ a 7.200 caracteres de texto en el HTML.
   medido fotograma a fotograma, ninguno pinta el `<main>` vacío. El build se
   rehace cada noche (cron del despliegue), así que el HTML nunca tiene más de
   un día.
+- **Los bloques de `/media/*` salen en el HTML sólo con su título**: van en
+  `@defer` y, sin hidratación, el servidor pinta el hueco. El hueco lleva el
+  título definitivo, en su sitio y con su talla, y reserva una pantalla
+  (`.slide__loading`): antes la página empezaba en blanco y el pie saltaba (CLS
+  0,338 en `/media/program`; ahora 0,001).
+- **La precarga de la foto de portada sólo va en la portada**: está en
+  `src/index.html` y `generate-route-pages.mjs` la quita de las demás páginas
+  (`withoutHeroPreload`).
 - **Sin red en el prerender** (`app.config.server.ts`): las peticiones a
   `http(s)://…` fallan al momento y cada componente pinta su alternativa sin
   red. Sin esto, cada página llamaba a la API de YouTube en cada build.

@@ -143,9 +143,9 @@
   }
 
   &__preview-title {
-    font-size: 0.65rem;
+    font-size: var(--fs-2xs);
     text-transform: uppercase;
-    letter-spacing: 0.1em;
+    letter-spacing: var(--ls-caps);
     color: var(--c-faint);
     font-weight: 600;
   }
@@ -160,7 +160,7 @@
     border-radius: 999px;
     background: linear-gradient(90deg, var(--c-gold-deep), var(--c-gold));
     color: #fff;
-    font-size: 0.65rem;
+    font-size: var(--fs-2xs);
     font-weight: 700;
     font-variant-numeric: tabular-nums;
   }
@@ -232,14 +232,14 @@
     display: inline-flex;
     align-items: center;
     gap: 0.25rem;
-    font-size: 0.7rem;
+    font-size: var(--fs-xs);
     color: var(--c-faint);
     font-variant-numeric: tabular-nums;
   }
 
   &__preview-more {
     margin: 0.3rem 0 0;
-    font-size: 0.7rem;
+    font-size: var(--fs-xs);
     color: var(--c-faint);
     text-align: center;
     font-style: italic;
@@ -325,7 +325,7 @@
   }
 
   &__action-desc {
-    font-size: 0.70rem;
+    font-size: var(--fs-xs);
     color: var(--c-muted);
     line-height: 1.3;
   }
@@ -334,7 +334,7 @@
     margin-top: 0.25rem;
     padding: 0.2rem 0.4rem;
     font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
-    font-size: 0.7rem;
+    font-size: var(--fs-xs);
     color: var(--c-gold-deep);
     background: rgba(26, 54, 93, 0.06);
     border-radius: 4px;
@@ -357,7 +357,7 @@
     margin: 0;
     padding: 0.5rem 0 0.25rem;
     border-top: 1px solid rgba(26, 54, 93, 0.12);
-    font-size: 0.7rem;
+    font-size: var(--fs-xs);
     color: var(--c-faint);
     line-height: 1.4;
     display: flex;

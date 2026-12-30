@@ -1,5 +1,4 @@
 @use 'ds' as *;
-@use '../departments' as dept;
 
 // =====================================================================
 // Portada de Departamente (09/10/2026). Línea propia del módulo:
@@ -15,32 +14,18 @@
 }
 
 // ---------------------------------------------------------------------
-// Cabecera: navy con retícula, cifras a la derecha.
+// Cabecera: el mismo navy liso y el mismo titular que las otras portadas de
+// sección (`nav-hub`), con las cifras a la derecha.
 // ---------------------------------------------------------------------
 .head {
-  position: relative;
-  overflow: hidden;
-  isolation: isolate;
-  background:
-    radial-gradient(60% 120% at 100% 0%, rgb(212 175 55 / 0.16), transparent 60%),
-    radial-gradient(50% 100% at 0% 100%, rgb(66 153 225 / 0.14), transparent 60%),
-    linear-gradient(160deg, var(--c-primary-deep), var(--c-primary-darkest));
-  color: rgb(247 250 252 / 0.78);
-
-  &::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    @include dept.tech-grid(2.25rem, 0.05);
-  }
+  @include navy-surface;
 }
 
 .head__inner {
   @include container(var(--w-wide));
   display: grid;
   gap: var(--sp-5);
-  padding-block: clamp(1.5rem, 5vh, 3rem);
+  padding-block: clamp(1.4rem, 4vh, 2.25rem);
 
   @include from('md') {
     grid-template-columns: minmax(0, 1fr) auto;
@@ -48,30 +33,14 @@
   }
 }
 
-.head__eyebrow {
-  margin: 0 0 0.5rem;
-  font-size: var(--fs-xs);
-  font-weight: 700;
-  letter-spacing: var(--ls-caps);
-  text-transform: uppercase;
-  color: var(--c-gold-soft);
-}
-
 .head__title {
-  margin: 0;
-  font-family: var(--font-display);
-  font-size: clamp(2rem, 6vw, 3.25rem);
-  font-weight: 800;
-  line-height: 1.02;
-  letter-spacing: -0.03em;
+  @include page-title;
   color: #fff;
 }
 
 .head__lead {
-  max-width: 40rem;
-  margin: 0.6rem 0 0;
-  font-size: clamp(0.95rem, 1.5vw, 1.08rem);
-  line-height: 1.55;
+  @include page-lead;
+  color: inherit;
 }
 
 .stats {
@@ -95,7 +64,7 @@
   }
 
   dt {
-    font-size: 0.6875rem;
+    font-size: var(--fs-2xs);
     font-weight: 600;
     letter-spacing: 0.06em;
     text-transform: uppercase;
@@ -212,7 +181,7 @@
   overflow: hidden;
   isolation: isolate;
   border-radius: var(--r-xl);
-  background: linear-gradient(150deg, var(--c-primary-deep), var(--c-primary-darkest));
+  background: var(--c-primary-deep);
   color: rgb(247 250 252 / 0.84);
   text-decoration: none;
   box-shadow: var(--e-2);
@@ -220,7 +189,6 @@
     box-shadow var(--mo-base) var(--ea-standard),
     transform var(--mo-base) var(--ea-standard);
 
-  @include dept.gold-edge(20%);
   @include focus-ring(3px);
 }
 
@@ -245,17 +213,7 @@
 }
 
 .tile--plain .tile__link {
-  background:
-    radial-gradient(80% 90% at 90% 10%, rgb(212 175 55 / 0.16), transparent 60%),
-    linear-gradient(150deg, var(--c-primary-deep), var(--c-primary-darkest));
-
-  &::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    @include dept.tech-grid(1.75rem, 0.05);
-  }
+  background: var(--c-primary-deep);
 }
 
 .tile__veil {
@@ -434,7 +392,7 @@
       height: 100%;
       border: 0;
       border-radius: 0;
-      background: linear-gradient(150deg, var(--c-primary-deep), var(--c-primary-darkest));
+      background: var(--c-primary-deep);
       font-size: 1.6rem;
     }
 
@@ -483,9 +441,7 @@
   padding: var(--sp-5);
   border: 1px solid var(--c-hairline);
   border-radius: var(--r-xl);
-  background:
-    radial-gradient(80% 140% at 100% 50%, var(--c-gold-tint), transparent 60%),
-    var(--c-surface);
+  background: var(--c-surface);
 }
 
 .join__title {

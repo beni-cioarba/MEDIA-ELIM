@@ -249,7 +249,6 @@
   "announcements": {
     "badge": "Anunț",
     "title": "Anunțuri",
-    "eyebrow": "Biserica Elim",
     "lead": "Anunțurile bisericii, așa cum se citesc înainte de fiecare program. Fiecare anunț dispare singur când nu mai este în vigoare.",
     "empty": "Nu sunt anunțuri în acest moment.",
     "not_found": "Acest anunț nu mai este în vigoare.",
@@ -358,7 +357,6 @@
     "link_title": "Copiază linkul acestei familii",
     "link_copied": "Link copiat",
     "title": "Rugăciune pentru familii",
-    "eyebrow": "Program",
     "lead": "În fiecare săptămână ne rugăm, pe rând, pentru câteva familii din biserică. Aici găsești familiile săptămânii, cu motivele lor de rugăciune.",
     "week_title": "Familiile săptămânii",
     "week_label": "Săptămâna {{n}}",
@@ -381,6 +379,7 @@
     "ago_few": "Acum {{n}} săptămâni",
     "ago_other": "Acum {{n}} de săptămâni",
     "loading": "Se încarcă familiile acestei săptămâni…",
+    "older_title": "Săptămânile anterioare",
     "feed_end": "Aici a început rugăciunea pentru familii · {{date}}",
     "find": {
       "label": "Caută o familie",
@@ -418,7 +417,6 @@
   },
   "prayer_causes": {
     "title": "Cauzele Bisericii Elim",
-    "eyebrow": "Program",
     "lead": "Pentru ce ne rugăm ca biserică: pe nume, pentru cei care trec prin încercări, și pentru cauzele pe care le purtăm împreună înaintea lui Dumnezeu.",
     "updated": "Listă actualizată la {{date}}"
   },
@@ -598,7 +596,6 @@
     "quote_close": "”"
   },
   "contact": {
-    "eyebrow": "Suntem aici pentru tine",
     "title": "Contact",
     "lead": "Scrie-ne, sună-ne sau vino duminică. Orice întrebare, cerere de rugăciune sau dorință de a ne cunoaște are un răspuns.",
     "form": {
@@ -1077,7 +1074,6 @@
     }
   },
   "credo": {
-    "eyebrow": "Ce credem",
     "title": "Mărturisirea de credință",
     "lead": "Credem, mărturisim și trăim adevărurile Sfintelor Scripturi.",
     "source": "Text adoptat în Congresul Cultului Creștin Penticostal din 8-10 octombrie 2025.",

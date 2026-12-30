@@ -7,12 +7,10 @@ import { PersonActivity, hasActivity, personActivity } from '../../../core/peopl
 import { SermonEntry, durationMinutes } from '../../../core/sermons/sermon.model';
 import { toIsoDate } from '../../../core/util/iso-date';
 import { TranslatePipe, TranslateService } from '@ngx-translate/core';
-import { CHURCH_CONFIG } from '../../../core/church.config';
 import { APP_PATHS, departmentPath } from '../../../core/navigation/app-paths';
 import { BreadcrumbTailService } from '../../../core/navigation/breadcrumb-tail.service';
 import { SeoService } from '../../../core/seo/seo.service';
 import { LanguageService } from '../../../core/services/language.service';
-import { withShareLang } from '../../../core/util/share-lang';
 import {
   CHURCH_COMMITTEE,
   PEOPLE_INDEX,
@@ -24,7 +22,6 @@ import {
   coServants,
 } from '../../../core/leadership.config';
 import { hasNarrative, storyOf } from '../../../core/leadership-profiles.config';
-import { CopyButtonComponent } from '../../../shared/copy-button/copy-button.component';
 import { IconComponent } from '../../../shared/icon/icon.component';
 import { PROFILE_CARDS, PersonCard, cardOf, photoDocument, servicePostings } from '../public/leadership.view';
 import { ViewerDocument } from '../../../shared/viewer/core/viewer-document.model';
@@ -73,14 +70,12 @@ const COMMITTEE = new Set<PersonId>(CHURCH_COMMITTEE);
     TranslatePipe,
     IconComponent,
     PersonAvatarComponent,
-    CopyButtonComponent,
     ViewableDirective,
   ],
   templateUrl: './person-profile.component.html',
   styleUrl: './person-profile.component.scss',
 })
 export class PersonProfileComponent {
-  private readonly config = inject(CHURCH_CONFIG);
   private readonly translate = inject(TranslateService);
   private readonly language = inject(LanguageService);
   private readonly seo = inject(SeoService);
@@ -145,25 +140,6 @@ export class PersonProfileComponent {
     const next = PROFILE_CARDS[(index + 1) % n];
     return { prev: n > 2 ? PROFILE_CARDS[(index - 1 + n) % n] : null, next };
   });
-
-  /** Enlace público del perfil, para copiar o compartir (con el idioma de quien lo comparte). */
-  protected readonly url = computed(() =>
-    withShareLang(
-      `${this.config.publicUrl.replace(/\/$/, '')}/${APP_PATHS.leadership}/${this.id()}`,
-      this.language.current(),
-    ),
-  );
-
-  /**
-   * Compartir del sistema (hoja nativa de móvil). En escritorio no la hay y
-   * basta con «copiar enlace»: el botón genérico de la web abriría su propio
-   * modal, que aquí sobra.
-   */
-  protected readonly canShare = typeof navigator !== 'undefined' && typeof navigator.share === 'function';
-
-  protected share(): void {
-    navigator.share({ title: this.card().name, url: this.url() }).catch(() => undefined);
-  }
 
   /** Índice del organigrama (los departamentos enlazan a él con `?q=`). */
   protected readonly index = `/${APP_PATHS.leadership}`;

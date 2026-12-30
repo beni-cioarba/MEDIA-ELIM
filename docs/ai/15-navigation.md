@@ -296,9 +296,9 @@ figurativo se toma de un set profesional, no se dibuja a mano.
 - `mobile-nav` se descarga la primera vez que se abre el menú; en la pantalla
   del templo eso no pasa nunca.
 - El pie usa `@defer (on viewport(footerAnchor))` con un `@placeholder` que
-  **reserva altura** para no provocar CLS: 22 / 30 / 47 / 55 / 64 / 73 rem
-  según el ancho (≥ 1280, 1024, 720, 600, 360 y menos). Si cambia el alto del
-  pie, se vuelve a medir y se ajusta.
+  **reserva altura** para no provocar CLS: 22 / 30 / 27 / 36 / 42 / 52 rem
+  según el ancho (≥ 1280, 1024, 720, 480, 360 y menos). Si cambia el alto del
+  pie, se vuelve a medir (en los dos idiomas) y se ajusta.
 
 ## Sello de aniversario en la marca (18/10/2026)
 
@@ -337,9 +337,11 @@ INEB). Sin lema ni rótulo visible «Síguenos» (`h2` `u-sr-only`).
 |---|---|---|
 | ≥ 1280 | grupos + contacto en una fila | 373–375 (549–551); 391 a 1280 ES (dirección en dos líneas) |
 | 1024–1279 | grupos en una fila; contacto debajo, en línea | 505 RO / 527 ES (601 / 623) |
-| 600–1023 | grupos en 3 columnas CSS (`columns`, se llenan solas) | 774–892 (867–1220) |
-| < 600 | 2 columnas CSS; redes en fila de 4 (icono sobre rótulo, < 720) | ~951, 995 con «Instalar» (1168) |
+| < 1024 | **sin mapa del sitio** (30/12/2026): marca, redes, visita y enlaces útiles | 459 a 720 · 675 a 390 · 848 a 320 (antes 774–995) |
 
+- **Por qué sin mapa del sitio en teléfono y tableta**: repetía el menú (barra
+  de pestañas y cajón, siempre a mano) y ocupaba más de una pantalla al final de
+  cada página.
 - **«Instalează» va en la franja de marca** y, mientras se ofrece
   (`PwaInstallService.available()`), «Donează» pasa a filete
   (`.footer__cta--outline`): un solo botón macizo. El degradado de «Donează»

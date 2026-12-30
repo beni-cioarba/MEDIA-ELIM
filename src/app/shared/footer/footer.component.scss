@@ -20,24 +20,11 @@
      el pie se ve entero al llegar al final, con la barra flotando sobre su
      propio fondo navy y no sobre el contenido. */
   padding-block: clamp(1rem, 1.6vw, 1.5rem) calc(var(--sp-3) + var(--app-tab-bar-h, 0px));
-  background:
-    radial-gradient(ellipse at 50% 0%, rgba(212, 175, 55, 0.12) 0%, transparent 62%),
-    linear-gradient(180deg, var(--c-primary) 0%, var(--c-primary-deep) 100%);
+  background: var(--c-primary-deep);
   color: rgba(247, 250, 252, 0.72);
   overflow: hidden;
 }
 
-// Filete dorado centrado: remata el borde superior sin la dureza de un
-// `border-top` de lado a lado.
-.footer::before {
-  content: '';
-  position: absolute;
-  inset-block-start: 0;
-  inset-inline: 0;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, var(--c-gold) 50%, transparent);
-  opacity: 0.55;
-}
 
 .footer__inner {
   @include container(var(--w-wide));
@@ -89,15 +76,16 @@
 }
 
 @include until('lg') {
-  .footer__main {
-    display: flow-root;
-    columns: 2;
-    column-gap: var(--sp-5);
+  // Teléfono y tableta: sin el mapa del sitio. Son las mismas secciones que la
+  // barra de pestañas, siempre a la vista justo debajo, y el menú: aquí
+  // alargaban el pie casi una pantalla entera antes de llegar al teléfono y la
+  // dirección.
+  .footer__col {
+    display: none;
   }
 
-  .footer__identity,
-  .footer__contact {
-    column-span: all;
+  .footer__main {
+    display: block;
   }
 
   .footer__contact {
@@ -105,21 +93,8 @@
     min-width: 0;
   }
 
-  // Relleno y no margen: el margen del último bloque se pierde en el corte de
-  // columna y el filete del contacto tocaba el último enlace.
-  .footer__identity,
-  .footer__col {
+  .footer__identity {
     padding-block-end: var(--sp-4);
-  }
-
-  .footer__col {
-    break-inside: avoid;
-  }
-}
-
-@media (min-width: 600px) and (max-width: 1023.98px) {
-  .footer__main {
-    columns: 3;
   }
 }
 
@@ -257,7 +232,7 @@
   font-family: var(--font-sans);
   font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.14em;
+  letter-spacing: var(--ls-caps);
   text-transform: uppercase;
   color: var(--c-gold);
 }
@@ -480,7 +455,7 @@
   &:hover,
   &:focus-visible {
     border-color: transparent;
-    background: linear-gradient(135deg, var(--c-gold) 0%, var(--c-gold-deep) 100%);
+    background: var(--c-gold);
     color: var(--c-primary-deep);
   }
 }
@@ -544,11 +519,8 @@
 
 .footer__cta--gold {
   border-color: transparent;
-  // De oro claro a oro, sin llegar a `--c-gold-deep`: en ese extremo el texto
-  // navy se quedaba en 2,8:1.
-  background: linear-gradient(135deg, var(--c-gold-soft) 0%, var(--c-gold) 100%);
+  background: var(--c-gold);
   color: var(--c-primary-deep);
-  box-shadow: var(--e-1);
 
   &:hover,
   &:focus-visible {
@@ -590,9 +562,9 @@
 .footer__resources-title {
   margin: 0;
   font-family: var(--font-sans);
-  font-size: 0.6875rem;
+  font-size: var(--fs-2xs);
   font-weight: 700;
-  letter-spacing: 0.14em;
+  letter-spacing: var(--ls-caps);
   text-transform: uppercase;
   color: rgba(212, 175, 55, 0.85);
 }
@@ -643,7 +615,7 @@
   border-radius: 999px;
   background: transparent;
   color: rgba(247, 250, 252, 0.6);
-  font: 700 0.625rem / 1 var(--font-sans);
+  font: 700 var(--fs-2xs) / 1 var(--font-sans);
   letter-spacing: 0.08em;
   cursor: pointer;
   transition:
@@ -782,7 +754,7 @@
   padding: 0.1em 0.5em;
   border: 1px solid rgba(247, 250, 252, 0.16);
   border-radius: var(--r-pill);
-  font-size: 0.72rem;
+  font-size: var(--fs-xs);
   font-variant-numeric: tabular-nums;
   letter-spacing: 0.04em;
   // Al 45 % el contraste se quedaba en 3,6:1.
@@ -833,7 +805,7 @@
   background: var(--c-primary-darkest);
   box-shadow: var(--e-3);
   color: rgba(247, 250, 252, 0.9);
-  font-size: 0.7rem;
+  font-size: var(--fs-xs);
   letter-spacing: 0.02em;
   text-align: start;
   // Invisible pero fuera del flujo de puntero: así el tooltip nunca tapa la
@@ -1013,6 +985,30 @@
     order: 1;
     width: 100%;
     margin-inline-start: 0;
+  }
+}
+
+// Con el dedo: 36 px por enlace. Sin el mapa del sitio hay sitio de sobra, y
+// llamar, escribir o llegar es a lo que se baja hasta aquí.
+@media (pointer: coarse) {
+  .footer__data,
+  .footer__resources-list {
+    row-gap: 0;
+  }
+
+  .footer__datum,
+  .footer__resource {
+    align-items: center;
+    min-height: 2.25rem;
+  }
+
+  .footer__datum-icon {
+    margin-block-start: 0;
+  }
+
+  .footer__datum > .footer__link,
+  .footer__resource > .footer__link {
+    @include tap-target(36px);
   }
 }
 

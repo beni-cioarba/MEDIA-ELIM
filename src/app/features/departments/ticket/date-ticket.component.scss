@@ -1,7 +1,6 @@
 @use 'ds' as *;
-@use '../departments' as dept;
 
-// Billete navy con retícula y perforación dorada hacia el cuerpo. Verde = hoy.
+// Billete navy con perforación dorada hacia el cuerpo. Verde = hoy.
 
 :host {
   --ticket-live: color-mix(in srgb, var(--c-success) 62%, #fff);
@@ -12,20 +11,11 @@
   justify-items: center;
   padding: var(--sp-5) var(--sp-3);
   overflow: hidden;
-  background: linear-gradient(165deg, var(--c-primary-deep), var(--c-primary-darkest));
+  background: var(--c-primary-deep);
   color: rgb(247 250 252 / 0.78);
   line-height: 1;
   text-align: center;
 
-  @include dept.gold-edge(10%);
-
-  &::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    @include dept.tech-grid(1.25rem, 0.05);
-    pointer-events: none;
-  }
 
   // Perforación: filete punteado en el borde que toca el cuerpo.
   @include from('md') {
@@ -47,7 +37,7 @@
 
 .label {
   margin-bottom: 0.6rem;
-  font-size: 0.625rem;
+  font-size: var(--fs-2xs);
   font-weight: 700;
   letter-spacing: var(--ls-caps);
   text-transform: uppercase;
@@ -62,7 +52,7 @@
 .month {
   font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.1em;
+  letter-spacing: var(--ls-caps);
   text-transform: uppercase;
 }
 

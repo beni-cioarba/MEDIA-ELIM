@@ -107,7 +107,7 @@ import { FamilyPhotoComponent } from '../../../../shared/family-photo/family-pho
       gap: 0.4em;
       font-size: var(--fs-xs);
       font-weight: 800;
-      letter-spacing: 0.1em;
+      letter-spacing: var(--ls-caps);
       text-transform: uppercase;
       color: var(--c-gold-deep);
     }

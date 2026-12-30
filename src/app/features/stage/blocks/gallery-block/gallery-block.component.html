@@ -33,10 +33,6 @@
         <button type="button" class="gallery__ctl" [attr.aria-label]="'gallery.next' | translate" (click)="step(1)">
           <app-icon name="chevron-right" />
         </button>
-        <!-- Repite la acción del dock flotante, que se retira mientras la
-             galería llega al pie de la pantalla (si no, tapa el carril). -->
-        <span class="gallery__sep" aria-hidden="true"></span>
-        <app-share-button class="gallery__share" />
       </div>
     }
   </header>

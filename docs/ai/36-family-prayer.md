@@ -12,7 +12,7 @@ un versículo. Antes era un PowerPoint; ahora es un módulo:
 
 | Dónde | Qué se ve |
 | --- | --- |
-| Web `/rugaciune-pentru-familii` | **Feed de semanas**: la en curso arriba y, al bajar, las anteriores (resumen + fichas de cada una), con índice lateral |
+| Web `/rugaciune-pentru-familii` | **Feed de semanas**: la en curso y la anterior desplegadas (resumen + fichas); las demás, una fila cada una que se abre al pulsarla. Con índice lateral |
 | Web `/rugaciune-pentru-familii/<domingo>` | El mismo feed, colocado en esa semana (enlace para compartir) |
 | `#<id>-<domingo>` sobre esa URL | Salta a la ficha de una familia (icono de enlace de la ficha). Se sigue aceptando el formato antiguo `#<id>` |
 | Proyección, bloque `families` | **Resumen (mosaico de fotos) + una diapositiva por familia**, justo detrás de «Cauzele Bisericii Elim» (orden por defecto: `30-presentation.md`) |
@@ -99,6 +99,15 @@ perfil por familia. Se aplica la opción del enlace (`family-link/`,
 
 Pedido del usuario: que la semana anterior «se despliegue sola» al bajar, sin
 saturar la página, y un índice como el de la confesión de fe.
+
+> **Desde el 30/12/2026 sólo se despliegan solas la semana en curso y la
+> anterior** (`SEMANAS_DESPLEGADAS`). Con 17 semanas la página medía 87.000 px
+> en el teléfono (58.000 en escritorio) y el pie era inalcanzable: ahora 12.200
+> y 8.300. Las demás van bajo «Săptămânile mai vechi» (`older_title`), cada una
+> en un `<details>` con su número, sus fechas y los apellidos, y se abren al
+> pulsarlas, desde el índice, desde el buscador o con un enlace compartido. Al
+> cerrarla se retira su contenido. El esqueleto y el disparador de abajo siguen
+> valiendo para la semana anterior.
 
 - **Todas las semanas están en el documento desde el principio** (`<section
   id="saptamana-<domingo>">`), pero el contenido de cada una sólo se pinta al

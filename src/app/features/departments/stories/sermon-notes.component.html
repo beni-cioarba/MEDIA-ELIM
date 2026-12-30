@@ -2,7 +2,7 @@
 @let key = k();
 @let headId = 'sermon-' + storyId();
 
-<section class="sermon" [attr.aria-labelledby]="headId">
+<section class="sermon" [class.is-folded]="!expanded()" [attr.aria-labelledby]="headId">
   <header class="sermon__head">
     <div class="sermon__intro">
       <p class="sermon__eyebrow">
@@ -26,9 +26,9 @@
 
   @for (part of s.parts; track part.key) {
     @let pk = key + '.parts.' + part.key;
-    <section class="part" [attr.aria-labelledby]="headId + '-' + part.key">
+    <section class="part">
       <header class="part__head">
-        <h5 class="part__title" [id]="headId + '-' + part.key">{{ pk + '.title' | translate }}</h5>
+        <h5 class="part__title">{{ pk + '.title' | translate }}</h5>
         @if (at(part.at); as url) {
           <a
             class="part__time"
@@ -114,4 +114,9 @@
       <figcaption>{{ key + '.close.ref' | translate }}</figcaption>
     </figure>
   </aside>
+
+  <button type="button" class="sermon__toggle" [attr.aria-expanded]="expanded()" (click)="expanded.set(!expanded())">
+    {{ (expanded() ? 'departments.sermon_less' : 'departments.sermon_more') | translate }}
+    <app-icon name="chevron-down" />
+  </button>
 </section>

@@ -86,7 +86,8 @@ export class MediaSpotlightComponent {
   private readonly youtube = inject(YouTubeService);
   private readonly language = inject(LanguageService);
 
-  protected readonly albums = inject(CHURCH_CONFIG).mediaEvents;
+  /** Los seis más recientes: caben en una fila (escritorio), dos o tres, sin huecos. */
+  protected readonly albums = inject(CHURCH_CONFIG).mediaEvents.slice(0, 6);
   protected readonly streams = computed(() => this.youtube.recentGroups().slice(0, STREAMS));
 
   protected readonly galleryPath = blockPath('gallery');

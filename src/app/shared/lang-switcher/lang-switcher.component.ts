@@ -44,7 +44,7 @@ const LANGUAGE_NAMES: Readonly<Record<AppLanguage, string>> = { ro: 'Română', 
           type="button"
           class="lang"
           [attr.lang]="code"
-          [attr.aria-label]="names[code] + ' (' + code.toUpperCase() + ')'"
+          [attr.aria-label]="names[code] + ' ' + code.toUpperCase()"
           [title]="names[code]"
           (click)="use(code)"
         >

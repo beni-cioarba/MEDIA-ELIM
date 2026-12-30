@@ -95,7 +95,7 @@
               @if (nextService(); as culto) {
                 <li>
                   <a class="nav__next-item" [routerLink]="weeklyPath" (click)="ui.closeAll()">
-                    <span class="nav__next-when">{{ culto.dayLabel }} · {{ culto.time }}</span>
+                    <span class="nav__next-when">{{ schedule.dayName(culto.day) }} · {{ culto.time }}</span>
                     <span class="nav__next-what">{{ culto.title }}</span>
                   </a>
                 </li>
@@ -131,7 +131,7 @@
               <ul class="nav__week-list" role="list" aria-labelledby="nav-week-title">
                 @for (dia of week(); track dia.id) {
                   <li class="nav__week-day" [class.is-today]="dia.id === todayId()">
-                    <span class="nav__week-when">{{ dia.dayLabel }}</span>
+                    <span class="nav__week-when">{{ schedule.dayName(dia.day) }}</span>
                     <span class="nav__week-time">{{ dia.time }}</span>
                     <span class="nav__week-what">{{ dia.title }}</span>
                   </li>
@@ -232,7 +232,7 @@
                     <app-icon class="nav__visit-icon" name="clock" />
                     <span class="nav__visit-text">
                       <span class="nav__visit-label">{{ 'nav.panel_service' | translate }}</span>
-                      <span class="nav__visit-value">{{ culto.dayLabel }} · {{ culto.time }}</span>
+                      <span class="nav__visit-value">{{ schedule.dayName(culto.day) }} · {{ culto.time }}</span>
                     </span>
                   </li>
                 }

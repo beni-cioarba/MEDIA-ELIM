@@ -114,9 +114,11 @@ inválidos.
 - Serif `Playfair Display` (`--font-serif`) **sólo** para la marca (wordmark) y
   las citas/versículos. El porqué, en `docs/ai/47-design-language.md` →
   «Tipografía».
-- Tamaños fluidos con `clamp()` en `--fs-*`.
-- `html { font-size: clamp(15px, 0.9vw + 0.5rem, 20px); }`: todo escala en la
-  pantalla del templo sin media queries.
+- Tamaños fluidos con `clamp()` en `--fs-*`. El más pequeño de la web es
+  `--fs-2xs`; las versalitas llevan siempre `--ls-caps`.
+- `html { font-size: clamp(16px, 0.35vw + 14px, 17px); }`: en la web el texto
+  casi no cambia de tamaño con el ancho; la pantalla del templo tiene su propia
+  escala (`30-presentation.md`).
 - **Fuentes propias** (17/11/2026): las tres son variables y salen de
   `@fontsource-variable/*` (devDependencies), declaradas en
   `src/styles/_fonts.scss` con los subconjuntos `latin` y `latin-ext` (el
@@ -291,7 +293,8 @@ interior de `app-brand-logo`. Prefija siempre las clases del escenario.
 
 `src/app/shared/footer/` es la superficie oscura que cierra todas las páginas
 públicas: franja de marca (logo, redes, instalar, donar y directo), las
-columnas del mapa del sitio con los datos de visita como una más, los enlaces
+columnas del mapa del sitio (desde 1024 px) con los datos de visita como una
+más, los enlaces
 útiles y una franja legal de una línea (©, versión, herramientas y la marca
 de la entidad asociada, `app-ineb-logo`). Medidas y decisiones por ancho:
 `15-navigation.md` → «El pie».
@@ -322,9 +325,11 @@ pasos, sin tocar el orden de los elementos:
    `clamp` equivalente en `.nav__desktop`): comprime sin saltos al redimensionar.
    El techo es corto a propósito: a partir de `xl` reaparece el rótulo del
    donativo y hace falta ese margen.
-2. Compartir **no está en la cabecera**. Vive sólo en el dock flotante
+2. Compartir **no está en la cabecera**. Va discreto al final de las migas
+   (`app-breadcrumb`, `share--quiet`), en el dock flotante
    (`FloatingActionsComponent`) y en el menú móvil: es una acción secundaria y
-   duplicarla arriba sólo robaba espacio a la navegación.
+   arriba sólo robaba espacio a la navegación. Con el de las migas, ninguna
+   página pinta otro propio (perfiles, galería).
 3. `.nav__donate` se repliega al icono por debajo de `xl`. Es el único ajuste
    que **no** depende del idioma: «Donativos» ocupa ~60 px más que «Doneață» y
    con el rótulo visible la lista invadía las acciones en castellano.

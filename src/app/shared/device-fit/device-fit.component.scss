@@ -23,7 +23,7 @@ $gold: #d4af37;
   padding: 0.18em 0.55em 0.18em 0.5em;
   border: 1px solid rgba(247, 250, 252, 0.16);
   border-radius: var(--r-pill);
-  font-size: 0.72rem;
+  font-size: var(--fs-xs);
   line-height: 1.2;
   color: rgba(247, 250, 252, 0.66);
   white-space: nowrap;
@@ -85,7 +85,7 @@ $gold: #d4af37;
   background: var(--c-primary-darkest);
   box-shadow: var(--e-3);
   color: rgba(247, 250, 252, 0.6);
-  font-size: 0.7rem;
+  font-size: var(--fs-xs);
   letter-spacing: 0.02em;
   text-align: start;
   white-space: nowrap;
@@ -139,7 +139,7 @@ $gold: #d4af37;
 }
 
 .fit__tip-title {
-  font-size: 0.74rem;
+  font-size: var(--fs-xs);
 }
 
 .fit__tip-row--now b {

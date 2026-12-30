@@ -270,6 +270,15 @@ export function upsertCanonical(html, url) {
   return pattern.test(html) ? html.replace(pattern, tag) : html.replace('</head>', `  ${tag}\n</head>`);
 }
 
+/**
+ * Quita la precarga de la foto de la portada. Viene en `src/index.html` para
+ * todas las páginas, pero sólo la portada la enseña al entrar: en las demás
+ * eran unos 100 kB con prioridad alta por delante de lo que sí se ve.
+ */
+export function withoutHeroPreload(html) {
+  return html.replace(/\s*<link\s+rel="preload"\s+as="image"[^>]*>/gi, '');
+}
+
 /** HTML de una ruta a partir del `index.html` compilado. */
 export function renderRoutePage(indexHtml, { title, description, url, noindex, image, lang }) {
   let html = indexHtml.replace(/<title>[\s\S]*?<\/title>/i, `<title>${escapeText(title)}</title>`);
@@ -509,7 +518,7 @@ async function main() {
     }
     const url = `${publicUrl}${page.path}/`;
     const dir = join(DIST, page.path);
-    const html = renderRoutePage(await pageBase(dir, shellHtml), {
+    const html = renderRoutePage(withoutHeroPreload(await pageBase(dir, shellHtml)), {
       lang: page.lang,
       // Mismo formato que SeoService: «<página> · <sitio>».
       title: `${pageTitle} · ${siteNameOf(texts)}`,
@@ -532,7 +541,7 @@ async function main() {
   for (const page of extra) {
     const url = `${publicUrl}${page.path}/`;
     const dir = join(DIST, page.path);
-    const html = renderRoutePage(await pageBase(dir, shellHtml), {
+    const html = renderRoutePage(withoutHeroPreload(await pageBase(dir, shellHtml)), {
       title: `${page.title} · ${siteNameOf(ro)}`,
       description: page.description,
       url,

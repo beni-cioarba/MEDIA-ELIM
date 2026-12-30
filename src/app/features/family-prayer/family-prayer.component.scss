@@ -76,6 +76,7 @@
 
 .fw {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: clamp(2rem, 4vw, 3rem);
 }
 
@@ -109,12 +110,21 @@
   display: flex;
   align-items: center;
   gap: var(--sp-4);
+
+  // A 320 px la pastilla y los filetes no caben: ceden los filetes.
+  @media (max-width: 359.98px) {
+    justify-content: center;
+
+    .fw__rule {
+      display: none;
+    }
+  }
 }
 
 .fw__rule {
   flex: 1 1 0;
   height: 1px;
-  background: linear-gradient(90deg, transparent, var(--c-hairline-strong) 30%, var(--c-hairline-strong) 70%, transparent);
+  background: var(--c-hairline-strong);
 }
 
 .fw__chip {
@@ -268,6 +278,96 @@
   to {
     background-position: -50% 0, 0 0;
   }
+}
+
+/* --- Semanas plegadas: una fila cada una ------------------------------- */
+
+.fp__older {
+  margin-top: clamp(3rem, 7vw, 5rem);
+}
+
+.fp__older-title {
+  margin: 0 0 var(--sp-3);
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  color: var(--c-primary);
+}
+
+.ow {
+  border-top: 1px solid var(--c-hairline);
+
+  &:last-of-type {
+    border-bottom: 1px solid var(--c-hairline);
+  }
+}
+
+.ow__row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--sp-3);
+  padding-block: var(--sp-3);
+  list-style: none;
+  cursor: pointer;
+
+  &::-webkit-details-marker {
+    display: none;
+  }
+
+  @include focus-ring;
+}
+
+.ow__num {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 1px solid var(--c-hairline);
+  border-radius: var(--r-md);
+  background: var(--c-surface);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--c-primary);
+}
+
+.ow__text {
+  display: grid;
+  gap: 0.1rem;
+  min-width: 0;
+}
+
+.ow__range {
+  font-weight: 700;
+  color: var(--c-primary);
+}
+
+/* Enteros: son los apellidos los que dicen si esa semana interesa. */
+.ow__names {
+  font-size: var(--fs-sm);
+  color: var(--c-muted);
+}
+
+.ow__chevron {
+  font-size: 1.1rem;
+  color: var(--c-faint);
+  transition: transform var(--mo-fast) var(--ea-standard);
+
+  .ow[open] & {
+    transform: rotate(180deg);
+  }
+
+  .ow__row:hover & {
+    color: var(--c-primary);
+  }
+
+  @include motion-reduce {
+    transition: none;
+  }
+}
+
+.ow__body {
+  padding-block: var(--sp-4) clamp(2rem, 4vw, 3rem);
 }
 
 /* --- Final del feed ---------------------------------------------------- */

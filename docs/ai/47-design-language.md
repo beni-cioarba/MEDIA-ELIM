@@ -1024,6 +1024,33 @@ sale caro.
     bloque desaparece del carrusel. La pantalla nunca dice «no hay eventos»
     cuando sí los hay.
 
+## Repaso del 30/12/2026: una sola web
+
+Pedido del usuario: revisar la web entera, también en el teléfono, y darle un
+aspecto más limpio y profesional, en la línea de las demás aplicaciones. Cada
+módulo había nacido con su propio lenguaje (retículas, halos, filetes de luz,
+rótulos muy espaciados) y, al pasar de uno a otro, parecían webs distintas.
+**Sólo afecta a la web: la proyección no cambia** (comprobado elemento a
+elemento en 15 escenas).
+
+- **Cabecera de página**: `page-title` + `page-lead` sobre el lienzo claro,
+  con el mismo aire arriba (`--page-top`). Las fotos a sangre quedan para la
+  portada, invitados y los departamentos.
+- **Superficies lisas**: navy (`navy-surface`) y oro sin degradado, retícula ni
+  halo. Las cajas grises y beis dentro de una página son tarjetas blancas con
+  filete.
+- **Texto pequeño con suelo**: nada por debajo de `--fs-2xs`, y un solo
+  espaciado para las versalitas (`--ls-caps`). Excepción: el «Arganda del Rey»
+  del logotipo.
+- **Citas**: las tres mezclas `quote`, `quote-text` y `quote-ref`; ningún módulo
+  pinta la suya.
+- **Una acción, un sitio**: «compartir» está en las migas y no se repite en la
+  página. Fuera los antetítulos que sólo repetían el título.
+- **`/media/*` en la web** (`stage/styles/_web.scss`): páginas como las demás, y
+  no la diapositiva dentro de la web.
+- **Páginas largas**: lo reciente desplegado y el resto a un toque (familias,
+  Predici, apuntes de los mensajes).
+
 
 ## El catálogo (`ui-*`)
 

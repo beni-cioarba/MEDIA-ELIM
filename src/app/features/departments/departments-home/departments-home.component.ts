@@ -35,7 +35,7 @@ export class DepartmentsHomeComponent {
   private readonly config = inject(CHURCH_CONFIG);
   private readonly translate = inject(TranslateService);
   private readonly language = inject(LanguageService);
-  private readonly schedule = inject(ScheduleService);
+  protected readonly schedule = inject(ScheduleService);
 
   protected readonly tiles = DEPARTMENTS.map((d) => {
     const meeting = d.weeklyProgramId
@@ -44,8 +44,7 @@ export class DepartmentsHomeComponent {
     return {
       dept: d,
       path: departmentPath(d.id),
-      meeting: meeting ? `${meeting.dayLabel} · ${meeting.time}` : null,
-      meetingId: meeting?.id ?? null,
+      meeting: meeting ?? null,
     };
   });
 

@@ -148,9 +148,9 @@
 
   dt {
     color: var(--c-gold-soft);
-    font-size: 0.66rem;
+    font-size: var(--fs-2xs);
     font-weight: 800;
-    letter-spacing: 0.14em;
+    letter-spacing: var(--ls-caps);
     text-transform: uppercase;
   }
 
@@ -194,12 +194,6 @@
 }
 
 // Copiar enlace en la superficie oscura: sólo se le dan las tintas.
-.cp-copy {
-  --c-muted: rgba(255, 255, 255, 0.85);
-  --c-hairline: rgba(255, 255, 255, 0.3);
-  --c-text: #fff;
-}
-
 // ---------------------------------------------------------------------
 // Cuerpo
 // ---------------------------------------------------------------------
@@ -289,28 +283,15 @@
 }
 
 .cp-verse {
-  margin: 1rem 0 0;
-  padding: 0.9rem 1.1rem;
-  border-left: 3px solid var(--c-gold);
-  border-radius: 0 0.6rem 0.6rem 0;
-  background: var(--c-gold-tint);
+  @include quote;
+  margin-top: 1rem;
 
   blockquote {
-    margin: 0;
-    color: var(--c-primary);
-    font-family: var(--font-serif);
-    font-size: 1.05rem;
-    font-style: italic;
-    line-height: 1.55;
+    @include quote-text;
   }
 
   figcaption {
-    margin-top: 0.4rem;
-    color: var(--c-gold-deep);
-    font-size: 0.75rem;
-    font-weight: 800;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
+    @include quote-ref;
   }
 }
 
@@ -476,9 +457,9 @@
 
 .cp-pager__dir {
   color: var(--c-muted);
-  font-size: 0.68rem;
+  font-size: var(--fs-2xs);
   font-weight: 800;
-  letter-spacing: 0.12em;
+  letter-spacing: var(--ls-caps);
   text-transform: uppercase;
 }
 

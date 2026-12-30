@@ -62,7 +62,7 @@ import { IconComponent } from '../icon/icon.component';
       text-decoration: none;
 
       app-icon {
-        font-size: 0.7rem;
+        font-size: var(--fs-xs);
         color: var(--c-gold-deep);
       }
 

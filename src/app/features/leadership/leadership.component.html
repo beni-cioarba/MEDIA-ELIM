@@ -15,7 +15,6 @@
   <!-- ================= Cabecera ================= -->
   <header class="intro">
     <div class="intro__text">
-      <p class="eyebrow">{{ 'leadership.title' | translate }}</p>
       <h1 class="intro__title">{{ 'leadership.structure.title' | translate }}</h1>
       <p class="intro__sub">{{ 'leadership.structure.subtitle' | translate }}</p>
     </div>
@@ -82,9 +81,6 @@
   <section aria-labelledby="leaders-title">
     <div class="head">
       <h2 class="head__title" id="leaders-title">{{ 'leadership.leaders.title' | translate }}</h2>
-      @if (leadersHaveProfiles) {
-        <p class="head__sub">{{ 'leadership.hint' | translate }}</p>
-      }
     </div>
     <div class="tiles-wrap">
     <ul class="tiles" role="list">
@@ -97,7 +93,7 @@
               [appViewableIndex]="galleries.leaders.at.get(person.id) ?? 0"
               [appViewableDisabled]="!person.photo"
             >
-              <app-person-avatar slot="card" [photo]="person.photo" sizes="(max-width: 860px) 33vw, 12rem" />
+              <app-person-avatar slot="card" [photo]="person.photo" sizes="(max-width: 600px) 33vw, (max-width: 1100px) 25vw, 12rem" />
             </div>
             <div class="tile__body">
               <a class="tile__name lead-stretch" [routerLink]="person.link">{{ person.name }}</a>
@@ -107,10 +103,7 @@
                 }
               </span>
               @if (person.link) {
-                <span class="tile__more" aria-hidden="true">
-                  {{ 'leadership.view_profile' | translate }}
-                  <app-icon name="arrow-right" />
-                </span>
+                <app-icon class="tile__more" name="arrow-right" />
               }
             </div>
           </article>
@@ -154,7 +147,7 @@
               [appViewableIndex]="galleries.committee.at.get(person.id) ?? 0"
               [appViewableDisabled]="!person.photo"
             >
-              <app-person-avatar slot="card" [photo]="person.photo" sizes="9rem" />
+              <app-person-avatar slot="card" [photo]="person.photo" sizes="(max-width: 600px) 33vw, (max-width: 1100px) 20vw, 9rem" />
             </div>
             <div class="tile__body">
               <a class="tile__name lead-stretch" [routerLink]="person.link">{{ person.name }}</a>
@@ -164,10 +157,7 @@
                 }
               </span>
               @if (person.link) {
-                <span class="tile__more" aria-hidden="true">
-                  {{ 'leadership.view_profile' | translate }}
-                  <app-icon name="arrow-right" />
-                </span>
+                <app-icon class="tile__more" name="arrow-right" />
               }
             </div>
           </article>

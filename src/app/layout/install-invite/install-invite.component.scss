@@ -31,9 +31,7 @@ $ink-soft: rgba(247, 250, 252, 0.86);
   overscroll-behavior: contain;
   border: 1px solid rgba($gold, 0.34);
   border-radius: 1.25rem;
-  background:
-    radial-gradient(90% 120% at 100% 0%, rgba($gold, 0.2), transparent 60%),
-    linear-gradient(160deg, #24466f, #0d1f35);
+  background: var(--c-primary-deep);
   box-shadow: 0 18px 44px -12px rgba(4, 12, 24, 0.6);
   color: #fff;
   font-family: var(--font-sans);
@@ -169,7 +167,7 @@ $ink-soft: rgba(247, 250, 252, 0.86);
   padding: 0.4rem 1rem;
   border: 0;
   border-radius: var(--r-pill);
-  background: linear-gradient(135deg, var(--c-gold-soft), $gold);
+  background: var(--c-gold);
   color: #0d1f35;
   font: 700 1rem/1.1 var(--font-sans);
   cursor: pointer;

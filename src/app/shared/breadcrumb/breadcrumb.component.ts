@@ -6,6 +6,7 @@ import { NavActiveService } from '../../core/navigation/nav-active.service';
 import { MAIN_NAV } from '../../core/navigation/navigation.config';
 import { NavItem } from '../../core/navigation/nav.model';
 import { IconComponent } from '../icon/icon.component';
+import { ShareButtonComponent } from '../share-button/share-button.component';
 
 /** Entrada de la migaja ya resuelta para plantilla. */
 interface Crumb {
@@ -37,13 +38,17 @@ const HOME = MAIN_NAV.find((item) => item.id === 'home');
  *    no existe.
  *  - En móvil se desplaza en horizontal en vez de partirse en dos líneas:
  *    mantiene la altura estable (cero CLS) y el último nivel visible.
+ *  - «Distribuie» va al otro extremo de la franja: comparte justo la página
+ *    que la migaja nombra. Antes flotaba sobre el contenido en todas partes y
+ *    tapaba texto y botones en el teléfono.
  */
 @Component({
     selector: 'app-breadcrumb',
-    imports: [RouterLink, TranslatePipe, IconComponent],
+    imports: [RouterLink, TranslatePipe, IconComponent, ShareButtonComponent],
     changeDetection: ChangeDetectionStrategy.OnPush,
     template: `
     @if (crumbs().length > 1) {
+      <div class="crumbs-bar">
       <nav class="crumbs" [attr.aria-label]="'nav.breadcrumb' | translate">
         <ol class="crumbs__list">
           @for (crumb of crumbs(); track crumb.id; let last = $last) {
@@ -74,6 +79,14 @@ const HOME = MAIN_NAV.find((item) => item.id === 'home');
           }
         </ol>
       </nav>
+      <!-- Diferido: el diálogo de compartir no hace falta en el primer
+           pintado. El hueco se reserva para que la franja no se mueva. -->
+      <div class="crumbs-bar__share">
+        @defer (on idle) {
+          <app-share-button class="share--quiet" />
+        }
+      </div>
+      </div>
     }
   `,
     styleUrl: './breadcrumb.component.scss'

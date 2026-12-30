@@ -1018,7 +1018,7 @@
   padding: var(--sp-4);
   border: 1px solid var(--c-hairline);
   border-radius: var(--r-lg);
-  background: var(--c-surface-accent);
+  background: var(--c-surface);
 
   h3 {
     margin: 0 0 var(--sp-1);
@@ -1156,10 +1156,8 @@
 }
 
 .imp-elim {
+  @include imp.card;
   padding: var(--sp-4);
-  border-inline-start: 3px solid var(--c-gold);
-  border-radius: 0 var(--r-md) var(--r-md) 0;
-  background: var(--c-gold-tint);
 
   h3 {
     margin: 0 0 var(--sp-1);

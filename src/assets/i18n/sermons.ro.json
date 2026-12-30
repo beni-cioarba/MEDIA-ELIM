@@ -1,6 +1,5 @@
 {
   "sermons": {
-    "eyebrow": "Media · Biserica Elim",
     "title": "Predici",
     "lead": "Fiecare predică cu notițele ei: ideea centrală, schița cu minutul din video, pasajele biblice și întrebări pentru reflecție.",
     "count_one": "1 mesaj",
@@ -14,6 +13,10 @@
     "book_all": "Toate cărțile",
     "empty": "Niciun mesaj nu se potrivește cu căutarea.",
     "clear": "Șterge filtrele",
+    "more": "Arată mai multe",
+    "more_left_one": "Încă un mesaj",
+    "more_left_few": "Încă {{n}} mesaje",
+    "more_left_other": "Încă {{n}} de mesaje",
     "kind": {
       "predica": "Predică",
       "indemn": "Îndemn"

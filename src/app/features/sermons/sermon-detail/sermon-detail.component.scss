@@ -169,7 +169,7 @@
   border-radius: var(--r-pill);
   background: var(--c-gold);
   color: var(--c-on-gold);
-  font-size: 0.6875rem;
+  font-size: var(--fs-2xs);
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -187,9 +187,7 @@
   justify-content: center;
   gap: 0.35rem;
   padding: 1.25rem 1.5rem 4.25rem;
-  background:
-    radial-gradient(120% 90% at 100% 0%, rgb(212 175 55 / 0.22), transparent 55%),
-    linear-gradient(135deg, var(--c-primary-deep), var(--c-primary-darkest));
+  background: var(--c-primary-deep);
   color: #fff;
   text-align: start;
 }
@@ -199,7 +197,7 @@
   padding: 2px 8px;
   border: 1px solid rgb(255 255 255 / 0.45);
   border-radius: var(--r-xs);
-  font-size: 0.6875rem;
+  font-size: var(--fs-2xs);
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -815,7 +813,7 @@
   cursor: pointer;
 
   app-icon {
-    font-size: 0.625rem;
+    font-size: var(--fs-2xs);
     color: var(--c-gold-deep);
   }
 
@@ -1015,7 +1013,7 @@
 
   .sd__kind {
     padding: 1px 6px;
-    font-size: 0.6875rem;
+    font-size: var(--fs-2xs);
   }
 }
 

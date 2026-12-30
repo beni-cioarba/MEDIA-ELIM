@@ -65,13 +65,6 @@
             <app-icon name="external" />
           </a>
         }
-        @if (canShare) {
-          <button type="button" class="bz-btn bz-btn--ghost" (click)="share()">
-            <app-icon name="share" />
-            {{ 'share.button_label' | translate }}
-          </button>
-        }
-        <app-copy-button class="cp-copy" [value]="url()" [label]="candidate().name" />
       </div>
     </div>
   </header>

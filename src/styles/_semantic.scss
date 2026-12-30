@@ -190,6 +190,9 @@
   --page-max: var(--w-wide);
   --page-gutter: clamp(1rem, 3vw, 3.5rem);
   --page-inset: max(var(--page-gutter), calc((100% - var(--page-max)) / 2));
+  /* Aire entre la migaja y el titular. Uno para todas las páginas: cada una
+     tenía el suyo y el título saltaba unos píxeles al cambiar de sección. */
+  --page-top: clamp(1.5rem, 4vh, 2.5rem);
 
   // ---- Cabecera (la usan el layout y el scroll-margin de las anclas) ---
   // 56 px. Las referencias de producto están entre 56 y 64; por encima, la

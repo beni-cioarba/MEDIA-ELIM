@@ -6,13 +6,27 @@
   background: var(--c-surface);
 }
 
-.crumbs {
+.crumbs-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
   // Mismo contenedor que `.nav__inner`: la migaja tiene que arrancar
   // exactamente en la vertical de la marca, no en la del contenido.
   @include container(var(--w-wide));
+}
 
+.crumbs {
+  flex: 1;
+  min-width: 0;
   // Franja deliberadamente baja: orienta sin robar protagonismo al héroe.
   padding-block: var(--sp-2);
+}
+
+.crumbs-bar__share {
+  flex: none;
+  display: flex;
+  justify-content: flex-end;
+  min-width: 1.5rem;
 }
 
 .crumbs__list {
@@ -94,6 +108,6 @@
 
 @include until('sm') {
   .crumbs__item {
-    font-size: 0.72rem;
+    font-size: var(--fs-xs);
   }
 }

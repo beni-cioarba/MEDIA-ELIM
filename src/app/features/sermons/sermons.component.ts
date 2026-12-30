@@ -1,5 +1,16 @@
 import { Location } from '@angular/common';
-import { ChangeDetectionStrategy, Component, computed, effect, inject, signal } from '@angular/core';
+import {
+  ChangeDetectionStrategy,
+  Component,
+  ElementRef,
+  Injector,
+  afterNextRender,
+  computed,
+  effect,
+  inject,
+  linkedSignal,
+  signal,
+} from '@angular/core';
 import { TranslateService } from '@ngx-translate/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { TranslatePipe } from '@ngx-translate/core';
@@ -22,6 +33,12 @@ interface ProgramGroup {
 }
 
 type Facet = 'kind' | 'speaker' | 'book' | 'query';
+
+/**
+ * Cultos por tanda. Con todos a la vez la lista medía 16.000 px en el
+ * teléfono y crece unos tres cultos por semana (30/12/2026).
+ */
+const PROGRAMS_PER_PAGE = 6;
 
 /** Quita diacríticos y mayúsculas: «Stăpânește» se encuentra escribiendo «stapaneste». */
 const fold = (text: string): string =>
@@ -56,6 +73,12 @@ export class SermonsComponent {
   protected readonly speaker = signal('');
   protected readonly book = signal('');
 
+  /** Tandas abiertas. Con otro filtro se vuelve a la primera. */
+  private readonly page = linkedSignal<string, number>({
+    source: () => this.filterString(),
+    computation: () => 1,
+  });
+
   constructor() {
     // Los filtros viven en la dirección: al volver de un mensaje, al recargar o
     // al pasar el enlace se ve la misma lista. `?predicator=` admite la persona
@@ -68,6 +91,7 @@ export class SermonsComponent {
     const book = params.get('carte');
     if (book && SERMON_ENTRIES.some((e) => e.passages.some((p) => parseRef(p).book === book))) this.book.set(book);
     this.query.set(params.get('q') ?? '');
+    this.page.set(Math.max(1, Math.trunc(Number(params.get('pagina'))) || 1));
 
     let first = true;
     effect(() => {
@@ -83,9 +107,17 @@ export class SermonsComponent {
   }
 
   private readonly location = inject(Location);
+  private readonly injector = inject(Injector);
+  private readonly host: HTMLElement = inject(ElementRef).nativeElement;
 
-  /** Los filtros puestos, como `?…` de la dirección. */
+  /** Filtros y tandas abiertas, como `?…` de la dirección. */
   private readonly queryString = computed(() => {
+    const params = new URLSearchParams(this.filterString());
+    if (this.page() > 1) params.set('pagina', String(this.page()));
+    return params.toString();
+  });
+
+  private readonly filterString = computed(() => {
     const params = new URLSearchParams();
     const q = this.query().trim();
     const kind = this.kind();
@@ -153,6 +185,31 @@ export class SermonsComponent {
     }
     return groups;
   });
+
+  protected readonly visibleGroups = computed(() => this.groups().slice(0, this.page() * PROGRAMS_PER_PAGE));
+
+  /** Mensajes que quedan por enseñar. */
+  protected readonly remaining = computed(() =>
+    this.groups()
+      .slice(this.page() * PROGRAMS_PER_PAGE)
+      .reduce((n, g) => n + g.entries.length, 0),
+  );
+
+  /**
+   * Abre la tanda siguiente y pasa el foco a su primer mensaje: el botón baja
+   * con la lista (o desaparece) y quien va con teclado se quedaría sin sitio.
+   */
+  protected showMore(): void {
+    const from = this.visibleGroups().length;
+    this.page.update((n) => n + 1);
+    afterNextRender(
+      () => {
+        const program = this.host.querySelectorAll<HTMLElement>('.sl__program')[from];
+        program?.querySelector<HTMLElement>('.sl__link')?.focus({ preventScroll: true });
+      },
+      { injector: this.injector },
+    );
+  }
 
   protected readonly filtering = computed(() => !!(this.query() || this.kind() || this.speaker() || this.book()));
 

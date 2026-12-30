@@ -236,6 +236,11 @@ la lista y en la cabecera del mensaje cuando no hay perfil con foto.
 (libro en USFM). Se escriben con `replaceState`, sin navegar: al volver de un
 mensaje, al recargar o al pasar el enlace se ve la misma lista.
 
+**Por tandas** (30/12/2026): seis cultos de entrada (`PROGRAMS_PER_PAGE`) y
+«Arată mai multe», que dice cuántos quedan. La tanda va en la dirección
+(`?pagina=N`), así «atrás» desde un mensaje vuelve al mismo sitio; al cambiar un
+filtro se empieza por la primera. El foco pasa al primer mensaje nuevo.
+
 **Página del mensaje**: ≥ 1024 px, dos columnas: medios a la izquierda
 (`clamp(340px, 40 %, 600px)`, fija) con el vídeo y el **índice de minutos**
 (con desplazamiento propio; el apartado que suena se resalta con «Acum» y se

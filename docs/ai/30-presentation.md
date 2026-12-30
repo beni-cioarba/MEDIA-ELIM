@@ -533,8 +533,9 @@ reglas antiguas de `.weekly` salieron de `stage.component.scss`.
      por debajo, lista agrupada con columna de día fija; < md la hora va siempre
      encima del título. Las horas son `<time>` en pastilla, una por sesión.
   3. **Pie**: dirección + «Cum ajungi» → `/media/locatie`.
-- Los nombres de día salen de Intl en el idioma activo (`formatWeekdayLong`),
-  no de `dayLabel` (que sigue siendo el rumano de la proyección).
+- Los nombres de día salen de Intl en el idioma activo (`formatWeekdayLong` con
+  una fecha, `ScheduleService.dayName` con el día de un culto), no de `dayLabel`
+  (que sigue siendo el rumano de la proyección).
 - Crecer: un culto nuevo el sábado o un segundo culto un día es **sólo datos**
   (`weeklyProgram`); la rejilla y el panel lo recogen sin tocar marcado.
 

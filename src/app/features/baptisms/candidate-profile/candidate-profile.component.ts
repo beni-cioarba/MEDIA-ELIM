@@ -3,13 +3,10 @@ import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { TranslatePipe, TranslateService } from '@ngx-translate/core';
 import { map } from 'rxjs';
-import { CHURCH_CONFIG } from '../../../core/church.config';
 import { BreadcrumbTailService } from '../../../core/navigation/breadcrumb-tail.service';
 import { SeoService } from '../../../core/seo/seo.service';
 import { BaptismsService, CandidateView } from '../../../core/services/baptisms.service';
 import { LanguageService } from '../../../core/services/language.service';
-import { withShareLang } from '../../../core/util/share-lang';
-import { CopyButtonComponent } from '../../../shared/copy-button/copy-button.component';
 import { IconComponent } from '../../../shared/icon/icon.component';
 import { ViewerDocument } from '../../../shared/viewer/core/viewer-document.model';
 import { ViewableDirective } from '../../../shared/viewer/viewable.directive';
@@ -30,13 +27,12 @@ import { PluralPipe } from '../../../shared/plural.pipe';
 @Component({
   selector: 'app-candidate-profile',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [RouterLink, TranslatePipe, PluralPipe, IconComponent, CopyButtonComponent, ViewableDirective],
+  imports: [RouterLink, TranslatePipe, PluralPipe, IconComponent, ViewableDirective],
   templateUrl: './candidate-profile.component.html',
   styleUrl: './candidate-profile.component.scss',
 })
 export class CandidateProfileComponent {
   private readonly baptisms = inject(BaptismsService);
-  private readonly config = inject(CHURCH_CONFIG);
   private readonly translate = inject(TranslateService);
   private readonly language = inject(LanguageService);
   private readonly seo = inject(SeoService);
@@ -99,20 +95,6 @@ export class CandidateProfileComponent {
   });
 
   protected readonly registerLink = computed(() => this.baptism().link);
-
-  /** Enlace público, con el idioma de quien lo comparte (`?lang=`). */
-  protected readonly url = computed(() =>
-    withShareLang(
-      `${this.config.publicUrl.replace(/\/$/, '')}${this.candidate().link}`,
-      this.language.current(),
-    ),
-  );
-
-  protected readonly canShare = typeof navigator !== 'undefined' && typeof navigator.share === 'function';
-
-  protected share(): void {
-    navigator.share({ title: this.candidate().name, url: this.url() }).catch(() => undefined);
-  }
 
   protected date(iso: string): string {
     // Lee el idioma para que la plantilla se reevalúe al cambiarlo.

@@ -249,7 +249,6 @@
   "announcements": {
     "badge": "Anuncio",
     "title": "Anuncios",
-    "eyebrow": "Iglesia Elim",
     "lead": "Los avisos de la congregación, tal como se leen antes de cada programa. Cada anuncio desaparece solo cuando deja de estar en vigor.",
     "empty": "No hay anuncios en este momento.",
     "not_found": "Este anuncio ya no está en vigor.",
@@ -358,7 +357,6 @@
     "link_title": "Copiar el enlace de esta familia",
     "link_copied": "Enlace copiado",
     "title": "Oración por las familias",
-    "eyebrow": "Programa",
     "lead": "Cada semana oramos, por turnos, por algunas familias de la iglesia. Aquí están las familias de la semana y sus motivos de oración.",
     "week_title": "Las familias de la semana",
     "week_label": "Semana {{n}}",
@@ -381,6 +379,7 @@
     "ago_few": "Hace {{n}} semanas",
     "ago_other": "Hace {{n}} semanas",
     "loading": "Cargando las familias de esta semana…",
+    "older_title": "Semanas anteriores",
     "feed_end": "Aquí empezó la oración por las familias · {{date}}",
     "find": {
       "label": "Buscar una familia",
@@ -418,7 +417,6 @@
   },
   "prayer_causes": {
     "title": "Causas de la Iglesia Elim",
-    "eyebrow": "Programa",
     "lead": "Por qué oramos como iglesia: por nombre, por quienes atraviesan pruebas, y por las causas que llevamos juntos delante de Dios.",
     "updated": "Lista actualizada el {{date}}"
   },
@@ -598,7 +596,6 @@
     "quote_close": "»"
   },
   "contact": {
-    "eyebrow": "Estamos aquí para ti",
     "title": "Contacto",
     "lead": "Escríbenos, llámanos o ven el domingo. Cualquier pregunta, petición de oración o ganas de conocernos tiene respuesta.",
     "form": {
@@ -1077,7 +1074,6 @@
     }
   },
   "credo": {
-    "eyebrow": "En qué creemos",
     "title": "Declaración de fe",
     "lead": "Creemos, confesamos y vivimos las verdades de las Sagradas Escrituras.",
     "source": "Texto adoptado en el Congreso del Culto Cristiano Pentecostal del 8 al 10 de octubre de 2025.",

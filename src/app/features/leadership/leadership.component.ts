@@ -96,7 +96,7 @@ export class LeadershipComponent {
    * ¿Hay en el bloque alguien con perfil? Sólo entonces se explica la marca
    * «Vezi profilul» (si nadie la lleva, la nota sobra).
    */
-  protected readonly leadersHaveProfiles = LEADER_CARDS.some((card) => card.link);
+
 
   /**
    * Fotos de cada bloque como galería del visor. Cualquier foto real se

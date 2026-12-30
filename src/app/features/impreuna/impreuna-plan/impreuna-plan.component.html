@@ -31,10 +31,10 @@
         [class.is-active]="m.index === month()"
         [class.is-current]="m.isCurrent"
         [attr.aria-pressed]="m.index === month()"
-        [attr.aria-label]="m.long"
         (click)="selectMonth(m.index)"
       >
-        <span class="plan-month__name">{{ m.short }}</span>
+        <span class="u-sr-only">{{ m.long }}</span>
+        <span class="plan-month__name" aria-hidden="true">{{ m.short }}</span>
         <span class="plan-month__bar" aria-hidden="true"><span [style.inline-size.%]="m.pct"></span></span>
       </button>
     }

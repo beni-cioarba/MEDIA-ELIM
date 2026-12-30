@@ -38,6 +38,15 @@ export class NavActiveService {
    */
   readonly trail = computed<readonly NavItem[]>(() => findTrail(MAIN_NAV, this.url()));
 
+  /**
+   * ¿Lleva esta página la franja de la migaja? Ni la portada, ni los grupos
+   * con `noBreadcrumb` (Departamente), ni las páginas fuera del menú.
+   */
+  readonly hasBreadcrumb = computed(() => {
+    const root = this.trail()[0];
+    return !!root && root.id !== 'home' && !root.noBreadcrumb;
+  });
+
   /** Ids del rastro, para consultar en plantilla en O(1). */
   readonly activeIds = computed(() => new Set(this.trail().map((item) => item.id)));
 }

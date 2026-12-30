@@ -32,7 +32,7 @@ import { PageSectionComponent } from '../../shared/page-section/page-section.com
         <p class="page-hero__eyebrow">{{ 'not_found.eyebrow' | translate }}</p>
         <h1 class="page-hero__title">{{ 'not_found.title' | translate }}</h1>
         <p class="page-hero__lead">{{ 'not_found.lead' | translate }}</p>
-        <a class="btn btn--gold nf__home" [routerLink]="homePath">
+        <a class="btn btn--primary nf__home" [routerLink]="homePath">
           <app-icon name="home" />
           {{ 'not_found.home' | translate }}
         </a>

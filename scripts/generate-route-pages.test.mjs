@@ -22,6 +22,7 @@ import {
   upsertCanonical,
   updateNgswHash,
   upsertMeta,
+  withoutHeroPreload,
 } from './generate-route-pages.mjs';
 
 const INDEX = `<!doctype html>
@@ -225,4 +226,13 @@ test('Împreună: una página por día de la edición que sirve la app, sea el a
   const pages = impreunaDayPages({ texts: { seo: { impreuna: { title: 'Împreună', description: 'd' } } }, plan });
   assert.ok(pages.length >= 365, `${pages.length} días`);
   assert.equal(pages[0].path, 'impreuna/ziua/1');
+});
+
+test('withoutHeroPreload quita la precarga de la foto de la portada y nada más', () => {
+  const index = readFileSync('src/index.html', 'utf8');
+  assert.match(index, /rel="preload" as="image"/);
+  const html = withoutHeroPreload(index);
+  assert.doesNotMatch(html, /rel="preload" as="image"/);
+  assert.match(html, /<\/head>/);
+  assert.equal((html.match(/<link/g) ?? []).length, (index.match(/<link/g) ?? []).length - 1);
 });

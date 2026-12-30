@@ -129,11 +129,9 @@ const ANNOUNCE_DELAY_MS = 400;
       }
 
       /* Reserva la altura aproximada del pie para que no haya salto de
-         layout (CLS) cuando entra en el viewport y se hidrata. El pie es
-         mucho más alto en móvil (las columnas se apilan). Medido tras
-         compactarlo (29/09/2026): ~280-300 px en escritorio y ~730 px a 390.
-         Re-medido con el cuarto grupo (Departamente, 09/10/2026): ~404 px
-         en escritorio y ~946 a 375. */
+         layout (CLS) cuando entra en el viewport y se hidrata. Medido el
+         30/12/2026, ya sin el mapa del sitio por debajo de lg: 374 px a
+         1280, 514 a 1024, 459 a 768, 675 a 390 y 848 a 320. */
       .shell__footer-ph {
         min-height: 22rem;
       }
@@ -146,25 +144,25 @@ const ANNOUNCE_DELAY_MS = 400;
 
       @media (max-width: 1023.98px) {
         .shell__footer-ph {
-          min-height: 47rem;
+          min-height: 27rem;
         }
       }
 
       @media (max-width: 719.98px) {
         .shell__footer-ph {
-          min-height: 55rem;
+          min-height: 36rem;
         }
       }
 
-      @media (max-width: 599.98px) {
+      @media (max-width: 479.98px) {
         .shell__footer-ph {
-          min-height: 64rem;
+          min-height: 42rem;
         }
       }
 
       @media (max-width: 359.98px) {
         .shell__footer-ph {
-          min-height: 73rem;
+          min-height: 52rem;
         }
       }
     `,

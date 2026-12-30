@@ -18,10 +18,13 @@ import { DockOverlapService } from './dock-overlap.service';
 
 /**
  * Dock flotante fijo en la esquina inferior derecha con los controles de
- * acción rápida, siempre accesibles:
+ * acción rápida. Sólo aparece cuando tiene algo que ofrecer:
  *
  *  - Botón de modo presentación, **sólo en el panel completo** (`/media`).
- *  - Botón de compartir (reutiliza `ShareButtonComponent`).
+ *  - Acciones de la página (`DockActionsService`).
+ *  - Compartir, sólo sobre la foto de portada (inicio y departamentos). En el
+ *    resto está en la franja de la migaja: flotando siempre, tapaba texto y
+ *    botones en el teléfono.
  *  - Botón de volver arriba, que aparece tras un scroll considerable.
  *
  * Pensado tanto para el portátil que controla la proyección en la iglesia
@@ -40,10 +43,11 @@ import { DockOverlapService } from './dock-overlap.service';
     template: `
     <div
       class="dock"
-      [class.dock--visible]="isVisible() && !footerVisible()"
+      [class.dock--visible]="hasContent() && !footerVisible()"
+      [class.dock--compact]="onlyCompact()"
       [class.dock--present]="presentation.isFullscreen()"
       [class.dock--on-photo]="onPhoto()"
-      [attr.inert]="footerVisible() ? '' : null"
+      [attr.inert]="footerVisible() || !hasContent() ? '' : null"
     >
       @if (canPresent()) {
         <button
@@ -112,7 +116,9 @@ import { DockOverlapService } from './dock-overlap.service';
         </button>
       }
 
-      <app-share-button class="dock__share" />
+      @if (canShare()) {
+        <app-share-button class="dock__share" />
+      }
 
       @if (showTop()) {
         <button
@@ -336,7 +342,8 @@ import { DockOverlapService } from './dock-overlap.service';
          (una clase + el atributo del componente), así que gana el último que
          se declara. Puesto arriba, el display de .dock__btn lo pisaba. */
       @media (min-width: 1280px) {
-        .dock__btn--compact {
+        .dock__btn--compact,
+        .dock--compact {
           display: none;
         }
       }
@@ -360,8 +367,27 @@ export class FloatingActionsComponent {
     () => this.navActive.url() === `/${APP_PATHS.media}` || this.presentation.isFullscreen(),
   );
 
-  /** El dock está siempre disponible; solo se oculta si tapa el footer. */
-  protected readonly isVisible = signal(true);
+  /**
+   * Compartir va en la franja de la migaja; aquí sólo queda donde no la hay y
+   * hay foto de portada debajo (inicio y departamentos), y proyectando.
+   */
+  protected readonly canShare = computed(
+    () => this.presentation.isFullscreen() || (this.onPhoto() && !this.navActive.hasBreadcrumb()),
+  );
+
+  /** Sin nada que ofrecer no se pinta: una pastilla vacía es un fallo. */
+  protected readonly hasContent = computed(
+    () => this.canPresent() || this.canShare() || this.showTop() || this.dockActions.actions().length > 0,
+  );
+
+  /** Sólo quedan acciones de pantalla estrecha: en la ancha, fuera entero. */
+  protected readonly onlyCompact = computed(
+    () =>
+      !this.canPresent() &&
+      !this.canShare() &&
+      !this.showTop() &&
+      this.dockActions.actions().every((a) => a.compactOnly),
+  );
 
   /**
    * El pie está en pantalla: repite estas acciones en su franja inferior,

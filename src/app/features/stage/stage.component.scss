@@ -2,6 +2,7 @@
 @use 'styles/tokens' as *;
 @use 'styles/responsive';
 @use 'styles/projection';
+@use 'styles/web';
 
 // =====================================================================
 // Layout principal
@@ -1089,6 +1090,7 @@ app-stage {
   }
 }
 
+@include web.stage-web;
 @include projection.stage-projection;
 
 // ---------------------------------------------------------------------

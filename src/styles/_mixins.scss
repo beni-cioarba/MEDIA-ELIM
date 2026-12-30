@@ -186,11 +186,77 @@
   color: var(--c-primary);
 }
 
+/**
+ * Titular de una página interior, el mismo en todas: «Contact», «Donează»,
+ * «Predici», «Anunțuri»… Había seis tamaños y tres grosores distintos para
+ * la misma pieza.
+ */
+@mixin page-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 1.35rem + 1.8vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--c-primary);
+}
+
+/** Entradilla que acompaña al titular de página. */
+@mixin page-lead {
+  max-width: 62ch;
+  margin: var(--sp-2) 0 0;
+  font-size: var(--fs-body-lg);
+  line-height: 1.55;
+  color: var(--c-muted);
+  text-wrap: pretty;
+}
+
+/**
+ * Superficie navy de la marca (cabeceras de sección, tarjetas de datos,
+ * bandas): un color liso. Los resplandores dorados que llevaban encima se
+ * mezclaban con el azul y el resultado, en pantalla, era un verde oliva.
+ */
+@mixin navy-surface($color: var(--c-primary-deep)) {
+  --c-focus: var(--c-focus-on-dark);
+  background: $color;
+  color: rgb(247 250 252 / 0.78);
+}
+
+/**
+ * Versículo o cita: filete dorado y la serif de la marca, sin caja ni fondo.
+ * Tres piezas (marco, texto y referencia) porque el marcado cambia de una
+ * página a otra; el dibujo, no.
+ */
+@mixin quote {
+  max-width: 46rem;
+  margin: 0;
+  padding: 0.15rem 0 0.15rem var(--sp-4);
+  border-inline-start: 3px solid var(--c-gold);
+}
+
+@mixin quote-text {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(1.05rem, 1rem + 0.3vw, 1.2rem);
+  font-style: italic;
+  line-height: 1.5;
+  color: var(--c-primary);
+  text-wrap: pretty;
+}
+
+@mixin quote-ref {
+  margin: 0.4rem 0 0;
+  font-size: var(--fs-sm);
+  font-style: normal;
+  font-weight: 600;
+  color: var(--c-muted);
+}
+
 /** Etiqueta superior en versalitas (eyebrow). */
 @mixin eyebrow {
   font-size: var(--fs-xs);
   font-weight: 700;
-  letter-spacing: 0.16em;
+  letter-spacing: var(--ls-caps);
   text-transform: uppercase;
   color: var(--c-gold-deep);
 }

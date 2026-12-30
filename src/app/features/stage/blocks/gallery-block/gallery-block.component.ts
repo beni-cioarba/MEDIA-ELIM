@@ -19,7 +19,6 @@ import { driveFolderUrl } from '../../../../core/util/drive-folder';
 import { parseIsoDate } from '../../../../core/util/iso-date';
 import { DockOverlapService } from '../../../../shared/floating-actions/dock-overlap.service';
 import { IconComponent } from '../../../../shared/icon/icon.component';
-import { ShareButtonComponent } from '../../../../shared/share-button/share-button.component';
 
 /** Lo que dura cada evento destacado en la web (lectura con calma). */
 const DWELL_WEB_MS = 6_000;
@@ -68,7 +67,7 @@ function editionsOf(ev: MediaEvent): readonly GalleryEdition[] {
  */
 @Component({
   selector: 'app-gallery-block',
-  imports: [TranslatePipe, IconComponent, ShareButtonComponent],
+  imports: [TranslatePipe, IconComponent],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './gallery-block.component.html',
   // Hoja global con BEM propio (`.gallery__*`): la escala de proyección del

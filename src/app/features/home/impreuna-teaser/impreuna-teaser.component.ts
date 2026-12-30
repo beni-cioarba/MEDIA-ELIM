@@ -54,7 +54,7 @@ export class ImpreunaTeaserComponent {
       date: new Intl.DateTimeFormat(locale, { weekday: 'long', day: 'numeric', month: 'long' }).format(
         localDateOfDay(this.year, day),
       ),
-      percent: Math.round((day / this.total) * 100),
+      percent: Math.floor((day / this.total) * 100),
       fast: isFastingDay(this.year, day)
         ? 'today'
         : day < this.total && isFastingDay(this.year, day + 1)

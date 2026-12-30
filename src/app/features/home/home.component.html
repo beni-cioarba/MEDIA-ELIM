@@ -20,7 +20,7 @@
         @switch (next.state) {
           @case ('now') { {{ 'home.hero.now' | translate }} · {{ next.program.time }} }
           @case ('today') { {{ 'weekly.today' | translate }} · {{ next.program.time }} }
-          @default { {{ next.program.dayLabel }} · {{ next.program.time }} }
+          @default { {{ schedule.dayName(next.program.day) }} · {{ next.program.time }} }
         }
       </span>
       <span class="hero-next__what">{{ next.program.title }}</span>
@@ -393,6 +393,7 @@
 
         <app-card-carousel
           labelKey="family_prayer.week_title"
+          class="fam__cards"
           itemWidth="clamp(13.5rem, 17vw, 15rem)"
           gap="1rem"
           [autoplayMs]="5000"
@@ -407,7 +408,7 @@
                   [fragment]="familia.anchor"
                   draggable="false"
                 >
-                  <app-family-photo class="fam-card__photo" [family]="familia" sizes="18rem" />
+                  <app-family-photo class="fam-card__photo" [family]="familia" sizes="(min-width: 1024px) 22rem, 18rem" />
                   <span class="fam-card__body">
                     <span class="fam-card__name">
                       @if (familia.single) {

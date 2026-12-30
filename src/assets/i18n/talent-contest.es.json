@@ -16,7 +16,6 @@
       "description": "Concurso bíblico Talantul în Negoț {{edition}}. Tu categoría, libros y versículos: {{url}}"
     },
     "category": {
-      "eyebrow": "Tu preparación",
       "title": "Qué tienes que estudiar",
       "picker": "Elige tu categoría",
       "books": "Libros para estudiar",
@@ -27,7 +26,6 @@
       "language_note": "El concurso es en rumano, con la Biblia {{version}}: los textos se estudian así."
     },
     "exam": {
-      "eyebrow": "El día del concurso",
       "title": "Dos secciones, un examen claro",
       "classic": "Clásico",
       "classic_desc": "Examen escrito sobre los libros y los versículos de tu categoría.",
@@ -58,7 +56,6 @@
       ]
     },
     "benefits": {
-      "eyebrow": "Por qué merece la pena",
       "title": "Lo que te llevas",
       "items": [
         {
@@ -96,7 +93,6 @@
       ]
     },
     "how": {
-      "eyebrow": "Paso a paso",
       "title": "Cómo participar",
       "steps": [
         {
@@ -123,7 +119,6 @@
       ]
     },
     "resources": {
-      "eyebrow": "Para estudiar",
       "title": "Materiales oficiales",
       "bibliography": "Bibliografía {{edition}}",
       "bibliography_desc": "Libros y versículos de todas las categorías.",
@@ -158,7 +153,6 @@
       "verse_ref": "Salmo 119:11"
     },
     "official": {
-      "eyebrow": "Web oficial",
       "title": "¿Quieres saber más?",
       "text": "Toda la información del concurso, las novedades y los materiales de cada edición están en la web oficial de Talantul în Negoț.",
       "cta": "Ir a la web oficial",

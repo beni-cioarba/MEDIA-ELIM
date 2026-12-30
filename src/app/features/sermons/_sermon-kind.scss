@@ -40,10 +40,9 @@
   flex: none;
   width: $size;
   height: $size;
-  border: 1px solid var(--c-hairline-strong);
-  border-radius: var(--r-xs);
-  background: var(--c-veil);
-  color: var(--c-primary);
+  border-radius: 50%;
+  background: var(--c-primary-deep);
+  color: var(--c-gold-soft);
   font-size: calc(#{$size} * 0.4);
   font-weight: 700;
   line-height: 1;

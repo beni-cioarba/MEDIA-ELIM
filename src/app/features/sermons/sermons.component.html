@@ -1,7 +1,6 @@
 <div class="sl">
   <header class="sl__head">
     <div class="sl__intro">
-      <p class="sl__eyebrow">{{ 'sermons.eyebrow' | translate }}</p>
       <h1 class="sl__title">{{ 'sermons.title' | translate }}</h1>
       <p class="sl__lead">{{ 'sermons.lead' | translate }}</p>
     </div>
@@ -64,7 +63,7 @@
 
   @if (groups().length) {
     <ol class="sl__programs">
-      @for (g of groups(); track g.programId) {
+      @for (g of visibleGroups(); track g.programId) {
         @let d = parts(g.date);
         <li class="sl__program">
           <div class="sl__date" aria-hidden="true">
@@ -128,6 +127,12 @@
         </li>
       }
     </ol>
+    @if (remaining(); as n) {
+      <p class="sl__more">
+        <button type="button" class="sl__clear" (click)="showMore()">{{ 'sermons.more' | translate }}</button>
+        <span class="sl__more-left">{{ 'sermons.more_left' | plural: n | translate: { n } }}</span>
+      </p>
+    }
   } @else {
     <div class="sl__empty">
       <p>{{ 'sermons.empty' | translate }}</p>

@@ -95,9 +95,7 @@
   gap: 0.7rem;
   padding: 0.65rem 0.75rem;
   border-radius: 14px;
-  background:
-    radial-gradient(16rem 6rem at 100% 0%, rgb(212 175 55 / 0.18), transparent 70%),
-    linear-gradient(150deg, var(--c-primary), var(--c-primary-deep));
+  background: var(--c-primary-deep);
   color: #fff;
   text-decoration: none;
 
@@ -123,9 +121,9 @@
 }
 
 .quick__next-label {
-  font-size: 0.625rem;
+  font-size: var(--fs-2xs);
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: var(--ls-caps);
   text-transform: uppercase;
   color: var(--c-gold);
 }
@@ -216,9 +214,9 @@
 }
 
 .group__title {
-  font-size: 0.6875rem;
+  font-size: var(--fs-2xs);
   font-weight: 800;
-  letter-spacing: 0.14em;
+  letter-spacing: var(--ls-caps);
   text-transform: uppercase;
   color: var(--c-gold-deep);
 }
@@ -297,7 +295,7 @@
 }
 
 .row__tile--gold {
-  background: linear-gradient(135deg, var(--c-gold-soft), var(--c-gold));
+  background: var(--c-gold);
   color: var(--c-primary-deep);
 }
 
@@ -328,7 +326,7 @@
   padding: 0.15rem 0.5rem;
   border-radius: 999px;
   background: var(--c-primary);
-  font-size: 0.6875rem;
+  font-size: var(--fs-2xs);
   font-weight: 700;
   line-height: 1.4;
   color: #fff;

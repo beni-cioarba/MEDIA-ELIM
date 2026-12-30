@@ -1,9 +1,7 @@
 {
   "about": {
-    "eyebrow": "Quiénes somos",
     "lead": "Nos une la fe en Jesucristo y el deseo de servir a nuestra ciudad.",
     "story": {
-      "eyebrow": "2001 – 2026",
       "title": "Nuestra historia",
       "subtitle": "De una chispa a una iglesia viva: 25 años de gracia.",
       "chapters": {
@@ -85,7 +83,7 @@
           "milestones": {
             "renovation": "Renovación del templo",
             "anchored": "Conferencia «Anclado en Cristo»",
-            "shoebox": "«Una sonrisa en una caja» y el concierto de villancicos de los niños",
+            "shoebox": "«Sonrisa en una caja» y el concierto de villancicos de los niños",
             "hope": "Conferencia «Esperanza para ti»",
             "ordination": "Ordenación de ministros",
             "jubilee": "25 años: un altar de gratitud"
@@ -131,7 +129,7 @@
             "title": "Ayuda social",
             "items": {
               "departments": "Departamentos de ayuda",
-              "shoebox": "El proyecto «Una sonrisa en una caja»",
+              "shoebox": "El proyecto «Sonrisa en una caja»",
               "more": "Ayudas de todo tipo"
             }
           },
@@ -153,7 +151,6 @@
       "image_alt": "La congregación reunida en el templo durante un culto"
     },
     "pillars": {
-      "eyebrow": "La obra de la Iglesia",
       "title": "Lo que hacemos",
       "subtitle": "No son lemas elegidos por nosotros: son las cinco obras que la Declaración de fe encomienda a la Iglesia, en el artículo 16, con su nombre.",
       "items": {
@@ -182,7 +179,6 @@
       "ref_long": "Art. {{n}} de la Declaración de fe"
     },
     "credo": {
-      "eyebrow": "Declaración de fe",
       "title": "En qué creemos",
       "subtitle": "Compartimos la Declaración de fe del Culto Cristiano Pentecostal. No es un texto de archivo: es lo que creemos y lo que se predica cada domingo.",
       "cta": "Leer la declaración completa ({{count}} artículos)"

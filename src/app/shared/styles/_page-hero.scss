@@ -6,26 +6,32 @@
 @use 'ds' as *;
 
 /*
- * **Una sola rejilla para toda la app.**
+ * **Título sobre el lienzo, sin banda** (30/12/2026).
  *
- * Esta cabecera se centraba en una caja de 52 rem, así que su título caía en
- * x=309 (medido a 1512) mientras la marca de la barra caía en 45 y el
- * contenido de las secciones en 161. Con los anuncios, que tienen su propio
- * ancho, eran **cuatro márgenes izquierdos distintos** en el mismo sitio.
+ * Era una franja navy en degradado con un resplandor dorado. Tenía tres
+ * problemas: competía con la franja de migas y la cabecera (tres bandas antes
+ * de la primera línea de contenido), el oro sobre el azul se veía verdoso, y
+ * sólo la llevaba la mitad de las páginas —«Contact», «Donează», «Predici» y
+ * «Conducere» ya empezaban sobre claro—. Ahora hay una regla y se cumple en
+ * toda la web:
  *
- * Ahora usa los tokens de página (`--page-max` / `--page-gutter`), los mismos
- * que la portada, así que el título de cualquier página interior arranca en
- * la misma vertical que la marca. Y alineada a la izquierda, no centrada: una
+ *  · portada de una **sección** (Biserica, Program, Departamente, Media) y
+ *    páginas con campaña propia (Împreună, Talantul, Botezuri) → navy liso;
+ *  · **página** de contenido → título en navy sobre el lienzo.
+ *
+ * Usa los tokens de página (`--page-max` / `--page-gutter`), así que el
+ * título arranca en la misma vertical que la marca, y va a la izquierda: una
  * cabecera centrada sobre un contenido alineado a la izquierda son dos ejes
  * peleándose, y gana el del texto que se va a leer.
  */
 .page-hero {
-  padding-block: clamp(1.75rem, 4.5vh, 2.75rem);
+  padding-block: var(--page-top) 0;
   padding-inline: var(--page-gutter);
-  background:
-    radial-gradient(ellipse at 20% 0%, rgba(212, 175, 55, 0.16) 0%, transparent 55%),
-    linear-gradient(135deg, var(--c-primary-deep) 0%, var(--c-primary) 60%, var(--c-primary-soft) 100%);
-  color: var(--c-on-primary);
+}
+
+/* Lo que sigue a la cabecera ya tiene su aire de arriba. */
+.page-hero + * {
+  --section-top: clamp(1.25rem, 3vh, 1.75rem);
 }
 
 .page-hero__inner {
@@ -38,33 +44,25 @@
   margin-inline: 0;
 }
 
+/* Sólo donde el antetítulo dice algo que no está ya en la miga ni en el
+   título (hoy, «Eroare 404»). */
 .page-hero__eyebrow {
-  margin: 0 0 0.6rem;
-  font-size: 0.72rem;
+  margin: 0 0 0.4rem;
+  font-size: var(--fs-xs);
   font-weight: 700;
-  letter-spacing: 0.2em;
+  letter-spacing: var(--ls-caps);
   text-transform: uppercase;
-  color: var(--c-gold-soft);
+  color: var(--c-gold-deep);
 }
 
 .page-hero__title {
-  margin: 0;
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: clamp(1.8rem, 4.4vw, 2.9rem);
-  line-height: 1.15;
-  /* Los encabezados llevan color propio en `_base.scss`: aquí toca heredarlo. */
-  color: inherit;
+  @include page-title;
 }
 
 /* La entradilla sí conserva medida de lectura: la caja llega a 1.440 px y un
    párrafo a ese ancho no se lee. Lo que se alinea es su borde izquierdo. */
 .page-hero__lead {
-  margin: 0.9rem 0 0;
-  max-width: 46rem;
-  font-size: clamp(0.96rem, 1.5vw, 1.1rem);
-  line-height: 1.65;
-  color: rgba(247, 250, 252, 0.85);
+  @include page-lead;
 }
 
 /* --- Línea de datos bajo la entradilla --------------------------------
@@ -74,10 +72,11 @@
  * --------------------------------------------------------------------- */
 
 .page-hero__facts {
-  @include dot-row(1.75rem, 0.35rem, rgb(247 250 252 / 0.4));
-  margin-block: 0.9rem 0;
+  @include dot-row(1.75rem, 0.35rem);
+  margin-block: 0.75rem 0;
   padding: 0;
   list-style: none;
-  font-size: 0.8125rem;
-  color: rgb(247 250 252 / 0.72);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--c-primary);
 }

@@ -112,7 +112,6 @@
         <p class="story__meta">
           <span class="story__meta-item"><app-icon name="map-pin" /> {{ s.place }}</span>
           @if (s.guest) {
-            <span class="story__sep" aria-hidden="true">·</span>
             <span class="story__meta-item"><app-icon name="users" /> {{ s.guest }}</span>
           }
         </p>
@@ -238,8 +237,14 @@
               <div class="tile__frame" [appViewable]="v.gallery" [appViewableIndex]="v.photoOffset + i" appViewableMode="gallery">
                 <img
                   [src]="photo.medium"
-                  [attr.srcset]="photo.thumb + ' 480w, ' + photo.medium + ' 960w'"
-                  [attr.sizes]="photo.portrait ? '(min-width: 560px) 15rem, 12rem' : '(min-width: 560px) 32rem, 30rem'"
+                  [attr.srcset]="photo.thumb + ' 480w, ' + photo.medium + ' 960w, ' + photo.src + ' ' + photo.width + 'w'"
+                  [attr.sizes]="
+                    v.photos.length === 1 && !s.video
+                      ? '(min-width: 1100px) 56rem, 100vw'
+                      : photo.portrait
+                        ? '(min-width: 560px) 15rem, 12rem'
+                        : '(min-width: 560px) 32rem, 30rem'
+                  "
                   [attr.width]="photo.width"
                   [attr.height]="photo.height"
                   [style.object-position]="photo.focus"

@@ -1,10 +1,10 @@
-<section class="fsum" [attr.aria-labelledby]="'fsum-' + week.presentedOn">
+<section class="fsum" [attr.aria-labelledby]="'fsum-' + week.presentedOn + ' fsum-range-' + week.presentedOn">
   <header class="fsum__head">
     <div class="fsum__heading">
       <h2 class="fsum__title" [attr.id]="'fsum-' + week.presentedOn">
         {{ 'family_prayer.week_title' | translate }}
       </h2>
-      <p class="fsum__range">
+      <p class="fsum__range" [attr.id]="'fsum-range-' + week.presentedOn">
         <app-icon name="calendar" class="fsum__range-icon" />
         <span>{{ prayer.formatRange(week) }}</span>
       </p>

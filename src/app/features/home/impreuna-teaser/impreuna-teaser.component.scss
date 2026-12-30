@@ -70,9 +70,9 @@
   gap: 0.5rem;
   max-inline-size: none;
   margin: 0;
-  font-size: 0.68rem;
+  font-size: var(--fs-2xs);
   font-weight: 700;
-  letter-spacing: 0.14em;
+  letter-spacing: var(--ls-caps);
   text-transform: uppercase;
   color: var(--c-gold-deep);
 }
@@ -134,7 +134,7 @@
     display: block;
     height: 100%;
     border-radius: inherit;
-    background: linear-gradient(90deg, var(--c-gold-soft), var(--c-gold));
+    background: var(--c-gold);
   }
 }
 
@@ -151,9 +151,9 @@
 .impt__kicker {
   max-inline-size: none;
   margin: 0 0 0.45rem;
-  font-size: 0.7rem;
+  font-size: var(--fs-xs);
   font-weight: 700;
-  letter-spacing: 0.1em;
+  letter-spacing: var(--ls-caps);
   text-transform: uppercase;
   color: var(--c-muted);
 }
@@ -315,7 +315,7 @@
 }
 
 .impt__video-label {
-  font-size: 0.7rem;
+  font-size: var(--fs-xs);
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;

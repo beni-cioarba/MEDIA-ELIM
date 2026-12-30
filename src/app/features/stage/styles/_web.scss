@@ -1,0 +1,143 @@
+@use 'ds' as *;
+
+// =====================================================================
+// El escenario en la WEB (`/media` y `/media/<bloque>`)
+//
+// Son páginas como las demás: el lienzo de la web, el titular común y
+// superficies lisas. Los halos, la textura y los rótulos en versalitas
+// abiertas son de la pantalla del templo, y allí se quedan: todo lo de aquí
+// va bajo `:not(.is-fullscreen)` y la proyección no hereda nada.
+//
+// Se emite como mixin al final de `stage.component.scss`, igual que el
+// responsive, para ganar a las reglas base.
+// =====================================================================
+
+/** Titular de bloque: el mismo para todos. */
+$titles: '.weekly__title, .bible__title, .gallery__title, .socials__title, .nets__title, .upcoming__title, .streams__title, .location__title, .announcements-empty__title, .slide__loading-title';
+
+@mixin stage-web {
+  .stage:not(.is-fullscreen) {
+    padding-block: var(--page-top) clamp(1.5rem, 4vh, 2.5rem);
+    background: none;
+
+    > .backdrop {
+      display: none;
+    }
+
+    // Mientras llega el bloque, una pantalla entera: con menos, el pie subía a
+    // la vista y volvía a bajar al pintarse.
+    .slide__loading {
+      min-height: 100svh;
+    }
+
+    // --- Titulares ----------------------------------------------------
+    :is(#{$titles}) {
+      font-family: var(--font-display);
+      font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.015em;
+      text-transform: none;
+      color: var(--c-primary);
+    }
+
+    // En la página de un bloque, su título es el de la página.
+    &.stage--single :is(#{$titles}) {
+      @include page-title;
+    }
+
+    :is(.weekly__subtitle, .bible__subtitle, .gallery__subtitle, .streams__subtitle) {
+      margin-top: 0;
+      font-size: var(--fs-body);
+      line-height: 1.5;
+    }
+
+    // El recuento acompaña al titular, no crece con él.
+    .ev-count {
+      margin-left: 0.5rem;
+      font-size: 0.875rem;
+      vertical-align: middle;
+    }
+
+    // Filete entre el título y el recuento: sin degradado.
+    .nets__head::after {
+      background: var(--c-hairline);
+    }
+
+    // El titular nuevo mide medio rem más que el rótulo que sustituye.
+    .gallery {
+      --gallery-chrome: calc(2.45rem + 3.6rem + 2 * var(--gallery-pad, clamp(1.5rem, 4vw, 4rem)));
+    }
+
+    // --- Texto pequeño: nada por debajo de la talla mínima de la web ------
+    :is(
+      .ev-chip,
+      .ev-month__label,
+      .ev-panel__label,
+      .ev-timer .ev-timer__seg small,
+      .weekly__cell-today,
+      .gallery__item-num,
+      .gallery__hero-kicker,
+      .cbw__day-name
+    ) {
+      font-size: var(--fs-2xs);
+    }
+
+    :is(.ev-panel__label, .gallery__hero-kicker) {
+      letter-spacing: var(--ls-caps);
+    }
+
+    // El evento de un día, con zona de toque aunque el texto mida 18 px.
+    .weekly__session-event {
+      @include tap-target(24px);
+      display: inline-block;
+    }
+
+    // --- Superficies navy: lisas ---------------------------------------
+    .weekly__next {
+      background: var(--c-primary-deep);
+      box-shadow: none;
+
+      &::before,
+      &::after {
+        display: none;
+      }
+    }
+
+    .ev-panel {
+      background: var(--c-primary-deep);
+
+      &::after {
+        display: none;
+      }
+    }
+
+    .ev-hero {
+      box-shadow: var(--e-1);
+
+      &::before {
+        display: none;
+      }
+    }
+
+    // Hoy se marca en la propia tarjeta, con un filete del color de directo.
+    .ev-hero.is-today {
+      border-color: var(--c-live);
+    }
+
+    .ev-timer__seg {
+      box-shadow: none;
+      backdrop-filter: none;
+    }
+
+    // --- Días sin culto: fondo tenue, sin rayado -------------------------
+    .weekly__cell.is-empty {
+      background-image: none;
+      background-color: var(--c-bg);
+    }
+
+    .weekly__cell.is-empty.is-today {
+      background-color: var(--c-gold-tint);
+    }
+  }
+}

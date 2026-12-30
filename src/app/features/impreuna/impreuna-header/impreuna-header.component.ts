@@ -32,7 +32,8 @@ export class ImpreunaHeaderComponent {
     const { status, day } = this.today();
     if (status === 'before') return 0;
     if (status === 'ended') return 100;
-    return Math.round((day / this.total) * 100);
+    // Hacia abajo: el 100 % es del último día, no del penúltimo.
+    return Math.floor((day / this.total) * 100);
   });
 
   protected readonly paths = {

@@ -4,24 +4,17 @@
     <!-- Datos clave (una plantilla, dos sitios: dentro de la portada fija o
          en franja bajo el carrusel). -->
     <ng-template #factsTpl>
-    <!-- Tira de datos: lo que se pregunta antes de entrar. Sólo lo que
-         hay: un departamento sin reunión fija no la inventa. -->
+    <!-- Tira de datos: cuándo se reúnen y qué viene. Sin fechas que dar no se
+         pinta: cuántos coordinan o cuántas actividades hay ya se ve en la
+         propia página. -->
+    @if (meeting() || monthlyNext() || events()[0]) {
     <ul class="facts" role="list">
       @if (meeting(); as m) {
         <li class="fact" [class.is-live]="meetsToday()">
           <app-icon name="calendar" />
           <span class="fact__text">
             <span class="fact__label">{{ (meetsToday() ? 'nav_hub.today' : 'departments.meets') | translate }}</span>
-            <span class="fact__value">{{ m.dayLabel }} · {{ m.time }}</span>
-          </span>
-        </li>
-      }
-      @if (people().length > 0) {
-        <li class="fact">
-          <app-icon name="users" />
-          <span class="fact__text">
-            <span class="fact__label">{{ 'departments.leaders' | translate }}</span>
-            <span class="fact__value">{{ 'departments.people_count' | translate: { count: people().length } }}</span>
+            <span class="fact__value">{{ schedule.dayName(m.day) }} · {{ m.time }}</span>
           </span>
         </li>
       }
@@ -31,14 +24,6 @@
           <span class="fact__text">
             <span class="fact__label">{{ base + '.monthly.' + mn.key + '.title' | translate }}</span>
             <span class="fact__value">{{ mn.label }}</span>
-          </span>
-        </li>
-      } @else {
-        <li class="fact">
-          <app-icon name="sparkles" />
-          <span class="fact__text">
-            <span class="fact__label">{{ 'departments.activities' | translate }}</span>
-            <span class="fact__value">{{ 'departments.activities_count' | translate: { count: d.activities.length } }}</span>
           </span>
         </li>
       }
@@ -52,6 +37,7 @@
         </li>
       }
     </ul>
+    }
     </ng-template>
 
     <!-- ── Portada: el carrusel de la portada de inicio ─────────────────
@@ -240,7 +226,7 @@
         @if (!hasWeekly() && meeting(); as m) {
           <a class="card card--meet" [class.is-live]="meetsToday()" [routerLink]="weeklyPath">
             <span class="card__kicker">{{ 'departments.meets' | translate }}</span>
-            <span class="meet__when">{{ m.dayLabel }} · {{ m.time }}</span>
+            <span class="meet__when">{{ schedule.dayName(m.day) }} · {{ m.time }}</span>
             <span class="meet__what">{{ m.title }}</span>
             <span class="card__link">
               {{ 'nav.weekly' | translate }}

@@ -95,7 +95,7 @@ $pad: clamp(1.25rem, 0.75rem + 1.5vw, 2rem);
   font-family: var(--font-display);
   font-size: var(--fs-xs);
   font-weight: 800;
-  letter-spacing: 0.14em;
+  letter-spacing: var(--ls-caps);
   text-transform: uppercase;
   color: var(--c-gold-deep);
 }

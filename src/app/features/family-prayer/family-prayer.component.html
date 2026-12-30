@@ -1,6 +1,5 @@
 <header class="page-hero">
   <div class="page-hero__inner">
-    <p class="page-hero__eyebrow">{{ 'family_prayer.eyebrow' | translate }}</p>
     <h1 class="page-hero__title">{{ 'family_prayer.title' | translate }}</h1>
     <p class="page-hero__lead">{{ 'family_prayer.lead' | translate }}</p>
   </div>
@@ -46,8 +45,8 @@
         </div>
       }
 
-      <!-- El feed: todas las semanas desde el principio; el contenido de cada
-           una se pinta al acercarse a la pantalla (ver el componente). -->
+      <!-- El feed: la semana en curso y la anterior, que se pinta al
+           acercarse; las demás, plegadas en filas (ver el componente). -->
       <div class="fp__feed">
         <!-- Semanas ya cargadas que aún no han llegado: cerrado por defecto
              (no son las de esta semana) y pintado sólo al abrirlo. Un enlace
@@ -90,7 +89,7 @@
           <p class="fp__notice" role="status">{{ 'family_prayer.empty' | translate }}</p>
         }
 
-        @for (w of weeks(); track w.presentedOn; let i = $index) {
+        @for (w of recientes(); track w.presentedOn; let i = $index) {
           <section
             class="fw"
             [class.fw--past]="w.status === 'past'"
@@ -149,6 +148,32 @@
                   </div>
                 }
               </div>
+            }
+          </section>
+        }
+
+        <!-- Las demás, cada una en su fila: qué semana y qué familias. Se abre
+             al pulsarla, desde el índice, con el buscador o con su enlace. -->
+        @if (anteriores().length > 0) {
+          <section class="fp__older" aria-labelledby="fp-older">
+            <h2 id="fp-older" class="fp__older-title">{{ 'family_prayer.older_title' | translate }}</h2>
+            @for (w of anteriores(); track w.presentedOn) {
+              <details class="ow" [id]="weekAnchor(w)" [open]="estaPintada(w)" (toggle)="alAlternarSemana(w, $event)">
+                <summary class="ow__row">
+                  <span class="ow__num" aria-hidden="true">{{ w.number }}</span>
+                  <span class="ow__text">
+                    <span class="u-sr-only">{{ 'family_prayer.week_label' | translate: { n: w.number } }}</span>
+                    <span class="ow__range">{{ prayer.formatRange(w) }}</span>
+                    <span class="ow__names">{{ apellidos(w) }}</span>
+                  </span>
+                  <app-icon class="ow__chevron" name="chevron-down" />
+                </summary>
+                @if (estaPintada(w)) {
+                  <div class="fw__body fw__body--reveal ow__body">
+                    <ng-container *ngTemplateOutlet="semana; context: { $implicit: w, first: false }" />
+                  </div>
+                }
+              </details>
             }
           </section>
         }
