@@ -16,10 +16,12 @@ import {
 import { isPlatformBrowser } from '@angular/common';
 import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
 import { TranslatePipe } from '@ngx-translate/core';
+import { youtubeThumbUrl } from '../../../core/youtube-thumb';
 import { durationMinutes, formatClock, youtubeAt, youtubeEmbed } from '../../../core/sermons/sermon.model';
 import { embedUrl } from '../../../shared/viewer/core/viewer-document.model';
 import { GalleryViewerService } from '../../../shared/viewer/gallery/gallery-viewer.service';
 import { IconComponent } from '../../../shared/icon/icon.component';
+import { YoutubeThumbDirective } from '../../../shared/youtube-thumb/youtube-thumb.directive';
 
 const YT_ORIGIN = 'https://www.youtube-nocookie.com';
 
@@ -38,7 +40,7 @@ const YT_ORIGIN = 'https://www.youtube-nocookie.com';
 @Component({
   selector: 'app-sermon-player',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [TranslatePipe, IconComponent],
+  imports: [YoutubeThumbDirective, TranslatePipe, IconComponent],
   template: `
     <div class="player" [class.player--on]="src()">
       @if (src(); as url) {
@@ -60,13 +62,12 @@ const YT_ORIGIN = 'https://www.youtube-nocookie.com';
           } @else {
           <img
             class="player__thumb"
-            [src]="thumb()"
+            [appYoutubeThumb]="youtubeId()"
             alt=""
             width="1280"
             height="720"
             decoding="async"
             fetchpriority="high"
-            (error)="thumbFailed.set(true)"
           />
           }
           <span class="player__shade" aria-hidden="true"></span>
@@ -121,10 +122,6 @@ export class SermonPlayerComponent {
   private readonly frame = viewChild<ElementRef<HTMLIFrameElement>>('frame');
 
   protected readonly src = signal<SafeResourceUrl | null>(null);
-  protected readonly thumbFailed = signal(false);
-  protected readonly thumb = computed(
-    () => `https://i.ytimg.com/vi/${this.youtubeId()}/${this.thumbFailed() ? 'mqdefault' : 'hq720'}.jpg`,
-  );
   protected readonly minutes = computed(() => durationMinutes(this.start(), this.end()));
   protected readonly clock = formatClock;
 
@@ -145,7 +142,6 @@ export class SermonPlayerComponent {
       this.end();
       untracked(() => {
         this.src.set(null);
-        this.thumbFailed.set(false);
         this.ready = false;
         this.lastTime = null;
       });
@@ -211,7 +207,7 @@ export class SermonPlayerComponent {
         category: 'embed',
         embed: embedUrl(watch, { start: at, end: this.end() }) ?? undefined,
         aspect: 16 / 9,
-        thumb: `https://i.ytimg.com/vi/${this.youtubeId()}/mqdefault.jpg`,
+        thumb: youtubeThumbUrl(this.youtubeId(), 'mqdefault'),
       },
     ]);
   }

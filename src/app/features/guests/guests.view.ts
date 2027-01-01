@@ -127,17 +127,6 @@ export function nextServiceState(next: {
   return 'later';
 }
 
-/** Iniciales para el monograma de una persona sin foto («Ioan Lauran» → «IL»). */
-export function initialsOf(name: string): string {
-  return name
-    .split(/\s+/)
-    .filter(Boolean)
-    .map((part) => part[0])
-    .slice(0, 2)
-    .join('')
-    .toUpperCase();
-}
-
 /** Datos de un evento para el enlace de Google Calendar. */
 export interface CalendarLinkEvent {
   readonly title: string;

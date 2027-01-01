@@ -2,86 +2,96 @@
 /**
  * Proiectul Împreună — datos del módulo `/impreuna` (docs/ai/32-impreuna.md).
  *
- *   node scripts/sync-impreuna.mjs            Vídeos y ponentes ya publicados (WordPress
- *                                             de proiectulimpreuna.ro) + calendarios .ics
- *   node scripts/sync-impreuna.mjs --plan     Además rehace el plan de lecturas desde
- *                                             YouVersion (una vez por edición)
+ *   node scripts/sync-impreuna.mjs            Lecturas, vídeos y ponentes ya publicados
+ *                                             (YouTube + proiectulimpreuna.ro) y calendarios .ics
+ *   node scripts/sync-impreuna.mjs --plan     Además baja el plan entero de YouVersion
+ *                                             (ediciones que siguen uno; una vez por edición)
  *   node scripts/sync-impreuna.mjs --offline  Sólo regenera los .ics desde los JSON
  *   node scripts/sync-impreuna.mjs --year 2027
  *
  * Qué escribe:
  *   src/app/core/impreuna/data/<año>.plan.json   lecturas día a día (códigos USFM)
  *   src/app/core/impreuna/data/<año>.media.json  [vídeo, ponente, id del post] por día
- *   src/assets/calendars/impreuna-<año>-{ro,es}.ics   suscripción de calendario
+ *   src/assets/calendars/impreuna-{ro,es}.ics    suscripción de calendario
  *
- * ── De dónde sale cada cosa (auditado el 11/11/2026) ─────────────────────
- * El proyecto sigue el plan de YouVersion 43657 («New Testament, Psalms &
- * Proverbs in a Year», 366 días) **con un salto**: el 23/03/2026 (día 82) se
- * saltaron el día 82 de YouVersion (Luca 12:35-59), así que desde entonces su
- * día N es el día N+1 de YouVersion. Se comprobó contra los 315 días ya
- * publicados: coinciden todos salvo 8 erratas de su web (p. ej. el día 306
- * pone «2 Tesaloniceni 3» y el vídeo es de Psalmul 119). Por eso la lectura
- * sale de YouVersion (normalizada) y de WordPress sólo el vídeo y el ponente;
- * las diferencias se avisan por consola, no se copian.
+ * ── De dónde sale la lectura ─────────────────────────────────────────────
+ *  · **Edición con plan de YouVersion** (2026: 43657, con el día 82 saltado):
+ *    del plan. Lo que publica el Cult cada día sólo se compara, y las
+ *    diferencias se avisan por consola (su web tuvo 8 erratas en 2026).
+ *  · **Edición día a día** (2027: no han publicado el plan): de la primera
+ *    línea de la descripción de cada vídeo y, si falta, del primer párrafo de
+ *    su web. Medido con los 365 vídeos de 2026: 364 bien y uno (el 306, con la
+ *    línea de otro día) descartado. Una lectura que ya está en el fichero no
+ *    se toca: así se corrige a mano una errata.
+ *
+ * Cómo se interpreta un título, una descripción o un pasaje lo dice la app
+ * (`impreuna-plan.ts`, `bible-refs.ts`, cargados aquí): una sola regla.
  *
  * Los resúmenes y motivos de oración de cada día **no** se copian: son texto
  * suyo; la web enlaza a su entrada.
  */
 
+import { existsSync } from 'node:fs';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { loadTsModule } from './lib/load-ts-module.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_DIR = resolve(ROOT, 'src/app/core/impreuna/data');
-const BOOKS_FILE = resolve(ROOT, 'src/app/core/bible/bible-books.json');
 const ICS_DIR = resolve(ROOT, 'src/assets/calendars');
 
 /** Origen público de la web (enlaces de los eventos del calendario). */
 export const SITE = 'https://elimarganda.com';
 const WP = 'https://proiectulimpreuna.ro';
 const CONFIG_FILE = resolve(ROOT, 'src/app/core/church.config.ts');
-/**
- * Lista de subidas del canal del Cult (`UU` + id del canal). Fuente principal
- * del vídeo: lo suben a las 22:15 UTC con el título «Ziua 316 Paul Răducanu»,
- * horas antes de que la web del proyecto publique su entrada.
- */
-const YT_UPLOADS = 'UUqKwJYXPbht3Oh0riWfT1bg';
 /** La clave de la web está restringida por dominio: se manda su `Referer`. */
 const YT_REFERER = 'https://elimarganda.com/';
 
+const core = (file) => loadTsModule(resolve(ROOT, 'src/app/core', file));
+const { bibleUrl, formatReading, parseReading, parseWholePassage } = core('bible/bible-refs.ts');
+const { daysInYear, isFastingDay, isoDateOfDay, parseWpPost, parseYoutubeUpload } = core('impreuna/impreuna-plan.ts');
+const { IMPREUNA_YOUTUBE_FIELDS, IMPREUNA_YOUTUBE_UPLOADS, YOUTUBE_PLAYLIST_ITEMS_API, impreunaCalendarFile } = core(
+  'impreuna/impreuna.config.ts',
+);
+
 /**
- * Ediciones. Una por año: el plan de YouVersion que siguen, los días de ese
- * plan que se saltaron y la categoría de WordPress donde publican cada día.
+ * Ediciones, una por año: la categoría de WordPress donde publican cada día y,
+ * si siguen un plan de YouVersion, cuál y qué días de él se saltaron. Sin plan,
+ * la edición se completa día a día.
  */
 export const EDITIONS = {
   2026: { youversionPlan: 43657, youversionSkipped: [82], wpCategory: 'proiectul-impreuna-2026' },
+  2027: { wpCategory: 'proiectul-impreuna-2027' },
 };
 
-/** Versión de bible.com por idioma: Cornilescu (VDC) y Reina-Valera 1960. */
-export const BIBLE_VERSIONS = {
-  ro: { id: 191, abbr: 'VDC' },
-  es: { id: 149, abbr: 'RVR1960' },
-};
+/**
+ * Nombres con los que se publica el calendario. El primero es el que enlaza la
+ * web; el de 2026 sigue vivo para quien se suscribió entonces: recibe la
+ * edición nueva sin hacer nada.
+ */
+const calendarFiles = (lang) => [impreunaCalendarFile(lang), `impreuna-2026-${lang}.ics`];
 
 const ICS_TEXT = {
   ro: {
-    calendar: (y) => `Proiectul Împreună ${y}`,
+    calendar: 'Proiectul Împreună',
     description: (y) =>
       `Citirea zilnică a Bibliei din Proiectul Împreună ${y} (Cultul Creștin Penticostal), cu meditația video a zilei. Biserica Elim Arganda.`,
     day: 'Ziua',
     read: 'Citește',
     more: 'Meditația video și motivele de rugăciune',
+    pending: 'Citirea și meditația zilei',
     fast: 'Post și rugăciune',
     fastLine: 'Prima joi din lună: zi de post și rugăciune, împreună cu tot Cultul Penticostal.',
   },
   es: {
-    calendar: (y) => `Proiectul Împreună ${y} · Lectura diaria`,
+    calendar: 'Proiectul Împreună · Lectura diaria',
     description: (y) =>
       `Lectura diaria de la Biblia del Proiectul Împreună ${y} (Cultul Creștin Penticostal, la Iglesia Pentecostal de Rumanía), con la meditación en vídeo del día. Iglesia Elim Arganda.`,
     day: 'Día',
     read: 'Lee',
     more: 'Meditación en vídeo y motivos de oración',
+    pending: 'Lectura y meditación del día',
     fast: 'Ayuno y oración',
     fastLine: 'Primer jueves del mes: día de ayuno y oración con toda la Iglesia Pentecostal de Rumanía.',
   },
@@ -90,88 +100,6 @@ const ICS_TEXT = {
 // ─────────────────────────────────────────────────────────────────────────
 // Funciones puras (probadas en sync-impreuna.test.mjs)
 // ─────────────────────────────────────────────────────────────────────────
-
-/** Días del año (365 / 366). */
-export function daysInYear(year) {
-  return (Date.UTC(year + 1, 0, 1) - Date.UTC(year, 0, 1)) / 86_400_000;
-}
-
-/**
- * Primer jueves del mes: día de post și rugăciune del Cult. Misma regla que
- * `isFastingDay` de la app (core/impreuna/impreuna-plan.ts).
- */
-export function isFastingDay(year, day) {
-  const date = new Date(Date.UTC(year, 0, day));
-  return date.getUTCDay() === 4 && date.getUTCDate() <= 7;
-}
-
-/** `YYYY-MM-DD` del día `day` (1 = 1 de enero) del año. */
-export function isoDateOfDay(year, day) {
-  return new Date(Date.UTC(year, 0, day)).toISOString().slice(0, 10);
-}
-
-/** Decodifica las entidades HTML que devuelve WordPress en títulos y párrafos. */
-export function decodeEntities(text) {
-  return text
-    .replace(/&#x([0-9a-f]+);/gi, (_, hex) => String.fromCodePoint(parseInt(hex, 16)))
-    .replace(/&#(\d+);/g, (_, dec) => String.fromCodePoint(Number(dec)))
-    .replace(/&nbsp;/g, ' ')
-    .replace(/&quot;/g, '"')
-    .replace(/&lt;/g, '<')
-    .replace(/&gt;/g, '>')
-    .replace(/&amp;/g, '&');
-}
-
-const stripTags = (html) => decodeEntities(html.replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
-
-/**
- * Una entrada diaria de WordPress → `{ day, speaker, video, id, reading }`.
- * El título es «Ziua 315 – Adi Ion – 11 Noiembrie 2026»; el vídeo, el primer
- * `youtube.com/embed/<id>`; la lectura, el primer párrafo (sólo para avisar
- * de erratas). `null` si no es una entrada diaria.
- */
-export function parseWpPost(post) {
-  const title = decodeEntities(post?.title?.rendered ?? '').normalize('NFC').trim();
-  const match =
-    /^Ziua\s+0*(\d{1,3})\s*[–—-]\s*(.+?)\s*[–—-]\s*\d{1,2}\s+\p{L}+\s+\d{4}\s*$/u.exec(title) ??
-    /^Ziua\s+0*(\d{1,3})\s*[–—-]?\s*(.*?)\s*$/u.exec(title);
-  if (!match) return null;
-  const html = post?.content?.rendered ?? '';
-  const video =
-    /youtube(?:-nocookie)?\.com\/embed\/([\w-]{11})/.exec(html)?.[1] ??
-    /youtu\.be\/([\w-]{11})/.exec(html)?.[1] ??
-    /youtube\.com\/watch\?v=([\w-]{11})/.exec(html)?.[1] ??
-    null;
-  const firstParagraph = /<p[^>]*>([\s\S]*?)<\/p>/.exec(html)?.[1] ?? '';
-  return {
-    day: Number(match[1]),
-    speaker: match[2] || null,
-    video,
-    id: typeof post.id === 'number' ? post.id : null,
-    reading: stripTags(firstParagraph),
-  };
-}
-
-/**
- * Una subida del canal → `{ day, speaker, video }`. Título «Ziua 316 Paul
- * Răducanu»; se descarta lo que no es del proyecto y lo que no casa con la
- * fecha de subida (±3 días, hora de Rumanía). Misma regla que
- * `parseYoutubeUpload` de la app (core/impreuna/impreuna-plan.ts).
- */
-export function parseYoutubeUpload(item, year) {
-  // NFC: YouTube manda a veces los diacríticos descompuestos («a» + breve).
-  const title = (item?.snippet?.title ?? '').normalize('NFC').trim();
-  const video = item?.snippet?.resourceId?.videoId ?? '';
-  const match = /^Ziua\s+0*(\d{1,3})\b\s*[–—-]?\s*(.*?)\s*$/u.exec(title);
-  if (!match || !/^[\w-]{11}$/.test(video)) return null;
-  const day = Number(match[1]);
-  const published = Date.parse(item?.snippet?.publishedAt ?? '');
-  if (Number.isNaN(published)) return null;
-  const ro = new Date(published + 3 * 3_600_000);
-  const publishedDay = Math.round((Date.UTC(ro.getUTCFullYear(), ro.getUTCMonth(), ro.getUTCDate()) - Date.UTC(year, 0, 1)) / 86_400_000) + 1;
-  if (Math.abs(publishedDay - day) > 3) return null;
-  return { day, speaker: match[2] || null, video };
-}
 
 /**
  * Referencias de un día de un plan de bible.com, en orden y sin repetir:
@@ -191,42 +119,6 @@ export function parseYouVersionRefs(html) {
  */
 export function applySkips(youversionDays, skipped) {
   return youversionDays.filter((_, i) => !skipped.includes(i + 1));
-}
-
-/** `PRO.26.17-21` → `{ book, chapter, from?, to? }`. */
-export function parseRef(code) {
-  const [book, chapter, verses] = code.split('.');
-  const [from, to] = (verses ?? '').split('-').map(Number);
-  return { book, chapter: Number(chapter), ...(from ? { from, to: to || from } : {}) };
-}
-
-/**
- * Lectura en texto, agrupando capítulos seguidos del mismo libro:
- * `PSA.124;PSA.125;PRO.26.17-21` → «Psalmii 124, 125; Proverbe 26:17–21».
- * Misma regla que `formatReading` de la app (core/impreuna/impreuna-plan.ts).
- */
-export function formatReading(code, lang, books) {
-  const groups = [];
-  for (const ref of code.split(';').filter(Boolean).map(parseRef)) {
-    const last = groups.at(-1);
-    if (last && last.book === ref.book) last.refs.push(ref);
-    else groups.push({ book: ref.book, refs: [ref] });
-  }
-  return groups
-    .map(({ book, refs }) => {
-      const meta = books[book] ?? { ro: book, es: book };
-      if (meta.chapters === 1 && refs.length === 1 && !refs[0].from) return meta[lang];
-      const one = refs.length === 1 ? meta[`${lang}One`] : undefined;
-      const specs = refs.map((r) => (r.from ? `${r.chapter}:${r.from}${r.to !== r.from ? `–${r.to}` : ''}` : `${r.chapter}`));
-      return `${one ?? meta[lang]} ${specs.join(', ')}`;
-    })
-    .join('; ');
-}
-
-/** Enlace a un pasaje en bible.com (abre la app Biblia si está instalada). */
-export function bibleUrl(code, lang) {
-  const v = BIBLE_VERSIONS[lang];
-  return `https://www.bible.com/bible/${v.id}/${code}.${v.abbr}`;
 }
 
 /** Escapa un TEXT de iCalendar (RFC 5545 §3.3.11). */
@@ -255,39 +147,43 @@ export function foldLine(line) {
 }
 
 /**
- * Calendario de la edición en un idioma: un evento de día completo por día,
- * con la lectura en el título y aviso a las 07:00 de ese día.
+ * Calendario de la edición en un idioma: un evento de día completo por cada
+ * día del año, con la lectura en el título y aviso a las 07:00. El día sin
+ * lectura publicada lleva el nombre del proyecto y el enlace a su página.
  */
-export function buildIcs({ year, readings, lang, books }) {
+export function buildIcs({ year, readings, lang }) {
   const t = ICS_TEXT[lang];
-  const stamp = `${year}0101T000000Z`; // fijo: el fichero no cambia si no cambia el plan
+  const total = daysInYear(year);
+  // Mientras falten lecturas, quien esté suscrito lo relee cada día.
+  const refresh = Array.from({ length: total }, (_, i) => readings[i]).every(Boolean) ? 'P1W' : 'P1D';
   const lines = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
     `PRODID:-//Biserica Elim Arganda//Proiectul Impreuna ${year}//${lang.toUpperCase()}`,
     'CALSCALE:GREGORIAN',
     'METHOD:PUBLISH',
-    `X-WR-CALNAME:${escapeIcs(t.calendar(year))}`,
+    `X-WR-CALNAME:${escapeIcs(t.calendar)}`,
     `X-WR-CALDESC:${escapeIcs(t.description(year))}`,
     'X-WR-TIMEZONE:Europe/Madrid',
-    'REFRESH-INTERVAL;VALUE=DURATION:P1W',
-    'X-PUBLISHED-TTL:P1W',
+    `REFRESH-INTERVAL;VALUE=DURATION:${refresh}`,
+    `X-PUBLISHED-TTL:${refresh}`,
   ];
-  readings.forEach((code, i) => {
-    const day = i + 1;
+  for (let day = 1; day <= total; day++) {
+    const refs = parseReading(readings[day - 1] ?? '');
     const date = isoDateOfDay(year, day).replace(/-/g, '');
     const next = isoDateOfDay(year, day + 1).replace(/-/g, '');
-    const reading = formatReading(code, lang, books);
+    const reading = formatReading(refs, lang);
+    // El sello sólo cambia cuando llega la lectura (la víspera, a las 22:15
+    // UTC): con el mismo, algunas agendas darían el evento por ya leído.
+    const stamp = reading ? `${isoDateOfDay(year, day - 1).replace(/-/g, '')}T221500Z` : `${year}0101T000000Z`;
     const fasting = isFastingDay(year, day);
-    const summary = `${t.day} ${day} · ${reading}${fasting ? ` · ${t.fast}` : ''}`;
+    const summary = `${t.day} ${day} · ${reading || 'Proiectul Împreună'}${fasting ? ` · ${t.fast}` : ''}`;
     const page = `${SITE}/impreuna/ziua/${day}${lang === 'es' ? '?lang=es' : ''}`;
-    const links = code.split(';').map((ref) => bibleUrl(ref, lang));
     const description = [
       ...(fasting ? [t.fastLine, ''] : []),
-      `${t.read}: ${reading}`,
-      ...links,
-      '',
-      `${t.more}: ${page}`,
+      ...(reading
+        ? [`${t.read}: ${reading}`, ...refs.map((ref) => bibleUrl(ref, lang)), '', `${t.more}: ${page}`]
+        : [`${t.pending}: ${page}`]),
     ].join('\n');
     lines.push(
       'BEGIN:VEVENT',
@@ -306,51 +202,61 @@ export function buildIcs({ year, readings, lang, books }) {
       'END:VALARM',
       'END:VEVENT',
     );
-  });
+  }
   lines.push('END:VCALENDAR');
   return lines.map(foldLine).join('\r\n') + '\r\n';
 }
 
-const BOOK_ALIASES = {
-  'faptele apostolilor': 'ACT',
-  fapte: 'ACT',
-  proverbele: 'PRO',
-  psalmul: 'PSA',
-  psalmii: 'PSA',
-  psalm: 'PSA',
-};
-
-const normalize = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().trim();
+/** Los capítulos de una lectura (`PRO.26.17-21` → `PRO.26`), para comparar sin contar versículos. */
+const chaptersOf = (refs) => refs.map((ref) => `${ref.book}.${ref.chapter}`).join(' ');
+const codeOf = (refs) => refs.map((ref) => ref.code).join(';');
 
 /**
- * Capítulos (`LIBRO.CAP`) de una lectura escrita en rumano («Psalmul 120,
- * Psalmul 121, Proverbe 26:1-8»). Sólo para comparar con el plan.
+ * Junta lo que ya había con lo que se ha publicado: los vídeos y, en una
+ * edición día a día, las lecturas. Nada de lo que ya estaba se pierde.
+ *
+ * @param plan `<año>.plan.json`
+ * @param rows `days` de `<año>.media.json`
+ * @param uploads subidas de YouTube ya interpretadas (`parseYoutubeUpload`)
+ * @param posts entradas de la web del proyecto ya interpretadas (`parseWpPost`)
  */
-export function chaptersOfRomanianReading(text, books) {
-  const names = Object.entries(books)
-    .flatMap(([code, b]) => [[normalize(b.ro), code], ...(b.roOne ? [[normalize(b.roOne), code]] : [])])
-    .concat(Object.entries(BOOK_ALIASES))
-    .sort((a, b) => b[0].length - a[0].length);
-  const out = [];
-  let book = null;
-  for (const raw of normalize(text).replace(/\s+si\s+/g, ',').split(/[,;]/)) {
-    const part = raw.trim();
-    if (!part) continue;
-    const found = names.find(([name]) => part.startsWith(name));
-    let rest = part;
-    if (found) {
-      book = found[1];
-      rest = part.slice(found[0].length).trim();
+export function mergePublished({ plan, rows, uploads, posts }) {
+  const total = daysInYear(plan.year);
+  const days = [...rows];
+  const readings = [...plan.readings];
+  const warnings = [];
+  const inYear = (item) => item && item.day >= 1 && item.day <= total;
+
+  const read = (item, source) => {
+    const i = item.day - 1;
+    const refs = item.reading ? parseWholePassage(item.reading) : null;
+    if (readings[i]) {
+      if (refs && chaptersOf(refs) !== chaptersOf(parseReading(readings[i]))) {
+        warnings.push(`ziua ${item.day}: ${source} dice «${item.reading}»; se queda ${readings[i]}`);
+      }
+    } else if (refs && !plan.source) {
+      readings[i] = codeOf(refs);
     }
-    if (!book) continue;
-    const chapter = /^(\d+)/.exec(rest)?.[1] ?? (books[book]?.chapters === 1 ? '1' : null);
-    if (chapter) out.push(`${book}.${chapter}`);
+  };
+  // YouTube primero: sale antes, trae menos erratas y el nombre sin el tema.
+  for (const up of uploads.filter(inYear)) {
+    const [video, , postId] = days[up.day - 1] ?? [];
+    days[up.day - 1] = [video ?? up.video, up.speaker, postId ?? null];
+    read(up, 'YouTube');
   }
-  return out;
+  for (const post of posts.filter(inYear)) {
+    const [video, speaker] = days[post.day - 1] ?? [];
+    days[post.day - 1] = [video ?? post.video, speaker ?? post.speaker, post.postId];
+    read(post, 'su web');
+  }
+
+  const fill = (list) => Array.from(list, (value) => value ?? null);
+  return { readings: fill(readings), days: fill(days), warnings };
 }
 
-/** Capítulos de un día del plan (`PSA.124;PRO.26.17-21` → `PSA.124`, `PRO.26`). */
-export const chaptersOfCode = (code) => code.split(';').map((r) => r.split('.').slice(0, 2).join('.'));
+/** Días hasta `today` (1-based) que siguen sin lectura: hay que escribirlos a mano. */
+export const missingReadings = (readings, today) =>
+  Array.from({ length: Math.max(0, today) }, (_, i) => i + 1).filter((day) => !readings[day - 1]);
 
 // ─────────────────────────────────────────────────────────────────────────
 // Red y ficheros
@@ -440,8 +346,8 @@ async function fetchYoutubeUploads(year) {
   let pageToken = '';
   for (let page = 0; page < 12; page++) {
     const url =
-      `https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&maxResults=50&playlistId=${YT_UPLOADS}` +
-      `&fields=nextPageToken,items(snippet(publishedAt,title,resourceId/videoId))&key=${key}` +
+      `${YOUTUBE_PLAYLIST_ITEMS_API}?part=snippet&maxResults=50&playlistId=${IMPREUNA_YOUTUBE_UPLOADS}` +
+      `&fields=nextPageToken,items(${IMPREUNA_YOUTUBE_FIELDS})&key=${key}` +
       (pageToken ? `&pageToken=${pageToken}` : '');
     const res = await fetch(url, { headers: { Referer: YT_REFERER } });
     if (!res.ok) throw new Error(`YouTube HTTP ${res.status}`);
@@ -467,19 +373,29 @@ export function toJson(data) {
 }
 const writeJson = (file, data) => writeFile(file, toJson(data));
 
+/** El resultado de una fuente, o `null` si no responde: la otra y lo que ya había bastan para seguir. */
+async function attempt(name, load) {
+  try {
+    return await load();
+  } catch (err) {
+    console.log(`⚠ ${name} no disponible (${err.message}).`);
+    return null;
+  }
+}
+
 async function main() {
   const argv = process.argv.slice(2);
   const year = Number(argv[argv.indexOf('--year') + 1]) || Number(Object.keys(EDITIONS).at(-1));
   const edition = EDITIONS[year];
   if (!edition) throw new Error(`No hay edición ${year} en EDITIONS`);
   const offline = argv.includes('--offline');
-  const { books } = await readJson(BOOKS_FILE);
   await mkdir(DATA_DIR, { recursive: true });
   const planFile = resolve(DATA_DIR, `${year}.plan.json`);
   const mediaFile = resolve(DATA_DIR, `${year}.media.json`);
 
-  // 1 · Plan de lecturas (YouVersion), sólo con --plan.
+  // 1 · El plan entero (YouVersion), sólo con --plan.
   if (argv.includes('--plan') && !offline) {
+    if (!edition.youversionPlan) throw new Error(`La edición ${year} no sigue un plan de YouVersion conocido`);
     console.log(`YouVersion ${edition.youversionPlan}: descargando días…`);
     const yv = await fetchYouVersionPlan(edition.youversionPlan);
     const readings = applySkips(yv, edition.youversionSkipped).map((refs) => refs.join(';'));
@@ -493,60 +409,50 @@ async function main() {
     });
     console.log(`✓ ${planFile} (${readings.length} días)`);
   }
-  const plan = await readJson(planFile);
+  let plan = existsSync(planFile) ? await readJson(planFile) : { year, source: null, readings: [] };
 
-  // 2 · Vídeos y ponentes: la web del proyecto (entrada + vídeo) y YouTube
-  //     (el vídeo de los días que su web aún no ha publicado).
-  // Si su web no responde bien, se queda la instantánea del repositorio y se
-  // sigue con los calendarios (antes el script moría aquí y no los rehacía).
-  let wp = null;
+  // 2 · Lo publicado: YouTube y la web del proyecto, cada una por su lado. Si
+  //     una falla (su web bloquea a veces a los servidores de GitHub) vale la otra.
   if (!offline) {
-    try {
-      wp = await fetchWpPosts(edition.wpCategory);
-    } catch (err) {
-      console.log(`⚠ Web del proyecto no disponible (${err.message}): se queda la instantánea ${mediaFile}.`);
+    const [items, wp] = await Promise.all([
+      attempt('YouTube', () => fetchYoutubeUploads(year)),
+      attempt('La web del proyecto', () => fetchWpPosts(edition.wpCategory)),
+    ]);
+    const before = existsSync(mediaFile) ? await readJson(mediaFile) : { days: [] };
+    const merged = mergePublished({
+      plan,
+      rows: before.days,
+      uploads: (items ?? []).map((item) => parseYoutubeUpload(item, year)),
+      posts: (wp?.posts ?? []).map(parseWpPost),
+    });
+    if (!plan.source) {
+      plan = { ...plan, readings: merged.readings };
+      await writeJson(planFile, plan);
+      console.log(`✓ ${planFile} (${merged.readings.filter(Boolean).length} lecturas de ${daysInYear(year)})`);
     }
-  }
-  if (wp) {
-    const { category, posts } = wp;
-    const media = [];
-    const warnings = [];
-    for (const post of posts) {
-      const parsed = parseWpPost(post);
-      if (!parsed || parsed.day < 1 || parsed.day > plan.readings.length) continue;
-      media[parsed.day - 1] = [parsed.video, parsed.speaker, parsed.id];
-      const expected = chaptersOfCode(plan.readings[parsed.day - 1]).join(' ');
-      const published = chaptersOfRomanianReading(parsed.reading, books).join(' ');
-      if (published && published !== expected) {
-        warnings.push(`  ziua ${parsed.day}: web «${parsed.reading}» · plan ${plan.readings[parsed.day - 1]}`);
-      }
-      if (!parsed.video) warnings.push(`  ziua ${parsed.day}: sin vídeo`);
+    await writeJson(mediaFile, {
+      year,
+      wpCategory: wp?.category ?? before.wpCategory,
+      updated: new Date().toISOString(),
+      days: merged.days,
+    });
+    console.log(`✓ ${mediaFile} (${merged.days.filter((d) => d?.[0]).length} días con vídeo)`);
+    if (merged.warnings.length) console.log(`Diferencias con lo publicado:\n  ${merged.warnings.join('\n  ')}`);
+
+    const today = Math.floor((Date.now() - Date.UTC(year, 0, 1)) / 86_400_000) + 1;
+    const missing = missingReadings(plan.readings, Math.min(today, daysInYear(year)));
+    if (missing.length) {
+      const text = `Proiectul Împreună: sin lectura los días ${missing.join(', ')}; escríbelas en ${year}.plan.json`;
+      console.log(process.env.GITHUB_ACTIONS ? `::warning::${text}` : `⚠ ${text}`);
     }
-    let fromYoutube = 0;
-    try {
-      for (const item of await fetchYoutubeUploads(year)) {
-        const up = parseYoutubeUpload(item, year);
-        if (!up || up.day < 1 || up.day > plan.readings.length) continue;
-        const row = media[up.day - 1];
-        if (row?.[0]) continue; // la web ya lo tiene: manda su entrada
-        media[up.day - 1] = [up.video, row?.[1] ?? up.speaker, row?.[2] ?? null];
-        fromYoutube++;
-      }
-    } catch (err) {
-      console.log(`YouTube no disponible (${err.message}): sólo la web del proyecto.`);
-    }
-    const days = Array.from({ length: media.length }, (_, i) => media[i] ?? null);
-    await writeJson(mediaFile, { year, wpCategory: category, updated: new Date().toISOString(), days });
-    console.log(`✓ ${mediaFile} (${days.filter((d) => d?.[0]).length} días con vídeo; ${fromYoutube} sólo de YouTube)`);
-    if (warnings.length) console.log(`Diferencias con su web (erratas suyas; manda el plan):\n${warnings.join('\n')}`);
   }
 
   // 3 · Calendarios.
   await mkdir(ICS_DIR, { recursive: true });
   for (const lang of ['ro', 'es']) {
-    const file = resolve(ICS_DIR, `impreuna-${year}-${lang}.ics`);
-    await writeFile(file, buildIcs({ year, readings: plan.readings, lang, books }));
-    console.log(`✓ ${file}`);
+    const ics = buildIcs({ year, readings: plan.readings, lang });
+    for (const file of calendarFiles(lang)) await writeFile(resolve(ICS_DIR, file), ics);
+    console.log(`✓ ${calendarFiles(lang).join(', ')}`);
   }
 }
 

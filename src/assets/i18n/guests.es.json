@@ -6,7 +6,6 @@
       "title_2": "a casa",
       "lead": "Nos alegra que estés aquí. Somos una familia que adora, sirve y crece unida, y aquí también hay un sitio para ti.",
       "cta_next": "Cuándo nos vemos",
-      "cta_directions": "Cómo llegar",
       "image_alt": "La Iglesia Elim reunida en el culto, en el templo",
       "lang_label": "Idioma de la página"
     },
@@ -27,7 +26,7 @@
       "sunday_status": "Te esperamos el domingo · {{date}}",
       "now": "Ahora",
       "live_short": "en curso",
-      "ics": "¿iPhone u Outlook? Descarga el archivo .ics"
+      "ics": "¿iPhone u Outlook? Descarga el archivo .ics"
     },
     "toc": "En esta página",
     "new_tab": "se abre en una pestaña nueva",

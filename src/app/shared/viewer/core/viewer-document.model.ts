@@ -1,3 +1,5 @@
+import { youtubeThumbUrl } from '../../../core/youtube-thumb';
+
 /**
  * Documento que se puede abrir en los visores de la app (visor documental y
  * galería). Es el **único contrato** entre quien muestra algo y los visores:
@@ -127,7 +129,7 @@ export function embedAspect(url: string): number {
 /** Miniatura de un vídeo de YouTube (16:9, existe siempre), o `undefined`. */
 export function embedThumb(url: string): string | undefined {
   const id = youtubeIdOf(url);
-  return id ? `https://i.ytimg.com/vi/${id}/mqdefault.jpg` : undefined;
+  return id ? youtubeThumbUrl(id, 'mqdefault') : undefined;
 }
 
 /** Nombre del fichero de una URL (sin ruta, consulta ni ancla). */

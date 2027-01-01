@@ -270,6 +270,15 @@ body.has-drawer-open {
 }
 
 // ---------------------------------------------------------------------
+// Elemento que se amplía al pulsarlo (`appViewable`): su icono se coloca
+// respecto a él. Con `:where` no pesa: quien ya se posiciona, manda. Antes lo
+// miraba la directiva uno a uno, y medir cada foto recalculaba la página.
+// ---------------------------------------------------------------------
+:where(.viewable) {
+  position: relative;
+}
+
+// ---------------------------------------------------------------------
 // Modo "fullscreen simulado": respaldo CSS cuando el navegador no permite
 // la Fullscreen API (móviles, iframes, permiso denegado…). Lo activa
 // `PresentationService` añadiendo la clase al <body>.

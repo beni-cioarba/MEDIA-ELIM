@@ -10,22 +10,24 @@
  * que es como las da YouVersion y como se enlaza un pasaje: el texto se
  * compone aquí en el idioma de la página. Ver `docs/ai/32-impreuna.md`.
  */
-import { BIBLE_BOOK_ORDER, PassageRef, isNewTestament } from '../bible/bible-refs';
+import { PassageRef, isNewTestament } from '../bible/bible-refs';
 
 /**
- * Qué se lee ese día. El plan alterna cinco días de Nuevo Testamento con dos
- * de Psalmi y Proverbe (`wisdom`); `ot` queda para planes futuros.
+ * Qué se lee ese día: Nuevo Testamento, sólo Psalmi y Proverbe (`wisdom`, los
+ * dos días de cada semana de 2026), Antiguo Testamento o los dos (`mixed`,
+ * como empieza 2027: «Geneza 1-3; Matei 1»).
  */
-export type DayKind = 'nt' | 'wisdom' | 'ot';
+export type DayKind = 'nt' | 'wisdom' | 'ot' | 'mixed';
 
 const WISDOM = new Set(['PSA', 'PRO']);
 const DAY_MS = 86_400_000;
 
-/** Tipo de día según sus libros (ver `DayKind`). */
-export function dayKind(refs: readonly PassageRef[]): DayKind {
-  if (refs.length > 0 && refs.every((r) => WISDOM.has(r.book))) return 'wisdom';
-  const main = refs.find((r) => !WISDOM.has(r.book));
-  return main && BIBLE_BOOK_ORDER.includes(main.book) && !isNewTestament(main.book) ? 'ot' : 'nt';
+/** Tipo de día según sus libros (ver `DayKind`); `null` si aún no se sabe qué se lee. */
+export function dayKind(refs: readonly PassageRef[]): DayKind | null {
+  if (refs.length === 0) return null;
+  if (refs.every((r) => WISDOM.has(r.book))) return 'wisdom';
+  if (refs.every((r) => isNewTestament(r.book))) return 'nt';
+  return refs.some((r) => isNewTestament(r.book)) ? 'mixed' : 'ot';
 }
 
 /**
@@ -163,26 +165,57 @@ export function readingStreak(read: ReadonlySet<number>, today: number): number 
   return streak;
 }
 
-// ── YouTube (fuente principal del vídeo) ─────────────────────────────────
+// ── Lo que publica el Cult cada día ──────────────────────────────────────
+
+/** Lo que se toma de una publicación diaria: la subida a YouTube o la entrada de su web. */
+export interface DayPost {
+  readonly day: number;
+  readonly video: string | null;
+  readonly speaker: string | null;
+  /** Entrada en proiectulimpreuna.ro; `null` si viene de YouTube. */
+  readonly postId: number | null;
+  /** La lectura tal como la escriben («Geneza 1-3; Matei 1»), sin interpretar. */
+  readonly reading: string | null;
+}
+
+/** «Ioan Filip (Împreună cu Dumnezeu)» → «Ioan Filip»: el tema entre paréntesis no es su nombre. */
+const speakerName = (text: string): string | null => text.replace(/\s*\([^)]*\)\s*$/, '').trim() || null;
+
+// ── YouTube (fuente principal: vídeo y lectura) ──────────────────────────
 
 /** Forma mínima de un elemento de `playlistItems.list` (con `fields` recortado). */
 export interface YoutubePlaylistItemJson {
   readonly snippet?: {
     readonly title?: string;
+    readonly description?: string;
     readonly publishedAt?: string;
     readonly resourceId?: { readonly videoId?: string };
   };
 }
 
 /**
- * Una subida del canal del Cult → día, vídeo y ponente. El título es «Ziua 316
- * Paul Răducanu». Se descarta lo que no es del proyecto (otros vídeos del
+ * La primera línea de la descripción dice la lectura: «Ziua 001 – 1 ianuarie
+ * 2027 – Geneza 1-3; Matei 1». A veces falta el año, el «Ziua N», la raya o
+ * todo lo de delante; «1 Samuel 3» no es una fecha.
+ */
+const READING_LINE =
+  /^(?:(?:Ziua\s+0*(\d{1,3})\s*[–—-]\s*)?\d{1,2}\s+\p{L}+(?:\s+\d{4}\s*[–—-]?|\s*[–—-])\s*)?(.+)$/u;
+
+/** La lectura que anuncia una descripción, o `null` si la línea es la de otro día (306 de 2026: copiaron la del 275). */
+function readingOfDescription(description: string, day: number): string | null {
+  const line = description.normalize('NFC').split('\n').map((l) => l.trim()).find(Boolean) ?? '';
+  const match = READING_LINE.exec(line);
+  return match && (!match[1] || Number(match[1]) === day) ? match[2] : null;
+}
+
+/**
+ * Una subida del canal del Cult → día, vídeo, ponente y lectura. El título es
+ * «Ziua 316 Paul Răducanu». Se descarta lo que no es del proyecto (otros vídeos del
  * canal) y lo que no casa con la fecha de subida (una edición nueva vuelve a
  * empezar en «Ziua 1»): el número del título y el día del año en que se subió
  * (hora de Rumanía, UTC+2/3) no pueden distar más de 3 días.
- * Misma regla que `parseYoutubeUpload` de `scripts/sync-impreuna.mjs`.
  */
-export function parseYoutubeUpload(item: YoutubePlaylistItemJson, year: number): WpDayPost | null {
+export function parseYoutubeUpload(item: YoutubePlaylistItemJson, year: number): DayPost | null {
   // NFC: YouTube manda a veces los diacríticos descompuestos («a» + breve).
   const title = (item.snippet?.title ?? '').normalize('NFC').trim();
   const video = item.snippet?.resourceId?.videoId ?? '';
@@ -195,18 +228,16 @@ export function parseYoutubeUpload(item: YoutubePlaylistItemJson, year: number):
   const ro = new Date(published + 3 * 3_600_000);
   const publishedDay = Math.round((Date.UTC(ro.getUTCFullYear(), ro.getUTCMonth(), ro.getUTCDate()) - Date.UTC(year, 0, 1)) / DAY_MS) + 1;
   if (Math.abs(publishedDay - day) > 3) return null;
-  return { day, video, speaker: match[2] || null, postId: null };
+  return {
+    day,
+    video,
+    speaker: speakerName(match[2]),
+    postId: null,
+    reading: readingOfDescription(item.snippet?.description ?? '', day),
+  };
 }
 
 // ── Web del proyecto (WordPress) ─────────────────────────────────────────
-
-/** Lo que se toma de cada entrada diaria de proiectulimpreuna.ro. */
-export interface WpDayPost {
-  readonly day: number;
-  readonly video: string | null;
-  readonly speaker: string | null;
-  readonly postId: number | null;
-}
 
 /** Forma mínima de una entrada de la API REST de WordPress. */
 export interface WpPostJson {
@@ -224,12 +255,14 @@ function decodeEntities(text: string): string {
     .replace(/&amp;/g, '&');
 }
 
+const plainText = (html: string): string => decodeEntities(html.replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
+
 /**
- * Una entrada diaria («Ziua 315 – Adi Ion – 11 Noiembrie 2026», con el vídeo
- * incrustado) → día, vídeo, ponente e id. `null` si no es una entrada diaria.
- * Misma regla que `parseWpPost` de `scripts/sync-impreuna.mjs`.
+ * Una entrada diaria («Ziua 315 – Adi Ion – 11 Noiembrie 2026», con la lectura
+ * en el primer párrafo y el vídeo incrustado) → día, vídeo, ponente, id y
+ * lectura. `null` si no es una entrada diaria.
  */
-export function parseWpPost(post: WpPostJson): WpDayPost | null {
+export function parseWpPost(post: WpPostJson): DayPost | null {
   const title = decodeEntities(post.title?.rendered ?? '').normalize('NFC').trim();
   const match =
     /^Ziua\s+0*(\d{1,3})\s*[–—-]\s*(.+?)\s*[–—-]\s*\d{1,2}\s+\p{L}+\s+\d{4}\s*$/u.exec(title) ??
@@ -244,7 +277,8 @@ export function parseWpPost(post: WpPostJson): WpDayPost | null {
   return {
     day: Number(match[1]),
     video,
-    speaker: match[2] || null,
+    speaker: speakerName(match[2]),
     postId: typeof post.id === 'number' ? post.id : null,
+    reading: plainText(/<p[^>]*>([\s\S]*?)<\/p>/.exec(html)?.[1] ?? '').normalize('NFC') || null,
   };
 }

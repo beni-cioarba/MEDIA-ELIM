@@ -1,0 +1,92 @@
+@use 'ds' as *;
+@use '../../../../shared/styles/buttons' as *;
+
+/* «Cum ajungi»: a la izquierda lo que hace falta para venir (dirección, horas
+   del domingo y abrir la ruta) y a la derecha el mapa, que sólo se carga si se
+   pide. En el teléfono, los datos delante: el mapa sin cargar no dice nada. */
+:host {
+  display: contents;
+}
+
+.location {
+  display: grid;
+  gap: var(--sp-4);
+}
+
+.location__title {
+  margin: 0;
+}
+
+.location__layout {
+  display: grid;
+  overflow: hidden;
+  border: 1px solid var(--c-hairline);
+  border-radius: var(--r-xl);
+  background: var(--c-surface);
+
+  @include from('md') {
+    grid-template-columns: minmax(17rem, 2fr) minmax(0, 3fr);
+  }
+}
+
+.location__info {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: var(--sp-3);
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+}
+
+.location__address {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--c-primary-deep);
+  text-wrap: balance;
+}
+
+.location__when {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  margin: 0;
+  color: var(--c-text);
+
+  app-icon {
+    color: var(--c-gold-deep);
+  }
+}
+
+.location__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  margin-top: var(--sp-1);
+}
+
+.location__first {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 2.75rem;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--c-primary);
+
+  @include focus-ring(2px);
+}
+
+.location__map {
+  min-height: clamp(15rem, 42vh, 26rem);
+  border-top: 1px solid var(--c-hairline);
+
+  @include from('md') {
+    border-top: 0;
+    border-inline-start: 1px solid var(--c-hairline);
+  }
+}

@@ -8,6 +8,7 @@ import { CONTEST_CATEGORY_IDS } from '../../../../core/talent-contest.config';
 import { parseIsoDate } from '../../../../core/util/iso-date';
 import { QrPanelComponent } from '../../../../shared/qr-panel/qr-panel.component';
 import { PluralPipe } from '../../../../shared/plural.pipe';
+import { dateTimeFormat } from '../../../../core/util/date-format';
 
 /**
  * Diapositiva «Talantul în Negoț»: el cartel del concurso para quien quiera
@@ -52,7 +53,7 @@ export class TalentBlockComponent {
    * forma larga («6 – 8 de agosto de 2027») ocupaba tres líneas en la columna.
    */
   protected phaseDate(start: string, end?: string): string {
-    const short = new Intl.DateTimeFormat(this.language.current(), { day: 'numeric', month: 'short' });
+    const short = dateTimeFormat(this.language.current(), { day: 'numeric', month: 'short' });
     if (!end) return short.format(parseIsoDate(start));
     return `${parseIsoDate(start).getDate()} – ${short.format(parseIsoDate(end))}`;
   }
@@ -61,7 +62,7 @@ export class TalentBlockComponent {
   protected readonly focusDate = computed(() => {
     const phase = this.focus();
     return phase
-      ? new Intl.DateTimeFormat(this.language.current(), { weekday: 'long', day: 'numeric', month: 'long' }).format(
+      ? dateTimeFormat(this.language.current(), { weekday: 'long', day: 'numeric', month: 'long' }).format(
           parseIsoDate(phase.start),
         )
       : '';

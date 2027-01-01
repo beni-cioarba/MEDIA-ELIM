@@ -30,11 +30,6 @@ export function isNewTestament(book: string): boolean {
   return BOOK_ORDER.indexOf(book) >= FIRST_NT;
 }
 
-/** Capítulos de un libro (0 si no se conoce el libro). */
-export function bookChapters(book: string): number {
-  return BOOKS[book]?.chapters ?? 0;
-}
-
 /** Una referencia: libro, capítulo y, si no es el capítulo entero, versículos. */
 export interface PassageRef {
   /** Código tal cual (`PRO.26.17-21`): es también el del enlace a bible.com. */
@@ -45,7 +40,7 @@ export interface PassageRef {
   readonly to?: number;
 }
 
-/** Referencias seguidas del mismo libro, ya rotuladas («Psalmii 124, 125»). */
+/** Referencias seguidas del mismo libro, ya rotuladas («Psalmii 124–125»). */
 export interface PassageGroup {
   readonly book: string;
   readonly label: string;
@@ -114,13 +109,24 @@ export function groupRefs(refs: readonly PassageRef[], lang: BibleLang): readonl
     label:
       list.length === 1
         ? refLabel(list[0], lang)
-        : `${bookName(book, lang)} ${list.map(chapterSpec).join(', ')}`,
+        : `${bookName(book, lang)} ${chapterSpecs(list)}`,
   }));
 }
 
+/** «1–3, 7:1–5»: los capítulos enteros seguidos, en un tramo, como los escribe el plan. */
+function chapterSpecs(refs: readonly PassageRef[]): string {
+  const runs: PassageRef[][] = [];
+  for (const ref of refs) {
+    const last = runs.at(-1)?.at(-1);
+    if (last && !last.from && !ref.from && ref.chapter === last.chapter + 1) runs.at(-1)!.push(ref);
+    else runs.push([ref]);
+  }
+  return runs.map((run) => (run.length > 1 ? `${run[0].chapter}–${run.at(-1)!.chapter}` : chapterSpec(run[0]))).join(', ');
+}
+
 /**
- * La lectura en una línea: «Psalmii 124, 125; Proverbe 26:17–21». Misma regla
- * que `formatReading` de `scripts/sync-impreuna.mjs` (calendarios .ics).
+ * La lectura en una línea: «Psalmii 124–125; Proverbe 26:17–21». La usan
+ * también los calendarios .ics (`scripts/sync-impreuna.mjs`) y el aviso diario.
  */
 export function formatReading(refs: readonly PassageRef[], lang: BibleLang): string {
   return groupRefs(refs, lang)
@@ -164,15 +170,34 @@ const normalizeName = (name: string): string =>
     .trim()
     .toLowerCase();
 
+/**
+ * Otras formas de escribir un libro, vistas en los planes del Cult (365
+ * lecturas de 2023 y 365 de 2026): «Proverbele 12», «Exod 3», «Levitic 1».
+ */
+const RO_ALIASES: readonly (readonly [string, string])[] = [
+  ['exod', 'EXO'],
+  ['levitic', 'LEV'],
+  ['numerii', 'NUM'],
+  ['deuteronom', 'DEU'],
+  ['proverbele', 'PRO'],
+  ['fapte', 'ACT'],
+  ['faptele', 'ACT'],
+];
+
 /** Nombre rumano del libro (también «Psalmul») → código USFM. */
-const RO_BOOKS: ReadonlyMap<string, string> = new Map(
-  Object.entries(BOOKS).flatMap(([code, names]) =>
+const RO_BOOKS: ReadonlyMap<string, string> = new Map([
+  ...RO_ALIASES,
+  ...Object.entries(BOOKS).flatMap(([code, names]) =>
     [names.ro, names.roOne].filter((n): n is string => !!n).map((n) => [normalizeName(n), code] as const),
   ),
-);
+]);
 
+/** Separan pasajes: «;», «,» y «și» («Psalmul 65 și Proverbe 14:17-24»). */
+const RO_SEPARATOR = /[;,]|\s+[sșş]i\s+/u;
 /** Un trozo de plan: «Ezechiel 1-3», «Psalmul 23», «Proverbe 26:22-28» o sólo «5» (mismo libro). */
 const RO_PART = /^(?:(.*?\D)\s+)?(\d{1,3})(?::(\d{1,3})(?:-(\d{1,3}))?)?(?:\s*-\s*(\d{1,3}))?$/u;
+/** Un tramo desde el versículo 1 hasta otro capítulo: «Geneza 1:1-2:25». */
+const RO_SPAN = /^(?:(.*?\D)\s+)?(\d{1,3}):1-(\d{1,3}):(\d{1,3})$/u;
 
 /**
  * Un texto de plan escrito en rumano («Isaia 43-44», «Plângerile lui Ieremia 5,
@@ -183,20 +208,74 @@ const RO_PART = /^(?:(.*?\D)\s+)?(\d{1,3})(?::(\d{1,3})(?:-(\d{1,3}))?)?(?:\s*-\
  * nada que un enlace a otro libro.
  */
 export function parseRomanianPassage(text: string): readonly PassageRef[] {
+  return readParts(text).refs;
+}
+
+/**
+ * Lo mismo, pero **todo o nada**: `null` si algún trozo no se entiende. Para
+ * las lecturas que llegan de fuera sin que nadie las revise: una lectura a
+ * medias («Psalmul 23» cuando eran el salmo y Proverbe) es peor que ninguna.
+ */
+export function parseWholePassage(text: string): readonly PassageRef[] | null {
+  const { refs, complete } = readParts(text);
+  return complete && refs.length > 0 ? refs : null;
+}
+
+function readParts(text: string): { readonly refs: readonly PassageRef[]; readonly complete: boolean } {
   const refs: PassageRef[] = [];
+  let complete = true;
   let book: string | null = null;
-  for (const raw of text.replace(/⁠/g, '').split(/[;,]/)) {
-    const match = RO_PART.exec(raw.trim().replace(/\s*[–—]\s*/g, '-'));
-    if (!match) continue;
-    if (match[1]) book = RO_BOOKS.get(normalizeName(match[1])) ?? null;
-    if (!book) continue;
-    const first = Number(match[2]);
-    if (match[3]) {
-      refs.push(parseRef(`${book}.${first}.${match[3]}${match[4] ? `-${match[4]}` : ''}`));
+  const chapters = (from: number, to: number) => {
+    for (let chapter = from; chapter <= Math.min(to, from + 150); chapter++) refs.push(parseRef(`${book}.${chapter}`));
+  };
+  for (const raw of text.replace(/⁠/g, '').split(RO_SEPARATOR)) {
+    const part = raw.trim().replace(/\s*[–—-]\s*/g, '-');
+    if (!part) continue;
+    // «Filimon», sin número: los libros de un solo capítulo se citan así.
+    const whole = RO_BOOKS.get(normalizeName(part));
+    if (whole && BOOKS[whole].chapters === 1) {
+      book = whole;
+      chapters(1, 1);
       continue;
     }
-    const last = Math.min(match[5] ? Number(match[5]) : first, first + 150);
-    for (let chapter = first; chapter <= last; chapter++) refs.push(parseRef(`${book}.${chapter}`));
+    const span = RO_SPAN.exec(part);
+    const match = span ?? RO_PART.exec(part);
+    if (match?.[1]) book = RO_BOOKS.get(normalizeName(match[1])) ?? null;
+    if (!match || !book) {
+      complete = false;
+      continue;
+    }
+    const first = Number(match[2]);
+    if (span) {
+      chapters(first, Number(span[3]) - 1);
+      refs.push(parseRef(`${book}.${span[3]}.1-${span[4]}`));
+    } else if (match[3]) {
+      refs.push(parseRef(`${book}.${first}.${match[3]}${match[4] ? `-${match[4]}` : ''}`));
+    } else {
+      chapters(first, match[5] ? Number(match[5]) : first);
+    }
   }
-  return refs;
+  return { refs, complete };
+}
+
+/** Un libro con su tramo: «Zaharia 7–14», «1 Samuel 3», «Filimon». */
+const RO_NAMED = /^(.*?\D)(\s+\d[^\p{L}]*)?$/u;
+
+/**
+ * El mismo texto con los libros en el idioma de quien lee: «Zaharia 7–14,
+ * Maleahi 1–4» → «Zacarías 7–14, Malaquías 1–4». El plan llega escrito en
+ * rumano; los tramos se dejan como están y un nombre que no se reconoce, también.
+ */
+export function localizePassage(text: string, lang: BibleLang): string {
+  if (lang === 'ro') return text;
+  return text
+    .split(/([;,]\s*)/)
+    .map((part) => {
+      const match = RO_NAMED.exec(part);
+      const book = match && RO_BOOKS.get(normalizeName(match[1]));
+      if (!book) return part;
+      const spec = match[2] ?? '';
+      return bookName(book, lang, /^\s*\d+(:|$)/.test(spec)) + spec;
+    })
+    .join('');
 }

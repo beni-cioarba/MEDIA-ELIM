@@ -33,9 +33,11 @@
  *  · **Una sola fuente de verdad**: lecturas, ayunos, fechas y textos salen de
  *    la app (TypeScript cargado con `lib/load-ts-module.mjs`) y de sus packs
  *    de traducción (`impreuna.push.*`).
- *  · **El vídeo del día** sale de YouTube (lo suben a las 22:15 UTC de la
- *    víspera); si no, de la web del proyecto o de la instantánea del repo. Sin
- *    vídeo el aviso sale igual, con la lectura.
+ *  · **El vídeo y la lectura del día** salen de YouTube (los suben a las 23:15
+ *    de España de la víspera); si no, de la web del proyecto o de la
+ *    instantánea del repo. En una edición sin plan publicado (2027) la lectura
+ *    no está en el repo: llega de ahí. Sin vídeo, o sin lectura, el aviso sale
+ *    igual con lo que haya.
  */
 import { randomUUID, createHash } from 'node:crypto';
 import { appendFile, readFile } from 'node:fs/promises';
@@ -62,9 +64,10 @@ export const TTL_S = 14 * 3_600;
 export const WEB_PUSH_TOPIC = 'impreuna-zilnic';
 export const BIBLE_WEB_PUSH_TOPIC = 'biblia-zilnic';
 const LANGS = /** @type {const} */ (['ro', 'es']);
-const YT_UPLOADS = 'UUqKwJYXPbht3Oh0riWfT1bg';
 const YT_REFERER = 'https://elimarganda.com/';
-const WP_API = 'https://proiectulimpreuna.ro/wp-json/wp/v2/posts';
+const { IMPREUNA_WP_API, IMPREUNA_YOUTUBE_FIELDS, IMPREUNA_YOUTUBE_UPLOADS, YOUTUBE_PLAYLIST_ITEMS_API } = loadTsModule(
+  src('app/core/impreuna/impreuna.config.ts'),
+);
 const FETCH_TIMEOUT_MS = 10_000;
 
 // ── Piezas puras (pruebas: impreuna-push.test.mjs) ─────────────────────────
@@ -125,13 +128,14 @@ export function buildMessage({
   idempotencyName = null,
 }) {
   const title = interpolate(fasting ? copy.title_fast : copy.title, { day });
-  const lines = [[`📖 ${reading}`, video ? `▶ ${speaker ?? copy.video}` : null].filter(Boolean).join(' · ')];
+  const lines = [[`📖 ${reading || copy.no_reading}`, video ? `▶ ${speaker ?? copy.video}` : null].filter(Boolean).join(' · ')];
   if (extraLine) lines.push(extraLine);
   if (fasting && fastingTheme) lines.push(`🙏 ${fastingTheme}`);
   if (eve) lines.push(`🙏 ${copy.eve}`);
   const body = lines.join('\n');
   const icon = new URL(`${ICON_DIR}/shortcut-impreuna-192.png`, site).href;
-  const buttons = [{ id: 'read', text: `📖 ${copy.read}`, url: readUrl }];
+  const page = new URL(`impreuna/ziua/${day}`, site).href;
+  const buttons = [{ id: 'read', text: `📖 ${copy.read}`, url: readUrl ?? page }];
   if (video) buttons.push({ id: 'video', text: `▶ ${copy.watch}`, url: `https://www.youtube.com/watch?v=${video}` });
 
   return {
@@ -144,7 +148,7 @@ export function buildMessage({
       : { filters: filters ?? [{ field: 'tag', key: topic, relation: '=', value: lang }] }),
     headings: { en: title, [lang]: title },
     contents: { en: body, [lang]: body },
-    url: new URL(`impreuna/ziua/${day}`, site).href,
+    url: page,
     web_buttons: buttons,
     chrome_web_icon: icon,
     firefox_icon: icon,
@@ -233,18 +237,19 @@ const getJson = async (url, headers = {}, fetchImpl = fetch) => {
 };
 
 /**
- * El vídeo y el ponente del día: YouTube (fuente principal), la web del
- * proyecto o la instantánea del repo, en ese orden. Nunca lanza.
+ * El vídeo, el ponente y la lectura del día (como la escriben: «Geneza 1-3;
+ * Matei 1»): YouTube (fuente principal), la web del proyecto o la instantánea
+ * del repo, en ese orden. Nunca lanza.
  */
 export async function findMedia({ day, date, year, plan, snapshot, youtubeKey, fetchImpl = fetch, log = console.log }) {
   if (youtubeKey) {
     try {
       const url =
-        `https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&maxResults=10&playlistId=${YT_UPLOADS}` +
-        `&fields=items(snippet(publishedAt,title,resourceId/videoId))&key=${encodeURIComponent(youtubeKey)}`;
+        `${YOUTUBE_PLAYLIST_ITEMS_API}?part=snippet&maxResults=10&playlistId=${IMPREUNA_YOUTUBE_UPLOADS}` +
+        `&fields=items(${IMPREUNA_YOUTUBE_FIELDS})&key=${encodeURIComponent(youtubeKey)}`;
       const json = await getJson(url, { Referer: YT_REFERER }, fetchImpl);
       const hit = (json.items ?? []).map((item) => plan.parseYoutubeUpload(item, year)).find((up) => up?.day === day);
-      if (hit?.video) return { video: hit.video, speaker: hit.speaker, source: 'YouTube' };
+      if (hit?.video) return { video: hit.video, speaker: hit.speaker, reading: hit.reading, source: 'YouTube' };
     } catch (err) {
       log(`YouTube no disponible (${err.message}).`);
     }
@@ -252,17 +257,17 @@ export async function findMedia({ day, date, year, plan, snapshot, youtubeKey, f
   try {
     const after = new Date(Date.parse(`${date}T00:00:00Z`) - 3 * 86_400_000).toISOString().slice(0, 19);
     const url =
-      `${WP_API}?categories=${snapshot.wpCategory}&after=${after}&per_page=10&orderby=date&order=desc` +
+      `${IMPREUNA_WP_API}?categories=${snapshot.wpCategory}&after=${after}&per_page=10&orderby=date&order=desc` +
       '&_fields=id,title,content';
     const posts = await getJson(url, {}, fetchImpl);
     const hit = posts.map((post) => plan.parseWpPost(post)).find((p) => p?.day === day && p.video);
-    if (hit) return { video: hit.video, speaker: hit.speaker, source: 'proiectulimpreuna.ro' };
+    if (hit) return { video: hit.video, speaker: hit.speaker, reading: hit.reading, source: 'proiectulimpreuna.ro' };
   } catch (err) {
     log(`La web del proyecto no responde (${err.message}).`);
   }
   const row = snapshot.days?.[day - 1];
-  if (row?.[0]) return { video: row[0], speaker: row[1] ?? null, source: 'instantánea del repo' };
-  return { video: null, speaker: null, source: null };
+  if (row?.[0]) return { video: row[0], speaker: row[1] ?? null, reading: null, source: 'instantánea del repo' };
+  return { video: null, speaker: null, reading: null, source: null };
 }
 
 /**
@@ -332,10 +337,12 @@ async function summary(env, markdown) {
 
 const notice = (message) => console.log(process.env.GITHUB_ACTIONS ? `::notice::${message}` : message);
 
-export async function main(argv = process.argv.slice(2), env = process.env) {
+const currentEdition = () => loadTsModule(src('app/core/impreuna/impreuna-edition.ts')).IMPREUNA_EDITION;
+
+/** `edition`: la que sirve la app; las pruebas ponen la suya, que no cambia cada día. */
+export async function main(argv = process.argv.slice(2), env = process.env, { edition = currentEdition() } = {}) {
   const args = parseArgs(argv);
   const { IMPREUNA_REMINDER: reminder, IMPREUNA_FASTING_THEMES } = loadTsModule(src('app/core/impreuna/impreuna.config.ts'));
-  const { IMPREUNA_EDITION: edition, planDay } = loadTsModule(src('app/core/impreuna/impreuna-edition.ts'));
   const plan = loadTsModule(src('app/core/impreuna/impreuna-plan.ts'));
   const refs = loadTsModule(src('app/core/bible/bible-refs.ts'));
   const { zonedDate, zonedInstant, dayOfYear } = loadTsModule(src('app/core/push/push-schedule.ts'));
@@ -348,7 +355,7 @@ export async function main(argv = process.argv.slice(2), env = process.env) {
   const date = args.date ?? zonedDate(now, timeZone);
   const at = zonedInstant(date, hour, timeZone);
   const day = Number(date.slice(0, 4)) === edition.year ? dayOfYear(date) : 0;
-  const entry = planDay(day);
+  const entry = edition.days[day - 1] ?? null;
   const church = churchReadingOn(date);
   const when = `${date} · ${String(hour).padStart(2, '0')}:00 en ${timeZone} = ${new Date(at).toISOString()}`;
 
@@ -390,13 +397,15 @@ export async function main(argv = process.argv.slice(2), env = process.env) {
   const lookup = () =>
     entry
       ? findMedia({ day, date, year: edition.year, plan, snapshot, youtubeKey: env.YOUTUBE_API_KEY || config.youtubeApiKey })
-      : Promise.resolve({ video: null, speaker: null, source: null });
+      : Promise.resolve({ video: null, speaker: null, reading: null, source: null });
   let media = await lookup();
+  /** La del repo; si no está (edición día a día), la que acaban de publicar. */
+  const dayRefs = () => (entry?.refs.length ? entry.refs : (refs.parseWholePassage(media.reading ?? '') ?? []));
   if (decision === 'wait') {
     const ms = Math.max(0, at - Date.now());
     console.log(`Esperando ${Math.round(ms / 60_000)} min, hasta las ${hhmm(at, timeZone)} de España…`);
     await sleep(ms);
-    if (entry && !media.video) media = await lookup(); // por si lo han subido tarde
+    if (entry && (!media.video || !dayRefs().length)) media = await lookup(); // por si lo han subido tarde
   }
   const image = media.video ? await chooseThumbnail(media.video) : null;
 
@@ -417,8 +426,8 @@ export async function main(argv = process.argv.slice(2), env = process.env) {
         copy: pack.impreuna.push,
         day,
         date,
-        reading: refs.formatReading(entry.refs, lang),
-        readUrl: refs.bibleUrl(entry.refs[0], lang),
+        reading: refs.formatReading(dayRefs(), lang),
+        readUrl: dayRefs().length ? refs.bibleUrl(dayRefs()[0], lang) : null,
         video: media.video,
         speaker: media.speaker,
         fasting,
@@ -509,7 +518,7 @@ export async function main(argv = process.argv.slice(2), env = process.env) {
       `### Avisos del ${date}${entry ? ` · Proiectul Împreună ziua ${day}` : ''}${church ? ` · Citirea Bibliei ${church.passage}` : ''}`,
       '',
       entry
-        ? `Vídeo: ${media.video ? `${media.speaker ?? '—'} (${media.source})` : 'aún no publicado'}${fasting ? ' · post și rugăciune' : ''}`
+        ? `Lectura: ${refs.formatReading(dayRefs(), 'ro') || 'sin publicar'}. Vídeo: ${media.video ? `${media.speaker ?? '—'} (${media.source})` : 'aún no publicado'}${fasting ? ' · post și rugăciune' : ''}`
         : 'Fuera de la edición de Proiectul Împreună.',
       '',
       '| Idioma | Aviso | Resultado |',

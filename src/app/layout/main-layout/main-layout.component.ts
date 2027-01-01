@@ -72,7 +72,7 @@ const ANNOUNCE_DELAY_MS = 400;
     <p class="u-sr-only" role="status">{{ announced() }}</p>
 
     @if (!fullscreen()) {
-      @defer (on viewport(footerAnchor)) {
+      @defer (on viewport(footerAnchor); prefetch on idle) {
         <app-footer />
       } @placeholder {
         <div #footerAnchor class="shell__footer-ph" aria-hidden="true"></div>

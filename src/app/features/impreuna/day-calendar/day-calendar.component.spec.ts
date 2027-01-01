@@ -3,6 +3,7 @@ import { provideHttpClientTesting } from '@angular/common/http/testing';
 import { signal } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { provideTranslateService } from '@ngx-translate/core';
+import { provideEdition2026 } from '../../../core/impreuna/impreuna.testing';
 import { ClockService } from '../../../core/services/clock.service';
 import { DayCalendarComponent } from './day-calendar.component';
 
@@ -21,6 +22,7 @@ function render(selected: number): { fixture: ComponentFixture<DayCalendarCompon
       provideHttpClient(),
       provideHttpClientTesting(),
       provideTranslateService(),
+      provideEdition2026(),
       { provide: ClockService, useClass: FixedClock },
     ],
   });

@@ -101,7 +101,6 @@ const PEOPLE = [
   { id: 'natanael-beniamin-cioarba', name: 'Natanael Beniamin Cioarba' },
   { id: 'andrei-stanus', name: 'Andrei Stănuș' },
   { id: 'mihai-zagrean', name: 'Mihai Zăgrean' },
-  { id: 'ioan-strugaru', name: 'Ioan Strugaru' },
   { id: 'vasile-valean', name: 'Vasile Vălean' },
   { id: 'silviu-dobre', name: 'Silviu Dobre' },
   { id: 'aurel-burdet', name: 'Aurel Burdeț' },
@@ -140,8 +139,8 @@ const PEOPLE = [
   // Tomoiagă con ă, como Grigore (en los botezuri figura «Tomoiaga»).
   { id: 'eunice-rahela-tomoiaga', name: 'Eunice Rahela Tomoiagă' },
   { id: 'timeea-noemi-halas', name: 'Timeea Noemi Halas' },
-  // TODO(iglesia): ¿es el mismo que «Ioan Strugaru» (Transmisie live)? Si lo
-  // es, se borra esta entrada y se usa `ioan-strugaru`.
+  // En Transmisie live figuraba como «Ioan Strugaru»: su lista (01/01/2027) le
+  // llama Ionuț, igual que la de Comunicare. Es una sola persona.
   { id: 'ionut-strugaru', name: 'Ionuț Strugaru' },
   // Primire, ospitalitate și ordine (08/11/2026). La lista llegó en
   // mayúsculas y a veces «Apellido Nombre»: aquí «Nombre Apellido»; sin
@@ -182,6 +181,14 @@ const PEOPLE = [
   { id: 'zoltan-toth', name: 'Zoltan Toth' },
   { id: 'timo-halas', name: 'Timo Halas' },
   { id: 'alina-les', name: 'Alina Leș' },
+  // Transmisie live (01/01/2027). La lista llegó sin diacríticos: Zăgrean,
+  // Hădărău y Biriș como en sus familias; Retevoescu y Mic, tal cual. El
+  // «Mihael Zagrean» de la lista es `mihai-zagrean`.
+  { id: 'elias-zagrean', name: 'Elias Zăgrean' },
+  { id: 'ionut-hadarau', name: 'Ionuț Hădărău' },
+  { id: 'emanuel-retevoescu', name: 'Emanuel Retevoescu' },
+  { id: 'denis-mic', name: 'Denis Mic' },
+  { id: 'sara-biris', name: 'Sara Biriș' },
 ] as const satisfies readonly Person[];
 
 /** Unión derivada del registro: referenciar a alguien inexistente no compila. */
@@ -497,7 +504,16 @@ export const SERVICE_AREAS: readonly ServiceArea[] = [
       {
         id: 'live_stream',
         i18nKey: 'live_stream',
-        members: [{ person: 'mihai-zagrean' }, { person: 'ioan-strugaru' }],
+        members: [
+          { person: 'mihai-zagrean' },
+          { person: 'ionut-strugaru' },
+          { person: 'elias-zagrean' },
+          { person: 'ionut-hadarau' },
+          { person: 'emanuel-retevoescu' },
+          { person: 'denis-mic' },
+          { person: 'david-dulca' },
+          { person: 'sara-biris' },
+        ],
       },
       // Ramas de digitalización (08/11/2026). Rețele sociale, partida
       // por cuenta/público como «Copii · grupa …»: una rama por cada red
@@ -507,8 +523,8 @@ export const SERVICE_AREAS: readonly ServiceArea[] = [
         id: 'communication_church',
         i18nKey: 'communication_church',
         members: [
-          { person: 'naomi-muresan' },
           { person: 'natanael-beniamin-cioarba' },
+          { person: 'naomi-muresan' },
           { person: 'david-dulca' },
           { person: 'ruben-istratoaie' },
           { person: 'ionut-strugaru' },

@@ -4,6 +4,7 @@ import { hasProfile } from '../../core/leadership-profiles.config';
 import { APP_PATHS } from '../../core/navigation/app-paths';
 import { personLink } from '../leadership/public/leadership.view';
 import { PersonPhoto, personPhoto, photoThumb } from '../leadership/public/person-photo';
+import { personInitials } from '../../core/util/initials';
 
 /** Quien sirve en el departamento, listo para pintar. */
 export interface DepartmentPerson {
@@ -39,12 +40,7 @@ export function departmentPeople(department: DepartmentConfig): readonly Departm
       return {
         id: person,
         name,
-        initials: name
-          .split(/\s+/)
-          .map((part) => part[0])
-          .slice(0, 2)
-          .join('')
-          .toUpperCase(),
+        initials: personInitials(name),
         roles: roles ?? [],
         photo: photo ? photoThumb(photo) : null,
         link: hasProfile(person) ? personLink(person) : null,

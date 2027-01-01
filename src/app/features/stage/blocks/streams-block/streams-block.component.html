@@ -15,8 +15,7 @@
         </span>
         <img
           class="live-now__thumb"
-          [src]="thumb(live.thumbnail)"
-          (error)="onThumbError($event)"
+          [appYoutubeThumb]="live.thumbnail"
           [alt]="live.title"
           loading="lazy"
           decoding="async"
@@ -58,8 +57,7 @@
             >
               <img
                 class="streams__thumb"
-                [src]="thumb(v.thumbnail)"
-                (error)="onThumbError($event)"
+                [appYoutubeThumb]="v.thumbnail"
                 [alt]="v.title"
                 loading="lazy"
                 decoding="async"

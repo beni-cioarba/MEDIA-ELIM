@@ -2,19 +2,21 @@ import { ChangeDetectionStrategy, Component, computed, inject } from '@angular/c
 import { TranslatePipe } from '@ngx-translate/core';
 import { CHURCH_CONFIG, displayAddress } from '../../../../core/church.config';
 import { IMPREUNA_FASTING_THEMES } from '../../../../core/impreuna/impreuna.config';
-import { IMPREUNA_EDITION, editionToday, planDay } from '../../../../core/impreuna/impreuna-edition';
+import { ImpreunaPlanStore } from '../../../../core/impreuna/impreuna-plan.store';
 import { announcedWeek, isFastingDay, localDateOfDay, nextFirstThursday } from '../../../../core/impreuna/impreuna-plan';
 import { formatReading } from '../../../../core/bible/bible-refs';
 import { APP_PATHS } from '../../../../core/navigation/app-paths';
 import { ClockService } from '../../../../core/services/clock.service';
 import { LanguageService } from '../../../../core/services/language.service';
 import { QrPanelComponent } from '../../../../shared/qr-panel/qr-panel.component';
+import { dateTimeFormat } from '../../../../core/util/date-format';
 
 /** Una fila de la semana, ya compuesta en el idioma de la proyección. */
 interface WeekRow {
   readonly day: number;
   readonly weekday: string;
   readonly date: number;
+  /** Vacía si el Cult aún no la ha publicado. */
   readonly reading: string;
   readonly wisdom: boolean;
   readonly isToday: boolean;
@@ -34,7 +36,7 @@ const typeset = (text: string): string => text.replace(/–/g, '–⁠');
  *    lectura de la iglesia: el domingo (día de culto) ya es la que empieza el
  *    lunes («Începe mâine»); de lunes a sábado, la de hoy con hoy resaltado
  *    y lo pasado atenuado.
- *  · Sólo depende del plan (`impreuna-edition`): ni vídeos ni red. El
+ *  · Sólo depende del plan (`ImpreunaPlanStore`): ni vídeos ni red. El
  *    escenario no arrastra el módulo entero.
  *  · A sangre y navy (`StageComponent.bleed`), la misma línea que la cabecera
  *    de la página. Tamaños en `--pj-*` (`30-presentation.md` → Legibilidad).
@@ -49,17 +51,18 @@ const typeset = (text: string): string => text.replace(/–/g, '–⁠');
 export class ImpreunaBlockComponent {
   private readonly clock = inject(ClockService);
   private readonly language = inject(LanguageService);
+  private readonly plan = inject(ImpreunaPlanStore);
 
-  protected readonly total = IMPREUNA_EDITION.total;
-  protected readonly today = computed(() => editionToday(new Date(this.clock.now())));
+  protected readonly total = this.plan.edition.total;
+  protected readonly today = this.plan.today;
 
   protected readonly week = computed<readonly WeekRow[]>(() => {
     const { status, day: today } = this.today();
-    const year = IMPREUNA_EDITION.year;
+    const year = this.plan.edition.year;
     const lang = this.language.current();
-    const weekday = new Intl.DateTimeFormat(lang, { weekday: 'short' });
+    const weekday = dateTimeFormat(lang, { weekday: 'short' });
     return announcedWeek(year, this.today(), this.total).map((day) => {
-      const plan = planDay(day)!;
+      const plan = this.plan.day(day)!;
       const date = localDateOfDay(year, day);
       return {
         day,
@@ -82,7 +85,7 @@ export class ImpreunaBlockComponent {
 
   /** Próximo primer jueves (ayuno y oración): «joi, 3 decembrie». */
   protected readonly nextFast = computed(() =>
-    new Intl.DateTimeFormat(this.language.current(), { weekday: 'long', day: 'numeric', month: 'long' }).format(
+    dateTimeFormat(this.language.current(), { weekday: 'long', day: 'numeric', month: 'long' }).format(
       nextFirstThursday(new Date(this.clock.now())),
     ),
   );

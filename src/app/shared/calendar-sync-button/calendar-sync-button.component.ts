@@ -14,6 +14,7 @@ import { A11yModule } from '@angular/cdk/a11y';
 import { OverlayModule } from '@angular/cdk/overlay';
 import { CalendarService } from '../../core/services/calendar.service';
 import { UpcomingEvent } from '../../core/church.config';
+import { dateTimeFormat } from '../../core/util/date-format';
 
 /**
  * `CalendarSyncButtonComponent` — botón con panel emergente usando Angular CDK.
@@ -285,7 +286,7 @@ export class CalendarSyncButtonComponent {
     const date = new Date(y, (m || 1) - 1, d || 1);
     const lang = this.translate.getCurrentLang() ?? this.translate.getFallbackLang() ?? 'ro';
     try {
-      return new Intl.DateTimeFormat(lang, {
+      return dateTimeFormat(lang, {
         weekday: 'short',
         day: 'numeric',
         month: 'short',

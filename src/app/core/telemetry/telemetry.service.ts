@@ -4,6 +4,7 @@ import { injectIsBrowser } from '../util/platform';
 import { TELEMETRY_CONFIG } from './telemetry.config';
 import { sentryRelease } from './release';
 import { RouteKey, externalReferrer, goatCounterUrl, isTrackableHost } from './telemetry';
+import { whenIdle } from '../util/idle';
 
 /** Errores enviados como mucho por carga de página: un bucle no agota el cupo. */
 const MAX_ERRORS_PER_LOAD = 10;
@@ -103,8 +104,7 @@ export class TelemetryService {
   }
 
   private idle(task: () => void): void {
-    const view = this.document.defaultView as (Window & { requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number }) | null;
-    if (view?.requestIdleCallback) view.requestIdleCallback(task, { timeout: 4000 });
-    else setTimeout(task, 1500);
+    const view = this.document.defaultView;
+    if (view) whenIdle(view, task, 4_000);
   }
 }

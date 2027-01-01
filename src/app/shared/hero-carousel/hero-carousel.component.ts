@@ -114,7 +114,7 @@ const FOCUS_Y: Readonly<Record<ImageFocus, string>> = {
             [class.is-alt]="i % 2 === 1"
             [src]="frame.slide.image"
             [srcset]="frame.srcset"
-            sizes="100vw"
+            sizes="(max-width: 480px) 74vw, (max-width: 859.98px) 84vw, 100vw"
             [style.object-position]="frame.position"
             [attr.fetchpriority]="i === 0 ? 'high' : null"
             [attr.loading]="i === 0 ? 'eager' : 'lazy'"
@@ -740,11 +740,12 @@ export class HeroCarouselComponent {
       slide,
       position: `50% ${FOCUS_Y[slide.focus ?? 'upper']}`,
       /*
-       * Tres anchos y `sizes="100vw"`: la portada ocupa el ancho de la
-       * ventana, así que el navegador elige solo. Antes sólo había `src` con
-       * los 1600 px, y **un teléfono se descargaba la imagen de escritorio
-       * entera** para pintar 390 px. Ahora un móvil 2× coge la de 960 (la
-       * mitad de peso) y la de 480 queda para pantallas pequeñas y sencillas.
+       * Tres anchos y que el navegador elija. En el teléfono la foto va
+       * entera, a 390 px de ancho, pero `sizes` declara el 74 %: con 100vw,
+       * una pantalla de densidad 3 se bajaba la de 1600 (289 kB) cuando la de
+       * 960 ya da casi dos píxeles y medio por punto y pesa menos de la mitad.
+       * (960 ÷ 3 = 320 px: es lo más que se puede declarar para que la elija.)
+       * La precarga de `index.html` lleva este mismo `sizes`.
        */
       srcset:
         `${slide.thumb} 480w, ${slide.medium} 960w, ${slide.image} 1600w` +

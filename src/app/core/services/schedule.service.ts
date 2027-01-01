@@ -4,6 +4,7 @@ import { CHURCH_CONFIG, UpcomingEvent, WeeklyProgram } from '../church.config';
 import { DAY_MS, parseIsoDate, startOfDay } from '../util/iso-date';
 import { MonthlyRule, monthlyOccurrence, nextMonthlyDates } from '../util/recurrence';
 import { ClockService } from './clock.service';
+import { dateTimeFormat } from '../util/date-format';
 
 /** Valor de orden usado cuando una hora no se puede interpretar: va al final. */
 const UNPARSEABLE_TIME_ORDER = 24 * 60;
@@ -435,7 +436,7 @@ export class ScheduleService {
   formatEventDate(iso: string): string {
     const lang = this.translate.getCurrentLang() ?? this.translate.getFallbackLang() ?? 'ro';
     try {
-      return new Intl.DateTimeFormat(lang, {
+      return dateTimeFormat(lang, {
         weekday: 'long',
         day: 'numeric',
         month: 'long',
@@ -455,11 +456,11 @@ export class ScheduleService {
     const lang = this.translate.getCurrentLang() ?? this.translate.getFallbackLang() ?? 'ro';
     try {
       const fecha = parseIsoDate(iso);
-      const mes = new Intl.DateTimeFormat(lang, { month: 'short' })
+      const mes = dateTimeFormat(lang, { month: 'short' })
         .format(fecha)
         .replace('.', '')
         .toUpperCase();
-      return { day: new Intl.DateTimeFormat(lang, { day: 'numeric' }).format(fecha), month: mes };
+      return { day: dateTimeFormat(lang, { day: 'numeric' }).format(fecha), month: mes };
     } catch {
       return { day: '', month: '' };
     }
@@ -473,7 +474,7 @@ export class ScheduleService {
   formatWeekdayShort(iso: string): string {
     const lang = this.translate.getCurrentLang() ?? this.translate.getFallbackLang() ?? 'ro';
     try {
-      return new Intl.DateTimeFormat(lang, { weekday: 'short' }).format(parseIsoDate(iso));
+      return dateTimeFormat(lang, { weekday: 'short' }).format(parseIsoDate(iso));
     } catch {
       return iso;
     }
@@ -487,7 +488,7 @@ export class ScheduleService {
   formatWeekdayLong(iso: string): string {
     const lang = this.translate.getCurrentLang() ?? this.translate.getFallbackLang() ?? 'ro';
     try {
-      return new Intl.DateTimeFormat(lang, { weekday: 'long' }).format(parseIsoDate(iso));
+      return dateTimeFormat(lang, { weekday: 'long' }).format(parseIsoDate(iso));
     } catch {
       return iso;
     }
@@ -500,8 +501,19 @@ export class ScheduleService {
   dayName(day: number): string {
     const lang = this.translate.getCurrentLang() ?? this.translate.getFallbackLang() ?? 'ro';
     // El 1/11/2026 es domingo: sumando el día de la semana sale su nombre.
-    const name = new Intl.DateTimeFormat(lang, { weekday: 'long' }).format(new Date(2026, 10, 1 + day));
+    const name = dateTimeFormat(lang, { weekday: 'long' }).format(new Date(2026, 10, 1 + day));
     return name.charAt(0).toLocaleUpperCase(lang) + name.slice(1);
+  }
+
+  /** Horas de siempre de un día de la semana, en prosa: «10:00 și 18:00». Vacío si no hay culto. */
+  usualTime(day: number): string {
+    const time = this.config.weeklyProgram.find((p) => p.day === day)?.time ?? '';
+    return time.replace('&', this.translate.getCurrentLang() === 'es' ? 'y' : 'și');
+  }
+
+  /** Un día o un tramo de la semana: «Miercuri», «Luni – Vineri». */
+  dayRange(from: number, to?: number): string {
+    return to === undefined ? this.dayName(from) : `${this.dayName(from)} – ${this.dayName(to)}`;
   }
 
   /**
@@ -514,7 +526,7 @@ export class ScheduleService {
   formatEventDateShort(iso: string): string {
     const lang = this.translate.getCurrentLang() ?? this.translate.getFallbackLang() ?? 'ro';
     try {
-      return new Intl.DateTimeFormat(lang, { day: 'numeric', month: 'short' }).format(
+      return dateTimeFormat(lang, { day: 'numeric', month: 'short' }).format(
         parseIsoDate(iso),
       );
     } catch {

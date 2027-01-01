@@ -272,8 +272,7 @@
             >
               <span class="tn-video__thumb">
                 <img
-                  [src]="'https://i.ytimg.com/vi/' + video.id + '/hq720.jpg'"
-                  (error)="thumbFallback($event)"
+                  [appYoutubeThumb]="video.id"
                   alt=""
                   loading="lazy"
                   decoding="async"

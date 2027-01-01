@@ -166,6 +166,15 @@
   color: var(--c-text);
 }
 
+/* La lectura de hoy aún no ha llegado: una línea en el sitio de las filas. */
+.impt__pending {
+  max-inline-size: none;
+  margin: 0;
+  padding: 0.95rem 1rem;
+  font-size: var(--fs-sm);
+  line-height: 1.5;
+}
+
 /* Debajo de la tarjeta, una línea: ayuno, mañana y la racha propia. */
 .impt__more {
   display: flex;

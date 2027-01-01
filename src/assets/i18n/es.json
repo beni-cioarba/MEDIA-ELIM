@@ -4,8 +4,7 @@
     "description": "Conecta con la iglesia: Instagram, Facebook, YouTube y código QR de acceso rápido."
   },
   "brand": {
-    "name": "Iglesia Elim",
-    "tagline": "Bienvenidos a la casa de Dios"
+    "name": "Iglesia Elim"
   },
   "verse": {
     "text": "Porque donde están dos o tres congregados en mi nombre, allí estoy yo en medio de ellos.",
@@ -60,7 +59,6 @@
     "live_now": "EN DIRECTO",
     "live_label": "Estamos transmitiendo en directo",
     "empty": "Pronto añadiremos nuevas transmisiones.",
-    "parts": "{{n}} partes",
     "part": "Parte {{n}}",
     "notes": "Apuntes"
   },
@@ -209,6 +207,7 @@
     },
     "rehearsals_title": "Ensayos",
     "rehearsals_last_week": "Última semana del mes",
+    "rehearsals_intensive": "semana intensiva",
     "this_week": "Esta semana",
     "directions": "Cómo llegar",
     "unit_day": "día",
@@ -271,7 +270,6 @@
     "plan_range_other": "{{range}} · {{weeks}} semanas",
     "week_short": "Sem.",
     "current": "En curso",
-    "progress": "Día {{day}} de {{total}}",
     "read": {
       "today": "Hoy",
       "tomorrow": "Mañana",
@@ -337,9 +335,6 @@
     "verses_one": "{{count}} versículo",
     "verses_few": "{{count}} versículos",
     "verses_other": "{{count}} versículos",
-    "chapters_one": "{{count}} capítulo",
-    "chapters_few": "{{count}} capítulos",
-    "chapters_other": "{{count}} capítulos",
     "listen": "Escuchar",
     "listen_aria": "Escuchar {{passage}} en audio ({{version}})",
     "version": "Versión de la Biblia",
@@ -369,7 +364,6 @@
     "empty": "La lista de familias de esta semana se publicará pronto.",
     "not_found": "No hemos encontrado esa semana de oración.",
     "to_current": "Las familias de esta semana",
-    "teaser_eyebrow": "Esta semana",
     "teaser_title": "Oramos por: {{names}}",
     "teaser_cta": "Ver las familias y sus motivos de oración",
     "upcoming_title": "Próximas semanas",
@@ -506,7 +500,8 @@
     "qr_title": "En tu teléfono",
     "qr": "El texto, la meditación en vídeo y el calendario diario",
     "fast": "Ayuno y oración",
-    "fast_tag": "Ayuno"
+    "fast_tag": "Ayuno",
+    "pending": "sale la noche anterior"
   },
   "website_slide": {
     "block": "Web de la iglesia",
@@ -518,6 +513,8 @@
   },
   "location": {
     "title": "Cómo llegar",
+    "open_maps": "Abrir en Google Maps",
+    "first_time": "¿Es tu primera visita?",
     "map_title": "Mapa de la ubicación de la iglesia"
   },
   "map": {
@@ -732,7 +729,7 @@
     "credo_kicker": "Doctrina",
     "credo_value": "30 artículos, con explicaciones",
     "leadership_kicker": "Estructura",
-    "leadership_value": "{{offices}} órganos de dirección · {{departments}} departamentos",
+    "leadership_value": "{{offices}} órganos de dirección · {{areas}} áreas de servicio",
     "faq_kicker": "Respuestas cortas",
     "faq_value": "{{count}} preguntas",
     "announcements_none": "Ningún aviso en vigor",
@@ -753,8 +750,7 @@
     "about_kicker": "Desde {{year}}",
     "about_value": "{{years}} años en Arganda del Rey",
     "baptisms_next": "Próximo bautismo",
-    "baptisms_latest": "Último bautismo",
-    "baptisms_count": "{{count}} bautizados"
+    "baptisms_latest": "Último bautismo"
   },
   "not_found": {
     "eyebrow": "Error 404",
@@ -834,11 +830,11 @@
     },
     "impreuna": {
       "title": "Proiectul Împreună · La lectura bíblica de hoy",
-      "description": "El texto del día, la meditación en vídeo y tu progreso: el Nuevo Testamento, los Salmos y los Proverbios en un año, con la Iglesia Pentecostal de Rumanía. Calendario para el móvil y el plan completo."
+      "description": "El texto del día, la meditación en vídeo y tu progreso: leemos la Biblia día a día con la Iglesia Pentecostal de Rumanía. Calendario para el móvil y el plan del año."
     },
     "impreuna_plan": {
-      "title": "Proiectul Împreună · El plan de lectura completo",
-      "description": "Los 365 días del Proiectul Împreună, mes a mes: el texto de cada día, la meditación en vídeo y lo que llevas leído."
+      "title": "Proiectul Împreună · El plan de lectura del año",
+      "description": "Qué se lee cada día en el Proiectul Împreună, mes a mes: el texto, la meditación en vídeo y lo que llevas leído."
     },
     "impreuna_print": {
       "title": "Proiectul Împreună · Hoja del mes para imprimir"
@@ -928,7 +924,7 @@
         "ministers": "Los siervos de la iglesia",
         "youth": "Los jóvenes en alabanza",
         "choir": "El coro de la iglesia",
-        "brass": "La fanfarria",
+        "brass": "La banda de música",
         "community": "Fin de año en familia",
         "outreach": "Proyecto social"
       }
@@ -946,7 +942,6 @@
       "cta": "Ver toda la estructura"
     },
     "impreuna": {
-      "aria": "Proiectul Împreună: la lectura de hoy",
       "eyebrow": "Iglesia Pentecostal de Rumanía · Edición {{year}}",
       "lead": "Un texto al día y una meditación en vídeo, junto a todo el Cult.",
       "day": "Día {{day}} de {{total}}",
@@ -961,7 +956,9 @@
       "streak_one": "Tu racha: un día",
       "streak_few": "Tu racha: {{count}} días",
       "streak_other": "Tu racha: {{count}} días",
-      "read_count": "Has leído {{count}} de {{total}}"
+      "read_count": "Has leído {{count}} de {{total}}",
+      "reading_loading": "Cargando la lectura del día…",
+      "reading_missing": "La lectura del día aún no ha llegado aquí. Mira la página del día."
     }
   },
   "about": {
@@ -1021,7 +1018,7 @@
       "worship_agape": "Alabanza · Agape",
       "worship_credinta": "Alabanza · Credința",
       "choir": "Coro",
-      "brass_band": "Fanfarria",
+      "brass_band": "Banda de música",
       "sound": "Sonido",
       "projection": "Proyección",
       "live_stream": "Transmisión en directo",

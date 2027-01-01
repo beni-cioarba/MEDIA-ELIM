@@ -6,7 +6,7 @@ const DAY_SEO = { titleKey: 'seo.impreuna.title', descriptionKey: 'seo.impreuna.
 
 export const IMPREUNA_PAGES = definePages({
   today: { path: APP_PATHS.impreuna, seo: DAY_SEO },
-  // Los 365 días tienen página estática: la genera el script desde el plan.
+  // Los 365 días tienen página estática: la genera el script desde la edición.
   day: { path: `${APP_PATHS.impreuna}/${APP_PATHS.impreunaDay}/:day`, seo: DAY_SEO },
   plan: { path: `${APP_PATHS.impreuna}/${APP_PATHS.impreunaPlan}`, seo: { titleKey: 'seo.impreuna_plan.title', descriptionKey: 'seo.impreuna_plan.description' } },
   // Hoja imprimible de un mes (`?luna=11`): sin maqueta.

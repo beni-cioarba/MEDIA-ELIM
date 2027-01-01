@@ -6,6 +6,7 @@ import type { SearchEntry, SearchProvider } from '../../core/search/search.model
 import { BibleReadingService } from '../../core/services/bible-reading.service';
 import { ScheduleService } from '../../core/services/schedule.service';
 import { YouTubeService } from '../../core/youtube.service';
+import { dateTimeFormat } from '../../core/util/date-format';
 
 /** Eventos que se ofrecen antes de escribir. */
 const EVENTS_SUGGESTED = 2;
@@ -63,12 +64,12 @@ export const STAGE_SEARCH: SearchProvider = (ctx) => {
     (r): SearchEntry => ({
       id: `rehearsal:${r.id}`,
       kind: 'program',
-      title: `${ctx.t('weekly.rehearsals_title')} · ${[r.group, r.label].filter(Boolean).join(', ')}`,
-      context: r.slots.map((slot) => `${slot.days} ${slot.time}`).join(' · '),
+      title: `${ctx.t('weekly.rehearsals_title')} · ${[ctx.t(`departments.${r.department}.name`), r.lastWeekOfMonth ? ctx.t('weekly.rehearsals_intensive') : ''].filter(Boolean).join(', ')}`,
+      context: r.slots.map((slot) => `${schedule.dayRange(slot.day, slot.to)} ${slot.time}`).join(' · '),
       path: blockPath('weekly'),
       fragment: 'rehearsals-title',
       icon: 'clock',
-      keywords: [ctx.alt('weekly.rehearsals_title'), departmentNames(r.department ? [r.department] : [])],
+      keywords: [ctx.alt('weekly.rehearsals_title'), departmentNames([r.department])],
     }),
   );
 
@@ -137,5 +138,5 @@ export const STAGE_SEARCH: SearchProvider = (ctx) => {
 
 /** «domingo», para el día `0…6` (el 1/11/2026 es domingo). */
 function weekdayName(lang: string, day: number): string {
-  return new Intl.DateTimeFormat(lang, { weekday: 'long' }).format(new Date(2026, 10, 1 + day));
+  return dateTimeFormat(lang, { weekday: 'long' }).format(new Date(2026, 10, 1 + day));
 }

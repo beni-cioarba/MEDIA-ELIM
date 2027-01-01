@@ -62,37 +62,28 @@ export const WEEKLY_PROGRAM: readonly WeeklyProgram[] = [
   },
 ];
 
-// ---------------------------------------------------------------------
-// Evenimente puntuale viitoare. Se muestran ordenados por proximidad
-// y con un contador "faltan X días". El cálculo se hace en el componente
-// (no aquí) para reaccionar a la fecha actual sin recargar la app.
-// Formato `date`: ISO YYYY-MM-DD (sin hora, sin zona horaria).
-// ---------------------------------------------------------------------
+/** Ensayos fijos de la semana. Sólo salen en la página del programa. */
 export const REHEARSALS: readonly Rehearsal[] = [
   {
     id: 'cor',
-    group: 'Cor',
     department: 'choir',
-    slots: [{ days: 'Sâmbătă', time: '19:00' }],
+    slots: [{ day: 6, time: '19:00' }],
   },
   {
     id: 'fanfara',
-    group: 'Fanfară',
     department: 'brass',
     slots: [
-      { days: 'Miercuri', time: '19:00' },
-      { days: 'Sâmbătă', time: '17:00' },
+      { day: 3, time: '19:00' },
+      { day: 6, time: '17:00' },
     ],
   },
   {
     id: 'fanfara_intensiv',
-    group: 'Fanfară',
-    label: 'săptămână intensivă',
     department: 'brass',
     lastWeekOfMonth: true,
     slots: [
-      { days: 'Luni – Vineri', time: '19:00' },
-      { days: 'Sâmbătă', time: '17:00' },
+      { day: 1, to: 5, time: '19:00' },
+      { day: 6, time: '17:00' },
     ],
   },
 ];

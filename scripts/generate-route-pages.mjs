@@ -394,20 +394,17 @@ export function dataPages({ texts, today }) {
 }
 
 /**
- * El plan de la edición que sirve la app, no el del año en curso: entre el 1 de
- * enero y la edición nueva la página sigue en la anterior, y sus días
+ * La edición que sirve la app, no la del año en curso: entre el 1 de enero y
+ * la edición nueva la página sigue en la anterior, y sus días
  * (`/impreuna/ziua/N`) tienen que seguir existiendo.
  */
-export async function readEditionPlan() {
-  const { IMPREUNA_EDITION } = loadTsModule('src/app/core/impreuna/impreuna-edition.ts');
-  return JSON.parse(await readFile(`src/app/core/impreuna/data/${IMPREUNA_EDITION.year}.plan.json`, 'utf8'));
-}
+export const readEdition = () => loadTsModule('src/app/core/impreuna/impreuna-edition.ts').IMPREUNA_EDITION;
 
-/** Un día de Proiectul Împreună por cada lectura del plan de la edición. */
-export function impreunaDayPages({ texts, plan }) {
+/** Una página por cada día del año de la edición, se conozca ya su lectura o no. */
+export function impreunaDayPages({ texts, edition }) {
   const title = lookup(texts, 'seo.impreuna.title');
   const description = lookup(texts, 'seo.impreuna.description');
-  return plan.readings.map((_, index) => ({
+  return edition.days.map((_, index) => ({
     path: `impreuna/ziua/${index + 1}`,
     title: `Ziua ${index + 1} · ${title}`,
     description,
@@ -536,8 +533,8 @@ async function main() {
   // ── Una página por URL con datos ─────────────────────────────────────
   const today = todayArg >= 0 ? argv[todayArg + 1] : new Date().toISOString().slice(0, 10);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(today ?? '')) throw new Error(`--today espera AAAA-MM-DD, no «${today}»`);
-  const plan = await readEditionPlan();
-  const extra = [...dataPages({ texts: ro, today }), ...impreunaDayPages({ texts: ro, plan })];
+  const edition = readEdition();
+  const extra = [...dataPages({ texts: ro, today }), ...impreunaDayPages({ texts: ro, edition })];
   for (const page of extra) {
     const url = `${publicUrl}${page.path}/`;
     const dir = join(DIST, page.path);

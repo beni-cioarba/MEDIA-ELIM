@@ -33,7 +33,7 @@ interface Resolved {
  * lo que asoma **es** lo que se abre: el paso es continuo.
  *
  * ── Coste ─────────────────────────────────────────────────────────────
- * El router ya precarga todas las rutas (`PreloadAllModules`), y `warm()`
+ * El router ya precarga las rutas en cola (`PublicPreloadingStrategy`), y `warm()`
  * resuelve los componentes de las pestañas vecinas en reposo tras cada
  * navegación: al empezar el arrastre el componente está en memoria y se
  * monta en el mismo fotograma. La vista previa sólo existe mientras dura el

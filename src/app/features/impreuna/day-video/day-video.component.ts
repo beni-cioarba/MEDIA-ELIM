@@ -3,6 +3,7 @@ import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
 import { TranslatePipe } from '@ngx-translate/core';
 import { IMPREUNA_YOUTUBE } from '../../../core/impreuna/impreuna.config';
 import { IconComponent } from '../../../shared/icon/icon.component';
+import { YoutubeThumbDirective } from '../../../shared/youtube-thumb/youtube-thumb.directive';
 
 /**
  * Meditación del día en 16:9, **sin cargar YouTube hasta que se pulsa**:
@@ -15,7 +16,7 @@ import { IconComponent } from '../../../shared/icon/icon.component';
  */
 @Component({
   selector: 'app-impreuna-video',
-  imports: [TranslatePipe, IconComponent],
+  imports: [YoutubeThumbDirective, TranslatePipe, IconComponent],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './day-video.component.html',
   styleUrl: './day-video.component.scss',
@@ -30,24 +31,8 @@ export class DayVideoComponent {
 
   /** Se reinicia al cambiar de día: el día nuevo vuelve a la miniatura. */
   protected readonly playing = linkedSignal({ source: this.video, computation: () => false });
-  /** Miniatura que se está probando (ver `IMPREUNA_YOUTUBE.thumbs`). */
-  private readonly thumbStep = linkedSignal({ source: this.video, computation: () => 0 });
 
   protected readonly youtube = IMPREUNA_YOUTUBE;
-  protected readonly thumb = computed(() => {
-    const id = this.video();
-    return id ? (IMPREUNA_YOUTUBE.thumbs(id)[this.thumbStep()] ?? null) : null;
-  });
-
-  /** El «404» de YouTube es una imagen gris de 120 px: se pasa a la siguiente. */
-  protected onThumbLoad(event: Event): void {
-    if ((event.target as HTMLImageElement).naturalWidth <= 120) this.nextThumb();
-  }
-
-  protected nextThumb(): void {
-    const id = this.video();
-    if (id && this.thumbStep() < IMPREUNA_YOUTUBE.thumbs(id).length - 1) this.thumbStep.update((s) => s + 1);
-  }
   protected readonly embed = computed<SafeResourceUrl | null>(() => {
     const id = this.video();
     // Id validado por el patrón de 11 caracteres de YouTube al leer los datos.

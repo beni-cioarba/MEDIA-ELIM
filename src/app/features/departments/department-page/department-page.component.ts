@@ -219,9 +219,8 @@ export class DepartmentPageComponent {
     };
   });
 
-  protected readonly hasStories = computed(
-    () => this.dept()?.modules.some((m) => m.kind === 'stories') ?? false,
-  );
+  /** Crónicas del departamento, si las tiene. */
+  protected readonly stories = computed(() => this.dept()?.modules.find((m) => m.kind === 'stories')?.stories);
 
   protected readonly hubPath = `/${APP_PATHS.departments}`;
 

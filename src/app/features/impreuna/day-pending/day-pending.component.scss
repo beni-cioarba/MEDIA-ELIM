@@ -1,0 +1,63 @@
+/* El sitio de «Citirea zilei» sin lectura: misma tarjeta, mismo lugar. */
+@use 'ds' as *;
+@use '../imp';
+
+:host {
+  display: block;
+}
+
+.pend {
+  @include imp.card;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: var(--sp-3);
+  padding: var(--sp-4);
+}
+
+.pend__icon {
+  margin-top: 0.1em;
+  font-size: 1.35rem;
+  color: var(--c-primary);
+}
+
+.pend__text {
+  max-width: 60ch;
+  margin: 0;
+  line-height: 1.55;
+  color: var(--c-text);
+}
+
+.pend__actions {
+  grid-column: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  margin: 0;
+}
+
+.pend__btn {
+  @include imp.btn;
+}
+
+/* Cargando: dos filas con la forma de las de lectura. */
+.pend__row {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: 0.45rem;
+
+  span {
+    display: block;
+    height: 0.9rem;
+    border-radius: 4px;
+    background: var(--c-veil);
+  }
+
+  span:first-child {
+    width: min(14rem, 60%);
+  }
+
+  span:last-child {
+    width: min(9rem, 40%);
+  }
+}

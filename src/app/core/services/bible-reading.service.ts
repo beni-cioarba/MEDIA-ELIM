@@ -2,14 +2,21 @@ import { Injectable, computed, inject } from '@angular/core';
 import { TranslateService } from '@ngx-translate/core';
 import { BIBLE_READING_PLAN, BibleReadingMonth, BibleReadingWeek } from '../bible-reading.config';
 import { addDays, formatIsoRange, parseIsoDate, startOfDay, toIsoDate } from '../util/iso-date';
+import { localizePassage } from '../bible/bible-refs';
+import { PresentationService } from '../presentation.service';
 import { ClockService } from './clock.service';
+import { LanguageService } from './language.service';
+import { dateTimeFormat } from '../util/date-format';
 
 /** Lectura de un día, ya resuelta con su fecha y su estado. */
 export interface BibleReadingDayView {
   /** `YYYY-MM-DD`. */
   readonly date: string;
+  /** La lectura, con los libros en el idioma de la web. */
   readonly passage: string;
   readonly newTestament: string | null;
+  /** Toda la lectura del día tal como viene en el plan (en rumano): de aquí salen los pasajes. */
+  readonly source: string;
   readonly isToday: boolean;
   readonly isPast: boolean;
 }
@@ -62,6 +69,8 @@ type PlannedWeek = BibleReadingWeek & { readonly month: BibleReadingMonth };
 export class BibleReadingService {
   private readonly clock = inject(ClockService);
   private readonly translate = inject(TranslateService);
+  private readonly language = inject(LanguageService);
+  private readonly presentation = inject(PresentationService);
 
   readonly plan = BIBLE_READING_PLAN;
 
@@ -161,14 +170,19 @@ export class BibleReadingService {
     const tomorrowIso = toIsoDate(addDays(today, 1));
     const announced = this.announcedNumber();
     const end = endOf(week);
+    // En la sala se proyecta siempre en rumano, tal como está en el plan.
+    const lang = this.presentation.isFullscreen() ? 'ro' : this.language.current();
+    const passageIn = (text: string): string => localizePassage(typesetPassage(text), lang);
 
     const start = parseIsoDate(week.start);
     const days = week.readings.map<BibleReadingDayView>((passage, index) => {
       const date = toIsoDate(addDays(start, index));
+      const newTestament = week.newTestament?.[index] ?? null;
       return {
         date,
-        passage: typesetPassage(passage),
-        newTestament: typesetPassage(week.newTestament?.[index] ?? null),
+        passage: passageIn(passage),
+        newTestament: newTestament && passageIn(newTestament),
+        source: [passage, newTestament].filter(Boolean).join(', '),
         isToday: date === todayIso,
         isPast: date < todayIso,
       };
@@ -181,7 +195,7 @@ export class BibleReadingService {
 
     return {
       number: week.number,
-      summary: typesetPassage(week.summary),
+      summary: passageIn(week.summary),
       start: week.start,
       end,
       days,
@@ -207,7 +221,7 @@ export class BibleReadingService {
    */
   formatWeekday(iso: string, form: 'long' | 'short' = 'long'): string {
     try {
-      return new Intl.DateTimeFormat(this.lang(), { weekday: form })
+      return dateTimeFormat(this.lang(), { weekday: form })
         .format(parseIsoDate(iso))
         .replace(/\.$/, '');
     } catch {
@@ -218,7 +232,7 @@ export class BibleReadingService {
   /** Fecha completa para lectores de pantalla («luni, 28 septembrie»). */
   formatDayLabel(iso: string): string {
     try {
-      return new Intl.DateTimeFormat(this.lang(), { weekday: 'long', day: 'numeric', month: 'long' })
+      return dateTimeFormat(this.lang(), { weekday: 'long', day: 'numeric', month: 'long' })
         .format(parseIsoDate(iso));
     } catch {
       return iso;
@@ -242,10 +256,10 @@ export class BibleReadingService {
  * veía de dos anchos. Sólo se toca el guion entre cifras (nunca un nombre
  * compuesto).
  */
-function typesetPassage<T extends string | null>(text: T): T {
+function typesetPassage(text: string): string {
   // La raya permite partir línea detrás de ella («Ieremia 13–» / «14»); el
   // WORD JOINER (U+2060) lo impide: el pasaje sólo parte por los espacios.
-  return (text === null ? text : text.replace(/(\d)\s*-\s*(\d)/g, '$1\u2013\u2060$2')) as T;
+  return text.replace(/(\d)\s*-\s*(\d)/g, '$1\u2013\u2060$2');
 }
 
 /** Último día con lectura de la semana (`YYYY-MM-DD`). */

@@ -56,8 +56,12 @@
   </table>
 
   <footer class="sheet__foot">
-    <span class="sheet__legend"><span class="sheet__sw" aria-hidden="true"></span>{{ 'impreuna.plan.legend_nt' | translate }}</span>
-    <span class="sheet__legend is-wisdom"><span class="sheet__sw" aria-hidden="true"></span>{{ 'impreuna.plan.legend_wisdom' | translate }}</span>
+    @if (hasWisdom()) {
+      <span class="sheet__legend is-wisdom"><span class="sheet__sw" aria-hidden="true"></span>{{ 'impreuna.day.kind_wisdom' | translate }}</span>
+    }
+    @if (hasBlanks()) {
+      <p class="sheet__blanks">{{ 'impreuna.print.blanks' | translate }}</p>
+    }
     <p>{{ 'impreuna.print.footer' | translate }}</p>
   </footer>
 </article>

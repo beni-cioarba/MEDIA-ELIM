@@ -2,11 +2,11 @@
   "impreuna": {
     "eyebrow": "Iglesia Pentecostal de Rumanía · Edición {{year}}",
     "title": "Proiectul Împreună",
-    "lead": "Leemos juntos la Biblia, día a día: el Nuevo Testamento, los Salmos y los Proverbios en un año, con una breve meditación en vídeo para cada día.",
+    "lead": "Leemos la Biblia juntos, día a día: el mismo texto para todos y una breve meditación en vídeo cada día.",
     "tabs": {
       "aria": "Proiectul Împreună",
       "day": "Lectura del día",
-      "plan": "Plan completo",
+      "plan": "Plan del año",
       "how": "Cómo funciona"
     },
     "year": {
@@ -25,7 +25,6 @@
       "prev": "Día anterior",
       "next": "Día siguiente",
       "back_today": "Hoy",
-      "read": "Leer {{passage}}",
       "mark": "Lo he leído",
       "marked": "Leído",
       "mark_aria": "Día {{day}} leído",
@@ -38,7 +37,8 @@
       "nav_aria": "Navegar entre días",
       "pick": "Elegir día",
       "close": "Cerrar",
-      "go_today": "Ir al día de hoy"
+      "go_today": "Ir al día de hoy",
+      "kind_mixed": "Antiguo y Nuevo Testamento"
     },
     "read": {
       "aria": "Lectura del día",
@@ -50,7 +50,7 @@
       "play": "Reproducir la meditación: {{name}}",
       "play_generic": "Reproducir la meditación del día",
       "privacy": "Se carga desde YouTube sólo al pulsar. En rumano.",
-      "pending": "La meditación de este día se publica la mañana de ese día.",
+      "pending": "La meditación sale la noche anterior, a las 23:15 (hora de España).",
       "missing": "La meditación de este día no está aquí. La encontrarás en el canal de YouTube.",
       "open_youtube": "Abrir en YouTube",
       "channel": "Canal de YouTube"
@@ -97,12 +97,12 @@
       "title": "En tu teléfono",
       "lead": "Para tener la lectura del día a mano, sin buscarla:",
       "calendar": "Calendario con la lectura diaria",
-      "calendar_hint": "iPhone, Mac, Outlook: un evento al día con el texto y aviso a las 07:00.",
+      "calendar_hint": "iPhone, Mac, Outlook: un evento al día, con aviso a las 07:00.",
       "google": "Google Calendar",
       "google_hint": "Android y Gmail: se suscribe desde la cuenta de Google.",
       "ics": "Descargar el archivo",
       "youversion": "El plan en la app Biblia",
-      "youversion_hint": "YouVersion: «New Testament, Psalms & Proverbs in a Year», el plan que sigue el proyecto.",
+      "youversion_hint": "YouVersion: el plan que sigue el proyecto.",
       "youtube": "Suscríbete en YouTube",
       "youtube_hint": "La Iglesia Pentecostal de Rumanía publica la meditación cada día (en rumano).",
       "home": "Instala la app de la iglesia",
@@ -112,35 +112,30 @@
     },
     "how": {
       "title": "Cómo funciona",
-      "lead": "Un texto al día, el mismo día para todos: una lectura de 5–10 minutos y una breve meditación en vídeo.",
+      "lead": "Un texto al día, el mismo para todos, y una breve meditación en vídeo.",
       "step1_title": "Lee el texto del día",
-      "step1_text": "Normalmente un capítulo. Cinco días del Nuevo Testamento y luego dos días de Salmos y Proverbios.",
+      "step1_text": "Un texto nuevo cada día. Aquí ves cuántos versículos tiene y cuánto se tarda, más o menos.",
       "step2_title": "Mira la meditación",
-      "step2_text": "Un ministro de la Iglesia Pentecostal de Rumanía explica el texto en pocos minutos (en rumano). Sale cada día por la mañana.",
+      "step2_text": "Un ministro de la Iglesia Pentecostal de Rumanía explica el texto en pocos minutos (en rumano). Sale la noche anterior, a las 23:15.",
       "step3_title": "Ora",
       "step3_text": "Cada día tiene motivos de oración sobre el texto, en la web del proyecto.",
       "step4_title": "Ayuno y oración",
       "step4_text": "El primer jueves de cada mes es día de ayuno y oración.",
       "next_fast": "Próximo día de ayuno: {{date}}",
-      "rhythm_title": "El ritmo de la semana",
-      "rhythm_text": "{{nt}} del Nuevo Testamento y {{wisdom}} de Salmos y Proverbios en todo el año.",
       "behind_title": "¿Te has quedado atrás?",
-      "behind_text": "No intentes recuperarlo todo en un día. Sigue con el texto de hoy, para ir al paso de toda la iglesia, y recupera poco a poco en los días de Salmos y Proverbios, que son más cortos.",
+      "behind_text": "No intentes recuperarlo todo en un día. Sigue con el texto de hoy, para ir al paso de toda la iglesia, y recupera poco a poco, cuando tengas tiempo.",
       "youversion_title": "Sigue el plan en la app Biblia",
       "app_step1": "Abre el plan y pulsa Start this Plan (con una cuenta de YouVersion guarda tu progreso).",
-      "app_step2": "Día de la app = día del proyecto + 1 (en 2026 se saltó el día 82).",
-      "app_step3": "Junto a la lectura del día ves siempre el número de la app.",
+      "app_step2": "Junto a la lectura del día ves siempre el número de día de la app.",
       "app_open": "Abrir el plan",
-      "app_today": "Hoy: día {{day}}"
+      "app_today": "Hoy: día {{day}}",
+      "daily_title": "El plan de {{year}}",
+      "daily_text": "La Iglesia Pentecostal de Rumanía aún no ha publicado el plan entero: anuncia la lectura de cada día la noche anterior, a las 23:15 (hora de España). La tienes aquí en cuanto sale, y el plan se va completando día a día."
     },
     "about": {
       "title": "Sobre el proyecto",
       "text": "El Proiectul Împreună («Juntos») es una iniciativa de la dirección del Cultul Creștin Penticostal, la Iglesia Pentecostal de Rumanía, comenzada en {{since}}: una guía de lectura de la Escritura acompañada de meditaciones diarias en vídeo. Las presentan ministros de la dirección de la Iglesia, profesores del Instituto Teológico Pentecostal y pastores de la diáspora y de las iglesias locales. Está abierto a todos.",
       "edition": "La edición {{year}} es la {{count}}.ª.",
-      "stat_days": "días",
-      "stat_books": "libros del Nuevo Testamento",
-      "stat_psalms": "Salmos",
-      "stat_proverbs": "capítulos de Proverbios",
       "links_title": "Fuentes oficiales",
       "site": "proiectulimpreuna.ro",
       "site_hint": "El texto, el vídeo y los motivos de oración de cada día (en rumano)",
@@ -154,7 +149,7 @@
       "church_plan_hint": "El plan de lectura de nuestra iglesia: la porción de la semana, con texto y audio."
     },
     "plan": {
-      "title": "Plan completo {{year}}",
+      "title": "Plan del año {{year}}",
       "months_aria": "Elige el mes",
       "only_unread": "Sólo sin leer",
       "today": "Hoy",
@@ -168,12 +163,13 @@
       "watch": "Ver",
       "open_day": "Abrir el día {{day}}",
       "empty": "Has leído todos los días de este mes.",
-      "legend_nt": "Nuevo Testamento",
-      "legend_wisdom": "Salmos y Proverbios",
+      "empty_pending": "Las lecturas de este mes salen día a día, la noche anterior.",
       "fast_tag": "Ayuno",
       "days_one": "1 día",
       "days_few": "{{n}} días",
-      "days_other": "{{n}} días"
+      "days_other": "{{n}} días",
+      "note": "La lectura de cada día se publica la noche anterior, a las 23:15 (hora de España). El plan se completa solo.",
+      "pending": "Aún sin publicar"
     },
     "print": {
       "title": "Proiectul Împreună · {{month}} {{year}}",
@@ -181,13 +177,14 @@
       "footer": "Meditación en vídeo y motivos de oración de cada día: escanea el código o entra en elimarganda.com/impreuna",
       "button": "Imprimir",
       "back": "Volver al plan",
-      "hint": "A4 vertical. Marca cada día leído."
+      "hint": "A4 vertical. Marca cada día leído.",
+      "blanks": "Los días sin texto aún no se han publicado: puedes completarlos a mano."
     },
     "calendar": {
       "title": "Calendario del plan",
       "prev_month": "Mes anterior",
       "next_month": "Mes siguiente",
-      "full_plan": "Plan completo",
+      "full_plan": "Plan del año",
       "legend_selected": "Día abierto",
       "legend_today": "Hoy",
       "legend_read": "Leído",
@@ -221,7 +218,17 @@
       "read": "Leer",
       "watch": "Vídeo",
       "welcome_title": "Proiectul Împreună",
-      "welcome": "¡Listo! Cada mañana a las {{time}} recibirás aquí el texto y la meditación del día."
+      "welcome": "¡Listo! Cada mañana a las {{time}} recibirás aquí el texto y la meditación del día.",
+      "no_reading": "El texto y la meditación del día"
+    },
+    "pending": {
+      "title_pending": "La lectura de este día aún no ha salido",
+      "title_loading": "Cargando la lectura del día…",
+      "title_missing": "La lectura del día aún no ha llegado aquí",
+      "text_pending": "Se publica con la meditación, la noche anterior: {{date}}, a las 23:15 (hora de España). Aparece aquí sola.",
+      "text_missing": "La encuentras en la descripción de la meditación, en YouTube, o en la web del proyecto.",
+      "today": "Ver la lectura de hoy",
+      "retry": "Volver a intentarlo"
     }
   }
 }

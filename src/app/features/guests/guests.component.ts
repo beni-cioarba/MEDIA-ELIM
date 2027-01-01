@@ -47,10 +47,11 @@ import {
   googleCalendarUrl,
   guestsPath,
   guestsUrl,
-  initialsOf,
   nextServiceState,
   NextServiceState,
 } from './guests.view';
+import { dateTimeFormat } from '../../core/util/date-format';
+import { personInitials } from '../../core/util/initials';
 
 /** Anfitrión listo para pintar. */
 interface HostView {
@@ -224,7 +225,7 @@ export class GuestsComponent {
   protected readonly factsAsOf = computed(() => {
     const [year, month] = STORY_FACTS_AS_OF.split('-').map(Number);
     try {
-      return new Intl.DateTimeFormat(this.language.current(), { month: 'long', year: 'numeric' }).format(
+      return dateTimeFormat(this.language.current(), { month: 'long', year: 'numeric' }).format(
         new Date(year, month - 1, 1),
       );
     } catch {
@@ -241,7 +242,7 @@ export class GuestsComponent {
         id: host.person,
         name: person.name,
         roleKey: host.roleKey,
-        initials: initialsOf(person.name),
+        initials: personInitials(person.name),
         photo: photo ? photoSource(photo, 'card') : null,
         viewer: photo
           ? { src: photoSource(photo, null).src, srcset: photoSource(photo, null).srcset, name: person.name, alt: person.name }

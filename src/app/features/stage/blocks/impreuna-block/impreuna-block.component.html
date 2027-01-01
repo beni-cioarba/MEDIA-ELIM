@@ -26,7 +26,7 @@
         <li class="ib__day" [class.is-today]="row.isToday" [class.is-past]="row.isPast" [class.is-wisdom]="row.wisdom">
           <span class="ib__wd">{{ row.weekday }}</span>
           <span class="ib__num">{{ row.date }}</span>
-          <span class="ib__reading">{{ row.reading }}</span>
+          <span class="ib__reading">{{ row.reading || ('impreuna_slide.pending' | translate) }}</span>
           <span class="ib__flag">
             @if (row.isToday) {
               <span>{{ 'impreuna_slide.today' | translate }}</span>

@@ -22,6 +22,7 @@ import { PdfEngineComponent } from '../engines/pdf-engine.component';
 import { TextEngineComponent } from '../engines/text-engine.component';
 import { UnsupportedEngineComponent } from '../engines/unsupported-engine.component';
 import { ZOOM_MAX, ZOOM_MIN, ZOOM_STEP, clampZoom } from '../core/zoom';
+import { dateTimeFormat } from '../../../core/util/date-format';
 
 /**
  * Visor universal de documentos — el *shell* (adaptado de
@@ -94,7 +95,7 @@ export class DocumentViewerComponent {
     const iso = this.document().date;
     if (!iso) return null;
     const locale = this.language.current() === 'es' ? 'es-ES' : 'ro-RO';
-    return new Intl.DateTimeFormat(locale, { day: '2-digit', month: '2-digit', year: 'numeric' }).format(
+    return dateTimeFormat(locale, { day: '2-digit', month: '2-digit', year: 'numeric' }).format(
       new Date(`${iso}T12:00:00`),
     );
   });

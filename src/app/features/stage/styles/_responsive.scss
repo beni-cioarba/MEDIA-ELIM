@@ -63,8 +63,6 @@
       font-size: 1.05rem;
     }
 
-    .card__cta { display: none; }
-
     .live-now__title { font-size: 1.05rem; -webkit-line-clamp: 3; }
     .live-now__label { font-size: 0.8rem; letter-spacing: 0.1em; }
 
@@ -82,8 +80,7 @@
 
   // --- Móvil pequeño ----------------------------------------------------
   @media (max-width: 480px) {
-    .socials__title,
-    .broadcasts__title {
+    .socials__title {
       font-size: 0.95rem;
       letter-spacing: 0.14em;
     }
@@ -94,8 +91,6 @@
     }
 
     .streams__caption { font-size: 0.7rem; }
-
-    .carousel__controls { gap: 0.4rem; }
 
     .carousel__nav,
     .carousel__pause {

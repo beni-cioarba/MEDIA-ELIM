@@ -611,8 +611,9 @@ app-gallery-block {
     }
 
     &__item {
-      // Miniatura 3:2 (sin recortar) que crece con el carril.
-      grid-template-columns: clamp(6.5rem, 40%, 10rem) minmax(0, 1fr);
+      // Miniatura 3:2 (sin recortar). El tope es el ancho que le deja el alto
+      // de la fila: con una columna mayor quedaba un hueco antes del texto.
+      grid-template-columns: clamp(6.5rem, 40%, 7.25rem) minmax(0, 1fr);
       grid-template-areas: 'thumb text';
       align-items: center;
       align-content: center;

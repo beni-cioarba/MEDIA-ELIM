@@ -27,6 +27,7 @@ import { PROFILE_CARDS, PersonCard, cardOf, photoDocument, servicePostings } fro
 import { ViewerDocument } from '../../../shared/viewer/core/viewer-document.model';
 import { ViewableDirective } from '../../../shared/viewer/viewable.directive';
 import { PersonAvatarComponent } from '../public/person-avatar.component';
+import { dateTimeFormat } from '../../../core/util/date-format';
 
 /** Puestos de una persona en un área, para la columna «Unde slujește». */
 interface AreaPostings {
@@ -160,7 +161,7 @@ export class PersonProfileComponent {
 
   protected shortDate(iso: string): string {
     const [y, m, d] = iso.split('-').map(Number);
-    return new Intl.DateTimeFormat(this.lang() === 'es' ? 'es-ES' : 'ro-RO', {
+    return dateTimeFormat(this.lang() === 'es' ? 'es-ES' : 'ro-RO', {
       day: 'numeric',
       month: 'short',
       year: 'numeric',

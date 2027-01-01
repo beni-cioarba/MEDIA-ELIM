@@ -222,12 +222,15 @@ buscador (sin diacríticos: «stapaneste» encuentra «Stăpânește»), tipo
 aparecen si hay más de una opción**. Un culto por fila: fecha de calendario
 fija a la izquierda (72 px, `sticky`) y, a la derecha, la predicación a lo
 ancho con su miniatura 16:9 (2 : 3 con el texto) y los îndemnuri compactos
-sin miniatura, en rejilla `auto-fill minmax(22rem, 1fr)`. Toda la tarjeta es
-el enlace.
+sin miniatura, en filas que se reparten el ancho entero (`flex-wrap`: con la
+rejilla, un único îndemn dejaba media fila vacía). Toda la tarjeta es el enlace.
+La tarjeta dice quién, qué pasaje y cuánto dura; el minuto en que empieza y el
+número de puntos se quitaron (30/12/2026): sólo sirven dentro del mensaje. Junto
+a la fecha de calendario va el día de la semana, no la fecha otra vez.
 
 **Quien predica, sin foto** (decidido el 07/12/2026, el usuario rechazó el icono
 de micrófono dorado: «poco serio»): monograma con las iniciales (nombre y último
-apellido, `speakerInitials`) en una pastilla del mismo lenguaje que la marca
+apellido, `personInitials`) en una pastilla del mismo lenguaje que la marca
 del îndemn (mixin `speaker-monogram` de `_sermon-kind.scss`): en la tarjeta de
 la lista y en la cabecera del mensaje cuando no hay perfil con foto.
 

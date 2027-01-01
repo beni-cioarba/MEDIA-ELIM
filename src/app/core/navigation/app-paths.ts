@@ -90,8 +90,6 @@ export const APP_PATHS = {
   sermons: 'predici',
 } as const;
 
-export type AppPathKey = keyof typeof APP_PATHS;
-
 /**
  * Bloques que pueden mostrarse como página propia.
  * Es el conjunto de bloques proyectables + `location`, que sólo existe en la
@@ -145,8 +143,6 @@ export type DepartmentId = keyof typeof DEPARTMENT_SLUGS;
 export function departmentPath(id: DepartmentId): string {
   return `/${APP_PATHS.departments}/${DEPARTMENT_SLUGS[id]}`;
 }
-
-export type StageBlockSlug = (typeof STAGE_BLOCK_SLUGS)[StageBlockId];
 
 /** Índice inverso slug → id, para resolver el parámetro de ruta. */
 const SLUG_TO_BLOCK = new Map<string, StageBlockId>(

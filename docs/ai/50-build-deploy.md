@@ -65,7 +65,7 @@ pedir cuando alguien reporta un fallo.
   `@angular/build:unit-test` (Vitest + jsdom).
 - Assets: `favicon.ico`, `manifest.webmanifest`, `manifest.es.webmanifest`, `src/assets/**`.
 - Proiectul Împreună: el workflow de deploy corre `npm run impreuna:sync` antes del
-  build (`continue-on-error`) para llevar los vídeos del día; ver `32-impreuna.md`.
+  build (`continue-on-error`) para llevar los vídeos y las lecturas del día; ver `32-impreuna.md`.
 - Presupuestos en producción: **bundle inicial 600 kB warning / 620 kB error**
   (el error está pegado al valor real a propósito: que crezca tiene que ser
   una decisión, no un descuido);
@@ -83,10 +83,17 @@ No hay `provideAnimations*()`: Material 22 anima con CSS y
 `@angular/animations` se desinstaló (16/11/2026). Las traducciones son un chunk
 por idioma (`ro-json`, `es-json`): sólo el activo entra al arrancar.
 
-Las rutas públicas se precargan tras el primer pintado, en reposo
-(`PublicPreloadingStrategy`); las del operador llevan `data.preload: false`
-y quien tiene «Ahorro de datos» no precarga nada. El service worker sigue
-precacheando la app entera.
+Las rutas públicas se precargan **de una en una y cuando la página ya está
+quieta** (`PublicPreloadingStrategy` + `pageSettled`, `core/util/idle.ts`); las
+del operador llevan `data.preload: false` y quien tiene «Ahorro de datos» no
+precarga nada. El service worker sigue precacheando la app entera.
+
+Hasta el 30/12/2026 salían todas a la vez en el primer hueco libre y, en un
+teléfono, le quitaban la red y el procesador a la página que se estaba abriendo.
+Medido con la CPU a un cuarto y 1,2 MB/s, hasta ver el contenido:
+`/media/evenimente` 9,0 → 3,8 s, `/media/program` 4,4 → 3,2 s,
+`/media/transmisiuni` 3,2 → 2,4 s. Regla: lo que no hace falta para lo que se
+está viendo espera a `pageSettled()`; nunca un `setTimeout` a ojo.
 
 Medido el 17/11/2026 (Angular 22.2, sin zone.js, iconos y cabecera sin
 Material): **479 kB raw / 128 kB transfer** iniciales. Venía de 661 en la
@@ -126,7 +133,7 @@ ampliado el 14/11/2026): tras el fallback,
   (sólo aparecía la portada, sin enlaces de sitio). **Toda página pública nueva
   entra en `ROUTE_PAGES`** (el test comprueba que sus claves existen en ro y es).
 - Días de Împreună (`/impreuna/ziua/N`): los de la edición de
-  `IMPREUNA_EDITION`, no los del año en curso (`readEditionPlan`). Con el año,
+  `IMPREUNA_EDITION`, no los del año en curso (`readEdition`), tengan ya lectura o no. Con el año,
   del 1 de enero a la edición nueva no habría páginas y la comprobación de
   después de publicar fallaría.
 - **Ensayar una fecha**: `node scripts/generate-route-pages.mjs --today

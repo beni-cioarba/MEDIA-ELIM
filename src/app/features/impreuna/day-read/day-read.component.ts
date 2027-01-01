@@ -29,8 +29,8 @@ import { IconComponent } from '../../../shared/icon/icon.component';
 export class DayReadComponent {
   readonly refs = input.required<readonly PassageRef[]>();
   readonly day = input.required<number>();
-  /** Día del plan en YouVersion (desde el 82 va uno por delante). */
-  readonly youversionDay = input.required<number>();
+  /** El mismo día en el plan de la app Biblia, si la edición sigue uno. */
+  readonly youversionDay = input<number | null>(null);
   readonly kind = input<DayKind>('nt');
 
   private readonly impreuna = inject(ImpreunaService);
@@ -38,7 +38,9 @@ export class DayReadComponent {
   /** Adónde vuelve Chrome en Android si no está la app: esta misma página del día. */
   protected readonly returnPath = computed(() => `${APP_PATHS.impreuna}/${APP_PATHS.impreunaDay}/${this.day()}`);
 
-  protected readonly planDayUrl = computed(() =>
-    youversionDayUrl(this.impreuna.edition.youversionPlan, this.youversionDay()),
-  );
+  protected readonly planDayUrl = computed(() => {
+    const plan = this.impreuna.edition.youversionPlan;
+    const day = this.youversionDay();
+    return plan && day ? youversionDayUrl(plan, day) : null;
+  });
 }

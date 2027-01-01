@@ -4,7 +4,6 @@ import { TranslatePipe, TranslateService } from '@ngx-translate/core';
 import { CHURCH_CONFIG } from '../../../core/church.config';
 import { DepartmentStory, StoryPhoto } from '../../../core/departments.config';
 import { DepartmentId } from '../../../core/navigation/app-paths';
-import { youtubeThumbFallback } from '../../../core/youtube-thumb';
 import { LanguageService } from '../../../core/services/language.service';
 import { STORIES_VIEWS, StoriesView, StoriesViewService } from '../../../core/services/stories-view.service';
 import { driveFolderUrl } from '../../../core/util/drive-folder';
@@ -15,6 +14,8 @@ import { ViewableDirective } from '../../../shared/viewer/viewable.directive';
 import { GalleryViewerService } from '../../../shared/viewer/gallery/gallery-viewer.service';
 import { ReelPlayerComponent } from './reel-player.component';
 import { SermonNotesComponent } from './sermon-notes.component';
+import { dateTimeFormat } from '../../../core/util/date-format';
+import { YoutubeThumbDirective } from '../../../shared/youtube-thumb/youtube-thumb.directive';
 
 const ROOT = 'assets/drive-media/';
 
@@ -56,7 +57,6 @@ interface StoryView {
   readonly more: number;
   readonly driveUrl: string | null;
   readonly youtubeUrl: string | null;
-  readonly youtubeThumb: string | null;
 }
 
 /**
@@ -75,7 +75,7 @@ interface StoryGroup {
 function formatRange(lang: string, start: string, end?: string): string {
   if (end && end !== start) return formatIsoRange(lang, start, end);
   try {
-    return new Intl.DateTimeFormat(lang, { day: 'numeric', month: 'long', year: 'numeric' }).format(
+    return dateTimeFormat(lang, { day: 'numeric', month: 'long', year: 'numeric' }).format(
       parseIsoDate(start),
     );
   } catch {
@@ -113,7 +113,7 @@ const toView = (photo: StoryPhoto): PhotoView => ({
 @Component({
   selector: 'app-stories-block',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [NgTemplateOutlet, TranslatePipe, IconComponent, ViewableDirective, ReelPlayerComponent, SermonNotesComponent],
+  imports: [YoutubeThumbDirective, NgTemplateOutlet, TranslatePipe, IconComponent, ViewableDirective, ReelPlayerComponent, SermonNotesComponent],
   templateUrl: './stories-block.component.html',
   styleUrl: './stories-block.component.scss',
 })
@@ -177,7 +177,6 @@ export class StoriesBlockComponent {
           ? driveFolderUrl(story.driveFolderId, this.config.mediaGalleryUrl)
           : null,
         youtubeUrl: story.youtubeId ? `https://www.youtube.com/live/${story.youtubeId}` : null,
-        youtubeThumb: story.youtubeId ? `https://i.ytimg.com/vi/${story.youtubeId}/hq720.jpg` : null,
       };
     });
   });
@@ -265,7 +264,6 @@ export class StoriesBlockComponent {
   }
 
   /** `hq720` no existe en todos los directos: respaldo a `mqdefault` (16:9). */
-  protected readonly thumbFallback = youtubeThumbFallback;
 
   /** Vídeo destacado → galería de la crónica, en él y desde el segundo `at`. */
   protected openReel(view: StoryView, at: number): void {

@@ -1,26 +1,27 @@
-<!-- Sin cabecera visible (la crónica ya se presenta sola): el nombre de la
-     sección queda para los lectores de pantalla. -->
-<section class="stories" [attr.aria-label]="'departments.stories_title' | translate">
-  @if (views().length > 1) {
-    <!-- Cómo leerlas: la elección se recuerda en este navegador. -->
-    <div class="stories__bar">
-      <span class="stories__bar-label" id="stories-view-label">{{ 'departments.view.label' | translate }}</span>
-      <div class="stories__views" role="group" aria-labelledby="stories-view-label">
-        @for (opt of viewOptions(); track opt) {
-          <button
-            type="button"
-            class="stories__view"
-            [attr.aria-pressed]="view() === opt"
-            [attr.title]="'departments.view.' + opt + '_hint' | translate"
-            (click)="setView(opt)"
-          >
-            <app-icon [name]="opt === 'timeline' ? 'calendar' : opt === 'series' ? 'layers' : 'fold'" />
-            {{ 'departments.view.' + opt | translate }}
-          </button>
-        }
+<section class="stories" aria-labelledby="stories-title">
+  <div class="stories__head">
+    <h2 class="stories__title" id="stories-title">{{ 'departments.stories_title' | translate }}</h2>
+    @if (views().length > 1) {
+      <!-- Cómo leerlas: la elección se recuerda en este navegador. -->
+      <div class="stories__bar">
+        <span class="stories__bar-label" id="stories-view-label">{{ 'departments.view.label' | translate }}</span>
+        <div class="stories__views" role="group" aria-labelledby="stories-view-label">
+          @for (opt of viewOptions(); track opt) {
+            <button
+              type="button"
+              class="stories__view"
+              [attr.aria-pressed]="view() === opt"
+              [attr.title]="'departments.view.' + opt + '_hint' | translate"
+              (click)="setView(opt)"
+            >
+              <app-icon [name]="opt === 'timeline' ? 'calendar' : opt === 'series' ? 'layers' : 'fold'" />
+              {{ 'departments.view.' + opt | translate }}
+            </button>
+          }
+        </div>
       </div>
-    </div>
-  }
+    }
+  </div>
 
   @if (view() === 'compact') {
     <!-- ── Lista plegada: fecha, título y tipo; se abre la que se quiera ── -->
@@ -148,8 +149,7 @@
                      hq720 y, si no existe, mqdefault. -->
                 <span class="watch__thumb">
                   <img
-                    [src]="v.youtubeThumb"
-                    (error)="thumbFallback($event)"
+                    [appYoutubeThumb]="s.youtubeId!"
                     alt=""
                     width="320"
                     height="180"
@@ -359,8 +359,7 @@
           />
         } @else {
         <img
-          [src]="'https://i.ytimg.com/vi/' + link.youtubeId + '/hq720.jpg'"
-          (error)="thumbFallback($event)"
+          [appYoutubeThumb]="link.youtubeId"
           alt=""
           width="320"
           height="180"

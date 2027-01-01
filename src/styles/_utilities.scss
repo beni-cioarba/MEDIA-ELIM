@@ -37,48 +37,6 @@
   @include visually-hidden;
 }
 
-/** Contenedor centrado estándar. */
-.u-container {
-  @include container;
-}
-
-.u-container--wide {
-  @include container(var(--w-wide));
-}
-
-/** Pila vertical con ritmo consistente (evita `margin-top` sueltos). */
-.u-stack > * + * {
-  margin-top: var(--sp-4);
-}
-
-.u-stack-lg > * + * {
-  margin-top: var(--sp-8);
-}
-
-/** Rejilla auto-ajustable, el caballo de batalla del layout. */
-.u-grid {
-  @include auto-grid;
-}
-
-/** Etiqueta superior en versalitas. */
-.u-eyebrow {
-  @include eyebrow;
-}
-
-/** Texto con degradado dorado (sólo para 1–3 palabras: es caro de pintar). */
-.u-gold {
-  @include gold-text;
-}
-
-/** Limita a N líneas. */
-.u-clamp-2 {
-  @include line-clamp(2);
-}
-
-.u-clamp-3 {
-  @include line-clamp(3);
-}
-
 /** Oculta en móvil / sólo en móvil (para duplicados de navegación). */
 .u-desktop-only {
   @include until('lg') {

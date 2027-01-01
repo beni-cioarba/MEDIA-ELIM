@@ -82,7 +82,7 @@ export class BibleWeekComponent {
     const lang = this.language.current();
     const days = week.days.map<BibleWeekDay>((day) => {
       const text = [day.passage, day.newTestament].filter(Boolean).join(', ');
-      const refs = parseRomanianPassage(text);
+      const refs = parseRomanianPassage(day.source);
       const first: PassageRef | null = refs[0] ?? null;
       const label = this.bible.formatDayLabel(day.date);
       return {

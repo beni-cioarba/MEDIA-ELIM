@@ -12,6 +12,7 @@ import { TalentContestService } from '../../../core/services/talent-contest.serv
 import { CONTEST_CATEGORIES, contestCategory } from '../../../core/talent-contest.categories';
 import { parseIsoDate } from '../../../core/util/iso-date';
 import { CopyButtonComponent } from '../../../shared/copy-button/copy-button.component';
+import { dateTimeFormat } from '../../../core/util/date-format';
 
 /**
  * Lo que tiene que estudiar cada categoría: libros, los diez versículos y la
@@ -42,7 +43,7 @@ export class ContestCategoriesComponent {
 
   /** Fecha de corte de «35+» («1 de enero de 2027»), en el idioma activo. */
   protected readonly cutoff = computed(() =>
-    new Intl.DateTimeFormat(this.language.current(), { dateStyle: 'long' }).format(
+    dateTimeFormat(this.language.current(), { dateStyle: 'long' }).format(
       parseIsoDate(this.contest.config.seniorCutoff),
     ),
   );

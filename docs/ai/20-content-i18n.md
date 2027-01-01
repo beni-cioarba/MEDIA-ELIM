@@ -182,6 +182,8 @@ aprovechando el espacio para imágenes y textos):
   `/conducere#<id>` antiguo → perfil. Ambas con `replaceUrl`.
 - **Migas de pan con el nombre**: `BreadcrumbTailService` (core/navigation);
   una página de detalle pone su nombre y la migaja lo añade como último eslabón.
+  Si lo que cambia es una clave de traducción (ubicación, páginas legales),
+  `follow(señal)`: la suelta sola al salir.
   Pestaña y metadatos: `SeoService.setOverride`.
 - En el perfil, cada departamento enlaza al directorio filtrado (`?q=`).
 **Perfiles opcionales (07/10/2026).** El perfil propio ya no es de todos:

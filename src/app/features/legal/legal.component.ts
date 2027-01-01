@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, computed, inject } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@angular/core';
 import { TranslatePipe } from '@ngx-translate/core';
 import { CHURCH_CONFIG } from '../../core/church.config';
 import { LEGAL_INFO, THIRD_PARTY_SERVICES, ThirdPartyService } from '../../core/legal.config';
@@ -9,6 +9,8 @@ import { telHref } from '../../core/util/contact-links';
 import { parseIsoDate } from '../../core/util/iso-date';
 import { IconComponent } from '../../shared/icon/icon.component';
 import { PageSectionComponent } from '../../shared/page-section/page-section.component';
+import { dateTimeFormat } from '../../core/util/date-format';
+import { BreadcrumbTailService } from '../../core/navigation/breadcrumb-tail.service';
 
 /**
  * «Informații legale și confidențialitate» — página `/legal`.
@@ -34,6 +36,11 @@ export class LegalComponent {
   protected readonly config = inject(CHURCH_CONFIG);
   protected readonly mapConsent = inject(MapConsentService);
   private readonly language = inject(LanguageService);
+
+  constructor() {
+    // Fuera del menú (sólo se llega desde el pie): la migaja no sabe nombrarla.
+    inject(BreadcrumbTailService).follow(signal('legal.title'));
+  }
 
   protected readonly legal = LEGAL_INFO;
   protected readonly entity = LEGAL_INFO.entity ?? this.config.donations.holder;
@@ -64,7 +71,7 @@ export class LegalComponent {
   protected readonly onRequestServices = this.services.filter((service) => service.when === 'on_request');
 
   protected readonly updatedOn = computed(() =>
-    new Intl.DateTimeFormat(this.language.current(), { day: 'numeric', month: 'long', year: 'numeric' }).format(
+    dateTimeFormat(this.language.current(), { day: 'numeric', month: 'long', year: 'numeric' }).format(
       parseIsoDate(LEGAL_INFO.updatedOn),
     ),
   );

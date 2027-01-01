@@ -4,9 +4,11 @@ import {
   bibleUrl,
   formatReading,
   groupRefs,
+  localizePassage,
   parseReading,
   parseRef,
   parseRomanianPassage,
+  parseWholePassage,
   refLabel,
 } from './bible-refs';
 import { BIBLE_READING_PLAN } from '../bible-reading.config';
@@ -20,9 +22,14 @@ describe('Referencias bíblicas', () => {
 
   it('agrupa capítulos seguidos del mismo libro y escribe cada idioma', () => {
     const refs = parseReading('PSA.124;PSA.125;PRO.26.17-21');
-    expect(formatReading(refs, 'ro')).toBe('Psalmii 124, 125; Proverbe 26:17–21');
-    expect(formatReading(refs, 'es')).toBe('Salmos 124, 125; Proverbios 26:17–21');
+    expect(formatReading(refs, 'ro')).toBe('Psalmii 124–125; Proverbe 26:17–21');
+    expect(formatReading(refs, 'es')).toBe('Salmos 124–125; Proverbios 26:17–21');
     expect(groupRefs(refs, 'ro').map((g) => g.refs.length)).toEqual([2, 1]);
+  });
+
+  it('los capítulos seguidos van como tramo; los sueltos, con comas', () => {
+    expect(formatReading(parseReading('GEN.1;GEN.2;GEN.3;MAT.1'), 'ro')).toBe('Geneza 1–3; Matei 1');
+    expect(formatReading(parseReading('PSA.1;PSA.3;PSA.4'), 'es')).toBe('Salmos 1, 3–4');
   });
 
   it('un solo salmo va en singular y un libro de un capítulo sin número', () => {
@@ -83,11 +90,45 @@ describe('Referencias bíblicas · textos en rumano (planes de lectura)', () => 
     expect(codes('')).toEqual([]);
   });
 
+  const whole = (text: string) => parseWholePassage(text)?.map((r) => r.code) ?? null;
+
+  it('la lectura que publica el Cult cada día: sus abreviaturas, «și» y los tramos', () => {
+    expect(whole('Geneza 1-3; Matei 1')).toEqual(['GEN.1', 'GEN.2', 'GEN.3', 'MAT.1']);
+    expect(whole('Psalmul 64, Psalmul 65 și Proverbe 14:17-24')).toEqual(['PSA.64', 'PSA.65', 'PRO.14.17-24']);
+    expect(whole('Exod 1-2; Fapte 14')).toEqual(['EXO.1', 'EXO.2', 'ACT.14']);
+    expect(whole('Faptele Apostolilor 14')).toEqual(['ACT.14']);
+    expect(whole('Filimon')).toEqual(['PHM.1']);
+    expect(whole('Geneza 1:1-2:25')).toEqual(['GEN.1', 'GEN.2.1-25']);
+  });
+
+  it('o se entiende entera o no vale: nunca media lectura', () => {
+    expect(whole('Geneza 4-6; Motive de rugăciune')).toBeNull();
+    expect(whole('Geneza 13:5-15:21')).toBeNull(); // empieza a mitad de capítulo
+    expect(whole('Ziua de astăzi')).toBeNull();
+    expect(whole('')).toBeNull();
+  });
+
   it('todas las lecturas del plan de la iglesia se entienden', () => {
     const texts = BIBLE_READING_PLAN.months.flatMap((m) =>
       m.weeks.flatMap((w) => [w.summary, ...w.readings, ...(w.newTestament ?? [])]),
     );
     const unread = texts.flatMap((t) => t.split(/[,;]/)).filter((part) => parseRomanianPassage(part).length === 0);
     expect(unread).toEqual([]);
+  });
+
+  it('el texto del plan se lee en el idioma de la web, sin tocar los tramos', () => {
+    expect(localizePassage('Zaharia 7–14, Maleahi 1–4', 'es')).toBe('Zacarías 7–14, Malaquías 1–4');
+    expect(localizePassage('Psalmul 23; Plângerile lui Ieremia 1-5', 'es')).toBe('Salmo 23; Lamentaciones 1-5');
+    expect(localizePassage('Zaharia 7–14', 'ro')).toBe('Zaharia 7–14');
+    expect(localizePassage('Pauză', 'es')).toBe('Pauză');
+  });
+
+  it('todos los libros del plan de la iglesia tienen nombre en español', () => {
+    const summaries = BIBLE_READING_PLAN.months.flatMap((m) => m.weeks.map((w) => w.summary));
+    for (const text of summaries) {
+      const back = localizePassage(text, 'es').split(/[;,]/);
+      expect(back).toHaveLength(text.split(/[;,]/).length);
+      expect(localizePassage(text, 'es')).not.toMatch(/Isaia |Ieremia|Ezechiel|Osea |Țefania|Zaharia|Maleahi/);
+    }
   });
 });

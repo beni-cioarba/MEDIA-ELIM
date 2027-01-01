@@ -525,6 +525,12 @@ app-weekly-block {
   color: var(--c-gold-deep);
 }
 
+// Deja sitio al icono: en un teléfono estrecho saltaba entera a la línea de
+// abajo y el icono se quedaba solo.
+.weekly__address {
+  max-width: calc(100% - 1.75rem);
+}
+
 .weekly__meta-link {
   display: inline-flex;
   align-items: center;

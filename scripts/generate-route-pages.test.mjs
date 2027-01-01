@@ -15,7 +15,7 @@ import {
   modulePages,
   pageKeys,
   readChurchData,
-  readEditionPlan,
+  readEdition,
   renderRobots,
   renderRoutePage,
   renderSitemap,
@@ -221,9 +221,10 @@ test('updateNgswHash pone el SHA-1 del index.html modificado', () => {
 
 // El 1 de enero sin la edición nueva dejaba la web sin `/impreuna/ziua/N/`, y
 // la comprobación de después de publicar fallaba en cada despliegue.
-test('Împreună: una página por día de la edición que sirve la app, sea el año que sea', async () => {
-  const plan = await readEditionPlan();
-  const pages = impreunaDayPages({ texts: { seo: { impreuna: { title: 'Împreună', description: 'd' } } }, plan });
+test('Împreună: una página por día de la edición que sirve la app, sea el año que sea', () => {
+  const edition = readEdition();
+  const pages = impreunaDayPages({ texts: { seo: { impreuna: { title: 'Împreună', description: 'd' } } }, edition });
+  // Todos, también los que aún no tienen lectura publicada.
   assert.ok(pages.length >= 365, `${pages.length} días`);
   assert.equal(pages[0].path, 'impreuna/ziua/1');
 });

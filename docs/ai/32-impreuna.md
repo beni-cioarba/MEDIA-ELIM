@@ -4,7 +4,9 @@
 > plan completo, el progreso de cada uno y cómo tenerlo en el teléfono, con
 > aviso diario a las 08:00 (§ 7: OneSignal configurado el 12/11/2026; falta
 > desplegar y probarlo en un móvil).
-> Auditoría de las fuentes hecha el **11/11/2026** (día 315 de la edición).
+> Auditoría de las fuentes hecha el **11/11/2026** (día 315 de la edición) y
+> repetida el **01/01/2027**: la edición 2027 va **día a día** (§ 1, «Edición
+> 2027»).
 
 ## 1 · Qué es (auditoría)
 
@@ -33,7 +35,29 @@
   se puede leer de forma automática (Facebook pide sesión; YouTube, el muro de
   consentimiento). Por eso hay un hueco para cargarlo a mano (receta abajo).
 - El PDF del menú «Plan» de su web (`ghid-de-citire-al-Bibliei.pdf`, enero
-  2025) es **el plan de 2025**, otro esquema: no sirve para 2026.
+  2025) es **el plan de 2025**, otro esquema: no sirve para 2026 ni para 2027.
+
+### Edición 2027: sin plan publicado (investigado el 01/01/2027)
+
+- **Lo oficial**: la edición 2027 (la 5.ª) está en marcha desde el 1 de enero.
+  Día 1 = **Geneza 1-3; Matei 1**, Ioan Filip (entrada `12562`, vídeo
+  `rnoMOvtmKfo`, categoría de WordPress **94**). Empieza, pues, un plan de
+  Antiguo y Nuevo Testamento.
+- **El plan entero no está en ningún sitio**: ni en la web del proyecto y su
+  API, ni en cultulpenticostal.ro, ni en su canal, ni en los buscadores. Su
+  menú «Plan» sigue llevando al PDF de 2025.
+- **No se puede deducir todavía**: al menos cuatro planes conocidos empiezan por
+  Geneza 1-3 y Matei 1 y luego se separan (Heartlight «Old and New Testament»,
+  Blue Letter Bible, Bible with Belle, By the Water): el día 5 unos leen Matei
+  5:1-20 y otros 5:1-26; el 9, alguno pasa a Iov. Enseñar uno sería anunciar
+  lecturas equivocadas. Con 5–9 días publicados sí se distinguen (receta
+  «Identificar el plan»).
+- **Lo que sí publican, cada noche**: el vídeo, a las 23:15 de España todo el
+  año (22:15 UTC en invierno, 21:15 en verano), con la lectura en la **primera
+  línea de la descripción** («Ziua 001 – 1 ianuarie 2027 – Geneza 1-3; Matei
+  1»). Su web lo repite horas después, en el primer párrafo.
+- **Fiabilidad medida** con los 365 vídeos de 2026: 364 lecturas bien y una
+  (día 306, copiaron la línea del 275) descartada en vez de enseñada mal.
 
 ### Fuentes (todas comprobadas)
 
@@ -41,9 +65,9 @@
 | --- | --- |
 | Web oficial (WordPress, una entrada por día) | `https://proiectulimpreuna.ro/` · archivo `/news/` |
 | Entrada de un día | `/<aaaa>/<mm>/<dd>/ziua-NNN-nume-prenume-D-luna-aaaa/` (también `/?p=<id>`, redirige) |
-| **API pública** (CORS abierto, sin clave) | `/wp-json/wp/v2/posts?categories=41&…` · categoría por año: `proiectul-impreuna-2026` = **41** (2025 = 44, 2024 = 43, 2023 = 45) |
+| **API pública** (CORS abierto, sin clave) | `/wp-json/wp/v2/posts?categories=41&…` · categoría por año: `proiectul-impreuna-2027` = **94** (2026 = 41, 2025 = 44, 2024 = 43, 2023 = 45) |
 | Contenido de cada entrada | 1.er `<p>` = lectura · `<iframe …/embed/<id>>` = vídeo · título «Ziua 315 – Adi Ion – 11 Noiembrie 2026» · resumen + «Motive de rugăciune» (no se copian: son texto suyo; se enlaza) |
-| YouTube | Canal `@cultulcrestinpenticostal` = `UCqKwJYXPbht3Oh0riWfT1bg`; lista de subidas `UUqKwJYXPbht3Oh0riWfT1bg`. **Fuente principal del vídeo**: lo suben cada día a las **22:15 UTC** (23:15 en España) con el título «Ziua 316 Paul Răducanu», **horas antes** de que la web del proyecto publique su entrada (el 12/11/2026 a las 09:15 su web aún iba por el 315). Se lee con la YouTube Data API v3 (`playlistItems.list`, 1 unidad de cuota) y la clave de la web (`youtubeApiKey`, restringida por dominio: `elimarganda.com` y `localhost`; desde un script hay que mandar `Referer: https://elimarganda.com/`). Las páginas HTML del canal no se pueden leer (muro de consentimiento) |
+| YouTube | Canal `@cultulcrestinpenticostal` = `UCqKwJYXPbht3Oh0riWfT1bg`; lista de subidas `UUqKwJYXPbht3Oh0riWfT1bg`. **Fuente principal del vídeo y de la lectura** (1.ª línea de la descripción): lo suben cada día a las **23:15 de España** con el título «Ziua 316 Paul Răducanu», **horas antes** de que la web del proyecto publique su entrada (el 12/11/2026 a las 09:15 su web aún iba por el 315). Se lee con la YouTube Data API v3 (`playlistItems.list`, 1 unidad de cuota) y la clave de la web (`youtubeApiKey`, restringida por dominio: `elimarganda.com` y `localhost`; desde un script hay que mandar `Referer: https://elimarganda.com/`). Las páginas HTML del canal no se pueden leer (muro de consentimiento) |
 | Plan en la app Biblia | `https://www.bible.com/reading-plans/43657` · día: `/reading-plans/43657/day/<n>` |
 | Pasajes en bible.com | `https://www.bible.com/bible/<versión>/<USFM>.<abbr>` · **VDC (Cornilescu) = 191**, **RVR1960 = 149** (verificados) · audio: `/audio-bible/<versión>/<USFM>.<abbr>` (las dos versiones tienen audio; comprobado el 12/11/2026) |
 | App Biblia (YouVersion) | Android `com.sirma.mobile.bible.android` (Google Play) · iOS App Store `id282935706`. bible.com cede **todos** sus enlaces a la app (`/.well-known/assetlinks.json` con `handle_all_urls`; `apple-app-site-association` con `paths: ["*"]`) |
@@ -53,13 +77,15 @@
 ## 2 · Arquitectura
 
 ```
-scripts/sync-impreuna.mjs ──(--plan: YouVersion 43657 − días saltados)──▶ core/impreuna/data/<año>.plan.json
-        │                 ──(API WordPress)────────────────────────────▶ core/impreuna/data/<año>.media.json
-        └────────────────────────────────────────────────────────────▶ assets/calendars/impreuna-<año>-{ro,es}.ics
+scripts/sync-impreuna.mjs ──(YouTube + API WordPress: lecturas)────────▶ core/impreuna/data/<año>.plan.json
+        │                 ──(--plan: plan de YouVersion, si lo siguen)─▶ core/impreuna/data/<año>.plan.json
+        │                 ──(YouTube + API WordPress: vídeos)──────────▶ core/impreuna/data/<año>.media.json
+        └──────────────────────────────────────────────────────────────▶ assets/calendars/impreuna-{ro,es}.ics
 core/bible/               motor bíblico de toda la web (Împreună, Citirea Bibliei, portada)
   bible-books.json        66 libros: USFM → nombre RO (Cornilescu) / ES (RVR1960)
   bible-refs.ts           pasajes (USFM), cómo se escriben en cada idioma, bible.com (texto y audio), intent de Android,
-                          y `parseRomanianPassage` («Isaia 43-44» → ISA.43, ISA.44) para los planes escritos a mano
+                          y `parseRomanianPassage` («Isaia 43-44» → ISA.43, ISA.44) para los planes escritos a mano;
+                          `parseWholePassage` = lo mismo, o todo o nada (lo que se publica solo no se enseña a medias)
   bible-verses.json/.ts   versículos por capítulo y palabras por versículo (66 libros, KJV) → «26 de versete · ≈ 3 min»
   bible-app.ts            la app Biblia: paquete de Android, Google Play, App Store
   bible-link.service.ts   abrir un pasaje: app Biblia si está (Android: intent + vuelta), si no el navegador; versión elegida
@@ -67,13 +93,17 @@ shared/bible/             la UI de lectura compartida (kit `_bible.scss`)
   bible-passages          filas «Citește · Ascultă» (+ aviso de app ausente al volver de Android)
   bible-options           versión Cornilescu | RVR 1960 y tienda de la app
 core/impreuna/
-  impreuna-plan.ts        lógica pura del proyecto: día del año, semana, tipo de día, YouVersion, ayuno, WordPress/YouTube
-  impreuna-edition.ts     la edición: 365 días ya interpretados (sólo plan, ~8 kB) → lo usa el resumen del menú
-  impreuna.service.ts     hoy (ClockService), vídeos (instantánea + API en vivo), progreso (localStorage)
+  impreuna-plan.ts        lógica pura del proyecto: día del año, semana, tipo de día, YouVersion, ayuno, y cómo se lee lo
+                          que publican (YouTube, WordPress). La usan la app **y los scripts**
+  impreuna-edition.ts     la edición: los 365 días, con su lectura si se conoce
+  impreuna-plan.store.ts  la edición + las lecturas llegadas en vivo → la usan el menú, Citirea Bibliei, el buscador y la proyección
+  impreuna.service.ts     hoy (ClockService), vídeos y lecturas en vivo, progreso (localStorage)
+  impreuna.testing.ts     para las pruebas: la edición 2026 (entera, no cambia) y una edición día a día
   impreuna.config.ts      enlaces fijos (web, YouTube, YouVersion, calendario) + IMPREUNA_REMINDER (08:00 Madrid)
 core/push/                web push por temas (OneSignal bajo demanda) → § 7
 features/impreuna/        páginas (chunk propio) + paquete de textos impreuna.{ro,es}.json
   day-read/               tarjeta «Citirea zilei» (filas + versión + el día en la app + «Am citit» / «Trimite»)
+  day-pending/            el sitio de «Citirea zilei» cuando la lectura aún no está
   reminder/               tarjeta «Amintire zilnică la 08:00» (interruptor) → § 7
 features/home/impreuna-teaser/  franja de la portada → § 3 «En la portada»
 features/home/bible-week/       la semana del plan de la iglesia en la portada (mismo `core/bible`) → 30-presentation.md
@@ -84,12 +114,27 @@ scripts/impreuna-push.mjs aviso diario (GitHub Action impreuna-push.yml) → § 
   (un día; enlace compartible y destino del calendario) · `/impreuna/plan?luna=N`
   · `/impreuna/tipar?luna=N` (hoja A4, **fuera del shell**, noindex). Todas
   aceptan `?lang=es|ro` (resolver del paquete de textos).
+- **Lecturas — plan o día a día** (01/01/2027). `data/<año>.plan.json` lleva
+  `source` (el plan de YouVersion) o `null`, y `readings`, que puede venir a
+  medias. Con `source: null`:
+  1. Cada despliegue (también el de cada noche, `deploy.yml`) las completa con
+     `npm run impreuna:sync`: YouTube y, si falta, su web.
+  2. **En vivo**, si a hoy le falta: la misma consulta que trae el vídeo trae
+     la lectura. Desde las 23:00 busca además la de **mañana**.
+  3. **Lo que ya está en el fichero manda**: una errata del Cult se corrige a
+     mano en `readings` y ni el script ni el navegador la deshacen. El script
+     avisa de las diferencias y de los días sin lectura (`::warning::` en la
+     Action).
+  Estados del día (`DayView.state`): `ready` · `pending` (futuro, sin publicar)
+  · `loading` · `missing` (ya toca y no ha llegado). `complete()` dice si se
+  conocen todas: los textos de «el plan se completa día a día» se quitan solos.
 - **Vídeos — automático, dos fuentes** (rediseñado el 12/11/2026: antes
   dependía sólo de la web del proyecto, que publica horas después que YouTube
   y el vídeo del día no aparecía por la mañana):
   1. **Instantánea** (`media.json`) generada en cada despliegue por
-     `npm run impreuna:sync`: WordPress (vídeo + entrada) y, para los días que
-     su web aún no tiene, **YouTube** (vídeo + ponente).
+     `npm run impreuna:sync`: **YouTube** (vídeo + ponente) y WordPress
+     (entrada, y el vídeo si faltara). Se consultan por separado: si una no
+     responde (su web bloquea a veces a GitHub), basta la otra.
   2. **En vivo, en el navegador**, sólo si a hoy le falta algo: el **vídeo** →
      YouTube (lista de subidas, `parseYoutubeUpload`: título «Ziua N …» y fecha
      de subida a ±3 días, así no entra otro vídeo del canal ni la «Ziua 1» de
@@ -105,11 +150,16 @@ scripts/impreuna-push.mjs aviso diario (GitHub Action impreuna-push.yml) → § 
   días en que la instantánea no trae el vídeo de hoy. Si su
   web cae, la página sigue con la instantánea y enlaza al canal.
 - **Despliegue**: `deploy.yml` corre `npm run impreuna:sync` antes del build
-  (`continue-on-error`): cada publicación lleva los vídeos al día.
+  (`continue-on-error`): cada publicación lleva los vídeos y las lecturas al día.
 - **Calendario**: `.ics` estático por idioma, un evento de día completo por día
   («Ziua 315 · Iacov 1»; el primer jueves, «… · Post și rugăciune» con la
   explicación en la descripción), enlaces a bible.com y a `/impreuna/ziua/N`, aviso a las
-  07:00, `REFRESH-INTERVAL` semanal. Suscripción `webcal://` (iPhone/Mac/Outlook)
+  07:00. El día sin lectura publicada lleva el nombre del proyecto y el enlace a
+  su página; mientras falten, `REFRESH-INTERVAL` diario (semanal con el plan
+  entero) y el sello del evento cambia al llegar la lectura. El nombre del
+  fichero **ya no lleva el año** (`impreuna-{ro,es}.ics`); se sigue publicando
+  también `impreuna-2026-{ro,es}.ics` con el mismo contenido para quien se
+  suscribió en 2026. Suscripción `webcal://` (iPhone/Mac/Outlook)
   y `calendar.google.com/calendar/render?cid=` (Android/Gmail):
   `CalendarService.webcalUrlFor()` / `googleSubscribeUrl()`.
 - **Progreso**: días marcados en `localStorage` (`elim.impreuna.<año>.read`),
@@ -155,7 +205,7 @@ Herramienta de uso diario: manda «qué toca hoy» sin desplazarse.
 - **Cabecera** banda navy compacta (≈ 200 px en escritorio; 171 px en el móvil,
   donde se omite la entradilla para que el día suba): marca, avance
   del año **«Azi: ziua 315 din 365»** (dice «hoy»: el día abierto puede ser
-  otro) y pestañas **Citirea zilei** · Planul complet · Cum funcționează (la
+  otro) y pestañas **Citirea zilei** · Planul anului · Cum funcționează (la
   pestaña ya no se llama «Azi»: también se ven otros días). El `h1` global es
   navy: aquí se fuerza `--c-on-band`.
 - **El día** (≥ lg): rejilla `1fr + 21–23rem`.
@@ -175,6 +225,11 @@ Herramienta de uso diario: manda «qué toca hoy» sin desplazarse.
   - Primer jueves: **panel de post și rugăciune** (qué es, tema del mes si
     está cargado, cinco motivos oficiales o los del mes, fuente enlazada). La
     víspera, una línea «Mâine este zi de post și rugăciune · Vezi ziua».
+- **Día sin lectura** (`day-pending/`, 01/01/2027), en el mismo sitio y con la
+  misma tarjeta: *pending* dice cuándo sale («vineri, 1 ianuarie, la 23:15») y
+  lleva a la de hoy, sin hueco de vídeo; *loading*, un esqueleto con la forma de
+  las filas; *missing*, «Încearcă din nou» y dónde está (YouTube y su web). En la
+  portada es una línea; en la diapositiva, «se publică în ajun».
 - **Citirea zilei** (`features/impreuna/day-read/`, sobre las piezas
   compartidas `shared/bible/`: `app-bible-passages` = filas y
   `app-bible-options` = versión y tienda; las mismas en la portada y en
@@ -274,7 +329,8 @@ Herramienta de uso diario: manda «qué toca hoy» sin desplazarse.
 - Debajo, franja **«Pe telefonul tău»** de mosaicos `auto-fit minmax(13rem)`
   con el QR a la derecha de su cabecera.
 - **Colores de tipo de día**: navy = Noul Testament, oro profundo = Psalmi și
-  Proverbe (mixin `kind-colors`). Barras con pseudo-elemento o borde, **nunca
+  Proverbe (mixin `kind-colors`); los días de Antiguo y Nuevo Testamento
+  (`mixed`) van en navy, con «Vechiul și Noul Testament». Barras con pseudo-elemento o borde, **nunca
   `box-shadow: inset` sobre esquina redonda** (Chrome pinta filetes fantasma).
 - **Contraste**: el módulo redefine en su `:host` `--c-muted` a
   `color-mix(text 76 %, surface)` (≈ 5,5:1); el global (66 % de opacidad) da
@@ -284,7 +340,11 @@ Herramienta de uso diario: manda «qué toca hoy» sin desplazarse.
   ficha de 3 líneas con el ✓ de 44 px. El primer jueves lleva la etiqueta oro
   «Post» (también en la hoja A4). La lectura de cada fila abre **el día en la
   web** (con «Citește», vídeo y «Am citit»), no bible.com: un enlace de tabla
-  que saca del sitio sorprendía.
+  que saca del sitio sorprendía. En una edición día a día salen los días
+  publicados y el siguiente, no un mes de filas vacías; la hoja A4 sí lleva
+  todos, para completarla a mano.
+- **Cómo se escribe una lectura**: los capítulos seguidos, como tramo («Geneza
+  1–3; Matei 1», «Psalmii 124–125»), en toda la web.
 - **Progreso**: «Marchează tot până azi» es masivo, así que deja 12 s un
   «Am marcat N zile · Anulează» (`markThrough` devuelve el estado anterior,
   `restoreRead` lo repone).
@@ -304,35 +364,42 @@ Herramienta de uso diario: manda «qué toca hoy» sin desplazarse.
 
 **Refrescar vídeos a mano** (no hace falta: la página los trae sola y cada
 deploy refresca la instantánea): `npm run impreuna:sync` → reescribe
-`data/2026.media.json` (WordPress + YouTube) y los `.ics`; avisa por consola de
+`data/<año>.media.json`, las lecturas que falten y los `.ics`; avisa por consola de
 las erratas de su web. `--offline` sólo regenera los `.ics`. La clave de
 YouTube sale de `YOUTUBE_API_KEY` o, si no, de `church.config.ts`.
 
-**Edición terminada** (23/12/2026): desde el 1 de enero y hasta cargar la
-siguiente, `/impreuna` abre el último día con un aviso («Ediția 2026 s-a
-încheiat…»), sin «Azi», y el recordatorio y la franja de la portada desaparecen.
-El plan 2027 se buscó el 23/12/2026 (proiectulimpreuna.ro, cultulpenticostal.ro,
-YouTube y buscador, también para YouVersion) y otra vez el 29/12/2026: **sin
-publicar todavía**. Pueden tardar: la guía de lectura de 2025 en PDF está
-fechada el 27/01/2025.
+**Identificar el plan de 2027** (hacia el 9 de enero): con las lecturas de
+`data/2027.plan.json` (`npm run impreuna:sync` las trae), compararlas con los
+planes de § 1 «Edición 2027» y buscar otros que coincidan. Si uno cuadra todos
+los días, cargarlo:
+- de YouVersion → su id en `EDITIONS[2027]` (`youversionPlan`,
+  `youversionSkipped: []`) y `npm run impreuna:sync -- --plan` (≈ 2 min);
+- de otro sitio (o si publican su PDF) → las lecturas en `readings`, una por día
+  en códigos USFM (`"GEN.4;GEN.5;GEN.6;MAT.2"`).
+Los avisos de «se completa día a día» desaparecen solos cuando están todas.
 
-No sirve suponer que repetirán: 2024 empezó en Matei 1 (sólo Nuevo Testamento),
-2025 en Filipeni 1 con Psalmul 1, y 2026 en Matei 1 con el plan de YouVersion.
-Lo primero que se publica es la entrada y el vídeo del día 1 (el 31/12 a las
-22:15 UTC en YouTube); con cuatro o cinco días de lecturas ya se puede buscar
-qué plan es.
+**Corregir una lectura**: escribirla en su línea de `data/2027.plan.json` (día N
+= línea N de `readings`; `null` en los que falten). Manda sobre lo publicado.
 
-**Edición nueva (p. ej. 2027)**, en diciembre, cuando publiquen el plan:
-1. Averiguar qué plan siguen (artículo de anuncio / primeras entradas de enero).
-   Si es de YouVersion, su id; categoría de WordPress `proiectul-impreuna-2027`.
-2. `scripts/sync-impreuna.mjs` → `EDITIONS[2027] = { youversionPlan, youversionSkipped: [], wpCategory }`.
-3. `npm run impreuna:sync -- --plan --year 2027` (≈ 2 min: 366 páginas).
-4. `core/impreuna/impreuna-edition.ts` y `impreuna.service.ts`: cambiar los
-   imports a `data/2027.*.json`; `impreuna-data.spec.ts`: actualizar los días de
-   referencia. `npm test`.
-5. Si a mitad de año se saltan o repiten un día (como el 82 de 2026): añadirlo
-   a `youversionSkipped`, `--plan` de nuevo y comprobar con la consola del
-   script que no quedan diferencias salvo erratas.
+**Edición terminada**: desde el 1 de enero y hasta cargar la siguiente,
+`/impreuna` abre el último día con un aviso («Ediția 2026 s-a încheiat…»), sin
+«Azi», y el recordatorio y la franja de la portada desaparecen.
+
+**Edición nueva (p. ej. 2028)**, el 31 de diciembre, cuando suban el día 1 (no
+hace falta esperar al plan):
+1. `scripts/sync-impreuna.mjs` → `EDITIONS[2028] = { wpCategory: 'proiectul-impreuna-2028' }`
+   (y `youversionPlan` si se sabe cuál siguen: con `--plan` lo baja entero).
+2. `npm run impreuna:sync` → crea `data/2028.plan.json` y `data/2028.media.json`.
+3. `impreuna-edition.ts` e `impreuna.service.ts`: cambiar los imports a
+   `data/2028.*.json`; en `impreuna.config.ts`, revisar el número de edición; en
+   `impreuna-data.spec.ts`, el día de referencia. `npm test`.
+4. Si siguen un plan de YouVersion y a mitad de año se saltan un día (como el 82
+   de 2026): añadirlo a `youversionSkipped`, `--plan` de nuevo y comprobar en la
+   consola que no quedan diferencias salvo erratas.
+
+No sirve suponer que repetirán plan: 2024 empezó en Matei 1 (sólo Nuevo
+Testamento), 2025 en Filipeni 1 con Psalmul 1, 2026 en Matei 1 con el plan de
+YouVersion y 2027 en Geneza 1-3 con Matei 1.
 
 **Versículos por capítulo** (`bible-verses.json`): `npm run bible:verses`
 lo regenera desde github.com/aruljohn/Bible-kjv y comprueba los totales (66
@@ -347,8 +414,10 @@ rumano, `reasons` (opcional; sin ellos salen los cinco motivos generales) y
 `source` (el enlace del post o vídeo). Aparece solo en el panel del día, en
 «Cum funcționează» y en la diapositiva.
 
-**Si su web cambia de formato**: `parseWpPost` (en el script **y** en
-`impreuna-plan.ts`, misma regla, probados ambos) lee título y `embed/<id>`.
+**Si cambian de formato**: `parseYoutubeUpload` (título y primera línea de la
+descripción) y `parseWpPost` (título, primer párrafo y `embed/<id>`) en
+`impreuna-plan.ts`; los nombres de libros que usen, en `RO_ALIASES` de
+`bible-refs.ts`. Un solo sitio: los scripts cargan ese mismo código.
 
 ## 5 · Implantación en la iglesia (propuesta)
 
@@ -380,12 +449,15 @@ Pasos sugeridos para lanzarlo — **no hechos en código, los decide la iglesia*
   tabulable, clic y teclado (flechas, Inicio/Fin, AvPág, límites).
 - `features/stage/blocks/impreuna-block/impreuna-block.component.spec.ts` —
   semana anunciada (también el domingo), «POST» el primer jueves, QR.
-- `core/impreuna/impreuna-data.spec.ts` — datos generados (365 días, libros
-  válidos, ids de vídeo, días de referencia, 27 libros NT / 150 salmos / 31
-  proverbios) y cableado (rutas, shell, menú, claves i18n).
+- `core/impreuna/impreuna-data.spec.ts` — datos generados (un día
+  por día del año, libros válidos, ids de vídeo, días de referencia, edición a
+  medias) y cableado (rutas, shell, menú, claves i18n).
 - `core/impreuna/impreuna.service.spec.ts` — TestBed: hoy, progreso y
-  persistencia, `localStorage` corrupto, consulta en vivo (sólo si falta el
-  vídeo, una vez, fusión, caída de su web).
+  persistencia, `localStorage` corrupto, consulta en vivo (sólo si falta
+  algo, una vez, fusión, caída de su web) y la edición día a día (la lectura
+  llega, «Încearcă din nou», la de mañana desde las 23:00, lo corregido a mano
+  manda, una lectura que no se entiende no sale a medias). Las pruebas usan la
+  edición 2026 (`provideEdition2026`): la que está en marcha cambia cada día.
 - Citirea zilei: `core/bible/bible-refs.spec.ts` (formatos, bible.com, audio,
   intent; textos en rumano: tramos, varios libros, ţ/ț, versículos sueltos,
   texto compuesto, lo desconocido se descarta y **todas las lecturas del plan
@@ -409,8 +481,8 @@ Pasos sugeridos para lanzarlo — **no hechos en código, los decide la iglesia*
 - Ponentes en NFC: `parseYoutubeUpload` / `parseWpPost` (app y script)
   normalizan el título (YouTube mandaba «a» + breve sueltos: 81 nombres de la
   instantánea estaban así; corregidos) y `impreuna-data.spec.ts` lo vigila.
-- `scripts/sync-impreuna.test.mjs` — script sin red (parser, YouVersion,
-  saltos, formato, `.ics` plegado a 75 octetos y con el ayuno, JSON).
+- `scripts/sync-impreuna.test.mjs` — script sin red (fusión de fuentes,
+  YouVersion, saltos, días sin lectura, `.ics` plegado a 75 octetos y con el ayuno, JSON).
 - Notificaciones (§ 7): `core/push/push.service.spec.ts` (permiso antes del
   SDK, alta y etiqueta, cerrado/denegado, SDK bloqueado al activar y al
   desactivar, `reconcile`, cambio de idioma, almacenamiento corrupto,
@@ -535,8 +607,10 @@ impreuna-push.yml (05:05 · 05:35 · 06:05 · 06:35 UTC) → scripts/impreuna-pu
 
 - Textos en los packs (`impreuna.push.*`); lecturas, fechas, ayunos y App ID,
   del TypeScript de la app (`scripts/lib/load-ts-module.mjs`): una sola fuente.
-- **Vídeo**: YouTube (subido a las 22:15 UTC de la víspera) → web del proyecto
-  → instantánea del repo. Sin vídeo sale igual, con la lectura.
+- **Vídeo y lectura**: YouTube (subido a las 23:15 de la víspera) → web del
+  proyecto → instantánea del repo. La lectura del repo manda; en una edición día
+  a día llega de ahí. Sin vídeo sale con la lectura; sin lectura, «Textul și
+  meditația zilei» con el enlace al día.
 
 ### 7.3 · Privacidad
 
@@ -612,6 +686,9 @@ impreuna-push.yml (05:05 · 05:35 · 06:05 · 06:35 UTC) → scripts/impreuna-pu
   al fallar y sugiere revisarlo.
 
 ### Seguir el plan en la app Biblia (12/11/2026)
+
+> Sólo sale si la edición sigue un plan de YouVersion (`youversionPlan`): en
+> 2027, de momento, no; su sitio lo ocupa «Planul pe 2027».
 
 Una sola tarjeta, en «Cum funcționează» junto a «Ritmul săptămânii» y «Ai
 rămas în urmă?» (`#aplicatia-biblia`): se lee una vez y ya, así que no va en

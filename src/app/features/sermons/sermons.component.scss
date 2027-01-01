@@ -106,7 +106,7 @@
   button {
     min-height: 2.125rem;
     // Se estrecha en móviles de 320 px («Exhortaciones» no cabía).
-    padding: 0 clamp(var(--sp-2), 3.4vw, var(--sp-4));
+    padding: 0 clamp(0.375rem, 4.2vw - 0.5rem, var(--sp-4));
     border: 0;
     border-radius: var(--r-pill);
     background: none;
@@ -201,6 +201,12 @@
   color: var(--c-text);
 }
 
+.sl__program-day {
+  @include from('sm') {
+    @include visually-hidden;
+  }
+}
+
 .sl__program-service {
   font-weight: 500;
   color: var(--c-muted);
@@ -210,14 +216,17 @@
   list-style: none;
   margin: 0;
   padding: 0;
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
+  // En fila flexible y no en rejilla: las exhortaciones se reparten el ancho de
+  // la predicación (en rejilla, con dos quedaba un hueco a la derecha).
+  display: flex;
+  flex-wrap: wrap;
   gap: var(--sp-3);
 }
 
 .sl__card {
   position: relative;
   display: flex;
+  flex: 1 1 min(100%, 20rem);
   min-width: 0;
   border: 1px solid var(--c-hairline);
   border-radius: var(--r-lg);
@@ -241,7 +250,7 @@
 
   // La predicación ocupa la fila entera: miniatura a la izquierda.
   &--main {
-    grid-column: 1 / -1;
+    flex-basis: 100%;
     display: grid;
     grid-template-columns: minmax(14rem, 2fr) minmax(0, 3fr);
 
@@ -323,11 +332,6 @@
 .sl__part {
   font-weight: 700;
   color: var(--c-primary);
-}
-
-.sl__clock {
-  color: var(--c-gold-deep);
-  font-weight: 700;
 }
 
 .sl__card-title {

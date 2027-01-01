@@ -16,6 +16,7 @@ import { posterThumb } from '../../../../core/util/poster-thumb';
 import { FitToBoxDirective } from '../../../../shared/fit-to-box/fit-to-box.directive';
 import { PluralPipe } from '../../../../shared/plural.pipe';
 import { splitCountdown } from '../../../../core/util/countdown';
+import { dateTimeFormat } from '../../../../core/util/date-format';
 
 const HOUR_MS = 3_600_000;
 
@@ -281,7 +282,7 @@ export class UpcomingBlockComponent {
 
   private format(iso: string, lang: string, opts: Intl.DateTimeFormatOptions): string {
     try {
-      return new Intl.DateTimeFormat(lang, opts).format(parseIsoDate(iso));
+      return dateTimeFormat(lang, opts).format(parseIsoDate(iso));
     } catch {
       return iso;
     }

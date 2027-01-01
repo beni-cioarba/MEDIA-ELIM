@@ -119,17 +119,18 @@ export interface WeeklyProgram {
  */
 export interface Rehearsal {
   readonly id: string;
-  /** Quién ensaya, tal como se lee («Cor», «Fanfară»). */
-  readonly group: string;
-  /** Matiz de la fila («săptămână intensivă»). Opcional. */
-  readonly label?: string;
-  /** Departamento al que enlaza la fila. */
-  readonly department?: DepartmentId;
-  /** Días y hora, en el orden de la semana («Luni – Vineri» · «19:00»). */
-  readonly slots: readonly { readonly days: string; readonly time: string }[];
+  /** Quién ensaya: da el nombre de la fila (traducido) y su enlace. */
+  readonly department: DepartmentId;
+  /**
+   * Días y hora, en el orden de la semana. Los días van como número
+   * (0 = domingo) para que cada idioma escriba los suyos; con `to`, un tramo
+   * («Luni – Vineri», «Lunes – Viernes»).
+   */
+  readonly slots: readonly { readonly day: number; readonly to?: number; readonly time: string }[];
   /**
    * Sólo la última semana de cada mes: de lunes al último sábado del mes.
-   * La web calcula las fechas y marca la fila cuando toca.
+   * La web calcula las fechas, marca la fila cuando toca y la rotula como
+   * semana intensiva.
    */
   readonly lastWeekOfMonth?: boolean;
 }

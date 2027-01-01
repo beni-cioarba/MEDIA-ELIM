@@ -73,7 +73,10 @@
           </div>
           <div class="sl__program-body">
             <h2 class="sl__program-title">
-              <span class="sl__program-date">{{ longDate(g.date) }}</span>
+              <!-- La fecha completa ya está en el recuadro de al lado: aquí, sólo
+                   el día (entera en el teléfono, que no lo tiene, y para quien
+                   no ve la pantalla). -->
+              <span class="sl__program-date">{{ d.weekday }}<span class="sl__program-day">, {{ shortDate(g.date) }}</span></span>
               <span class="sl__program-service">{{ 'sermons.service.' + g.service | translate }}</span>
             </h2>
             <ul class="sl__cards">
@@ -82,8 +85,7 @@
                   @if (e.kind === 'predica') {
                     <div class="sl__thumb">
                       <img
-                        [src]="thumb(e)"
-                        (error)="thumbError($event, e)"
+                        [appYoutubeThumb]="e.youtubeId"
                         alt=""
                         width="1280"
                         height="720"
@@ -101,7 +103,6 @@
                       @if (e.part; as part) {
                         <span class="sl__part">{{ 'sermons.part' | translate: { n: part.n } }}</span>
                       }
-                      <span class="sl__clock">{{ clock(e.startS) }}</span>
                       @if (e.kind === 'indemn') {
                         <span>{{ 'sermons.minutes' | translate: { n: minutes(e) } }}</span>
                       }
@@ -115,9 +116,6 @@
                         <span class="sl__speaker"><span class="sl__monogram" aria-hidden="true">{{ initials(e.speaker.name) }}</span>{{ e.speaker.name }}</span>
                       }
                       <span><app-icon name="book-open" />{{ passages(e) }}</span>
-                      @if (e.kind === 'predica') {
-                        <span class="sl__points">{{ 'sermons.points' | translate: { n: e.sections } }}</span>
-                      }
                     </p>
                   </div>
                 </li>

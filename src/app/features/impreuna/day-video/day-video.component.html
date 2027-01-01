@@ -16,9 +16,7 @@
         (click)="playing.set(true)"
         [attr.aria-label]="speaker() ? ('impreuna.video.play' | translate: { name: speaker() }) : ('impreuna.video.play_generic' | translate)"
       >
-        @if (thumb(); as src) {
-          <img class="vid__img" [src]="src" alt="" decoding="async" (load)="onThumbLoad($event)" (error)="nextThumb()" />
-        }
+        <img class="vid__img" [appYoutubeThumb]="id" [thumbSizes]="youtube.thumbSizes" alt="" decoding="async" />
         <!-- Sin rótulo con el nombre: las miniaturas del Cultul ya lo llevan
              impreso abajo a la izquierda (y la página lo repite debajo). -->
         <span class="vid__play" aria-hidden="true"><app-icon name="play" /></span>

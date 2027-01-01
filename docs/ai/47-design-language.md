@@ -213,7 +213,7 @@ sale caro.
     existente** (`Biserica`, `Program`, `Media`), no como entrada nueva.
 
     Para que eso aguante, los paneles de grupo son **rejilla de dos columnas
-    con icono** (`elim-menu--mega`), no listas verticales: con ocho entradas,
+    con icono** (`NavPanelComponent`), no listas verticales: con ocho entradas,
     una columna es un tubo de 400 px; en dos, con su icono, son 300 px y se
     barren de un vistazo. Los iconos ya estaban en `navigation.config.ts` y no
     se usaban.
@@ -1051,6 +1051,29 @@ elemento en 15 escenas).
 - **Páginas largas**: lo reciente desplegado y el resto a un toque (familias,
   Predici, apuntes de los mensajes).
 
+## Auditoría del 30/12/2026: cada cosa en su mejor sitio
+
+Segunda pasada, página a página (320 → 1920 px, rumano y español), con una
+pregunta para cada pieza: **¿es la mejor forma de enseñar esto?** Lo que se
+decidió, para no deshacerlo:
+
+- **Un dato se dice una vez por tarjeta.** Predici: sin el minuto de inicio ni el
+  número de puntos. Evento sin cartel en la portada: el pie lleva sólo la cuenta
+  atrás, porque la hora y quién predica ya están arriba.
+- **Lo que se viene a buscar, antes que las fotos.** Departamentos: quién
+  coordina y cómo participar van antes que las crónicas en el teléfono
+  (`39-departments.md`). Ubicación: dirección, horas y «cómo llegar» antes que
+  el mapa (`30-presentation.md`).
+- **Sin huecos por reparto.** Crónicas a todo el ancho, îndemnuri que llenan la
+  fila, miniatura y texto juntos en el carril de la galería.
+- **En español, los pasajes bíblicos también** (`localizePassage`,
+  `core/bible/bible-refs.ts`). La proyección sigue en rumano.
+- **Una miniatura de YouTube que falta no se ve gris**: YouTube responde 404 con
+  una imagen válida de 120 px y el navegador no lo cuenta como error; lo detecta
+  `appYoutubeThumb`.
+- **Contraste medido en todo el texto**, también en el decorativo: `--c-faint`
+  es para iconos y separadores, nunca para algo que se lee.
+
 
 ## El catálogo (`ui-*`)
 
@@ -1059,7 +1082,7 @@ Definido en `src/styles/_primitives.scss`, visible en `/stil`:
 | Pieza | Para qué |
 | --- | --- |
 | `ui-card` (`--interactive`, `--accent`, `--soft`) | Caja de contenido; pulsable; agrupador suave de sección; superficie con tono y sin filete (Google Store). |
-| `ui-band` + `__inner` (`--gold`) | Franja a sangre que corta la página y sujeta el dato o el mensaje que debe quedarse. **Una por página.** |
+| `ui-band` + `__inner` | Franja a sangre que corta la página y sujeta el dato o el mensaje que debe quedarse. **Una por página.** |
 | `ui-panel` + `__head` / `__title` / `__body` | Contenedor de consola con cabecera fija y cuerpo con scroll propio. |
 | `ui-section-head` + `__title`, `ui-link` | Cabecera de sección con su «ver todo →». |
 | `ui-list`, `ui-row` (`--interactive`, `--wrap`), `__main` / `__meta` / `__actions` | Lista densa estilo bandeja: acciones al apuntar, activo con barra dorada. `--wrap` ajusta el título a dos líneas: obligatorio en columna estrecha. |

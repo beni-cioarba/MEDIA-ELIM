@@ -407,7 +407,10 @@ panel de ajustes, sobre bloques (y, dentro de «Anunțuri», sobre anuncios).
 | `upcoming` | `UpcomingBlockComponent` | `ScheduleService.hasUpcomingEvents()` |
 
 `location` existe como bloque (`LocationBlockComponent`) pero **sólo se muestra
-en la web pública**, no en la proyección.
+en la web pública**, no en la proyección. Responde a quien viene por primera vez
+(30/12/2026): dirección con «copiar», a qué hora hay culto el domingo
+(`ScheduleService.usualTime`, nunca escrita a mano), «Abrir en Google Maps», el
+programa y «tu primera visita», con el mapa al lado.
 
 Los anuncios y la lectura bíblica van **primero**: son lo que la congregación
 necesita leer antes de que empiece el programa. Un bloque de anuncios forzado
@@ -889,7 +892,7 @@ Reglas que se derivan (y que ya cumplen todos los bloques):
 4. **Programa semanal entero**: fila = DÍA | hora (6,6u) | título (`lead`)
    en una subrejilla (la columna del día mide «Duminică»), filas a `1fr`.
 5. **Las imágenes se ven enteras**: las miniaturas de YouTube se piden en 16:9
-   real (`core/youtube-thumb.ts`: `hq720`, respaldo `mqdefault`) y la caja es
+   real (directiva `appYoutubeThumb`: `hq720`, respaldo `mqdefault`) y la caja es
    16:9 gobernada por el **ancho** de su columna (`width: 100%; height: auto`),
    nunca por el alto de la fila; así `object-fit: cover` no recorta nada. El
    `hqdefault` de la API es 4:3 y ya llega recortado de lado.

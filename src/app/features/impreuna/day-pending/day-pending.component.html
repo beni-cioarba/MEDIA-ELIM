@@ -1,0 +1,31 @@
+<section class="pend" role="status">
+  @switch (state()) {
+    @case ('loading') {
+      <span class="u-sr-only">{{ 'impreuna.pending.title_loading' | translate }}</span>
+      <div class="pend__row" aria-hidden="true"><span></span><span></span></div>
+      <div class="pend__row" aria-hidden="true"><span></span><span></span></div>
+    }
+    @case ('pending') {
+      <app-icon class="pend__icon" name="clock" />
+      <p class="pend__text">{{ 'impreuna.pending.text_pending' | translate: { date: publishedOn() } }}</p>
+      <p class="pend__actions">
+        <a class="pend__btn" [routerLink]="todayLink">{{ 'impreuna.pending.today' | translate }}</a>
+      </p>
+    }
+    @default {
+      <app-icon class="pend__icon" name="info" />
+      <p class="pend__text">{{ 'impreuna.pending.text_missing' | translate }}</p>
+      <p class="pend__actions">
+        <button type="button" class="pend__btn" (click)="retry.emit()">{{ 'impreuna.pending.retry' | translate }}</button>
+        <a class="pend__btn" [href]="videoUrl()" target="_blank" rel="noopener">
+          YouTube
+          <app-icon name="external" />
+        </a>
+        <a class="pend__btn" [href]="site" target="_blank" rel="noopener">
+          proiectulimpreuna.ro
+          <app-icon name="external" />
+        </a>
+      </p>
+    }
+  }
+</section>

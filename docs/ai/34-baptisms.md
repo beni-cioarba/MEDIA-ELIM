@@ -22,10 +22,12 @@ Todas las rutas van con **`noindex`**: hay menores (nombre, foto, ciudad). Se co
 - Por botez: `date` (id y URL), `time?`, `cover?` (foto de grupo),
   `driveFolderId?`, `youtubeId?` (directo del servicio), `ministers?` (quién
   predicó, del título del directo) y `candidates`.
-- Por candidato: `id` (= nombre del retrato), `name`, `age?` (el día del
-  botez; **dato interno, no se publica**), `origin?` (**también interno**: no sale en tarjetas, rejilla ni perfil desde el 14/10/2026), `parents?` («Remus și Lavinia») y `story?` (`summary`, `testimony[]`, `verse`) — el
+- Por candidato: `id` (= nombre del retrato), `name`,
+  `parents?` («Remus și Lavinia») y `story?` (`summary`, `testimony[]`, `verse`) — el
   perfil ampliado, opcional, como las biografías de `conducere`. **Nada se
-  rellena**: sin dato, no se pinta.
+  rellena**: sin dato, no se pinta. **Ni edad ni procedencia**: no se publican
+  (14/10/2026) y desde el 30/12/2026 tampoco se guardan aquí, porque viajaban
+  en el JavaScript de la web aunque no se pintaran.
 - `core/services/baptisms.service.ts` deriva todo: ordinal (#01… cronológico),
   estado frente a hoy (`past` / `today` / `upcoming`, con el reloj
   compartido), enlaces, cifras, `newestFirst` (orden de lectura) y retratos.
@@ -103,7 +105,7 @@ El modelo de rembg (~970 MB) se descarga solo la primera vez a `~/.u2net`.
      sin inventar diacríticos en apellidos; ciudades con diacríticos
      (Bistrița, Pitești, Timișoara, Reșița, Zalău, Botoșani);
    - `id` = slug del nombre (`natalia-cuth`);
-   - `age` y `origin` se guardan si vienen, **pero no se publican**;
+   - edad y procedencia **no se escriben**, aunque vengan en la presentación;
    - orden de los candidatos = el de la presentación.
    - si la presentación trae **perfil** (desde 2026-05-31 cada diapositiva
      lleva testimonio, edad y padres), se adapta así: `testimony` = sus

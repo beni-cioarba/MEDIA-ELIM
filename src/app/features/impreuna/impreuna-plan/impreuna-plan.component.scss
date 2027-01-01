@@ -155,13 +155,24 @@
   }
 }
 
-.plan-legend {
+/* El plan se está completando: de dónde salen los días que faltan. */
+.plan-note {
   display: flex;
-  flex-wrap: wrap;
-  gap: var(--sp-1) var(--sp-4);
+  align-items: flex-start;
+  gap: var(--sp-2);
+  margin: 0 0 var(--sp-3);
+  font-size: var(--fs-sm);
+  line-height: 1.5;
+  color: var(--c-muted);
+
+  app-icon {
+    flex: none;
+    margin-top: 0.15em;
+    color: var(--c-primary);
+  }
 }
 
-.plan-legend__item {
+.plan-legend {
   @include imp.kind-colors;
   display: inline-flex;
   align-items: center;
@@ -243,7 +254,13 @@
     background: var(--c-gold-tint);
   }
 
-  &.is-read // Post și rugăciune (primer jueves): etiqueta oro junto a la fecha.
+  &.is-read .c-reading a {
+    color: var(--c-muted);
+    font-weight: 500;
+  }
+}
+
+/* Post și rugăciune (primer jueves): etiqueta oro junto a la fecha. */
 .plan-fast {
   margin-inline-start: 0.35rem;
   padding: 0.1rem 0.45rem;
@@ -254,12 +271,6 @@
   font-size: var(--fs-2xs);
   font-weight: 700;
   text-transform: uppercase;
-}
-
-.c-reading a {
-    color: var(--c-muted);
-    font-weight: 500;
-  }
 }
 
 .plan-day {
@@ -340,7 +351,7 @@
 }
 
 .plan-none {
-  color: var(--c-faint);
+  color: var(--c-muted);
 }
 
 .plan-check {

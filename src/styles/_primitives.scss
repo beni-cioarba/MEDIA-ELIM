@@ -568,12 +568,6 @@
   margin-inline: auto;
 }
 
-/** Banda en el acento cálido, para cierres y llamadas a la acción. */
-.ui-band--gold {
-  background: var(--c-gold);
-  color: var(--c-on-gold);
-}
-
 /** Cifra + rótulo: el bloque de métrica de un panel de control. */
 .ui-stat {
   display: flex;
@@ -919,57 +913,4 @@
 /** Todo cabe: no hay carrusel que recorrer, así que la fila se centra. */
 .ui-carousel.is-fitted {
   --carousel-justify: center;
-}
-
-// ---------------------------------------------------------------------
-// 7 · Anatomía de tarjeta (cabecera, pie e insignia de icono)
-// ---------------------------------------------------------------------
-
-/** Cabecera de una tarjeta: icono, títulos y, a la derecha, su estado. */
-.ui-card__head {
-  display: flex;
-  align-items: flex-start;
-  gap: var(--sp-3);
-}
-
-.ui-card__title {
-  margin: 0;
-  font-family: var(--font-display);
-  font-size: var(--fs-section);
-  font-weight: 700;
-  letter-spacing: var(--ls-section);
-  line-height: 1.25;
-  color: var(--c-primary);
-}
-
-.ui-card__sub {
-  margin: 0.1rem 0 0;
-  max-width: none;
-  font-size: var(--fs-sm);
-  line-height: 1.4;
-  color: var(--c-muted);
-}
-
-/** Pie de la tarjeta: se pega abajo para que una rejilla quede alineada. */
-.ui-card__foot {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--sp-3);
-  margin-top: auto;
-  padding-top: var(--sp-3);
-  border-top: 1px solid var(--c-hairline);
-}
-
-/** Insignia redonda con el icono de la sección. */
-.ui-icon-badge {
-  display: grid;
-  place-items: center;
-  flex: none;
-  width: 2.25rem;
-  height: 2.25rem;
-  border-radius: var(--r-pill);
-  background: var(--c-gold-tint);
-  color: var(--c-gold-deep);
-  font-size: 1.15rem;
 }

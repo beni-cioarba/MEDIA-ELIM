@@ -22,6 +22,7 @@ import { IconComponent } from '../../icon/icon.component';
 import { EmbedEngineComponent } from '../engines/embed-engine.component';
 import { resolveCategory } from '../core/document-category';
 import { ViewerDocument, displayName } from '../core/viewer-document.model';
+import { dateTimeFormat } from '../../../core/util/date-format';
 
 /** Preferencias recordadas entre aperturas (como el visor de CemenWEB). */
 const THUMBS_KEY = 'gallery-viewer:thumbnails';
@@ -112,7 +113,7 @@ export class GalleryViewerComponent {
     const iso = this.item().date;
     if (!iso) return null;
     const locale = this.language.current() === 'es' ? 'es-ES' : 'ro-RO';
-    return new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'long', year: 'numeric' }).format(
+    return dateTimeFormat(locale, { day: 'numeric', month: 'long', year: 'numeric' }).format(
       new Date(`${iso}T12:00:00`),
     );
   });

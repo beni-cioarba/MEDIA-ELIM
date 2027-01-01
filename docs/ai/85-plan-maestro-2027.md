@@ -87,7 +87,7 @@ el templo antes del domingo. Orden propuesto: de arriba abajo.
 | P-60 | «Atrás» con el cajón o el visor abierto sale de la página en vez de cerrarlo | Por comprobar | `CloseWatcher` o entrada de historial, como en Distribuir | M |
 | P-60 | Cambiar de español a rumano enseña un instante claves sin traducir en páginas con paquete propio | Por comprobar | Cargar los paquetes antes de activar el idioma | S |
 | P-60 | Preguntas frecuentes promete responsables en todos los departamentos (tres no los tienen); la portada habla de 8 departamentos y hay 6 con página | Comprobado | Texto o datos: lo decide la iglesia | S |
-| P-21 · P-22 · P-42 a P-45 | Lo que ya estaba: contenido en el HTML de predicaciones y perfiles, datos `Event`, salto visual en `/media/*`, fotos de la portada, vídeos propios, dependencias | — | `84-auditoria-2026-12.md` | — |
+| P-21 · P-22 · P-45 | Lo que ya estaba: contenido en el HTML de predicaciones y perfiles, datos `Event`, vídeos propios, dependencias | — | `84-auditoria-2026-12.md` | — |
 
 Corrección a P-44: `/cauze-de-rugaciune` **sí** tiene su `h2` (sólo para
 lectores de pantalla), así que no hay salto de encabezados.

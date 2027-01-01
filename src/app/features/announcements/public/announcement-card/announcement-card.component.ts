@@ -16,6 +16,7 @@ import type { SlidePage } from '../../../../core/services/presentation-blocks.se
 import { parseIsoDate } from '../../../../core/util/iso-date';
 import { IconComponent } from '../../../../shared/icon/icon.component';
 import { FitToBoxDirective } from '../../../../shared/fit-to-box/fit-to-box.directive';
+import { dateTimeFormat } from '../../../../core/util/date-format';
 
 /**
  * Tarjeta de anuncio — **el único renderizador** de un `Announcement`.
@@ -129,7 +130,7 @@ export class AnnouncementCardComponent {
   private formatMonth(date: Date): string {
     const lang = this.translate.getCurrentLang() ?? this.translate.getFallbackLang() ?? 'ro';
     try {
-      return new Intl.DateTimeFormat(lang, { month: 'short' }).format(date).replace(/\.$/, '');
+      return dateTimeFormat(lang, { month: 'short' }).format(date).replace(/\.$/, '');
     } catch {
       return String(date.getMonth() + 1).padStart(2, '0');
     }

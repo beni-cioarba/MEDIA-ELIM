@@ -1,0 +1,5868 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Biserica Elim Arganda//Proiectul Impreuna 2027//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Proiectul Împreună · Lectura diaria
+X-WR-CALDESC:Lectura diaria de la Biblia del Proiectul Împreună 2027 (Cul
+ tul Creștin Penticostal\, la Iglesia Pentecostal de Rumanía)\, con la me
+ ditación en vídeo del día. Iglesia Elim Arganda.
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:impreuna-2027-1-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Día 1 · Génesis 1–3\; Mateo 1
+DESCRIPTION:Lee: Génesis 1–3\; Mateo 1\nhttps://www.bible.com/bible/149/
+ GEN.1.RVR1960\nhttps://www.bible.com/bible/149/GEN.2.RVR1960\nhttps://www.
+ bible.com/bible/149/GEN.3.RVR1960\nhttps://www.bible.com/bible/149/MAT.1.R
+ VR1960\n\nMeditación en vídeo y motivos de oración: https://elimarganda
+ .com/impreuna/ziua/1?lang=es
+URL:https://elimarganda.com/impreuna/ziua/1?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 1 · Génesis 1–3\; Mateo 1
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-2-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Día 2 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/2?lang=es
+URL:https://elimarganda.com/impreuna/ziua/2?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 2 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-3-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Día 3 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/3?lang=es
+URL:https://elimarganda.com/impreuna/ziua/3?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 3 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-4-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Día 4 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/4?lang=es
+URL:https://elimarganda.com/impreuna/ziua/4?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 4 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-5-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Día 5 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/5?lang=es
+URL:https://elimarganda.com/impreuna/ziua/5?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 5 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-6-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Día 6 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/6?lang=es
+URL:https://elimarganda.com/impreuna/ziua/6?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 6 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-7-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Día 7 · Proiectul Împreună · Ayuno y oración
+DESCRIPTION:Primer jueves del mes: día de ayuno y oración con toda la Igl
+ esia Pentecostal de Rumanía.\n\nLectura y meditación del día: https://e
+ limarganda.com/impreuna/ziua/7?lang=es
+URL:https://elimarganda.com/impreuna/ziua/7?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 7 · Proiectul Împreună · Ayuno y oración
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-8-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Día 8 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/8?lang=es
+URL:https://elimarganda.com/impreuna/ziua/8?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 8 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-9-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Día 9 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/9?lang=es
+URL:https://elimarganda.com/impreuna/ziua/9?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 9 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-10-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Día 10 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/10?lang=es
+URL:https://elimarganda.com/impreuna/ziua/10?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 10 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-11-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Día 11 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/11?lang=es
+URL:https://elimarganda.com/impreuna/ziua/11?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 11 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-12-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Día 12 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/12?lang=es
+URL:https://elimarganda.com/impreuna/ziua/12?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 12 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-13-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Día 13 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/13?lang=es
+URL:https://elimarganda.com/impreuna/ziua/13?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 13 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-14-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Día 14 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/14?lang=es
+URL:https://elimarganda.com/impreuna/ziua/14?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 14 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-15-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Día 15 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/15?lang=es
+URL:https://elimarganda.com/impreuna/ziua/15?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 15 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-16-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Día 16 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/16?lang=es
+URL:https://elimarganda.com/impreuna/ziua/16?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 16 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-17-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Día 17 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/17?lang=es
+URL:https://elimarganda.com/impreuna/ziua/17?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 17 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-18-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Día 18 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/18?lang=es
+URL:https://elimarganda.com/impreuna/ziua/18?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 18 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-19-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Día 19 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/19?lang=es
+URL:https://elimarganda.com/impreuna/ziua/19?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 19 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-20-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Día 20 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/20?lang=es
+URL:https://elimarganda.com/impreuna/ziua/20?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 20 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-21-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Día 21 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/21?lang=es
+URL:https://elimarganda.com/impreuna/ziua/21?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 21 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-22-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Día 22 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/22?lang=es
+URL:https://elimarganda.com/impreuna/ziua/22?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 22 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-23-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Día 23 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/23?lang=es
+URL:https://elimarganda.com/impreuna/ziua/23?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 23 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-24-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Día 24 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/24?lang=es
+URL:https://elimarganda.com/impreuna/ziua/24?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 24 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-25-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Día 25 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/25?lang=es
+URL:https://elimarganda.com/impreuna/ziua/25?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 25 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-26-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Día 26 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/26?lang=es
+URL:https://elimarganda.com/impreuna/ziua/26?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 26 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-27-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Día 27 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/27?lang=es
+URL:https://elimarganda.com/impreuna/ziua/27?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 27 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-28-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Día 28 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/28?lang=es
+URL:https://elimarganda.com/impreuna/ziua/28?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 28 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-29-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Día 29 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/29?lang=es
+URL:https://elimarganda.com/impreuna/ziua/29?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 29 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-30-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Día 30 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/30?lang=es
+URL:https://elimarganda.com/impreuna/ziua/30?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 30 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-31-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Día 31 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/31?lang=es
+URL:https://elimarganda.com/impreuna/ziua/31?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 31 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-32-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Día 32 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/32?lang=es
+URL:https://elimarganda.com/impreuna/ziua/32?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 32 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-33-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Día 33 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/33?lang=es
+URL:https://elimarganda.com/impreuna/ziua/33?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 33 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-34-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Día 34 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/34?lang=es
+URL:https://elimarganda.com/impreuna/ziua/34?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 34 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-35-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Día 35 · Proiectul Împreună · Ayuno y oración
+DESCRIPTION:Primer jueves del mes: día de ayuno y oración con toda la Igl
+ esia Pentecostal de Rumanía.\n\nLectura y meditación del día: https://e
+ limarganda.com/impreuna/ziua/35?lang=es
+URL:https://elimarganda.com/impreuna/ziua/35?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 35 · Proiectul Împreună · Ayuno y oración
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-36-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Día 36 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/36?lang=es
+URL:https://elimarganda.com/impreuna/ziua/36?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 36 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-37-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Día 37 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/37?lang=es
+URL:https://elimarganda.com/impreuna/ziua/37?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 37 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-38-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Día 38 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/38?lang=es
+URL:https://elimarganda.com/impreuna/ziua/38?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 38 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-39-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Día 39 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/39?lang=es
+URL:https://elimarganda.com/impreuna/ziua/39?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 39 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-40-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Día 40 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/40?lang=es
+URL:https://elimarganda.com/impreuna/ziua/40?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 40 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-41-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Día 41 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/41?lang=es
+URL:https://elimarganda.com/impreuna/ziua/41?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 41 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-42-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Día 42 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/42?lang=es
+URL:https://elimarganda.com/impreuna/ziua/42?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 42 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-43-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Día 43 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/43?lang=es
+URL:https://elimarganda.com/impreuna/ziua/43?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 43 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-44-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Día 44 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/44?lang=es
+URL:https://elimarganda.com/impreuna/ziua/44?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 44 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-45-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Día 45 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/45?lang=es
+URL:https://elimarganda.com/impreuna/ziua/45?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 45 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-46-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Día 46 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/46?lang=es
+URL:https://elimarganda.com/impreuna/ziua/46?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 46 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-47-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Día 47 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/47?lang=es
+URL:https://elimarganda.com/impreuna/ziua/47?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 47 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-48-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Día 48 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/48?lang=es
+URL:https://elimarganda.com/impreuna/ziua/48?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 48 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-49-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Día 49 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/49?lang=es
+URL:https://elimarganda.com/impreuna/ziua/49?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 49 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-50-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Día 50 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/50?lang=es
+URL:https://elimarganda.com/impreuna/ziua/50?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 50 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-51-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Día 51 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/51?lang=es
+URL:https://elimarganda.com/impreuna/ziua/51?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 51 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-52-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Día 52 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/52?lang=es
+URL:https://elimarganda.com/impreuna/ziua/52?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 52 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-53-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Día 53 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/53?lang=es
+URL:https://elimarganda.com/impreuna/ziua/53?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 53 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-54-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Día 54 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/54?lang=es
+URL:https://elimarganda.com/impreuna/ziua/54?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 54 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-55-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Día 55 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/55?lang=es
+URL:https://elimarganda.com/impreuna/ziua/55?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 55 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-56-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Día 56 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/56?lang=es
+URL:https://elimarganda.com/impreuna/ziua/56?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 56 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-57-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Día 57 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/57?lang=es
+URL:https://elimarganda.com/impreuna/ziua/57?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 57 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-58-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Día 58 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/58?lang=es
+URL:https://elimarganda.com/impreuna/ziua/58?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 58 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-59-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Día 59 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/59?lang=es
+URL:https://elimarganda.com/impreuna/ziua/59?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 59 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-60-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Día 60 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/60?lang=es
+URL:https://elimarganda.com/impreuna/ziua/60?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 60 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-61-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Día 61 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/61?lang=es
+URL:https://elimarganda.com/impreuna/ziua/61?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 61 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-62-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Día 62 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/62?lang=es
+URL:https://elimarganda.com/impreuna/ziua/62?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 62 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-63-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Día 63 · Proiectul Împreună · Ayuno y oración
+DESCRIPTION:Primer jueves del mes: día de ayuno y oración con toda la Igl
+ esia Pentecostal de Rumanía.\n\nLectura y meditación del día: https://e
+ limarganda.com/impreuna/ziua/63?lang=es
+URL:https://elimarganda.com/impreuna/ziua/63?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 63 · Proiectul Împreună · Ayuno y oración
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-64-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Día 64 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/64?lang=es
+URL:https://elimarganda.com/impreuna/ziua/64?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 64 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-65-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Día 65 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/65?lang=es
+URL:https://elimarganda.com/impreuna/ziua/65?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 65 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-66-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Día 66 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/66?lang=es
+URL:https://elimarganda.com/impreuna/ziua/66?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 66 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-67-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Día 67 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/67?lang=es
+URL:https://elimarganda.com/impreuna/ziua/67?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 67 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-68-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Día 68 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/68?lang=es
+URL:https://elimarganda.com/impreuna/ziua/68?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 68 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-69-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Día 69 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/69?lang=es
+URL:https://elimarganda.com/impreuna/ziua/69?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 69 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-70-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Día 70 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/70?lang=es
+URL:https://elimarganda.com/impreuna/ziua/70?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 70 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-71-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Día 71 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/71?lang=es
+URL:https://elimarganda.com/impreuna/ziua/71?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 71 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-72-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Día 72 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/72?lang=es
+URL:https://elimarganda.com/impreuna/ziua/72?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 72 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-73-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Día 73 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/73?lang=es
+URL:https://elimarganda.com/impreuna/ziua/73?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 73 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-74-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Día 74 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/74?lang=es
+URL:https://elimarganda.com/impreuna/ziua/74?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 74 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-75-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Día 75 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/75?lang=es
+URL:https://elimarganda.com/impreuna/ziua/75?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 75 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-76-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Día 76 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/76?lang=es
+URL:https://elimarganda.com/impreuna/ziua/76?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 76 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-77-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Día 77 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/77?lang=es
+URL:https://elimarganda.com/impreuna/ziua/77?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 77 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-78-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Día 78 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/78?lang=es
+URL:https://elimarganda.com/impreuna/ziua/78?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 78 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-79-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Día 79 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/79?lang=es
+URL:https://elimarganda.com/impreuna/ziua/79?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 79 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-80-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Día 80 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/80?lang=es
+URL:https://elimarganda.com/impreuna/ziua/80?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 80 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-81-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Día 81 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/81?lang=es
+URL:https://elimarganda.com/impreuna/ziua/81?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 81 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-82-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Día 82 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/82?lang=es
+URL:https://elimarganda.com/impreuna/ziua/82?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 82 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-83-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Día 83 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/83?lang=es
+URL:https://elimarganda.com/impreuna/ziua/83?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 83 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-84-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Día 84 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/84?lang=es
+URL:https://elimarganda.com/impreuna/ziua/84?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 84 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-85-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Día 85 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/85?lang=es
+URL:https://elimarganda.com/impreuna/ziua/85?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 85 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-86-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Día 86 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/86?lang=es
+URL:https://elimarganda.com/impreuna/ziua/86?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 86 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-87-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Día 87 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/87?lang=es
+URL:https://elimarganda.com/impreuna/ziua/87?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 87 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-88-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Día 88 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/88?lang=es
+URL:https://elimarganda.com/impreuna/ziua/88?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 88 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-89-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Día 89 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/89?lang=es
+URL:https://elimarganda.com/impreuna/ziua/89?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 89 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-90-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Día 90 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/90?lang=es
+URL:https://elimarganda.com/impreuna/ziua/90?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 90 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-91-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Día 91 · Proiectul Împreună · Ayuno y oración
+DESCRIPTION:Primer jueves del mes: día de ayuno y oración con toda la Igl
+ esia Pentecostal de Rumanía.\n\nLectura y meditación del día: https://e
+ limarganda.com/impreuna/ziua/91?lang=es
+URL:https://elimarganda.com/impreuna/ziua/91?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 91 · Proiectul Împreună · Ayuno y oración
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-92-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Día 92 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/92?lang=es
+URL:https://elimarganda.com/impreuna/ziua/92?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 92 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-93-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Día 93 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/93?lang=es
+URL:https://elimarganda.com/impreuna/ziua/93?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 93 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-94-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Día 94 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/94?lang=es
+URL:https://elimarganda.com/impreuna/ziua/94?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 94 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-95-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Día 95 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/95?lang=es
+URL:https://elimarganda.com/impreuna/ziua/95?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 95 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-96-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Día 96 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/96?lang=es
+URL:https://elimarganda.com/impreuna/ziua/96?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 96 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-97-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Día 97 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/97?lang=es
+URL:https://elimarganda.com/impreuna/ziua/97?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 97 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-98-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Día 98 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/98?lang=es
+URL:https://elimarganda.com/impreuna/ziua/98?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 98 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-99-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Día 99 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/99?lang=es
+URL:https://elimarganda.com/impreuna/ziua/99?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 99 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-100-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Día 100 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/100?lang=es
+URL:https://elimarganda.com/impreuna/ziua/100?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 100 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-101-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Día 101 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/101?lang=es
+URL:https://elimarganda.com/impreuna/ziua/101?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 101 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-102-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Día 102 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/102?lang=es
+URL:https://elimarganda.com/impreuna/ziua/102?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 102 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-103-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Día 103 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/103?lang=es
+URL:https://elimarganda.com/impreuna/ziua/103?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 103 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-104-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Día 104 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/104?lang=es
+URL:https://elimarganda.com/impreuna/ziua/104?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 104 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-105-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Día 105 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/105?lang=es
+URL:https://elimarganda.com/impreuna/ziua/105?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 105 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-106-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Día 106 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/106?lang=es
+URL:https://elimarganda.com/impreuna/ziua/106?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 106 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-107-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Día 107 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/107?lang=es
+URL:https://elimarganda.com/impreuna/ziua/107?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 107 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-108-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Día 108 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/108?lang=es
+URL:https://elimarganda.com/impreuna/ziua/108?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 108 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-109-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Día 109 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/109?lang=es
+URL:https://elimarganda.com/impreuna/ziua/109?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 109 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-110-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Día 110 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/110?lang=es
+URL:https://elimarganda.com/impreuna/ziua/110?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 110 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-111-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Día 111 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/111?lang=es
+URL:https://elimarganda.com/impreuna/ziua/111?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 111 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-112-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Día 112 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/112?lang=es
+URL:https://elimarganda.com/impreuna/ziua/112?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 112 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-113-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:Día 113 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/113?lang=es
+URL:https://elimarganda.com/impreuna/ziua/113?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 113 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-114-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Día 114 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/114?lang=es
+URL:https://elimarganda.com/impreuna/ziua/114?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 114 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-115-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Día 115 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/115?lang=es
+URL:https://elimarganda.com/impreuna/ziua/115?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 115 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-116-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Día 116 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/116?lang=es
+URL:https://elimarganda.com/impreuna/ziua/116?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 116 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-117-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Día 117 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/117?lang=es
+URL:https://elimarganda.com/impreuna/ziua/117?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 117 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-118-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Día 118 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/118?lang=es
+URL:https://elimarganda.com/impreuna/ziua/118?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 118 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-119-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Día 119 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/119?lang=es
+URL:https://elimarganda.com/impreuna/ziua/119?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 119 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-120-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Día 120 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/120?lang=es
+URL:https://elimarganda.com/impreuna/ziua/120?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 120 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-121-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Día 121 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/121?lang=es
+URL:https://elimarganda.com/impreuna/ziua/121?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 121 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-122-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Día 122 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/122?lang=es
+URL:https://elimarganda.com/impreuna/ziua/122?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 122 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-123-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Día 123 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/123?lang=es
+URL:https://elimarganda.com/impreuna/ziua/123?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 123 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-124-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Día 124 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/124?lang=es
+URL:https://elimarganda.com/impreuna/ziua/124?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 124 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-125-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Día 125 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/125?lang=es
+URL:https://elimarganda.com/impreuna/ziua/125?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 125 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-126-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Día 126 · Proiectul Împreună · Ayuno y oración
+DESCRIPTION:Primer jueves del mes: día de ayuno y oración con toda la Igl
+ esia Pentecostal de Rumanía.\n\nLectura y meditación del día: https://e
+ limarganda.com/impreuna/ziua/126?lang=es
+URL:https://elimarganda.com/impreuna/ziua/126?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 126 · Proiectul Împreună · Ayuno y oración
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-127-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Día 127 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/127?lang=es
+URL:https://elimarganda.com/impreuna/ziua/127?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 127 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-128-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Día 128 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/128?lang=es
+URL:https://elimarganda.com/impreuna/ziua/128?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 128 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-129-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Día 129 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/129?lang=es
+URL:https://elimarganda.com/impreuna/ziua/129?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 129 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-130-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Día 130 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/130?lang=es
+URL:https://elimarganda.com/impreuna/ziua/130?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 130 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-131-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Día 131 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/131?lang=es
+URL:https://elimarganda.com/impreuna/ziua/131?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 131 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-132-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Día 132 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/132?lang=es
+URL:https://elimarganda.com/impreuna/ziua/132?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 132 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-133-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Día 133 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/133?lang=es
+URL:https://elimarganda.com/impreuna/ziua/133?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 133 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-134-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Día 134 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/134?lang=es
+URL:https://elimarganda.com/impreuna/ziua/134?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 134 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-135-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Día 135 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/135?lang=es
+URL:https://elimarganda.com/impreuna/ziua/135?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 135 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-136-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Día 136 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/136?lang=es
+URL:https://elimarganda.com/impreuna/ziua/136?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 136 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-137-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Día 137 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/137?lang=es
+URL:https://elimarganda.com/impreuna/ziua/137?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 137 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-138-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Día 138 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/138?lang=es
+URL:https://elimarganda.com/impreuna/ziua/138?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 138 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-139-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Día 139 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/139?lang=es
+URL:https://elimarganda.com/impreuna/ziua/139?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 139 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-140-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Día 140 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/140?lang=es
+URL:https://elimarganda.com/impreuna/ziua/140?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 140 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-141-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Día 141 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/141?lang=es
+URL:https://elimarganda.com/impreuna/ziua/141?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 141 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-142-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Día 142 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/142?lang=es
+URL:https://elimarganda.com/impreuna/ziua/142?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 142 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-143-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Día 143 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/143?lang=es
+URL:https://elimarganda.com/impreuna/ziua/143?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 143 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-144-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Día 144 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/144?lang=es
+URL:https://elimarganda.com/impreuna/ziua/144?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 144 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-145-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Día 145 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/145?lang=es
+URL:https://elimarganda.com/impreuna/ziua/145?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 145 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-146-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Día 146 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/146?lang=es
+URL:https://elimarganda.com/impreuna/ziua/146?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 146 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-147-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Día 147 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/147?lang=es
+URL:https://elimarganda.com/impreuna/ziua/147?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 147 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-148-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Día 148 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/148?lang=es
+URL:https://elimarganda.com/impreuna/ziua/148?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 148 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-149-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Día 149 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/149?lang=es
+URL:https://elimarganda.com/impreuna/ziua/149?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 149 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-150-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Día 150 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/150?lang=es
+URL:https://elimarganda.com/impreuna/ziua/150?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 150 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-151-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Día 151 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/151?lang=es
+URL:https://elimarganda.com/impreuna/ziua/151?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 151 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-152-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Día 152 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/152?lang=es
+URL:https://elimarganda.com/impreuna/ziua/152?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 152 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-153-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Día 153 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/153?lang=es
+URL:https://elimarganda.com/impreuna/ziua/153?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 153 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-154-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:Día 154 · Proiectul Împreună · Ayuno y oración
+DESCRIPTION:Primer jueves del mes: día de ayuno y oración con toda la Igl
+ esia Pentecostal de Rumanía.\n\nLectura y meditación del día: https://e
+ limarganda.com/impreuna/ziua/154?lang=es
+URL:https://elimarganda.com/impreuna/ziua/154?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 154 · Proiectul Împreună · Ayuno y oración
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-155-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Día 155 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/155?lang=es
+URL:https://elimarganda.com/impreuna/ziua/155?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 155 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-156-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Día 156 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/156?lang=es
+URL:https://elimarganda.com/impreuna/ziua/156?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 156 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-157-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Día 157 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/157?lang=es
+URL:https://elimarganda.com/impreuna/ziua/157?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 157 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-158-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Día 158 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/158?lang=es
+URL:https://elimarganda.com/impreuna/ziua/158?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 158 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-159-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Día 159 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/159?lang=es
+URL:https://elimarganda.com/impreuna/ziua/159?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 159 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-160-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Día 160 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/160?lang=es
+URL:https://elimarganda.com/impreuna/ziua/160?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 160 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-161-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Día 161 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/161?lang=es
+URL:https://elimarganda.com/impreuna/ziua/161?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 161 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-162-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Día 162 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/162?lang=es
+URL:https://elimarganda.com/impreuna/ziua/162?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 162 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-163-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Día 163 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/163?lang=es
+URL:https://elimarganda.com/impreuna/ziua/163?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 163 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-164-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Día 164 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/164?lang=es
+URL:https://elimarganda.com/impreuna/ziua/164?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 164 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-165-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Día 165 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/165?lang=es
+URL:https://elimarganda.com/impreuna/ziua/165?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 165 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-166-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Día 166 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/166?lang=es
+URL:https://elimarganda.com/impreuna/ziua/166?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 166 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-167-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Día 167 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/167?lang=es
+URL:https://elimarganda.com/impreuna/ziua/167?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 167 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-168-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Día 168 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/168?lang=es
+URL:https://elimarganda.com/impreuna/ziua/168?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 168 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-169-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Día 169 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/169?lang=es
+URL:https://elimarganda.com/impreuna/ziua/169?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 169 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-170-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Día 170 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/170?lang=es
+URL:https://elimarganda.com/impreuna/ziua/170?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 170 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-171-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Día 171 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/171?lang=es
+URL:https://elimarganda.com/impreuna/ziua/171?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 171 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-172-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Día 172 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/172?lang=es
+URL:https://elimarganda.com/impreuna/ziua/172?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 172 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-173-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Día 173 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/173?lang=es
+URL:https://elimarganda.com/impreuna/ziua/173?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 173 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-174-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:Día 174 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/174?lang=es
+URL:https://elimarganda.com/impreuna/ziua/174?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 174 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-175-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Día 175 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/175?lang=es
+URL:https://elimarganda.com/impreuna/ziua/175?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 175 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-176-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Día 176 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/176?lang=es
+URL:https://elimarganda.com/impreuna/ziua/176?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 176 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-177-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:Día 177 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/177?lang=es
+URL:https://elimarganda.com/impreuna/ziua/177?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 177 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-178-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Día 178 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/178?lang=es
+URL:https://elimarganda.com/impreuna/ziua/178?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 178 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-179-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Día 179 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/179?lang=es
+URL:https://elimarganda.com/impreuna/ziua/179?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 179 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-180-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:Día 180 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/180?lang=es
+URL:https://elimarganda.com/impreuna/ziua/180?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 180 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-181-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Día 181 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/181?lang=es
+URL:https://elimarganda.com/impreuna/ziua/181?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 181 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-182-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Día 182 · Proiectul Împreună · Ayuno y oración
+DESCRIPTION:Primer jueves del mes: día de ayuno y oración con toda la Igl
+ esia Pentecostal de Rumanía.\n\nLectura y meditación del día: https://e
+ limarganda.com/impreuna/ziua/182?lang=es
+URL:https://elimarganda.com/impreuna/ziua/182?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 182 · Proiectul Împreună · Ayuno y oración
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-183-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:Día 183 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/183?lang=es
+URL:https://elimarganda.com/impreuna/ziua/183?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 183 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-184-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Día 184 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/184?lang=es
+URL:https://elimarganda.com/impreuna/ziua/184?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 184 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-185-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Día 185 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/185?lang=es
+URL:https://elimarganda.com/impreuna/ziua/185?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 185 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-186-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Día 186 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/186?lang=es
+URL:https://elimarganda.com/impreuna/ziua/186?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 186 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-187-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:Día 187 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/187?lang=es
+URL:https://elimarganda.com/impreuna/ziua/187?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 187 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-188-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:Día 188 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/188?lang=es
+URL:https://elimarganda.com/impreuna/ziua/188?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 188 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-189-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:Día 189 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/189?lang=es
+URL:https://elimarganda.com/impreuna/ziua/189?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 189 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-190-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:Día 190 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/190?lang=es
+URL:https://elimarganda.com/impreuna/ziua/190?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 190 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-191-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Día 191 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/191?lang=es
+URL:https://elimarganda.com/impreuna/ziua/191?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 191 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-192-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Día 192 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/192?lang=es
+URL:https://elimarganda.com/impreuna/ziua/192?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 192 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-193-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:Día 193 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/193?lang=es
+URL:https://elimarganda.com/impreuna/ziua/193?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 193 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-194-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:Día 194 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/194?lang=es
+URL:https://elimarganda.com/impreuna/ziua/194?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 194 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-195-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Día 195 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/195?lang=es
+URL:https://elimarganda.com/impreuna/ziua/195?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 195 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-196-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Día 196 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/196?lang=es
+URL:https://elimarganda.com/impreuna/ziua/196?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 196 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-197-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:Día 197 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/197?lang=es
+URL:https://elimarganda.com/impreuna/ziua/197?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 197 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-198-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Día 198 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/198?lang=es
+URL:https://elimarganda.com/impreuna/ziua/198?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 198 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-199-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Día 199 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/199?lang=es
+URL:https://elimarganda.com/impreuna/ziua/199?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 199 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-200-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:Día 200 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/200?lang=es
+URL:https://elimarganda.com/impreuna/ziua/200?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 200 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-201-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Día 201 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/201?lang=es
+URL:https://elimarganda.com/impreuna/ziua/201?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 201 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-202-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:Día 202 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/202?lang=es
+URL:https://elimarganda.com/impreuna/ziua/202?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 202 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-203-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Día 203 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/203?lang=es
+URL:https://elimarganda.com/impreuna/ziua/203?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 203 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-204-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:Día 204 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/204?lang=es
+URL:https://elimarganda.com/impreuna/ziua/204?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 204 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-205-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:Día 205 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/205?lang=es
+URL:https://elimarganda.com/impreuna/ziua/205?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 205 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-206-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Día 206 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/206?lang=es
+URL:https://elimarganda.com/impreuna/ziua/206?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 206 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-207-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:Día 207 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/207?lang=es
+URL:https://elimarganda.com/impreuna/ziua/207?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 207 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-208-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:Día 208 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/208?lang=es
+URL:https://elimarganda.com/impreuna/ziua/208?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 208 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-209-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Día 209 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/209?lang=es
+URL:https://elimarganda.com/impreuna/ziua/209?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 209 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-210-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Día 210 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/210?lang=es
+URL:https://elimarganda.com/impreuna/ziua/210?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 210 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-211-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Día 211 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/211?lang=es
+URL:https://elimarganda.com/impreuna/ziua/211?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 211 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-212-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Día 212 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/212?lang=es
+URL:https://elimarganda.com/impreuna/ziua/212?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 212 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-213-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Día 213 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/213?lang=es
+URL:https://elimarganda.com/impreuna/ziua/213?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 213 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-214-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Día 214 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/214?lang=es
+URL:https://elimarganda.com/impreuna/ziua/214?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 214 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-215-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Día 215 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/215?lang=es
+URL:https://elimarganda.com/impreuna/ziua/215?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 215 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-216-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Día 216 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/216?lang=es
+URL:https://elimarganda.com/impreuna/ziua/216?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 216 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-217-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Día 217 · Proiectul Împreună · Ayuno y oración
+DESCRIPTION:Primer jueves del mes: día de ayuno y oración con toda la Igl
+ esia Pentecostal de Rumanía.\n\nLectura y meditación del día: https://e
+ limarganda.com/impreuna/ziua/217?lang=es
+URL:https://elimarganda.com/impreuna/ziua/217?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 217 · Proiectul Împreună · Ayuno y oración
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-218-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Día 218 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/218?lang=es
+URL:https://elimarganda.com/impreuna/ziua/218?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 218 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-219-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Día 219 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/219?lang=es
+URL:https://elimarganda.com/impreuna/ziua/219?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 219 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-220-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Día 220 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/220?lang=es
+URL:https://elimarganda.com/impreuna/ziua/220?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 220 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-221-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:Día 221 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/221?lang=es
+URL:https://elimarganda.com/impreuna/ziua/221?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 221 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-222-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Día 222 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/222?lang=es
+URL:https://elimarganda.com/impreuna/ziua/222?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 222 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-223-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:Día 223 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/223?lang=es
+URL:https://elimarganda.com/impreuna/ziua/223?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 223 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-224-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Día 224 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/224?lang=es
+URL:https://elimarganda.com/impreuna/ziua/224?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 224 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-225-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Día 225 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/225?lang=es
+URL:https://elimarganda.com/impreuna/ziua/225?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 225 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-226-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Día 226 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/226?lang=es
+URL:https://elimarganda.com/impreuna/ziua/226?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 226 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-227-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Día 227 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/227?lang=es
+URL:https://elimarganda.com/impreuna/ziua/227?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 227 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-228-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Día 228 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/228?lang=es
+URL:https://elimarganda.com/impreuna/ziua/228?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 228 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-229-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Día 229 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/229?lang=es
+URL:https://elimarganda.com/impreuna/ziua/229?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 229 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-230-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Día 230 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/230?lang=es
+URL:https://elimarganda.com/impreuna/ziua/230?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 230 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-231-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:Día 231 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/231?lang=es
+URL:https://elimarganda.com/impreuna/ziua/231?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 231 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-232-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:Día 232 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/232?lang=es
+URL:https://elimarganda.com/impreuna/ziua/232?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 232 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-233-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Día 233 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/233?lang=es
+URL:https://elimarganda.com/impreuna/ziua/233?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 233 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-234-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:Día 234 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/234?lang=es
+URL:https://elimarganda.com/impreuna/ziua/234?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 234 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-235-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+SUMMARY:Día 235 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/235?lang=es
+URL:https://elimarganda.com/impreuna/ziua/235?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 235 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-236-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Día 236 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/236?lang=es
+URL:https://elimarganda.com/impreuna/ziua/236?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 236 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-237-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Día 237 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/237?lang=es
+URL:https://elimarganda.com/impreuna/ziua/237?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 237 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-238-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Día 238 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/238?lang=es
+URL:https://elimarganda.com/impreuna/ziua/238?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 238 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-239-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:Día 239 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/239?lang=es
+URL:https://elimarganda.com/impreuna/ziua/239?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 239 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-240-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Día 240 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/240?lang=es
+URL:https://elimarganda.com/impreuna/ziua/240?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 240 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-241-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Día 241 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/241?lang=es
+URL:https://elimarganda.com/impreuna/ziua/241?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 241 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-242-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+SUMMARY:Día 242 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/242?lang=es
+URL:https://elimarganda.com/impreuna/ziua/242?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 242 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-243-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Día 243 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/243?lang=es
+URL:https://elimarganda.com/impreuna/ziua/243?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 243 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-244-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Día 244 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/244?lang=es
+URL:https://elimarganda.com/impreuna/ziua/244?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 244 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-245-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:Día 245 · Proiectul Împreună · Ayuno y oración
+DESCRIPTION:Primer jueves del mes: día de ayuno y oración con toda la Igl
+ esia Pentecostal de Rumanía.\n\nLectura y meditación del día: https://e
+ limarganda.com/impreuna/ziua/245?lang=es
+URL:https://elimarganda.com/impreuna/ziua/245?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 245 · Proiectul Împreună · Ayuno y oración
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-246-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:Día 246 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/246?lang=es
+URL:https://elimarganda.com/impreuna/ziua/246?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 246 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-247-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Día 247 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/247?lang=es
+URL:https://elimarganda.com/impreuna/ziua/247?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 247 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-248-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Día 248 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/248?lang=es
+URL:https://elimarganda.com/impreuna/ziua/248?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 248 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-249-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Día 249 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/249?lang=es
+URL:https://elimarganda.com/impreuna/ziua/249?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 249 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-250-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:Día 250 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/250?lang=es
+URL:https://elimarganda.com/impreuna/ziua/250?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 250 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-251-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Día 251 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/251?lang=es
+URL:https://elimarganda.com/impreuna/ziua/251?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 251 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-252-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:Día 252 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/252?lang=es
+URL:https://elimarganda.com/impreuna/ziua/252?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 252 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-253-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:Día 253 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/253?lang=es
+URL:https://elimarganda.com/impreuna/ziua/253?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 253 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-254-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Día 254 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/254?lang=es
+URL:https://elimarganda.com/impreuna/ziua/254?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 254 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-255-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Día 255 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/255?lang=es
+URL:https://elimarganda.com/impreuna/ziua/255?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 255 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-256-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:Día 256 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/256?lang=es
+URL:https://elimarganda.com/impreuna/ziua/256?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 256 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-257-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:Día 257 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/257?lang=es
+URL:https://elimarganda.com/impreuna/ziua/257?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 257 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-258-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Día 258 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/258?lang=es
+URL:https://elimarganda.com/impreuna/ziua/258?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 258 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-259-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Día 259 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/259?lang=es
+URL:https://elimarganda.com/impreuna/ziua/259?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 259 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-260-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:Día 260 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/260?lang=es
+URL:https://elimarganda.com/impreuna/ziua/260?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 260 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-261-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:Día 261 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/261?lang=es
+URL:https://elimarganda.com/impreuna/ziua/261?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 261 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-262-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Día 262 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/262?lang=es
+URL:https://elimarganda.com/impreuna/ziua/262?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 262 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-263-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:Día 263 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/263?lang=es
+URL:https://elimarganda.com/impreuna/ziua/263?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 263 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-264-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:Día 264 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/264?lang=es
+URL:https://elimarganda.com/impreuna/ziua/264?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 264 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-265-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:Día 265 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/265?lang=es
+URL:https://elimarganda.com/impreuna/ziua/265?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 265 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-266-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:Día 266 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/266?lang=es
+URL:https://elimarganda.com/impreuna/ziua/266?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 266 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-267-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Día 267 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/267?lang=es
+URL:https://elimarganda.com/impreuna/ziua/267?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 267 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-268-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:Día 268 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/268?lang=es
+URL:https://elimarganda.com/impreuna/ziua/268?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 268 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-269-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Día 269 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/269?lang=es
+URL:https://elimarganda.com/impreuna/ziua/269?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 269 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-270-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:Día 270 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/270?lang=es
+URL:https://elimarganda.com/impreuna/ziua/270?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 270 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-271-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:Día 271 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/271?lang=es
+URL:https://elimarganda.com/impreuna/ziua/271?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 271 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-272-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:Día 272 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/272?lang=es
+URL:https://elimarganda.com/impreuna/ziua/272?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 272 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-273-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Día 273 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/273?lang=es
+URL:https://elimarganda.com/impreuna/ziua/273?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 273 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-274-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Día 274 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/274?lang=es
+URL:https://elimarganda.com/impreuna/ziua/274?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 274 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-275-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:Día 275 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/275?lang=es
+URL:https://elimarganda.com/impreuna/ziua/275?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 275 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-276-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Día 276 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/276?lang=es
+URL:https://elimarganda.com/impreuna/ziua/276?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 276 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-277-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:Día 277 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/277?lang=es
+URL:https://elimarganda.com/impreuna/ziua/277?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 277 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-278-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:Día 278 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/278?lang=es
+URL:https://elimarganda.com/impreuna/ziua/278?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 278 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-279-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:Día 279 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/279?lang=es
+URL:https://elimarganda.com/impreuna/ziua/279?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 279 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-280-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:Día 280 · Proiectul Împreună · Ayuno y oración
+DESCRIPTION:Primer jueves del mes: día de ayuno y oración con toda la Igl
+ esia Pentecostal de Rumanía.\n\nLectura y meditación del día: https://e
+ limarganda.com/impreuna/ziua/280?lang=es
+URL:https://elimarganda.com/impreuna/ziua/280?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 280 · Proiectul Împreună · Ayuno y oración
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-281-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:Día 281 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/281?lang=es
+URL:https://elimarganda.com/impreuna/ziua/281?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 281 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-282-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Día 282 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/282?lang=es
+URL:https://elimarganda.com/impreuna/ziua/282?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 282 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-283-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:Día 283 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/283?lang=es
+URL:https://elimarganda.com/impreuna/ziua/283?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 283 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-284-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Día 284 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/284?lang=es
+URL:https://elimarganda.com/impreuna/ziua/284?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 284 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-285-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:Día 285 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/285?lang=es
+URL:https://elimarganda.com/impreuna/ziua/285?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 285 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-286-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+SUMMARY:Día 286 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/286?lang=es
+URL:https://elimarganda.com/impreuna/ziua/286?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 286 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-287-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Día 287 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/287?lang=es
+URL:https://elimarganda.com/impreuna/ziua/287?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 287 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-288-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Día 288 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/288?lang=es
+URL:https://elimarganda.com/impreuna/ziua/288?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 288 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-289-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:Día 289 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/289?lang=es
+URL:https://elimarganda.com/impreuna/ziua/289?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 289 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-290-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:Día 290 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/290?lang=es
+URL:https://elimarganda.com/impreuna/ziua/290?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 290 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-291-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:Día 291 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/291?lang=es
+URL:https://elimarganda.com/impreuna/ziua/291?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 291 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-292-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:Día 292 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/292?lang=es
+URL:https://elimarganda.com/impreuna/ziua/292?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 292 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-293-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Día 293 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/293?lang=es
+URL:https://elimarganda.com/impreuna/ziua/293?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 293 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-294-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:Día 294 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/294?lang=es
+URL:https://elimarganda.com/impreuna/ziua/294?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 294 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-295-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:Día 295 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/295?lang=es
+URL:https://elimarganda.com/impreuna/ziua/295?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 295 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-296-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:Día 296 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/296?lang=es
+URL:https://elimarganda.com/impreuna/ziua/296?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 296 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-297-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:Día 297 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/297?lang=es
+URL:https://elimarganda.com/impreuna/ziua/297?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 297 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-298-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:Día 298 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/298?lang=es
+URL:https://elimarganda.com/impreuna/ziua/298?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 298 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-299-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:Día 299 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/299?lang=es
+URL:https://elimarganda.com/impreuna/ziua/299?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 299 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-300-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Día 300 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/300?lang=es
+URL:https://elimarganda.com/impreuna/ziua/300?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 300 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-301-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Día 301 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/301?lang=es
+URL:https://elimarganda.com/impreuna/ziua/301?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 301 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-302-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Día 302 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/302?lang=es
+URL:https://elimarganda.com/impreuna/ziua/302?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 302 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-303-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Día 303 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/303?lang=es
+URL:https://elimarganda.com/impreuna/ziua/303?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 303 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-304-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Día 304 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/304?lang=es
+URL:https://elimarganda.com/impreuna/ziua/304?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 304 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-305-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Día 305 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/305?lang=es
+URL:https://elimarganda.com/impreuna/ziua/305?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 305 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-306-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Día 306 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/306?lang=es
+URL:https://elimarganda.com/impreuna/ziua/306?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 306 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-307-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:Día 307 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/307?lang=es
+URL:https://elimarganda.com/impreuna/ziua/307?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 307 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-308-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Día 308 · Proiectul Împreună · Ayuno y oración
+DESCRIPTION:Primer jueves del mes: día de ayuno y oración con toda la Igl
+ esia Pentecostal de Rumanía.\n\nLectura y meditación del día: https://e
+ limarganda.com/impreuna/ziua/308?lang=es
+URL:https://elimarganda.com/impreuna/ziua/308?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 308 · Proiectul Împreună · Ayuno y oración
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-309-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:Día 309 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/309?lang=es
+URL:https://elimarganda.com/impreuna/ziua/309?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 309 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-310-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:Día 310 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/310?lang=es
+URL:https://elimarganda.com/impreuna/ziua/310?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 310 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-311-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Día 311 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/311?lang=es
+URL:https://elimarganda.com/impreuna/ziua/311?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 311 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-312-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:Día 312 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/312?lang=es
+URL:https://elimarganda.com/impreuna/ziua/312?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 312 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-313-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:Día 313 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/313?lang=es
+URL:https://elimarganda.com/impreuna/ziua/313?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 313 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-314-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:Día 314 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/314?lang=es
+URL:https://elimarganda.com/impreuna/ziua/314?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 314 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-315-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Día 315 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/315?lang=es
+URL:https://elimarganda.com/impreuna/ziua/315?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 315 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-316-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Día 316 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/316?lang=es
+URL:https://elimarganda.com/impreuna/ziua/316?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 316 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-317-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:Día 317 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/317?lang=es
+URL:https://elimarganda.com/impreuna/ziua/317?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 317 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-318-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Día 318 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/318?lang=es
+URL:https://elimarganda.com/impreuna/ziua/318?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 318 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-319-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Día 319 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/319?lang=es
+URL:https://elimarganda.com/impreuna/ziua/319?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 319 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-320-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:Día 320 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/320?lang=es
+URL:https://elimarganda.com/impreuna/ziua/320?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 320 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-321-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Día 321 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/321?lang=es
+URL:https://elimarganda.com/impreuna/ziua/321?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 321 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-322-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:Día 322 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/322?lang=es
+URL:https://elimarganda.com/impreuna/ziua/322?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 322 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-323-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:Día 323 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/323?lang=es
+URL:https://elimarganda.com/impreuna/ziua/323?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 323 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-324-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:Día 324 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/324?lang=es
+URL:https://elimarganda.com/impreuna/ziua/324?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 324 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-325-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:Día 325 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/325?lang=es
+URL:https://elimarganda.com/impreuna/ziua/325?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 325 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-326-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:Día 326 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/326?lang=es
+URL:https://elimarganda.com/impreuna/ziua/326?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 326 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-327-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:Día 327 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/327?lang=es
+URL:https://elimarganda.com/impreuna/ziua/327?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 327 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-328-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:Día 328 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/328?lang=es
+URL:https://elimarganda.com/impreuna/ziua/328?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 328 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-329-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Día 329 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/329?lang=es
+URL:https://elimarganda.com/impreuna/ziua/329?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 329 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-330-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Día 330 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/330?lang=es
+URL:https://elimarganda.com/impreuna/ziua/330?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 330 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-331-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:Día 331 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/331?lang=es
+URL:https://elimarganda.com/impreuna/ziua/331?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 331 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-332-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:Día 332 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/332?lang=es
+URL:https://elimarganda.com/impreuna/ziua/332?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 332 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-333-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:Día 333 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/333?lang=es
+URL:https://elimarganda.com/impreuna/ziua/333?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 333 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-334-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Día 334 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/334?lang=es
+URL:https://elimarganda.com/impreuna/ziua/334?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 334 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-335-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Día 335 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/335?lang=es
+URL:https://elimarganda.com/impreuna/ziua/335?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 335 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-336-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:Día 336 · Proiectul Împreună · Ayuno y oración
+DESCRIPTION:Primer jueves del mes: día de ayuno y oración con toda la Igl
+ esia Pentecostal de Rumanía.\n\nLectura y meditación del día: https://e
+ limarganda.com/impreuna/ziua/336?lang=es
+URL:https://elimarganda.com/impreuna/ziua/336?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 336 · Proiectul Împreună · Ayuno y oración
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-337-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:Día 337 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/337?lang=es
+URL:https://elimarganda.com/impreuna/ziua/337?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 337 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-338-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:Día 338 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/338?lang=es
+URL:https://elimarganda.com/impreuna/ziua/338?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 338 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-339-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:Día 339 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/339?lang=es
+URL:https://elimarganda.com/impreuna/ziua/339?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 339 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-340-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:Día 340 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/340?lang=es
+URL:https://elimarganda.com/impreuna/ziua/340?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 340 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-341-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Día 341 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/341?lang=es
+URL:https://elimarganda.com/impreuna/ziua/341?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 341 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-342-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Día 342 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/342?lang=es
+URL:https://elimarganda.com/impreuna/ziua/342?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 342 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-343-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:Día 343 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/343?lang=es
+URL:https://elimarganda.com/impreuna/ziua/343?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 343 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-344-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:Día 344 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/344?lang=es
+URL:https://elimarganda.com/impreuna/ziua/344?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 344 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-345-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+SUMMARY:Día 345 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/345?lang=es
+URL:https://elimarganda.com/impreuna/ziua/345?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 345 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-346-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:Día 346 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/346?lang=es
+URL:https://elimarganda.com/impreuna/ziua/346?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 346 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-347-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Día 347 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/347?lang=es
+URL:https://elimarganda.com/impreuna/ziua/347?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 347 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-348-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:Día 348 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/348?lang=es
+URL:https://elimarganda.com/impreuna/ziua/348?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 348 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-349-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Día 349 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/349?lang=es
+URL:https://elimarganda.com/impreuna/ziua/349?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 349 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-350-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Día 350 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/350?lang=es
+URL:https://elimarganda.com/impreuna/ziua/350?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 350 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-351-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Día 351 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/351?lang=es
+URL:https://elimarganda.com/impreuna/ziua/351?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 351 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-352-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Día 352 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/352?lang=es
+URL:https://elimarganda.com/impreuna/ziua/352?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 352 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-353-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:Día 353 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/353?lang=es
+URL:https://elimarganda.com/impreuna/ziua/353?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 353 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-354-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Día 354 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/354?lang=es
+URL:https://elimarganda.com/impreuna/ziua/354?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 354 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-355-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Día 355 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/355?lang=es
+URL:https://elimarganda.com/impreuna/ziua/355?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 355 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-356-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Día 356 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/356?lang=es
+URL:https://elimarganda.com/impreuna/ziua/356?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 356 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-357-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Día 357 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/357?lang=es
+URL:https://elimarganda.com/impreuna/ziua/357?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 357 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-358-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Día 358 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/358?lang=es
+URL:https://elimarganda.com/impreuna/ziua/358?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 358 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-359-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Día 359 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/359?lang=es
+URL:https://elimarganda.com/impreuna/ziua/359?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 359 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-360-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Día 360 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/360?lang=es
+URL:https://elimarganda.com/impreuna/ziua/360?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 360 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-361-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Día 361 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/361?lang=es
+URL:https://elimarganda.com/impreuna/ziua/361?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 361 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-362-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Día 362 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/362?lang=es
+URL:https://elimarganda.com/impreuna/ziua/362?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 362 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-363-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:Día 363 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/363?lang=es
+URL:https://elimarganda.com/impreuna/ziua/363?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 363 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-364-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:Día 364 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/364?lang=es
+URL:https://elimarganda.com/impreuna/ziua/364?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 364 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-365-es@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Día 365 · Proiectul Împreună
+DESCRIPTION:Lectura y meditación del día: https://elimarganda.com/impreun
+ a/ziua/365?lang=es
+URL:https://elimarganda.com/impreuna/ziua/365?lang=es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 365 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

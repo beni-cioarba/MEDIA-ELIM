@@ -192,19 +192,15 @@
           @for (row of rehearsalRows(); track row.r.id) {
             <li class="rehearsals__row" [class.is-active]="row.active">
               <div class="rehearsals__who">
-                @if (row.link) {
-                  <a class="rehearsals__group" [routerLink]="row.link">{{ row.r.group }}</a>
-                } @else {
-                  <span class="rehearsals__group">{{ row.r.group }}</span>
-                }
-                @if (row.r.label) {
-                  <span class="rehearsals__label">{{ row.r.label }}</span>
+                <a class="rehearsals__group" [routerLink]="row.link">{{ 'departments.' + row.r.department + '.name' | translate }}</a>
+                @if (row.r.lastWeekOfMonth) {
+                  <span class="rehearsals__label">{{ 'weekly.rehearsals_intensive' | translate }}</span>
                 }
               </div>
               <div class="rehearsals__slots">
-                @for (slot of row.r.slots; track slot.days) {
+                @for (slot of row.r.slots; track slot.day) {
                   <span class="rehearsals__slot">
-                    <span class="rehearsals__days">{{ slot.days }}</span>
+                    <span class="rehearsals__days">{{ schedule.dayRange(slot.day, slot.to) }}</span>
                     <time class="weekly__time-chip" [attr.datetime]="slot.time">{{ slot.time }}</time>
                   </span>
                 }

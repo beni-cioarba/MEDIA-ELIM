@@ -7,6 +7,12 @@ describe('Proiectul Împreună · tipo de día', () => {
     expect(dayKind(parseReading('PSA.148;PSA.149;PSA.150;PRO.31.10-31'))).toBe('wisdom');
     expect(dayKind(parseReading('GEN.1;PSA.1'))).toBe('ot');
   });
+
+  it('un día con Antiguo y Nuevo Testamento es mixto; sin lectura, ninguno', () => {
+    expect(dayKind(parseReading('GEN.1;GEN.2;GEN.3;MAT.1'))).toBe('mixed');
+    expect(dayKind(parseReading('PSA.1;MAT.1'))).toBe('mixed');
+    expect(dayKind([])).toBeNull();
+  });
 });
 
 describe('Proiectul Împreună · calendario', () => {
@@ -101,8 +107,8 @@ describe('Proiectul Împreună · calendario', () => {
 });
 
 describe('Proiectul Împreună · YouTube', () => {
-  const item = (title: string, publishedAt: string, videoId = 'IQjsyn26RTY') => ({
-    snippet: { title, publishedAt, resourceId: { videoId } },
+  const item = (title: string, publishedAt: string, videoId = 'IQjsyn26RTY', description = '') => ({
+    snippet: { title, publishedAt, description, resourceId: { videoId } },
   });
 
   it('lee «Ziua 316 Paul Răducanu» subido a las 22:15 UTC de la víspera', () => {
@@ -111,6 +117,7 @@ describe('Proiectul Împreună · YouTube', () => {
       video: 'IQjsyn26RTY',
       speaker: 'Paul Răducanu',
       postId: null,
+      reading: null,
     });
     expect(parseYoutubeUpload(item('Ziua 001 Nelu Filip', '2025-12-31T22:15:00Z'), 2026)?.day).toBe(1);
   });
@@ -118,6 +125,26 @@ describe('Proiectul Împreună · YouTube', () => {
   it('el ponente sale con los diacríticos compuestos (NFC), aunque YouTube los mande sueltos', () => {
     const speaker = parseYoutubeUpload(item('Ziua 316 Paul Răducanu', '2026-11-11T22:15:02Z'), 2026)?.speaker;
     expect(speaker).toBe('Paul Răducanu');
+  });
+
+  it('la lectura sale de la primera línea de la descripción, la escriban como la escriban', () => {
+    const reading = (description: string, day = 1) =>
+      parseYoutubeUpload(item(`Ziua ${day} Ioan Filip`, new Date(Date.UTC(2027, 0, day - 1, 22, 15)).toISOString(), undefined, description), 2027)
+        ?.reading;
+    expect(reading('Ziua 001 – 1 ianuarie 2027 – Geneza 1-3; Matei 1\n\nMotive de rugăciune: …')).toBe('Geneza 1-3; Matei 1');
+    expect(reading('1 ianuarie 2027 Geneza 1-3; Matei 1')).toBe('Geneza 1-3; Matei 1');
+    expect(reading('1 ianuarie – Geneza 1-3; Matei 1')).toBe('Geneza 1-3; Matei 1');
+    expect(reading('\n1 Samuel 3-4; Luca 8', 95)).toBe('1 Samuel 3-4; Luca 8'); // el 1 es del libro, no del mes
+    expect(reading('')).toBeNull();
+  });
+
+  it('si han copiado la línea de otro día, sin lectura: mejor ninguna que una equivocada', () => {
+    const copied = item('Ziua 306 Ana Pop', '2026-11-01T22:15:02Z', undefined, 'Ziua 275 – 2 octombrie 2026 – Galateni 5');
+    expect(parseYoutubeUpload(copied, 2026)).toMatchObject({ day: 306, reading: null });
+  });
+
+  it('el tema entre paréntesis no es parte del nombre', () => {
+    expect(parseYoutubeUpload(item('Ziua 1 Ioan Filip (Împreună cu Dumnezeu)', '2026-12-31T22:15:00Z'), 2027)?.speaker).toBe('Ioan Filip');
   });
 
   it('descarta lo que no es del proyecto o no casa con la fecha de subida', () => {
@@ -136,7 +163,7 @@ describe('Proiectul Împreună · web del proyecto', () => {
   };
 
   it('saca día, ponente, vídeo e id de una entrada diaria', () => {
-    expect(parseWpPost(post)).toEqual({ day: 315, speaker: 'Adi Ion', video: '91WVKzPoQ-4', postId: 12449 });
+    expect(parseWpPost(post)).toEqual({ day: 315, speaker: 'Adi Ion', video: '91WVKzPoQ-4', postId: 12449, reading: 'Iacov 1' });
   });
 
   it('acepta diacríticos y ceros a la izquierda; ignora lo que no es un día', () => {

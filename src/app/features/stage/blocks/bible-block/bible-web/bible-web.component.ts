@@ -13,21 +13,21 @@ import {
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { TranslatePipe } from '@ngx-translate/core';
 import { BibleProgressService } from '../../../../../core/bible/bible-progress.service';
-import { formatReading, parseRomanianPassage } from '../../../../../core/bible/bible-refs';
-import { passageVerses, readingMinutes } from '../../../../../core/bible/bible-verses';
+import { formatReading, localizePassage, parseRomanianPassage } from '../../../../../core/bible/bible-refs';
+import { readingMinutes } from '../../../../../core/bible/bible-verses';
 import { BIBLE_PUSH_TOPIC, churchReadingOn } from '../../../../../core/bible/church-plan';
-import { editionToday, planDay } from '../../../../../core/impreuna/impreuna-edition';
+import { ImpreunaPlanStore } from '../../../../../core/impreuna/impreuna-plan.store';
 import { APP_PATHS, blockPath } from '../../../../../core/navigation/app-paths';
 import { BibleReadingService } from '../../../../../core/services/bible-reading.service';
 import { ClockService } from '../../../../../core/services/clock.service';
 import { LanguageService } from '../../../../../core/services/language.service';
 import { addDays, parseIsoDate, startOfDay, toIsoDate } from '../../../../../core/util/iso-date';
-import { pluralKey } from '../../../../../core/util/plural';
 import { BibleOptionsComponent } from '../../../../../shared/bible/bible-options.component';
 import { BiblePassagesComponent } from '../../../../../shared/bible/bible-passages.component';
 import { IconComponent } from '../../../../../shared/icon/icon.component';
 import { PushReminderComponent } from '../../../../../shared/push-reminder/push-reminder.component';
 import { PluralPipe } from '../../../../../shared/plural.pipe';
+import { dateTimeFormat } from '../../../../../core/util/date-format';
 
 const LOCALES = { ro: 'ro-RO', es: 'es-ES' } as const;
 
@@ -76,6 +76,7 @@ export class BibleWebComponent implements OnInit {
   protected readonly progress = inject(BibleProgressService);
   private readonly clock = inject(ClockService);
   private readonly language = inject(LanguageService);
+  private readonly impreuna = inject(ImpreunaPlanStore);
   private readonly route = inject(ActivatedRoute);
   private readonly host = inject<ElementRef<HTMLElement>>(ElementRef);
   private readonly injector = inject(Injector);
@@ -84,10 +85,12 @@ export class BibleWebComponent implements OnInit {
   protected readonly returnPath = blockPath('bible').slice(1);
   protected readonly impreunaPath = ['/', APP_PATHS.impreuna];
   protected readonly pushTopic = BIBLE_PUSH_TOPIC;
-  protected readonly readingFor = (date: string): string | null => churchReadingOn(date)?.passage ?? null;
+  protected readonly readingFor = (date: string): string | null => {
+    const passage = churchReadingOn(date)?.passage;
+    return passage ? localizePassage(passage, this.language.current()) : null;
+  };
 
   private readonly locale = computed(() => LOCALES[this.language.current()]);
-  private readonly plural = computed(() => new Intl.PluralRules(this.language.current()));
   private readonly todayIso = computed(() => toIsoDate(startOfDay(new Date(this.clock.now()))));
   private readonly planSet = computed(() => new Set(this.bible.planDates()));
 
@@ -128,7 +131,7 @@ export class BibleWebComponent implements OnInit {
     const label = this.bible.formatDayLabel(date);
     return {
       day,
-      refs: parseRomanianPassage([day.passage, day.newTestament].filter(Boolean).join(', ')),
+      refs: parseRomanianPassage(day.source),
       when,
       label: label.charAt(0).toLocaleUpperCase(this.locale()) + label.slice(1),
       isRead: this.progress.read().has(date),
@@ -139,24 +142,21 @@ export class BibleWebComponent implements OnInit {
   protected readonly days = computed(() => {
     const read = this.progress.read();
     return (this.week()?.days ?? []).map((day) => {
-      const refs = parseRomanianPassage([day.passage, day.newTestament].filter(Boolean).join(', '));
+      const refs = parseRomanianPassage(day.source);
       return {
         ...day,
         isRead: read.has(day.date),
         isSelected: day.date === this.selectedDate(),
         minutes: refs.reduce((sum, ref) => sum + readingMinutes([ref]), 0),
-        verses: refs.reduce((sum, ref) => sum + passageVerses(ref), 0),
       };
     });
   });
 
-  protected readonly weekDone = computed(() => this.days().filter((day) => day.isRead).length);
-
   /** Lo que se lee hoy en Proiectul Împreună (el otro plan de la web), mientras dure su edición. */
   protected readonly impreunaToday = computed(() => {
-    const today = editionToday(new Date(this.clock.now()));
-    const day = planDay(today.day);
-    return today.status === 'running' && day ? formatReading(day.refs, this.language.current()) : null;
+    const today = this.impreuna.today();
+    const day = this.impreuna.day(today.day);
+    return today.status === 'running' && day?.refs.length ? formatReading(day.refs, this.language.current()) : null;
   });
 
   // ── Calendario ──────────────────────────────────────────────────────────
@@ -181,15 +181,15 @@ export class BibleWebComponent implements OnInit {
 
   protected readonly monthLabel = computed(() => {
     const key = this.viewMonth();
-    const text = new Intl.DateTimeFormat(this.locale(), { month: 'long', year: 'numeric' }).format(
+    const text = dateTimeFormat(this.locale(), { month: 'long', year: 'numeric' }).format(
       new Date(Math.floor(key / 12), key % 12, 1, 12),
     );
     return text.charAt(0).toLocaleUpperCase(this.locale()) + text.slice(1);
   });
 
   protected readonly weekdays = computed(() => {
-    const short = new Intl.DateTimeFormat(this.locale(), { weekday: 'short' });
-    const long = new Intl.DateTimeFormat(this.locale(), { weekday: 'long' });
+    const short = dateTimeFormat(this.locale(), { weekday: 'short' });
+    const long = dateTimeFormat(this.locale(), { weekday: 'long' });
     // 9/11/2026 es lunes: siete días seguidos dan la semana en orden.
     return Array.from({ length: 7 }, (_, i) => {
       const date = new Date(2026, 10, 9 + i, 12);
@@ -205,7 +205,7 @@ export class BibleWebComponent implements OnInit {
     const read = this.progress.read();
     const today = this.todayIso();
     const selected = this.selectedDate();
-    const labelFormat = new Intl.DateTimeFormat(this.locale(), { weekday: 'long', day: 'numeric', month: 'long' });
+    const labelFormat = dateTimeFormat(this.locale(), { weekday: 'long', day: 'numeric', month: 'long' });
     const offset = (new Date(year, month, 1).getDay() + 6) % 7;
     const length = new Date(year, month + 1, 0).getDate();
     const cells: (CalendarCell | null)[] = Array.from({ length: offset }, () => null);
@@ -293,11 +293,6 @@ export class BibleWebComponent implements OnInit {
       () => this.host.nativeElement.querySelector<HTMLButtonElement>(`[data-date="${target}"]`)?.focus(),
       { injector: this.injector },
     );
-  }
-
-  /** «52 de versete» / «5 versete» / «1 verset» (y en español). */
-  protected versesKey(count: number): string {
-    return `bible_app.verses_${pluralKey(this.plural(), count)}`;
   }
 
   /** «1 necitită» / «5 necitite» (sin sustantivo: en rumano no lleva «de»). */

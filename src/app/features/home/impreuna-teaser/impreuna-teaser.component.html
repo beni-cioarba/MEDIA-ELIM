@@ -20,12 +20,18 @@
       <div class="impt__today">
         <p class="impt__kicker">{{ 'home.impreuna.today' | translate: { date: t.date } }}</p>
         <div class="impt__read">
-          <app-bible-passages
-            [refs]="t.view.refs"
-            [returnPath]="t.returnPath"
-            [kind]="t.view.kind"
-            [heading]="t.view.refs.length > 1 ? ('home.impreuna.multi' | translate: { count: t.view.refs.length }) : null"
-          />
+          @if (t.view.kind; as kind) {
+            <app-bible-passages
+              [refs]="t.view.refs"
+              [returnPath]="t.returnPath"
+              [kind]="kind"
+              [heading]="t.view.refs.length > 1 ? ('home.impreuna.multi' | translate: { count: t.view.refs.length }) : null"
+            />
+          } @else {
+            <p class="impt__pending" role="status">
+              {{ (t.view.state === 'loading' ? 'home.impreuna.reading_loading' : 'home.impreuna.reading_missing') | translate }}
+            </p>
+          }
         </div>
         <!-- Lo siguiente y lo suyo, en una línea: mañana y su racha (si la lleva). -->
         <p class="impt__more">
@@ -52,9 +58,9 @@
 
       <!-- La meditación: al módulo, donde se reproduce (sin cookies hasta pulsar). -->
       <a class="impt__video" [routerLink]="path" fragment="video">
-        @if (t.thumb) {
+        @if (t.video; as video) {
           <span class="impt__thumb">
-            <img [src]="t.thumb" alt="" width="320" height="180" loading="lazy" decoding="async" />
+            <img [appYoutubeThumb]="video" [thumbSizes]="thumbSizes" alt="" width="320" height="180" loading="lazy" decoding="async" />
             <span class="impt__play" aria-hidden="true"><app-icon name="play" /></span>
           </span>
         }

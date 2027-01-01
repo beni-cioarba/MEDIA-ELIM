@@ -17,12 +17,14 @@ import { TranslatePipe } from '@ngx-translate/core';
 import { BIBLE_BOOK_ORDER, bookName, isNewTestament, parseRef, refLabel } from '../../core/bible/bible-refs';
 import { APP_PATHS } from '../../core/navigation/app-paths';
 import { LanguageService } from '../../core/services/language.service';
-import { SermonEntry, SermonKind, durationMinutes, formatClock, speakerInitials } from '../../core/sermons/sermon.model';
+import { SermonEntry, SermonKind, durationMinutes } from '../../core/sermons/sermon.model';
 import { SERMON_ENTRIES } from '../../core/sermons/sermons.index';
 import { FilterOption, FilterSelectComponent } from '../../shared/filter-select/filter-select.component';
 import { IconComponent } from '../../shared/icon/icon.component';
-import { dateParts, formatSermonDate } from './sermons.format';
+import { dateParts, shortSermonDate } from './sermons.format';
 import { PluralPipe } from '../../shared/plural.pipe';
+import { YoutubeThumbDirective } from '../../shared/youtube-thumb/youtube-thumb.directive';
+import { personInitials } from '../../core/util/initials';
 
 /** Mensajes del mismo programa (un culto), en el orden del índice. */
 interface ProgramGroup {
@@ -58,15 +60,14 @@ const fold = (text: string): string =>
 @Component({
   selector: 'app-sermons',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [TranslatePipe, PluralPipe, RouterLink, IconComponent, FilterSelectComponent],
+  imports: [YoutubeThumbDirective, TranslatePipe, PluralPipe, RouterLink, IconComponent, FilterSelectComponent],
   templateUrl: './sermons.component.html',
   styleUrl: './sermons.component.scss',
 })
 export class SermonsComponent {
   protected readonly lang = inject(LanguageService).current;
   protected readonly base = `/${APP_PATHS.sermons}`;
-  protected readonly clock = formatClock;
-  protected readonly initials = speakerInitials;
+  protected readonly initials = personInitials;
 
   protected readonly query = signal('');
   protected readonly kind = signal<SermonKind | null>(null);
@@ -129,7 +130,6 @@ export class SermonsComponent {
     return params.toString();
   });
 
-  protected readonly total = SERMON_ENTRIES.length;
   protected readonly kinds = (['predica', 'indemn'] as const).filter((k) => SERMON_ENTRIES.some((e) => e.kind === k));
   private readonly translate = inject(TranslateService);
 
@@ -224,8 +224,8 @@ export class SermonsComponent {
     return dateParts(iso, this.lang());
   }
 
-  protected longDate(iso: string): string {
-    return formatSermonDate(iso, this.lang());
+  protected shortDate(iso: string): string {
+    return shortSermonDate(iso, this.lang());
   }
 
   protected passages(e: SermonEntry): string {
@@ -234,16 +234,6 @@ export class SermonsComponent {
 
   protected minutes(e: SermonEntry): number {
     return durationMinutes(e.startS, e.endS);
-  }
-
-  protected thumb(e: SermonEntry, fallback = false): string {
-    return `https://i.ytimg.com/vi/${e.youtubeId}/${fallback ? 'mqdefault' : 'hq720'}.jpg`;
-  }
-
-  protected thumbError(event: Event, e: SermonEntry): void {
-    const img = event.target as HTMLImageElement;
-    const fallback = this.thumb(e, true);
-    if (img.src !== fallback) img.src = fallback;
   }
 
   protected value(event: Event): string {

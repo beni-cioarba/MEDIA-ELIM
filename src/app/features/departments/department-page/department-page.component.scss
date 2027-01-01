@@ -143,6 +143,15 @@
   }
 }
 
+// Las crónicas van debajo de las dos columnas, de lado a lado.
+.dept__stories {
+  min-width: 0;
+
+  @include from('lg') {
+    grid-column: 1 / -1;
+  }
+}
+
 .dept__main {
   display: grid;
   gap: var(--sp-8);

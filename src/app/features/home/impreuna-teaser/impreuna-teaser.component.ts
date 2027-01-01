@@ -1,7 +1,6 @@
 import { ChangeDetectionStrategy, Component, computed, effect, inject, untracked } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { TranslatePipe } from '@ngx-translate/core';
-import { IMPREUNA_YOUTUBE } from '../../../core/impreuna/impreuna.config';
 import { isFastingDay, localDateOfDay } from '../../../core/impreuna/impreuna-plan';
 import { ImpreunaService } from '../../../core/impreuna/impreuna.service';
 import { APP_PATHS } from '../../../core/navigation/app-paths';
@@ -10,6 +9,9 @@ import { LanguageService } from '../../../core/services/language.service';
 import { BiblePassagesComponent } from '../../../shared/bible/bible-passages.component';
 import { IconComponent } from '../../../shared/icon/icon.component';
 import { pluralRules, withPlural } from '../../../core/util/plural';
+import { dateTimeFormat } from '../../../core/util/date-format';
+import type { YoutubeThumbSize } from '../../../core/youtube-thumb';
+import { YoutubeThumbDirective } from '../../../shared/youtube-thumb/youtube-thumb.directive';
 
 /**
  * **Proiectul Împreună en la portada** — una franja que presenta el proyecto
@@ -28,7 +30,7 @@ import { pluralRules, withPlural } from '../../../core/util/plural';
 @Component({
   selector: 'app-impreuna-teaser',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [RouterLink, TranslatePipe, IconComponent, BiblePassagesComponent],
+  imports: [YoutubeThumbDirective, RouterLink, TranslatePipe, IconComponent, BiblePassagesComponent],
   templateUrl: './impreuna-teaser.component.html',
   styleUrl: './impreuna-teaser.component.scss',
 })
@@ -38,6 +40,8 @@ export class ImpreunaTeaserComponent {
   private readonly clock = inject(ClockService);
 
   protected readonly path = ['/', APP_PATHS.impreuna];
+  /** La pequeña (320 × 180) existe siempre y basta para esta franja. */
+  protected readonly thumbSizes: readonly YoutubeThumbSize[] = ['mqdefault'];
   protected readonly year = this.impreuna.edition.year;
   protected readonly total = this.impreuna.edition.total;
 
@@ -48,10 +52,9 @@ export class ImpreunaTeaserComponent {
     const view = this.impreuna.view(day);
     if (!view) return null;
     const locale = this.language.current() === 'ro' ? 'ro-RO' : 'es-ES';
-    const video = view.media?.video ?? null;
     return {
       view,
-      date: new Intl.DateTimeFormat(locale, { weekday: 'long', day: 'numeric', month: 'long' }).format(
+      date: dateTimeFormat(locale, { weekday: 'long', day: 'numeric', month: 'long' }).format(
         localDateOfDay(this.year, day),
       ),
       percent: Math.floor((day / this.total) * 100),
@@ -60,10 +63,9 @@ export class ImpreunaTeaserComponent {
         : day < this.total && isFastingDay(this.year, day + 1)
           ? 'tomorrow'
           : null,
-      // `mqdefault` (320 × 180) existe siempre y basta para la miniatura.
-      thumb: video ? IMPREUNA_YOUTUBE.thumbs(video)[1] : null,
+      video: view.media?.video ?? null,
       returnPath: `${APP_PATHS.impreuna}/${APP_PATHS.impreunaDay}/${day}`,
-      tomorrow: day < this.total ? { day: day + 1, reading: this.impreuna.view(day + 1)?.reading ?? '' } : null,
+      tomorrow: this.impreuna.view(day + 1)?.reading ? { day: day + 1, reading: this.impreuna.view(day + 1)!.reading } : null,
     };
   });
 

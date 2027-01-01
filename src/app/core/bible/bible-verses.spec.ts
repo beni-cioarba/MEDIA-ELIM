@@ -1,6 +1,7 @@
 import data from './bible-verses.json';
 import { passageVerses, readingMinutes } from './bible-verses';
-import { PLAN_DAYS } from '../impreuna/impreuna-edition';
+import { EDITION_2026 } from '../impreuna/impreuna.testing';
+import { IMPREUNA_EDITION } from '../impreuna/impreuna-edition';
 import { parseReading, parseRef } from './bible-refs';
 
 const books = (data as unknown as { books: Record<string, { wpv: number; verses: number[] }> }).books;
@@ -30,8 +31,9 @@ describe('Proiectul Împreună · versículos y minutos de lectura', () => {
     expect(readingMinutes([])).toBe(0);
   });
 
-  it('todos los pasajes de la edición tienen versículos', () => {
-    const empty = PLAN_DAYS.flatMap((d) => d.refs).filter((ref) => passageVerses(ref) === 0);
+  it('todos los pasajes de las ediciones tienen versículos', () => {
+    const days = [...EDITION_2026.days, ...IMPREUNA_EDITION.days];
+    const empty = days.flatMap((d) => d.refs).filter((ref) => passageVerses(ref) === 0);
     expect(empty).toEqual([]);
   });
 });

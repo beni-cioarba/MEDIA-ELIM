@@ -10,6 +10,8 @@ import { LanguageService } from '../../core/services/language.service';
 import { IconName } from '../../core/ui/icon-name';
 import { IconComponent } from '../icon/icon.component';
 import { InstallLauncher } from '../install-app/install-launcher.service';
+import { whenIdle } from '../../core/util/idle';
+import { dateTimeFormat } from '../../core/util/date-format';
 
 /** Lo que puede enseñar la tarjeta: el interruptor o por qué no lo hay. */
 export type ReminderState = 'on' | 'off' | 'blocked' | 'ios-install' | 'open-browser' | 'unsupported';
@@ -111,7 +113,7 @@ export class PushReminderComponent {
     const { date, at } = nextDaily(now, DAILY_PUSH.hour, DAILY_PUSH.timeZone);
     const locale = this.language.current() === 'ro' ? 'ro-RO' : 'es-ES';
     const clock = (timeZone?: string): string =>
-      new Intl.DateTimeFormat(locale, { hour: '2-digit', minute: '2-digit', timeZone }).format(at);
+      dateTimeFormat(locale, { hour: '2-digit', minute: '2-digit', timeZone }).format(at);
     const diff = localDayDiff(now, at);
     return {
       time: clock(),
@@ -126,8 +128,7 @@ export class PushReminderComponent {
     // Quien la tiene activa: comprobar en segundo plano que sigue viva.
     afterNextRender(() => {
       if (!this.push.isOn(this.topic())) return;
-      const idle = this.window?.requestIdleCallback?.bind(this.window) ?? ((run: () => void) => setTimeout(run, 2000));
-      idle(() => void this.push.reconcile());
+      if (this.window) whenIdle(this.window, () => void this.push.reconcile());
     });
   }
 

@@ -1,0 +1,5868 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Biserica Elim Arganda//Proiectul Impreuna 2027//RO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Proiectul Împreună
+X-WR-CALDESC:Citirea zilnică a Bibliei din Proiectul Împreună 2027 (Cult
+ ul Creștin Penticostal)\, cu meditația video a zilei. Biserica Elim Arga
+ nda.
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:impreuna-2027-1-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Ziua 1 · Geneza 1–3\; Matei 1
+DESCRIPTION:Citește: Geneza 1–3\; Matei 1\nhttps://www.bible.com/bible/1
+ 91/GEN.1.VDC\nhttps://www.bible.com/bible/191/GEN.2.VDC\nhttps://www.bible
+ .com/bible/191/GEN.3.VDC\nhttps://www.bible.com/bible/191/MAT.1.VDC\n\nMed
+ itația video și motivele de rugăciune: https://elimarganda.com/impreuna
+ /ziua/1
+URL:https://elimarganda.com/impreuna/ziua/1
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 1 · Geneza 1–3\; Matei 1
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-2-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Ziua 2 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/2
+URL:https://elimarganda.com/impreuna/ziua/2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 2 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-3-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Ziua 3 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/3
+URL:https://elimarganda.com/impreuna/ziua/3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 3 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-4-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Ziua 4 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/4
+URL:https://elimarganda.com/impreuna/ziua/4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 4 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-5-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Ziua 5 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/5
+URL:https://elimarganda.com/impreuna/ziua/5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 5 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-6-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Ziua 6 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/6
+URL:https://elimarganda.com/impreuna/ziua/6
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 6 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-7-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Ziua 7 · Proiectul Împreună · Post și rugăciune
+DESCRIPTION:Prima joi din lună: zi de post și rugăciune\, împreună cu 
+ tot Cultul Penticostal.\n\nCitirea și meditația zilei: https://elimargan
+ da.com/impreuna/ziua/7
+URL:https://elimarganda.com/impreuna/ziua/7
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 7 · Proiectul Împreună · Post și rugăciune
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-8-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Ziua 8 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/8
+URL:https://elimarganda.com/impreuna/ziua/8
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 8 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-9-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Ziua 9 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/9
+URL:https://elimarganda.com/impreuna/ziua/9
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 9 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-10-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Ziua 10 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/10
+URL:https://elimarganda.com/impreuna/ziua/10
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 10 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-11-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Ziua 11 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/11
+URL:https://elimarganda.com/impreuna/ziua/11
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 11 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-12-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Ziua 12 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/12
+URL:https://elimarganda.com/impreuna/ziua/12
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 12 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-13-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Ziua 13 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/13
+URL:https://elimarganda.com/impreuna/ziua/13
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 13 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-14-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Ziua 14 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/14
+URL:https://elimarganda.com/impreuna/ziua/14
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 14 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-15-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Ziua 15 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/15
+URL:https://elimarganda.com/impreuna/ziua/15
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 15 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-16-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Ziua 16 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/16
+URL:https://elimarganda.com/impreuna/ziua/16
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 16 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-17-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Ziua 17 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/17
+URL:https://elimarganda.com/impreuna/ziua/17
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 17 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-18-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Ziua 18 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/18
+URL:https://elimarganda.com/impreuna/ziua/18
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 18 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-19-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Ziua 19 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/19
+URL:https://elimarganda.com/impreuna/ziua/19
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 19 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-20-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Ziua 20 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/20
+URL:https://elimarganda.com/impreuna/ziua/20
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 20 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-21-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Ziua 21 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/21
+URL:https://elimarganda.com/impreuna/ziua/21
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 21 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-22-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Ziua 22 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/22
+URL:https://elimarganda.com/impreuna/ziua/22
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 22 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-23-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Ziua 23 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/23
+URL:https://elimarganda.com/impreuna/ziua/23
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 23 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-24-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Ziua 24 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/24
+URL:https://elimarganda.com/impreuna/ziua/24
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 24 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-25-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Ziua 25 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/25
+URL:https://elimarganda.com/impreuna/ziua/25
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 25 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-26-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Ziua 26 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/26
+URL:https://elimarganda.com/impreuna/ziua/26
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 26 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-27-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Ziua 27 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/27
+URL:https://elimarganda.com/impreuna/ziua/27
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 27 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-28-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Ziua 28 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/28
+URL:https://elimarganda.com/impreuna/ziua/28
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 28 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-29-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Ziua 29 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/29
+URL:https://elimarganda.com/impreuna/ziua/29
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 29 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-30-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Ziua 30 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/30
+URL:https://elimarganda.com/impreuna/ziua/30
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 30 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-31-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Ziua 31 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/31
+URL:https://elimarganda.com/impreuna/ziua/31
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 31 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-32-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Ziua 32 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/32
+URL:https://elimarganda.com/impreuna/ziua/32
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 32 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-33-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Ziua 33 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/33
+URL:https://elimarganda.com/impreuna/ziua/33
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 33 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-34-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Ziua 34 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/34
+URL:https://elimarganda.com/impreuna/ziua/34
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 34 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-35-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Ziua 35 · Proiectul Împreună · Post și rugăciune
+DESCRIPTION:Prima joi din lună: zi de post și rugăciune\, împreună cu 
+ tot Cultul Penticostal.\n\nCitirea și meditația zilei: https://elimargan
+ da.com/impreuna/ziua/35
+URL:https://elimarganda.com/impreuna/ziua/35
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 35 · Proiectul Împreună · Post și rugăciune
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-36-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Ziua 36 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/36
+URL:https://elimarganda.com/impreuna/ziua/36
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 36 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-37-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Ziua 37 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/37
+URL:https://elimarganda.com/impreuna/ziua/37
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 37 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-38-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Ziua 38 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/38
+URL:https://elimarganda.com/impreuna/ziua/38
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 38 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-39-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Ziua 39 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/39
+URL:https://elimarganda.com/impreuna/ziua/39
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 39 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-40-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Ziua 40 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/40
+URL:https://elimarganda.com/impreuna/ziua/40
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 40 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-41-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Ziua 41 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/41
+URL:https://elimarganda.com/impreuna/ziua/41
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 41 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-42-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Ziua 42 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/42
+URL:https://elimarganda.com/impreuna/ziua/42
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 42 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-43-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Ziua 43 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/43
+URL:https://elimarganda.com/impreuna/ziua/43
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 43 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-44-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Ziua 44 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/44
+URL:https://elimarganda.com/impreuna/ziua/44
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 44 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-45-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Ziua 45 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/45
+URL:https://elimarganda.com/impreuna/ziua/45
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 45 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-46-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Ziua 46 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/46
+URL:https://elimarganda.com/impreuna/ziua/46
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 46 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-47-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Ziua 47 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/47
+URL:https://elimarganda.com/impreuna/ziua/47
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 47 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-48-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Ziua 48 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/48
+URL:https://elimarganda.com/impreuna/ziua/48
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 48 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-49-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Ziua 49 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/49
+URL:https://elimarganda.com/impreuna/ziua/49
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 49 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-50-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Ziua 50 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/50
+URL:https://elimarganda.com/impreuna/ziua/50
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 50 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-51-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Ziua 51 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/51
+URL:https://elimarganda.com/impreuna/ziua/51
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 51 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-52-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Ziua 52 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/52
+URL:https://elimarganda.com/impreuna/ziua/52
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 52 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-53-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Ziua 53 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/53
+URL:https://elimarganda.com/impreuna/ziua/53
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 53 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-54-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Ziua 54 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/54
+URL:https://elimarganda.com/impreuna/ziua/54
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 54 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-55-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Ziua 55 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/55
+URL:https://elimarganda.com/impreuna/ziua/55
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 55 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-56-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Ziua 56 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/56
+URL:https://elimarganda.com/impreuna/ziua/56
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 56 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-57-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Ziua 57 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/57
+URL:https://elimarganda.com/impreuna/ziua/57
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 57 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-58-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Ziua 58 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/58
+URL:https://elimarganda.com/impreuna/ziua/58
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 58 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-59-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ziua 59 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/59
+URL:https://elimarganda.com/impreuna/ziua/59
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 59 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-60-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Ziua 60 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/60
+URL:https://elimarganda.com/impreuna/ziua/60
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 60 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-61-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Ziua 61 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/61
+URL:https://elimarganda.com/impreuna/ziua/61
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 61 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-62-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Ziua 62 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/62
+URL:https://elimarganda.com/impreuna/ziua/62
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 62 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-63-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Ziua 63 · Proiectul Împreună · Post și rugăciune
+DESCRIPTION:Prima joi din lună: zi de post și rugăciune\, împreună cu 
+ tot Cultul Penticostal.\n\nCitirea și meditația zilei: https://elimargan
+ da.com/impreuna/ziua/63
+URL:https://elimarganda.com/impreuna/ziua/63
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 63 · Proiectul Împreună · Post și rugăciune
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-64-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Ziua 64 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/64
+URL:https://elimarganda.com/impreuna/ziua/64
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 64 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-65-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Ziua 65 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/65
+URL:https://elimarganda.com/impreuna/ziua/65
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 65 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-66-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Ziua 66 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/66
+URL:https://elimarganda.com/impreuna/ziua/66
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 66 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-67-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Ziua 67 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/67
+URL:https://elimarganda.com/impreuna/ziua/67
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 67 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-68-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Ziua 68 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/68
+URL:https://elimarganda.com/impreuna/ziua/68
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 68 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-69-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Ziua 69 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/69
+URL:https://elimarganda.com/impreuna/ziua/69
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 69 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-70-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Ziua 70 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/70
+URL:https://elimarganda.com/impreuna/ziua/70
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 70 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-71-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Ziua 71 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/71
+URL:https://elimarganda.com/impreuna/ziua/71
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 71 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-72-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Ziua 72 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/72
+URL:https://elimarganda.com/impreuna/ziua/72
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 72 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-73-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Ziua 73 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/73
+URL:https://elimarganda.com/impreuna/ziua/73
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 73 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-74-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Ziua 74 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/74
+URL:https://elimarganda.com/impreuna/ziua/74
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 74 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-75-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Ziua 75 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/75
+URL:https://elimarganda.com/impreuna/ziua/75
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 75 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-76-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Ziua 76 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/76
+URL:https://elimarganda.com/impreuna/ziua/76
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 76 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-77-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Ziua 77 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/77
+URL:https://elimarganda.com/impreuna/ziua/77
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 77 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-78-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Ziua 78 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/78
+URL:https://elimarganda.com/impreuna/ziua/78
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 78 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-79-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Ziua 79 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/79
+URL:https://elimarganda.com/impreuna/ziua/79
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 79 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-80-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Ziua 80 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/80
+URL:https://elimarganda.com/impreuna/ziua/80
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 80 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-81-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Ziua 81 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/81
+URL:https://elimarganda.com/impreuna/ziua/81
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 81 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-82-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Ziua 82 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/82
+URL:https://elimarganda.com/impreuna/ziua/82
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 82 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-83-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Ziua 83 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/83
+URL:https://elimarganda.com/impreuna/ziua/83
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 83 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-84-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Ziua 84 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/84
+URL:https://elimarganda.com/impreuna/ziua/84
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 84 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-85-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Ziua 85 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/85
+URL:https://elimarganda.com/impreuna/ziua/85
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 85 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-86-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Ziua 86 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/86
+URL:https://elimarganda.com/impreuna/ziua/86
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 86 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-87-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Ziua 87 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/87
+URL:https://elimarganda.com/impreuna/ziua/87
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 87 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-88-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Ziua 88 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/88
+URL:https://elimarganda.com/impreuna/ziua/88
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 88 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-89-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Ziua 89 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/89
+URL:https://elimarganda.com/impreuna/ziua/89
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 89 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-90-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Ziua 90 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/90
+URL:https://elimarganda.com/impreuna/ziua/90
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 90 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-91-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Ziua 91 · Proiectul Împreună · Post și rugăciune
+DESCRIPTION:Prima joi din lună: zi de post și rugăciune\, împreună cu 
+ tot Cultul Penticostal.\n\nCitirea și meditația zilei: https://elimargan
+ da.com/impreuna/ziua/91
+URL:https://elimarganda.com/impreuna/ziua/91
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 91 · Proiectul Împreună · Post și rugăciune
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-92-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Ziua 92 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/92
+URL:https://elimarganda.com/impreuna/ziua/92
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 92 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-93-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Ziua 93 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/93
+URL:https://elimarganda.com/impreuna/ziua/93
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 93 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-94-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Ziua 94 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/94
+URL:https://elimarganda.com/impreuna/ziua/94
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 94 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-95-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Ziua 95 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/95
+URL:https://elimarganda.com/impreuna/ziua/95
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 95 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-96-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Ziua 96 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/96
+URL:https://elimarganda.com/impreuna/ziua/96
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 96 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-97-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Ziua 97 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/97
+URL:https://elimarganda.com/impreuna/ziua/97
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 97 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-98-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Ziua 98 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/98
+URL:https://elimarganda.com/impreuna/ziua/98
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 98 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-99-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Ziua 99 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/99
+URL:https://elimarganda.com/impreuna/ziua/99
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 99 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-100-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Ziua 100 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/100
+URL:https://elimarganda.com/impreuna/ziua/100
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 100 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-101-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Ziua 101 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/101
+URL:https://elimarganda.com/impreuna/ziua/101
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 101 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-102-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Ziua 102 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/102
+URL:https://elimarganda.com/impreuna/ziua/102
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 102 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-103-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Ziua 103 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/103
+URL:https://elimarganda.com/impreuna/ziua/103
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 103 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-104-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Ziua 104 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/104
+URL:https://elimarganda.com/impreuna/ziua/104
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 104 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-105-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Ziua 105 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/105
+URL:https://elimarganda.com/impreuna/ziua/105
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 105 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-106-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Ziua 106 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/106
+URL:https://elimarganda.com/impreuna/ziua/106
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 106 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-107-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Ziua 107 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/107
+URL:https://elimarganda.com/impreuna/ziua/107
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 107 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-108-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Ziua 108 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/108
+URL:https://elimarganda.com/impreuna/ziua/108
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 108 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-109-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Ziua 109 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/109
+URL:https://elimarganda.com/impreuna/ziua/109
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 109 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-110-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Ziua 110 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/110
+URL:https://elimarganda.com/impreuna/ziua/110
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 110 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-111-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Ziua 111 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/111
+URL:https://elimarganda.com/impreuna/ziua/111
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 111 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-112-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Ziua 112 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/112
+URL:https://elimarganda.com/impreuna/ziua/112
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 112 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-113-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:Ziua 113 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/113
+URL:https://elimarganda.com/impreuna/ziua/113
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 113 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-114-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Ziua 114 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/114
+URL:https://elimarganda.com/impreuna/ziua/114
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 114 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-115-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Ziua 115 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/115
+URL:https://elimarganda.com/impreuna/ziua/115
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 115 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-116-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Ziua 116 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/116
+URL:https://elimarganda.com/impreuna/ziua/116
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 116 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-117-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Ziua 117 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/117
+URL:https://elimarganda.com/impreuna/ziua/117
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 117 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-118-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Ziua 118 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/118
+URL:https://elimarganda.com/impreuna/ziua/118
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 118 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-119-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Ziua 119 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/119
+URL:https://elimarganda.com/impreuna/ziua/119
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 119 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-120-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Ziua 120 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/120
+URL:https://elimarganda.com/impreuna/ziua/120
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 120 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-121-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Ziua 121 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/121
+URL:https://elimarganda.com/impreuna/ziua/121
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 121 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-122-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Ziua 122 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/122
+URL:https://elimarganda.com/impreuna/ziua/122
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 122 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-123-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Ziua 123 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/123
+URL:https://elimarganda.com/impreuna/ziua/123
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 123 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-124-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Ziua 124 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/124
+URL:https://elimarganda.com/impreuna/ziua/124
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 124 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-125-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Ziua 125 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/125
+URL:https://elimarganda.com/impreuna/ziua/125
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 125 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-126-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Ziua 126 · Proiectul Împreună · Post și rugăciune
+DESCRIPTION:Prima joi din lună: zi de post și rugăciune\, împreună cu 
+ tot Cultul Penticostal.\n\nCitirea și meditația zilei: https://elimargan
+ da.com/impreuna/ziua/126
+URL:https://elimarganda.com/impreuna/ziua/126
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 126 · Proiectul Împreună · Post și rugăciune
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-127-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Ziua 127 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/127
+URL:https://elimarganda.com/impreuna/ziua/127
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 127 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-128-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Ziua 128 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/128
+URL:https://elimarganda.com/impreuna/ziua/128
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 128 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-129-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Ziua 129 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/129
+URL:https://elimarganda.com/impreuna/ziua/129
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 129 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-130-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Ziua 130 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/130
+URL:https://elimarganda.com/impreuna/ziua/130
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 130 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-131-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Ziua 131 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/131
+URL:https://elimarganda.com/impreuna/ziua/131
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 131 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-132-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Ziua 132 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/132
+URL:https://elimarganda.com/impreuna/ziua/132
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 132 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-133-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Ziua 133 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/133
+URL:https://elimarganda.com/impreuna/ziua/133
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 133 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-134-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Ziua 134 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/134
+URL:https://elimarganda.com/impreuna/ziua/134
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 134 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-135-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Ziua 135 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/135
+URL:https://elimarganda.com/impreuna/ziua/135
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 135 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-136-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Ziua 136 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/136
+URL:https://elimarganda.com/impreuna/ziua/136
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 136 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-137-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Ziua 137 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/137
+URL:https://elimarganda.com/impreuna/ziua/137
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 137 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-138-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Ziua 138 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/138
+URL:https://elimarganda.com/impreuna/ziua/138
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 138 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-139-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Ziua 139 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/139
+URL:https://elimarganda.com/impreuna/ziua/139
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 139 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-140-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Ziua 140 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/140
+URL:https://elimarganda.com/impreuna/ziua/140
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 140 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-141-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Ziua 141 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/141
+URL:https://elimarganda.com/impreuna/ziua/141
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 141 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-142-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Ziua 142 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/142
+URL:https://elimarganda.com/impreuna/ziua/142
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 142 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-143-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Ziua 143 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/143
+URL:https://elimarganda.com/impreuna/ziua/143
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 143 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-144-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Ziua 144 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/144
+URL:https://elimarganda.com/impreuna/ziua/144
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 144 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-145-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Ziua 145 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/145
+URL:https://elimarganda.com/impreuna/ziua/145
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 145 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-146-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Ziua 146 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/146
+URL:https://elimarganda.com/impreuna/ziua/146
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 146 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-147-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Ziua 147 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/147
+URL:https://elimarganda.com/impreuna/ziua/147
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 147 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-148-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Ziua 148 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/148
+URL:https://elimarganda.com/impreuna/ziua/148
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 148 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-149-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Ziua 149 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/149
+URL:https://elimarganda.com/impreuna/ziua/149
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 149 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-150-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Ziua 150 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/150
+URL:https://elimarganda.com/impreuna/ziua/150
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 150 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-151-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Ziua 151 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/151
+URL:https://elimarganda.com/impreuna/ziua/151
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 151 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-152-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Ziua 152 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/152
+URL:https://elimarganda.com/impreuna/ziua/152
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 152 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-153-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Ziua 153 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/153
+URL:https://elimarganda.com/impreuna/ziua/153
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 153 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-154-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:Ziua 154 · Proiectul Împreună · Post și rugăciune
+DESCRIPTION:Prima joi din lună: zi de post și rugăciune\, împreună cu 
+ tot Cultul Penticostal.\n\nCitirea și meditația zilei: https://elimargan
+ da.com/impreuna/ziua/154
+URL:https://elimarganda.com/impreuna/ziua/154
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 154 · Proiectul Împreună · Post și rugăciune
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-155-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Ziua 155 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/155
+URL:https://elimarganda.com/impreuna/ziua/155
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 155 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-156-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Ziua 156 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/156
+URL:https://elimarganda.com/impreuna/ziua/156
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 156 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-157-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Ziua 157 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/157
+URL:https://elimarganda.com/impreuna/ziua/157
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 157 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-158-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Ziua 158 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/158
+URL:https://elimarganda.com/impreuna/ziua/158
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 158 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-159-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Ziua 159 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/159
+URL:https://elimarganda.com/impreuna/ziua/159
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 159 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-160-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Ziua 160 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/160
+URL:https://elimarganda.com/impreuna/ziua/160
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 160 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-161-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Ziua 161 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/161
+URL:https://elimarganda.com/impreuna/ziua/161
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 161 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-162-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Ziua 162 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/162
+URL:https://elimarganda.com/impreuna/ziua/162
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 162 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-163-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Ziua 163 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/163
+URL:https://elimarganda.com/impreuna/ziua/163
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 163 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-164-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Ziua 164 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/164
+URL:https://elimarganda.com/impreuna/ziua/164
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 164 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-165-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Ziua 165 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/165
+URL:https://elimarganda.com/impreuna/ziua/165
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 165 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-166-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Ziua 166 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/166
+URL:https://elimarganda.com/impreuna/ziua/166
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 166 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-167-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Ziua 167 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/167
+URL:https://elimarganda.com/impreuna/ziua/167
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 167 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-168-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Ziua 168 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/168
+URL:https://elimarganda.com/impreuna/ziua/168
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 168 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-169-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Ziua 169 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/169
+URL:https://elimarganda.com/impreuna/ziua/169
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 169 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-170-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Ziua 170 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/170
+URL:https://elimarganda.com/impreuna/ziua/170
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 170 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-171-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Ziua 171 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/171
+URL:https://elimarganda.com/impreuna/ziua/171
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 171 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-172-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Ziua 172 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/172
+URL:https://elimarganda.com/impreuna/ziua/172
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 172 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-173-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Ziua 173 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/173
+URL:https://elimarganda.com/impreuna/ziua/173
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 173 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-174-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:Ziua 174 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/174
+URL:https://elimarganda.com/impreuna/ziua/174
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 174 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-175-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Ziua 175 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/175
+URL:https://elimarganda.com/impreuna/ziua/175
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 175 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-176-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Ziua 176 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/176
+URL:https://elimarganda.com/impreuna/ziua/176
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 176 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-177-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:Ziua 177 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/177
+URL:https://elimarganda.com/impreuna/ziua/177
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 177 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-178-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Ziua 178 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/178
+URL:https://elimarganda.com/impreuna/ziua/178
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 178 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-179-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Ziua 179 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/179
+URL:https://elimarganda.com/impreuna/ziua/179
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 179 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-180-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:Ziua 180 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/180
+URL:https://elimarganda.com/impreuna/ziua/180
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 180 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-181-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Ziua 181 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/181
+URL:https://elimarganda.com/impreuna/ziua/181
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 181 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-182-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Ziua 182 · Proiectul Împreună · Post și rugăciune
+DESCRIPTION:Prima joi din lună: zi de post și rugăciune\, împreună cu 
+ tot Cultul Penticostal.\n\nCitirea și meditația zilei: https://elimargan
+ da.com/impreuna/ziua/182
+URL:https://elimarganda.com/impreuna/ziua/182
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 182 · Proiectul Împreună · Post și rugăciune
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-183-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:Ziua 183 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/183
+URL:https://elimarganda.com/impreuna/ziua/183
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 183 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-184-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Ziua 184 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/184
+URL:https://elimarganda.com/impreuna/ziua/184
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 184 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-185-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Ziua 185 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/185
+URL:https://elimarganda.com/impreuna/ziua/185
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 185 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-186-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Ziua 186 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/186
+URL:https://elimarganda.com/impreuna/ziua/186
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 186 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-187-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:Ziua 187 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/187
+URL:https://elimarganda.com/impreuna/ziua/187
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 187 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-188-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:Ziua 188 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/188
+URL:https://elimarganda.com/impreuna/ziua/188
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 188 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-189-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:Ziua 189 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/189
+URL:https://elimarganda.com/impreuna/ziua/189
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 189 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-190-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:Ziua 190 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/190
+URL:https://elimarganda.com/impreuna/ziua/190
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 190 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-191-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Ziua 191 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/191
+URL:https://elimarganda.com/impreuna/ziua/191
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 191 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-192-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Ziua 192 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/192
+URL:https://elimarganda.com/impreuna/ziua/192
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 192 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-193-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:Ziua 193 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/193
+URL:https://elimarganda.com/impreuna/ziua/193
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 193 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-194-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:Ziua 194 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/194
+URL:https://elimarganda.com/impreuna/ziua/194
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 194 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-195-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Ziua 195 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/195
+URL:https://elimarganda.com/impreuna/ziua/195
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 195 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-196-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Ziua 196 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/196
+URL:https://elimarganda.com/impreuna/ziua/196
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 196 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-197-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:Ziua 197 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/197
+URL:https://elimarganda.com/impreuna/ziua/197
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 197 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-198-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Ziua 198 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/198
+URL:https://elimarganda.com/impreuna/ziua/198
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 198 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-199-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Ziua 199 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/199
+URL:https://elimarganda.com/impreuna/ziua/199
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 199 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-200-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:Ziua 200 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/200
+URL:https://elimarganda.com/impreuna/ziua/200
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 200 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-201-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Ziua 201 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/201
+URL:https://elimarganda.com/impreuna/ziua/201
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 201 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-202-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:Ziua 202 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/202
+URL:https://elimarganda.com/impreuna/ziua/202
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 202 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-203-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Ziua 203 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/203
+URL:https://elimarganda.com/impreuna/ziua/203
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 203 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-204-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:Ziua 204 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/204
+URL:https://elimarganda.com/impreuna/ziua/204
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 204 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-205-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:Ziua 205 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/205
+URL:https://elimarganda.com/impreuna/ziua/205
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 205 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-206-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Ziua 206 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/206
+URL:https://elimarganda.com/impreuna/ziua/206
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 206 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-207-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:Ziua 207 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/207
+URL:https://elimarganda.com/impreuna/ziua/207
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 207 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-208-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:Ziua 208 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/208
+URL:https://elimarganda.com/impreuna/ziua/208
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 208 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-209-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Ziua 209 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/209
+URL:https://elimarganda.com/impreuna/ziua/209
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 209 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-210-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Ziua 210 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/210
+URL:https://elimarganda.com/impreuna/ziua/210
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 210 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-211-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Ziua 211 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/211
+URL:https://elimarganda.com/impreuna/ziua/211
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 211 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-212-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Ziua 212 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/212
+URL:https://elimarganda.com/impreuna/ziua/212
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 212 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-213-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Ziua 213 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/213
+URL:https://elimarganda.com/impreuna/ziua/213
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 213 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-214-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Ziua 214 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/214
+URL:https://elimarganda.com/impreuna/ziua/214
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 214 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-215-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Ziua 215 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/215
+URL:https://elimarganda.com/impreuna/ziua/215
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 215 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-216-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Ziua 216 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/216
+URL:https://elimarganda.com/impreuna/ziua/216
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 216 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-217-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Ziua 217 · Proiectul Împreună · Post și rugăciune
+DESCRIPTION:Prima joi din lună: zi de post și rugăciune\, împreună cu 
+ tot Cultul Penticostal.\n\nCitirea și meditația zilei: https://elimargan
+ da.com/impreuna/ziua/217
+URL:https://elimarganda.com/impreuna/ziua/217
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 217 · Proiectul Împreună · Post și rugăciune
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-218-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Ziua 218 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/218
+URL:https://elimarganda.com/impreuna/ziua/218
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 218 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-219-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Ziua 219 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/219
+URL:https://elimarganda.com/impreuna/ziua/219
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 219 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-220-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Ziua 220 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/220
+URL:https://elimarganda.com/impreuna/ziua/220
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 220 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-221-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:Ziua 221 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/221
+URL:https://elimarganda.com/impreuna/ziua/221
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 221 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-222-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Ziua 222 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/222
+URL:https://elimarganda.com/impreuna/ziua/222
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 222 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-223-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:Ziua 223 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/223
+URL:https://elimarganda.com/impreuna/ziua/223
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 223 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-224-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Ziua 224 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/224
+URL:https://elimarganda.com/impreuna/ziua/224
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 224 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-225-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Ziua 225 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/225
+URL:https://elimarganda.com/impreuna/ziua/225
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 225 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-226-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Ziua 226 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/226
+URL:https://elimarganda.com/impreuna/ziua/226
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 226 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-227-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Ziua 227 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/227
+URL:https://elimarganda.com/impreuna/ziua/227
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 227 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-228-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Ziua 228 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/228
+URL:https://elimarganda.com/impreuna/ziua/228
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 228 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-229-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Ziua 229 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/229
+URL:https://elimarganda.com/impreuna/ziua/229
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 229 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-230-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Ziua 230 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/230
+URL:https://elimarganda.com/impreuna/ziua/230
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 230 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-231-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:Ziua 231 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/231
+URL:https://elimarganda.com/impreuna/ziua/231
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 231 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-232-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:Ziua 232 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/232
+URL:https://elimarganda.com/impreuna/ziua/232
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 232 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-233-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Ziua 233 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/233
+URL:https://elimarganda.com/impreuna/ziua/233
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 233 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-234-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:Ziua 234 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/234
+URL:https://elimarganda.com/impreuna/ziua/234
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 234 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-235-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+SUMMARY:Ziua 235 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/235
+URL:https://elimarganda.com/impreuna/ziua/235
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 235 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-236-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Ziua 236 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/236
+URL:https://elimarganda.com/impreuna/ziua/236
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 236 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-237-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Ziua 237 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/237
+URL:https://elimarganda.com/impreuna/ziua/237
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 237 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-238-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Ziua 238 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/238
+URL:https://elimarganda.com/impreuna/ziua/238
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 238 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-239-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:Ziua 239 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/239
+URL:https://elimarganda.com/impreuna/ziua/239
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 239 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-240-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Ziua 240 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/240
+URL:https://elimarganda.com/impreuna/ziua/240
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 240 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-241-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Ziua 241 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/241
+URL:https://elimarganda.com/impreuna/ziua/241
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 241 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-242-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+SUMMARY:Ziua 242 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/242
+URL:https://elimarganda.com/impreuna/ziua/242
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 242 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-243-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Ziua 243 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/243
+URL:https://elimarganda.com/impreuna/ziua/243
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 243 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-244-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Ziua 244 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/244
+URL:https://elimarganda.com/impreuna/ziua/244
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 244 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-245-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:Ziua 245 · Proiectul Împreună · Post și rugăciune
+DESCRIPTION:Prima joi din lună: zi de post și rugăciune\, împreună cu 
+ tot Cultul Penticostal.\n\nCitirea și meditația zilei: https://elimargan
+ da.com/impreuna/ziua/245
+URL:https://elimarganda.com/impreuna/ziua/245
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 245 · Proiectul Împreună · Post și rugăciune
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-246-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:Ziua 246 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/246
+URL:https://elimarganda.com/impreuna/ziua/246
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 246 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-247-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Ziua 247 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/247
+URL:https://elimarganda.com/impreuna/ziua/247
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 247 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-248-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Ziua 248 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/248
+URL:https://elimarganda.com/impreuna/ziua/248
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 248 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-249-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Ziua 249 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/249
+URL:https://elimarganda.com/impreuna/ziua/249
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 249 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-250-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:Ziua 250 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/250
+URL:https://elimarganda.com/impreuna/ziua/250
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 250 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-251-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Ziua 251 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/251
+URL:https://elimarganda.com/impreuna/ziua/251
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 251 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-252-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:Ziua 252 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/252
+URL:https://elimarganda.com/impreuna/ziua/252
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 252 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-253-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:Ziua 253 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/253
+URL:https://elimarganda.com/impreuna/ziua/253
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 253 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-254-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Ziua 254 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/254
+URL:https://elimarganda.com/impreuna/ziua/254
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 254 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-255-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Ziua 255 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/255
+URL:https://elimarganda.com/impreuna/ziua/255
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 255 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-256-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:Ziua 256 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/256
+URL:https://elimarganda.com/impreuna/ziua/256
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 256 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-257-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:Ziua 257 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/257
+URL:https://elimarganda.com/impreuna/ziua/257
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 257 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-258-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Ziua 258 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/258
+URL:https://elimarganda.com/impreuna/ziua/258
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 258 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-259-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Ziua 259 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/259
+URL:https://elimarganda.com/impreuna/ziua/259
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 259 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-260-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:Ziua 260 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/260
+URL:https://elimarganda.com/impreuna/ziua/260
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 260 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-261-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:Ziua 261 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/261
+URL:https://elimarganda.com/impreuna/ziua/261
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 261 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-262-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Ziua 262 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/262
+URL:https://elimarganda.com/impreuna/ziua/262
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 262 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-263-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:Ziua 263 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/263
+URL:https://elimarganda.com/impreuna/ziua/263
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 263 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-264-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:Ziua 264 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/264
+URL:https://elimarganda.com/impreuna/ziua/264
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 264 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-265-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:Ziua 265 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/265
+URL:https://elimarganda.com/impreuna/ziua/265
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 265 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-266-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:Ziua 266 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/266
+URL:https://elimarganda.com/impreuna/ziua/266
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 266 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-267-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Ziua 267 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/267
+URL:https://elimarganda.com/impreuna/ziua/267
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 267 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-268-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:Ziua 268 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/268
+URL:https://elimarganda.com/impreuna/ziua/268
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 268 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-269-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Ziua 269 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/269
+URL:https://elimarganda.com/impreuna/ziua/269
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 269 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-270-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:Ziua 270 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/270
+URL:https://elimarganda.com/impreuna/ziua/270
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 270 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-271-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:Ziua 271 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/271
+URL:https://elimarganda.com/impreuna/ziua/271
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 271 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-272-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:Ziua 272 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/272
+URL:https://elimarganda.com/impreuna/ziua/272
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 272 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-273-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Ziua 273 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/273
+URL:https://elimarganda.com/impreuna/ziua/273
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 273 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-274-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Ziua 274 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/274
+URL:https://elimarganda.com/impreuna/ziua/274
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 274 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-275-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:Ziua 275 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/275
+URL:https://elimarganda.com/impreuna/ziua/275
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 275 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-276-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Ziua 276 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/276
+URL:https://elimarganda.com/impreuna/ziua/276
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 276 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-277-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:Ziua 277 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/277
+URL:https://elimarganda.com/impreuna/ziua/277
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 277 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-278-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:Ziua 278 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/278
+URL:https://elimarganda.com/impreuna/ziua/278
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 278 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-279-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:Ziua 279 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/279
+URL:https://elimarganda.com/impreuna/ziua/279
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 279 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-280-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:Ziua 280 · Proiectul Împreună · Post și rugăciune
+DESCRIPTION:Prima joi din lună: zi de post și rugăciune\, împreună cu 
+ tot Cultul Penticostal.\n\nCitirea și meditația zilei: https://elimargan
+ da.com/impreuna/ziua/280
+URL:https://elimarganda.com/impreuna/ziua/280
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 280 · Proiectul Împreună · Post și rugăciune
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-281-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:Ziua 281 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/281
+URL:https://elimarganda.com/impreuna/ziua/281
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 281 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-282-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Ziua 282 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/282
+URL:https://elimarganda.com/impreuna/ziua/282
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 282 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-283-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:Ziua 283 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/283
+URL:https://elimarganda.com/impreuna/ziua/283
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 283 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-284-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Ziua 284 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/284
+URL:https://elimarganda.com/impreuna/ziua/284
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 284 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-285-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:Ziua 285 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/285
+URL:https://elimarganda.com/impreuna/ziua/285
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 285 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-286-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+SUMMARY:Ziua 286 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/286
+URL:https://elimarganda.com/impreuna/ziua/286
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 286 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-287-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Ziua 287 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/287
+URL:https://elimarganda.com/impreuna/ziua/287
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 287 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-288-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Ziua 288 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/288
+URL:https://elimarganda.com/impreuna/ziua/288
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 288 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-289-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:Ziua 289 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/289
+URL:https://elimarganda.com/impreuna/ziua/289
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 289 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-290-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:Ziua 290 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/290
+URL:https://elimarganda.com/impreuna/ziua/290
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 290 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-291-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:Ziua 291 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/291
+URL:https://elimarganda.com/impreuna/ziua/291
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 291 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-292-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:Ziua 292 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/292
+URL:https://elimarganda.com/impreuna/ziua/292
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 292 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-293-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Ziua 293 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/293
+URL:https://elimarganda.com/impreuna/ziua/293
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 293 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-294-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:Ziua 294 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/294
+URL:https://elimarganda.com/impreuna/ziua/294
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 294 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-295-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:Ziua 295 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/295
+URL:https://elimarganda.com/impreuna/ziua/295
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 295 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-296-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:Ziua 296 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/296
+URL:https://elimarganda.com/impreuna/ziua/296
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 296 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-297-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:Ziua 297 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/297
+URL:https://elimarganda.com/impreuna/ziua/297
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 297 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-298-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:Ziua 298 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/298
+URL:https://elimarganda.com/impreuna/ziua/298
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 298 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-299-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:Ziua 299 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/299
+URL:https://elimarganda.com/impreuna/ziua/299
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 299 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-300-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Ziua 300 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/300
+URL:https://elimarganda.com/impreuna/ziua/300
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 300 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-301-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Ziua 301 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/301
+URL:https://elimarganda.com/impreuna/ziua/301
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 301 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-302-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Ziua 302 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/302
+URL:https://elimarganda.com/impreuna/ziua/302
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 302 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-303-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Ziua 303 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/303
+URL:https://elimarganda.com/impreuna/ziua/303
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 303 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-304-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Ziua 304 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/304
+URL:https://elimarganda.com/impreuna/ziua/304
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 304 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-305-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Ziua 305 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/305
+URL:https://elimarganda.com/impreuna/ziua/305
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 305 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-306-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Ziua 306 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/306
+URL:https://elimarganda.com/impreuna/ziua/306
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 306 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-307-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:Ziua 307 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/307
+URL:https://elimarganda.com/impreuna/ziua/307
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 307 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-308-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Ziua 308 · Proiectul Împreună · Post și rugăciune
+DESCRIPTION:Prima joi din lună: zi de post și rugăciune\, împreună cu 
+ tot Cultul Penticostal.\n\nCitirea și meditația zilei: https://elimargan
+ da.com/impreuna/ziua/308
+URL:https://elimarganda.com/impreuna/ziua/308
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 308 · Proiectul Împreună · Post și rugăciune
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-309-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:Ziua 309 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/309
+URL:https://elimarganda.com/impreuna/ziua/309
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 309 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-310-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:Ziua 310 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/310
+URL:https://elimarganda.com/impreuna/ziua/310
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 310 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-311-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Ziua 311 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/311
+URL:https://elimarganda.com/impreuna/ziua/311
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 311 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-312-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:Ziua 312 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/312
+URL:https://elimarganda.com/impreuna/ziua/312
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 312 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-313-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:Ziua 313 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/313
+URL:https://elimarganda.com/impreuna/ziua/313
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 313 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-314-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:Ziua 314 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/314
+URL:https://elimarganda.com/impreuna/ziua/314
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 314 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-315-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Ziua 315 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/315
+URL:https://elimarganda.com/impreuna/ziua/315
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 315 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-316-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Ziua 316 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/316
+URL:https://elimarganda.com/impreuna/ziua/316
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 316 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-317-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:Ziua 317 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/317
+URL:https://elimarganda.com/impreuna/ziua/317
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 317 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-318-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Ziua 318 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/318
+URL:https://elimarganda.com/impreuna/ziua/318
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 318 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-319-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Ziua 319 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/319
+URL:https://elimarganda.com/impreuna/ziua/319
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 319 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-320-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:Ziua 320 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/320
+URL:https://elimarganda.com/impreuna/ziua/320
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 320 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-321-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Ziua 321 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/321
+URL:https://elimarganda.com/impreuna/ziua/321
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 321 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-322-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:Ziua 322 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/322
+URL:https://elimarganda.com/impreuna/ziua/322
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 322 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-323-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:Ziua 323 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/323
+URL:https://elimarganda.com/impreuna/ziua/323
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 323 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-324-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:Ziua 324 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/324
+URL:https://elimarganda.com/impreuna/ziua/324
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 324 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-325-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:Ziua 325 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/325
+URL:https://elimarganda.com/impreuna/ziua/325
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 325 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-326-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:Ziua 326 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/326
+URL:https://elimarganda.com/impreuna/ziua/326
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 326 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-327-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:Ziua 327 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/327
+URL:https://elimarganda.com/impreuna/ziua/327
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 327 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-328-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:Ziua 328 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/328
+URL:https://elimarganda.com/impreuna/ziua/328
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 328 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-329-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Ziua 329 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/329
+URL:https://elimarganda.com/impreuna/ziua/329
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 329 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-330-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Ziua 330 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/330
+URL:https://elimarganda.com/impreuna/ziua/330
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 330 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-331-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:Ziua 331 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/331
+URL:https://elimarganda.com/impreuna/ziua/331
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 331 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-332-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:Ziua 332 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/332
+URL:https://elimarganda.com/impreuna/ziua/332
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 332 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-333-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:Ziua 333 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/333
+URL:https://elimarganda.com/impreuna/ziua/333
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 333 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-334-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Ziua 334 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/334
+URL:https://elimarganda.com/impreuna/ziua/334
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 334 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-335-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Ziua 335 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/335
+URL:https://elimarganda.com/impreuna/ziua/335
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 335 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-336-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:Ziua 336 · Proiectul Împreună · Post și rugăciune
+DESCRIPTION:Prima joi din lună: zi de post și rugăciune\, împreună cu 
+ tot Cultul Penticostal.\n\nCitirea și meditația zilei: https://elimargan
+ da.com/impreuna/ziua/336
+URL:https://elimarganda.com/impreuna/ziua/336
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 336 · Proiectul Împreună · Post și rugăciune
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-337-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:Ziua 337 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/337
+URL:https://elimarganda.com/impreuna/ziua/337
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 337 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-338-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:Ziua 338 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/338
+URL:https://elimarganda.com/impreuna/ziua/338
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 338 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-339-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:Ziua 339 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/339
+URL:https://elimarganda.com/impreuna/ziua/339
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 339 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-340-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:Ziua 340 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/340
+URL:https://elimarganda.com/impreuna/ziua/340
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 340 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-341-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Ziua 341 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/341
+URL:https://elimarganda.com/impreuna/ziua/341
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 341 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-342-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Ziua 342 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/342
+URL:https://elimarganda.com/impreuna/ziua/342
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 342 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-343-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:Ziua 343 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/343
+URL:https://elimarganda.com/impreuna/ziua/343
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 343 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-344-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:Ziua 344 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/344
+URL:https://elimarganda.com/impreuna/ziua/344
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 344 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-345-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+SUMMARY:Ziua 345 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/345
+URL:https://elimarganda.com/impreuna/ziua/345
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 345 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-346-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:Ziua 346 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/346
+URL:https://elimarganda.com/impreuna/ziua/346
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 346 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-347-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Ziua 347 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/347
+URL:https://elimarganda.com/impreuna/ziua/347
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 347 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-348-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:Ziua 348 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/348
+URL:https://elimarganda.com/impreuna/ziua/348
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 348 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-349-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Ziua 349 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/349
+URL:https://elimarganda.com/impreuna/ziua/349
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 349 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-350-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Ziua 350 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/350
+URL:https://elimarganda.com/impreuna/ziua/350
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 350 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-351-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Ziua 351 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/351
+URL:https://elimarganda.com/impreuna/ziua/351
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 351 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-352-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Ziua 352 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/352
+URL:https://elimarganda.com/impreuna/ziua/352
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 352 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-353-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:Ziua 353 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/353
+URL:https://elimarganda.com/impreuna/ziua/353
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 353 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-354-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Ziua 354 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/354
+URL:https://elimarganda.com/impreuna/ziua/354
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 354 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-355-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Ziua 355 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/355
+URL:https://elimarganda.com/impreuna/ziua/355
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 355 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-356-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Ziua 356 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/356
+URL:https://elimarganda.com/impreuna/ziua/356
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 356 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-357-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Ziua 357 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/357
+URL:https://elimarganda.com/impreuna/ziua/357
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 357 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-358-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Ziua 358 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/358
+URL:https://elimarganda.com/impreuna/ziua/358
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 358 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-359-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Ziua 359 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/359
+URL:https://elimarganda.com/impreuna/ziua/359
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 359 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-360-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Ziua 360 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/360
+URL:https://elimarganda.com/impreuna/ziua/360
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 360 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-361-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Ziua 361 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/361
+URL:https://elimarganda.com/impreuna/ziua/361
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 361 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-362-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Ziua 362 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/362
+URL:https://elimarganda.com/impreuna/ziua/362
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 362 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-363-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:Ziua 363 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/363
+URL:https://elimarganda.com/impreuna/ziua/363
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 363 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-364-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:Ziua 364 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/364
+URL:https://elimarganda.com/impreuna/ziua/364
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 364 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impreuna-2027-365-ro@elimarganda.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Ziua 365 · Proiectul Împreună
+DESCRIPTION:Citirea și meditația zilei: https://elimarganda.com/impreuna/
+ ziua/365
+URL:https://elimarganda.com/impreuna/ziua/365
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ziua 365 · Proiectul Împreună
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

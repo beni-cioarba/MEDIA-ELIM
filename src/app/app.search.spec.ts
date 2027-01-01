@@ -8,6 +8,7 @@ import { BAPTISMS } from './core/baptisms.config';
 import { Announcement, CHURCH_CONFIG, DEFAULT_CHURCH_CONFIG } from './core/church.config';
 import { FAMILY_PRAYER_WEEKS } from './core/family-prayer.config';
 import { InlineTranslateLoader } from './core/i18n/inline-translate-loader';
+import { provideEdition2026 } from './core/impreuna/impreuna.testing';
 import { PEOPLE_INDEX } from './core/leadership.config';
 import { APP_PATHS, blockPath } from './core/navigation/app-paths';
 import { PRAYER_CAUSES } from './core/prayer-causes.config';
@@ -36,6 +37,7 @@ async function setup(lang: 'ro' | 'es' = 'ro', now = '2026-11-24T10:00:00') {
   TestBed.configureTestingModule({
     providers: [
       clock.provider,
+      provideEdition2026(), // el plan de ese año, entero: el de 2027 se completa día a día
       provideRouter(APP_ROUTES),
       provideHttpClient(),
       provideTranslateService({ fallbackLang: 'ro', loader: { provide: TranslateLoader, useClass: InlineTranslateLoader } }),
@@ -186,10 +188,10 @@ describe.each(['ro', 'es'] as const)('Buscador completo (%s)', (lang) => {
     for (const candidate of BAPTISMS.flatMap((b) => b.candidates)) {
       const found = entriesOf(service).filter((e) => mentions(e, candidate.name));
       if (!isPublic(candidate.name)) expect(found.map((e) => e.id), candidate.name).toEqual([]);
+      // Edad y procedencia, ni en los datos: viajarían en el JavaScript público aunque no se pinten.
+      for (const key of ['age', 'origin']) expect(candidate, candidate.id).not.toHaveProperty(key);
       for (const e of baptismEntries) {
         const text = fold(textOf(e));
-        // (La descripción pública de la página nombra el pueblo de la iglesia; las entradas, no.)
-        if (candidate.origin) expect(text, candidate.id).not.toContain(fold(candidate.origin));
         if (candidate.parents) expect(text, candidate.id).not.toContain(fold(candidate.parents));
         if (candidate.story?.summary) expect(text).not.toContain(fold(candidate.story.summary));
       }

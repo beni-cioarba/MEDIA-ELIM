@@ -5,6 +5,7 @@ import {
   DestroyRef,
   Injector,
   ViewContainerRef,
+  afterNextRender,
   computed,
   effect,
   inject,
@@ -16,6 +17,7 @@ import { ActivatedRoute } from '@angular/router';
 import { NavItem } from '../../core/navigation/nav.model';
 import { PAGE_PREVIEW } from '../../core/navigation/page-preview';
 import { PresentationService } from '../../core/presentation.service';
+import { pageSettled, whenIdle } from '../../core/util/idle';
 import { BreadcrumbComponent } from '../../shared/breadcrumb/breadcrumb.component';
 import { PagePreviewService } from './page-preview.service';
 import { TabNavService } from './tab-nav.service';
@@ -84,6 +86,8 @@ export class SwipePeekComponent {
 
   /** Vista previa de cada pestaña (por índice), una vez construida. */
   private readonly refs: (ComponentRef<unknown> | null)[] = this.tabs.map(() => null);
+  /** La página que se abrió ya está servida. */
+  private readonly asentada = signal(false);
   protected readonly montadas = signal<readonly boolean[]>(this.tabs.map(() => false));
 
   constructor() {
@@ -104,8 +108,11 @@ export class SwipePeekComponent {
     // página es la tarea larga—, y descarga el resto de páginas de pestaña.
     // Dos por lado y no una: quien desliza deprisa encadena dos cambios sin
     // pausa, y la segunda vecina tiene que estar lista antes de que haya
-    // reposo. Ninguna asoma nunca en blanco.
+    // reposo. Ninguna asoma nunca en blanco. La primera vez, después de que la
+    // página abierta termine de llegar: montar otras a la vez la retrasaba.
+    afterNextRender(() => void pageSettled(window).then(() => this.asentada.set(true)));
     effect((onCleanup) => {
+      if (!this.asentada()) return;
       const base = this.tabNav.activeIndex();
       if (base < 0 || this.tabNav.peek() !== null) return;
       if (this.presentation.isFullscreen() || !conBarra()) return;
@@ -115,25 +122,25 @@ export class SwipePeekComponent {
       // Leído aquí para volver a pasar cuando termine una descarga.
       const listas = faltan.map((i) => this.pages.pageFor(this.tabs[i]!.path!));
 
-      const ids: IdReposo[] = [];
+      const pendientes: (() => void)[] = [];
       const siguiente = (n: number): void => {
         const i = faltan[n];
         const page = listas[n];
         if (i === undefined) return;
-        ids.push(
-          enReposo(() => {
+        pendientes.push(
+          whenIdle(window, () => {
             if (page) this.construir(i, page);
             siguiente(n + 1);
           }),
         );
       };
-      ids.push(
-        enReposo(() => {
+      pendientes.push(
+        whenIdle(window, () => {
           this.pages.warm(this.tabs.map((tab) => tab.path).filter((p): p is string => p !== undefined));
           siguiente(0);
         }),
       );
-      onCleanup(() => ids.forEach(cancelarReposo));
+      onCleanup(() => pendientes.forEach((anular) => anular()));
     });
 
     inject(DestroyRef).onDestroy(() => this.refs.forEach((ref) => ref?.destroy()));
@@ -158,15 +165,4 @@ export class SwipePeekComponent {
 
 function conBarra(): boolean {
   return typeof matchMedia === 'function' && matchMedia(CON_BARRA).matches;
-}
-
-type IdReposo = number | ReturnType<typeof setTimeout>;
-
-function enReposo(fn: () => void): IdReposo {
-  return typeof requestIdleCallback === 'function' ? requestIdleCallback(fn, { timeout: 2000 }) : setTimeout(fn, 300);
-}
-
-function cancelarReposo(id: IdReposo): void {
-  if (typeof cancelIdleCallback === 'function' && typeof id === 'number') cancelIdleCallback(id);
-  else clearTimeout(id);
 }

@@ -1,4 +1,5 @@
 import { AfterViewInit, Directive, ElementRef, Input, NgZone, OnDestroy, inject } from '@angular/core';
+import { PresentationService } from '../../core/presentation.service';
 
 /**
  * Escala mínima. Es la **red de seguridad** para un anuncio cargado, no la
@@ -45,6 +46,7 @@ const SEARCH_STEPS = 7;
 export class FitToBoxDirective implements AfterViewInit, OnDestroy {
   private readonly host: HTMLElement = inject(ElementRef).nativeElement;
   private readonly zone = inject(NgZone);
+  private readonly presentation = inject(PresentationService);
   private observer: ResizeObserver | null = null;
 
   /** Escala máxima: 1 = sólo encoge; > 1 = también crece si sobra sitio. */
@@ -55,7 +57,10 @@ export class FitToBoxDirective implements AfterViewInit, OnDestroy {
     this.zone.runOutsideAngular(() => {
       this.observer = new ResizeObserver(() => this.fit());
       this.observer.observe(this.host);
-      this.fit();
+      // Proyectando, ya en este mismo paso. En la web nada recorta y basta con
+      // el aviso del observador (llega antes de pintar): medir aquí obligaba a
+      // maquetar la página una vez por ficha.
+      if (this.presentation.isFullscreen()) this.fit();
       document.fonts?.ready.then(() => this.fit()).catch(() => undefined);
     });
   }

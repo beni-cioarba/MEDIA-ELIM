@@ -64,6 +64,11 @@
   line-height: 1.6;
 }
 
+// Un teléfono partido en dos líneas no se lee ni se dicta bien.
+.lg__link--phone {
+  white-space: nowrap;
+}
+
 .lg__link {
   color: var(--c-primary);
   font-weight: 600;

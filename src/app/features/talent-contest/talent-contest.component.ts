@@ -16,10 +16,11 @@ import { contestCategory } from '../../core/talent-contest.categories';
 import { ContestExamPart } from '../../core/talent-contest.config';
 import { formatIsoRange, parseIsoDate } from '../../core/util/iso-date';
 import { telHref, whatsappHref } from '../../core/util/contact-links';
-import { youtubeThumbFallback } from '../../core/youtube-thumb';
 import { IconComponent } from '../../shared/icon/icon.component';
 import { ContestCategoriesComponent } from './contest-categories/contest-categories.component';
 import { PluralPipe } from '../../shared/plural.pipe';
+import { dateTimeFormat } from '../../core/util/date-format';
+import { YoutubeThumbDirective } from '../../shared/youtube-thumb/youtube-thumb.directive';
 
 /** Parámetro de la URL con la categoría elegida (`?categoria=8-9`). */
 const CATEGORY_PARAM = 'categoria';
@@ -38,7 +39,7 @@ const CATEGORY_PARAM = 'categoria';
 @Component({
   selector: 'app-talent-contest',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [TranslatePipe, PluralPipe, RouterLink, IconComponent, ContestCategoriesComponent],
+  imports: [YoutubeThumbDirective, TranslatePipe, PluralPipe, RouterLink, IconComponent, ContestCategoriesComponent],
   templateUrl: './talent-contest.component.html',
   styleUrl: './talent-contest.component.scss',
 })
@@ -62,7 +63,6 @@ export class TalentContestComponent {
 
   /** «talantulinnegot.com»: el dominio a la vista, para saber adónde se va. */
   protected readonly officialDomain = new URL(this.config.website).hostname.replace(/^www\./, '');
-  protected readonly thumbFallback = youtubeThumbFallback;
 
   /** Tramos de la barra de puntos: ancho = peso en el total (100). */
   protected readonly examParts = this.config.exam.map((part) => ({
@@ -81,7 +81,7 @@ export class TalentContestComponent {
 
   /** Primera fase (la de la iglesia), para el paso «Primera fase: sábado, 20 de marzo». */
   protected readonly firstPhaseDate = computed(() =>
-    new Intl.DateTimeFormat(this.language.current(), { weekday: 'long', day: 'numeric', month: 'long' }).format(
+    dateTimeFormat(this.language.current(), { weekday: 'long', day: 'numeric', month: 'long' }).format(
       parseIsoDate(this.config.phases[0].start),
     ),
   );
@@ -112,12 +112,12 @@ export class TalentContestComponent {
   protected phaseDate(phase: ContestPhaseView): string {
     const lang = this.language.current();
     if (phase.end) return formatIsoRange(lang, phase.start, phase.end);
-    return new Intl.DateTimeFormat(lang, { day: 'numeric', month: 'short' }).format(parseIsoDate(phase.start));
+    return dateTimeFormat(lang, { day: 'numeric', month: 'short' }).format(parseIsoDate(phase.start));
   }
 
   /** Fecha larga con día de la semana («sábado, 20 de marzo de 2027»). */
   protected longDate(iso: string): string {
-    return new Intl.DateTimeFormat(this.language.current(), {
+    return dateTimeFormat(this.language.current(), {
       weekday: 'long',
       day: 'numeric',
       month: 'long',

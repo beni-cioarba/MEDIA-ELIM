@@ -27,6 +27,7 @@ import { InstallButtonComponent } from '../install-invite/install-button.compone
 import { SearchButtonComponent } from '../search/search-button.component';
 import { HistoryNavComponent } from './history-nav.component';
 import { NavPanelComponent } from './nav-panel.component';
+import { whenIdle } from '../../core/util/idle';
 
 /**
  * Barra de navegación principal.
@@ -251,8 +252,7 @@ export class TopNavComponent {
         // trabajo, y el `@defer` volverá a pedirlo cuando haga falta.
         import('./nav-panel.component').catch(() => undefined);
       };
-      if (typeof requestIdleCallback === 'function') requestIdleCallback(precargar, { timeout: MS_PRECARGA_MAX });
-      else setTimeout(precargar, MS_PRECARGA_SIN_REPOSO);
+      whenIdle(window, precargar, MS_PRECARGA_MAX);
     });
 
     // Cerrar cualquier panel al navegar: evita que el menú quede abierto
@@ -283,8 +283,6 @@ const MS_GRACIA_CIERRE = 220;
 
 /** Tope de espera al reposo del navegador antes de precargar el panel igualmente. */
 const MS_PRECARGA_MAX = 3_000;
-/** Donde no hay `requestIdleCallback` (Safari): espera fija tras el primer pintado. */
-const MS_PRECARGA_SIN_REPOSO = 1_500;
 
 /** ¿Hay un puntero fino que pueda «apuntar» sin tocar? */
 function apuntaConRaton(): boolean {

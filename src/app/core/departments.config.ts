@@ -955,14 +955,9 @@ export const DEPARTMENTS: readonly DepartmentConfig[] = [
 ];
 
 const BY_ID = new Map(DEPARTMENTS.map((d) => [d.id, d]));
-const BY_SLUG = new Map(DEPARTMENTS.map((d) => [d.slug, d]));
 
 export function departmentById(id: string | null | undefined): DepartmentConfig | null {
   return (id && BY_ID.get(id as DepartmentId)) || null;
-}
-
-export function departmentBySlug(slug: string | null | undefined): DepartmentConfig | null {
-  return (slug && BY_SLUG.get(slug)) || null;
 }
 
 // ---------------------------------------------------------------------

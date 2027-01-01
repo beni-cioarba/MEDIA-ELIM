@@ -51,7 +51,7 @@ Estados: `·` pendiente · `…` en curso · `⛔` bloqueado (espera a alguien) 
 | P-15 | Proiectul Împreună | Amintire zilnică 08:00: desplegar y probar en un móvil | Usuario (con el móvil) | ⛔ | `32-impreuna.md` § 7.4 |
 | P-16 | Proyección | Comprobar en el templo, un domingo, el primer arranque de la proyección (los bloques ya no van en el mismo chunk) | Usuario (en el templo) | ⛔ | `76-plan-maestro.md` § Fase 4 |
 | P-33 | Citirea Bibliei | **Terminó el 26/12/2026**: Excel del plan nuevo. La web ya avisa sola. Aplazado por el usuario (29/12/2026): no insistir hasta que lo diga | Usuario (avisará cuando lo tenga) | ⛔ | `20-content-i18n.md` § Actualizar el plan de lectura bíblica |
-| P-34 | Proiectul Împreună | **Termina el 31/12/2026**: edición 2027. Buscado el 23/12 y el 29/12 (web del proyecto y su API, cultulpenticostal.ro, canal de YouTube y buscador): aún no hay plan publicado. La web ya enseña el cierre. Cada año han seguido un plan distinto, así que no se puede adelantar. **A partir del 1/01** su entrada del día 1 trae la primera lectura: con los primeros días se identifica el plan | Cultul Penticostal | ⛔ | `32-impreuna.md` § Edición nueva |
+| P-34 | Proiectul Împreună | **Identificar el plan de 2027** hacia el 09/01/2027: la edición ya funciona día a día (la lectura llega sola cada noche), pero el plan entero no está publicado. Con 5–9 días de lecturas se compara con los planes conocidos y, si uno cuadra, se carga | IA, cuando haya lecturas (o el Cult, si lo publica) | · | `32-impreuna.md` § Identificar el plan de 2027 |
 | P-38 | Contact | Clave de Web3Forms (`contact.form.accessKey`). Sin ella el formulario no se enseña; al ponerla, vuelve solo | Usuario (avisará cuando la tenga) | ⛔ | `20-content-i18n.md` § `church.config.ts` |
 | P-47 | Datos personales | Qué se enseña de las familias en páginas que lee Google, cuándo avisar de que Cauze lleva tiempo sin actualizar, y completar la página legal en consecuencia | Usuario | ⛔ | `85-plan-maestro-2027.md` § Decisiones |
 | P-54 | Panel | ¿Los ajustes de un domingo vuelven solos a los de siempre al día siguiente? | Usuario | ⛔ | `85-plan-maestro-2027.md` § Fase 2 |
@@ -73,8 +73,6 @@ el visto bueno del usuario**.
 | P-29 | Diseño | Migración de pantallas a primitivas `ui-*`: sólo cuando el usuario pida seguir la guía (`AGENTS.md`) | ? | `47-design-language.md` § Pendiente |
 | P-30 | Baja | Rotación manual de la clave de YouTube | · | `70-roadmap.md` § prioridad baja |
 | P-31 | Otro repo (ADM-TINERET) | El pie enlaza `/admin` contra su regla 7; `og:url`/`og:image` a la URL antigua de GitHub Pages | · | `39-departments.md` § Auditoría de ADM-TINERET |
-| P-43 | Rendimiento | 1 MB de fotos de familias en la portada sin scroll: hace falta una variante intermedia (~640 px). La precarga sobrante ya está quitada | · | `84-auditoria-2026-12.md` § Fase 3 |
-| P-44 | Accesibilidad | Contrastes (confesión de fe, panel) y botón flotante sobre «Vezi tot» | · | `84-auditoria-2026-12.md` § Fase 4 |
 | P-45 | Mantenimiento | Vídeos propios a YouTube (126 MB en la web, repositorio en 485 MB) y dependencias (9 avisos de `npm audit`) | · | `84-auditoria-2026-12.md` § Fase 5 |
 | P-48 | Citirea Bibliei | El importador no avisa si falta un día en el Excel. Hacerlo **antes** de cargar el plan nuevo (P-33) | · | `85-plan-maestro-2027.md` § Fase 1 |
 | P-50 | Panel | Flechas muertas tras pulsar un botón; la pausa sobrevive a los atajos | · | `85-plan-maestro-2027.md` § Fase 2 |
@@ -94,6 +92,20 @@ Tableros propios de un área (no se duplican aquí): **Predici** →
 
 ## Cerrados
 
+- 01/01/2027 · Proiectul Împreună 2027 en marcha, día a día: lectura, vídeo,
+  calendario, aviso de las 08:00, hoja para imprimir, portada y proyección →
+  `32-impreuna.md` § Edición 2027.
+- 01/01/2027 · Conducere · Transmisie live: equipo completo según su
+  programación, y foto de David Dulcă en alta resolución.
+- 30/12/2026 · Auditoría detalle a detalle de toda la web: carga de las páginas,
+  crónicas de los departamentos, ubicación, lista de predicaciones, textos en
+  español y estilos sin uso → `47-design-language.md` § Auditoría del 30/12/2026.
+- 30/12/2026 · P-43 · Fotos de la portada en el teléfono: 1.165 → 589 kB, con
+  las variantes que ya había (bastaba declarar bien el tamaño) →
+  `40-styling.md` § Peso de la portada.
+- 30/12/2026 · P-44 · Contraste: atajo del buscador de la confesión de fe, textos
+  secundarios del panel, contador de Talantul în Negoț y pasos de Tineret. El
+  salto de título y el botón que tapaba «Vezi tot» ya no se daban.
 - 30/12/2026 · Icono de la app rediseñado en vectorial (pestaña, instalación,
   iPhone, compartir) y aviso de instalar en tarjeta clara →
   `45-design-system.md` § Símbolo · `79-install.md` § Avisos.

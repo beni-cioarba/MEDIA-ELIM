@@ -4,6 +4,7 @@ import { signal } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { ActivatedRoute, Router, convertToParamMap } from '@angular/router';
 import { provideTranslateService } from '@ngx-translate/core';
+import { provideEdition2026 } from '../../../core/impreuna/impreuna.testing';
 import { DayKind } from '../../../core/impreuna/impreuna-plan';
 import { parseReading } from '../../../core/bible/bible-refs';
 import { ClockService } from '../../../core/services/clock.service';
@@ -36,6 +37,7 @@ function render(options: Options = {}): {
       provideHttpClient(),
       provideHttpClientTesting(),
       provideTranslateService(),
+      provideEdition2026(),
       { provide: ClockService, useClass: FixedClock },
       {
         provide: PwaInstallService,

@@ -11,7 +11,6 @@ import { ClockService } from '../../core/services/clock.service';
 import { LanguageService } from '../../core/services/language.service';
 import { ScheduleService } from '../../core/services/schedule.service';
 import { YouTubeService } from '../../core/youtube.service';
-import { youtubeThumb, youtubeThumbFallback } from '../../core/youtube-thumb';
 import type { StreamGroup } from '../../core/youtube-parts';
 import { StreamExtrasComponent } from '../../shared/stream-extras/stream-extras.component';
 import { partirTitulo } from '../../core/youtube-title';
@@ -28,6 +27,7 @@ import { BibleWeekComponent } from './bible-week/bible-week.component';
 import { WeekScheduleComponent } from '../../shared/week-schedule/week-schedule.component';
 import { pluralRules, withPlural } from '../../core/util/plural';
 import { yearsSince } from '../../core/util/iso-date';
+import { YoutubeThumbDirective } from '../../shared/youtube-thumb/youtube-thumb.directive';
 
 
 
@@ -100,19 +100,16 @@ interface BoardCard {
   readonly id: string;
   /**
    * Qué enseña la portada:
-   *  · `photo` — una foto de la vida de la iglesia (anuncios, eventos).
-   *  · `data`  — el tono de la tarjeta con trama y **la agenda de la semana
-   *    comprimida**. Se usa cuando el contenido de la sección ES una agenda:
-   *    una foto de archivo no explica qué culto hay el jueves, y el dato
-   *    bien puesto informa más que cualquier imagen de relleno.
+   *  · `poster` — el cartel del evento.
+   *  · `data`   — sin cartel (o si no carga): el tono de la tarjeta con trama
+   *    y los datos del evento. Nunca una foto de archivo, que haría creer que
+   *    es de ese evento.
    */
-  readonly cover: 'photo' | 'data' | 'poster';
+  readonly cover: 'data' | 'poster';
   readonly icon: IconName;
   /** Tono de la tarjeta. Cada sección tiene el suyo, como en la referencia. */
   readonly tone: string;
-  readonly thumb: string;
-  readonly image: string;
-  /** Cartel del evento, si lo tiene. Manda sobre la foto. */
+  /** Cartel del evento, si lo tiene. */
   readonly poster: string;
   readonly titleKey: string;
   readonly link: string;
@@ -172,6 +169,7 @@ interface HeroNext {
     selector: 'app-home',
     changeDetection: ChangeDetectionStrategy.OnPush,
     imports: [
+        YoutubeThumbDirective,
         RouterLink,
         TranslatePipe,
         CardCarouselComponent,
@@ -324,8 +322,6 @@ export class HomeComponent {
         icon: 'calendar' as const,
         tone,
         poster: evento.poster ?? '',
-        thumb: '',
-        image: '',
         titleKey: 'nav.upcoming',
         link: this.links.upcoming,
         badge: evento.isToday
@@ -334,7 +330,8 @@ export class HomeComponent {
         pulse: evento.isToday,
         headline: evento.title,
         description: evento.description,
-        meta: datos.join(' · '),
+        // Sin cartel, la hora y quién predica ya están en la propia tarjeta.
+        meta: evento.poster ? datos.join(' · ') : (this.daysLeftLabel(evento) ?? ''),
         progress: Math.min(1, Math.max(0.04, 1 - evento.daysLeft / DIAS_CUENTA_ATRAS)),
         event: evento,
         date: {
@@ -409,9 +406,6 @@ export class HomeComponent {
     return `${event.daysLeft} ${this.translate.instant(unit)}`;
   }
 
-  /** Próximo evento (o `null` si no queda ninguno). */
-  protected readonly nextEvent = computed(() => this.schedule.upcomingEvents()[0] ?? null);
-
   /** Años de historia de la congregación, calculados en tiempo real. */
   protected readonly years = computed(
     () => yearsSince(this.config.foundedYear, this.config.anniversary, new Date(this.clock.now())),
@@ -440,10 +434,6 @@ export class HomeComponent {
   /** El directo, si lo hay ahora mismo. */
   protected readonly liveStream = this.youtube.liveStream;
 
-  /** Miniatura en 16:9 real y su respaldo. Ver `core/youtube-thumb.ts`. */
-  protected readonly thumb = youtubeThumb;
-  protected readonly onThumbError = youtubeThumbFallback;
-
   /** El directo, ya partido, para la franja. */
   protected readonly liveParts = computed(() => {
     const live = this.liveStream();
@@ -464,7 +454,7 @@ export class HomeComponent {
       return {
         id: group.id,
         url: group.url,
-        thumb: youtubeThumb(group.thumbnail),
+        thumb: group.thumbnail,
         tipo: partes.tipo,
         titulo: partes.titulo,
         meta: partes.meta,

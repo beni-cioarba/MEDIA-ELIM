@@ -19,6 +19,7 @@ import { driveFolderUrl } from '../../../../core/util/drive-folder';
 import { parseIsoDate } from '../../../../core/util/iso-date';
 import { DockOverlapService } from '../../../../shared/floating-actions/dock-overlap.service';
 import { IconComponent } from '../../../../shared/icon/icon.component';
+import { dateTimeFormat } from '../../../../core/util/date-format';
 
 /** Lo que dura cada evento destacado en la web (lectura con calma). */
 const DWELL_WEB_MS = 6_000;
@@ -300,7 +301,7 @@ export class GalleryBlockComponent {
 }
 
 function dateFormat(lang: string, style: 'long' | 'short'): Intl.DateTimeFormat {
-  return new Intl.DateTimeFormat(lang, style === 'long'
+  return dateTimeFormat(lang, style === 'long'
     ? { day: 'numeric', month: 'long', year: 'numeric' }
     : { month: 'short', year: 'numeric' });
 }

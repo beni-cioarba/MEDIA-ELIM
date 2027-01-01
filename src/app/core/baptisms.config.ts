@@ -13,8 +13,9 @@
  *    la portada del módulo lo anuncia con cuenta atrás. No hay estado que
  *    mantener: pasa a ser historia solo al llegar el día.
  *  · Cada candidato: `id` (= nombre del retrato importado), nombre tal como
- *    se presentó, y lo que se sepa (`origin` y `age` se guardan pero NO se
- *    publican: son datos internos). Nada se rellena: sin dato, no se pinta.
+ *    se presentó, y lo que se sepa. Nada se rellena: sin dato, no se pinta.
+ *  · **Ni edad ni procedencia**: no se publican (14/10/2026), y lo que se
+ *    escribe aquí viaja en el JavaScript de la web aunque no se pinte.
  *  · `story` es el perfil ampliado (testimonio, versículo), **opcional** y
  *    tal cual lo entregue la persona, como las biografías de `conducere`.
  *  · `youtubeId` + `ministers`: el directo del servicio y quién predicó
@@ -49,16 +50,6 @@ export interface BaptismCandidate {
   readonly id: string;
   /** Nombre y apellidos, como se presentó a la iglesia. */
   readonly name: string;
-  /**
-   * Edad el día del botez. **Dato interno: no se muestra en la web**
-   * (decisión del 14/10/2026). Se guarda cuando se tiene, sin más.
-   */
-  readonly age?: number;
-  /**
-   * De dónde es (ciudad de origen · dónde vive, si se dio). **Dato interno:
-   * no se publica** en ninguna ficha (14/10/2026, decisión del usuario).
-   */
-  readonly origin?: string;
   /** Padres, como los nombra la presentación («Remus și Lavinia»). */
   readonly parents?: string;
   readonly story?: CandidateStory;
@@ -115,12 +106,12 @@ export const BAPTISMS: readonly Baptism[] = [
   {
     date: '2021-10-18',
     candidates: [
-      { id: 'andrei-iasciuc', name: 'Andrei Iasciuc', age: 31 },
-      { id: 'andres-tomoiaga', name: 'Andrés Tomoiaga', age: 19 },
-      { id: 'samuel-calini', name: 'Samuel Calini', age: 19 },
-      { id: 'marta-zagrean', name: 'Marta Zagrean', age: 16 },
-      { id: 'luca-marc', name: 'Luca Marc', age: 16 },
-      { id: 'alexandru-ioan-fratila', name: 'Alexandru Ioan Fratila', age: 32 },
+      { id: 'andrei-iasciuc', name: 'Andrei Iasciuc' },
+      { id: 'andres-tomoiaga', name: 'Andrés Tomoiaga' },
+      { id: 'samuel-calini', name: 'Samuel Calini' },
+      { id: 'marta-zagrean', name: 'Marta Zagrean' },
+      { id: 'luca-marc', name: 'Luca Marc' },
+      { id: 'alexandru-ioan-fratila', name: 'Alexandru Ioan Fratila' },
     ],
   },
   {
@@ -128,12 +119,12 @@ export const BAPTISMS: readonly Baptism[] = [
     youtubeId: 'grXGFevqzm8',
     // Fotos originales con el nombre impreso al lado: se borró al importarlas.
     candidates: [
-      { id: 'patricia-marcu', name: 'Patricia Marcu', age: 16, origin: 'Botoșani' },
-      { id: 'marta-bahmata', name: 'Marta Bahmata', age: 17, origin: 'Pitești' },
-      { id: 'rut-mocan', name: 'Rut Mocan', age: 15, origin: 'Timișoara' },
-      { id: 'eunice-tomoiaga', name: 'Eunice Tomoiaga', age: 16, origin: 'Bistrița' },
-      { id: 'amelia-valean', name: 'Amelia Valean', age: 18, origin: 'Bistrița' },
-      { id: 'ruben-mocan', name: 'Ruben Mocan', age: 17, origin: 'Timișoara' },
+      { id: 'patricia-marcu', name: 'Patricia Marcu' },
+      { id: 'marta-bahmata', name: 'Marta Bahmata' },
+      { id: 'rut-mocan', name: 'Rut Mocan' },
+      { id: 'eunice-tomoiaga', name: 'Eunice Tomoiaga' },
+      { id: 'amelia-valean', name: 'Amelia Valean' },
+      { id: 'ruben-mocan', name: 'Ruben Mocan' },
     ],
   },
   {
@@ -142,12 +133,12 @@ export const BAPTISMS: readonly Baptism[] = [
     ministers: ['Cristi Boariu', 'Frații Strugariu'],
     // Fotos originales a 3000 px (mejores que las de la presentación).
     candidates: [
-      { id: 'david-copran', name: 'David Copran', age: 18, origin: 'Bistrița' },
-      { id: 'radu-albu', name: 'Radu Albu', age: 20, origin: 'Bistrița' },
-      { id: 'timotei-rus', name: 'Timotei Rus', age: 21, origin: 'Zalău' },
-      { id: 'cristina-toma', name: 'Cristina Toma', age: 17, origin: 'Reșița' },
-      { id: 'rebeca-bahmata', name: 'Rebeca Bahmata', age: 20, origin: 'Pitești' },
-      { id: 'damaris-federiga', name: 'Damaris Federiga', age: 17, origin: 'Dej' },
+      { id: 'david-copran', name: 'David Copran' },
+      { id: 'radu-albu', name: 'Radu Albu' },
+      { id: 'timotei-rus', name: 'Timotei Rus' },
+      { id: 'cristina-toma', name: 'Cristina Toma' },
+      { id: 'rebeca-bahmata', name: 'Rebeca Bahmata' },
+      { id: 'damaris-federiga', name: 'Damaris Federiga' },
     ],
   },
   {
@@ -155,42 +146,42 @@ export const BAPTISMS: readonly Baptism[] = [
     youtubeId: 'uxTYRbOiSnU',
     ministers: ['Mihai Dumitrașcu'],
     candidates: [
-      { id: 'natalia-cuth', name: 'Natalia Cuth', age: 17, origin: 'Arganda del Rey' },
-      { id: 'naomi-valean', name: 'Naomi Valean', age: 15, origin: 'Arganda del Rey' },
-      { id: 'noemi-toader', name: 'Noemi Toader', age: 15, origin: 'Arganda del Rey' },
-      { id: 'david-pintilei', name: 'David Pintilei', age: 16, origin: 'Arganda del Rey' },
-      { id: 'david-emanuel-tomoioaga', name: 'David Emanuel Tomoioaga', age: 18, origin: 'Arganda del Rey' },
-      { id: 'luis-sebastian-marc', name: 'Luis Sebastian Marc', age: 17, origin: 'Arganda del Rey' },
-      { id: 'gheorghe-fat', name: 'Gheorghe Fat', age: 46, origin: 'Baia Mare' },
-      { id: 'darius-gaita', name: 'Darius Gaita', age: 24, origin: 'Arganda del Rey' },
-      { id: 'daniel-neftali-handolescu', name: 'Daniel Neftali Handolescu', age: 19, origin: 'Arganda del Rey' },
+      { id: 'natalia-cuth', name: 'Natalia Cuth' },
+      { id: 'naomi-valean', name: 'Naomi Valean' },
+      { id: 'noemi-toader', name: 'Noemi Toader' },
+      { id: 'david-pintilei', name: 'David Pintilei' },
+      { id: 'david-emanuel-tomoioaga', name: 'David Emanuel Tomoioaga' },
+      { id: 'luis-sebastian-marc', name: 'Luis Sebastian Marc' },
+      { id: 'gheorghe-fat', name: 'Gheorghe Fat' },
+      { id: 'darius-gaita', name: 'Darius Gaita' },
+      { id: 'daniel-neftali-handolescu', name: 'Daniel Neftali Handolescu' },
     ],
   },
   {
     date: '2023-12-10',
     youtubeId: 'IT3YdFDJOMg',
     candidates: [
-      { id: 'kevin-mitoseriu', name: 'Kevin Mitoseriu', age: 16, origin: 'Arganda del Rey' },
-      { id: 'david-neag', name: 'David Neag', age: 16, origin: 'Arganda del Rey' },
-      { id: 'adriana-runcan', name: 'Adriana Runcan', age: 26, origin: 'Bistrița' },
-      { id: 'darius-runcan', name: 'Darius Runcan', age: 28, origin: 'Bistrița' },
-      { id: 'gabriel-bogdan-hristea', name: 'Gabriel Bogdan Hristea', age: 38, origin: 'Timișoara · Talavera' },
-      { id: 'ioana-dumitrean', name: 'Ioana Dumitrean', age: 36, origin: 'Bistrița' },
-      { id: 'florin-daniel-pirgu', name: 'Florin Daniel Pirgu', age: 34, origin: 'Timișoara · Campo Real' },
+      { id: 'kevin-mitoseriu', name: 'Kevin Mitoseriu' },
+      { id: 'david-neag', name: 'David Neag' },
+      { id: 'adriana-runcan', name: 'Adriana Runcan' },
+      { id: 'darius-runcan', name: 'Darius Runcan' },
+      { id: 'gabriel-bogdan-hristea', name: 'Gabriel Bogdan Hristea' },
+      { id: 'ioana-dumitrean', name: 'Ioana Dumitrean' },
+      { id: 'florin-daniel-pirgu', name: 'Florin Daniel Pirgu' },
     ],
   },
   {
     date: '2024-06-16',
     youtubeId: 'Gk0FxQ5viq8',
     candidates: [
-      { id: 'nela-ispas', name: 'Nela Ispas', age: 30 },
-      { id: 'amalia-bosancu', name: 'Amalia Bosancu', age: 16 },
-      { id: 'ioana-crisan', name: 'Ioana Crisan', age: 41 },
-      { id: 'costina-amelia-dumitrescu', name: 'Costina Amelia Dumitrescu', age: 31 },
-      { id: 'ana-maria-varga', name: 'Ana Maria Varga', age: 29 },
-      { id: 'iosua-bena', name: 'Iosua Bena', age: 27 },
-      { id: 'elena-liliana', name: 'Elena Liliana', age: 56 },
-      { id: 'mircea-daniel-trandafir', name: 'Mircea Daniel Trandafir', age: 36 },
+      { id: 'nela-ispas', name: 'Nela Ispas' },
+      { id: 'amalia-bosancu', name: 'Amalia Bosancu' },
+      { id: 'ioana-crisan', name: 'Ioana Crisan' },
+      { id: 'costina-amelia-dumitrescu', name: 'Costina Amelia Dumitrescu' },
+      { id: 'ana-maria-varga', name: 'Ana Maria Varga' },
+      { id: 'iosua-bena', name: 'Iosua Bena' },
+      { id: 'elena-liliana', name: 'Elena Liliana' },
+      { id: 'mircea-daniel-trandafir', name: 'Mircea Daniel Trandafir' },
     ],
   },
   {
@@ -209,7 +200,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'nereea-marcu',
         name: 'Nereea Marcu',
-        age: 15,
         parents: 'Doru și Emanuela',
         story: {
           at: 9917, // 2:45:17
@@ -241,7 +231,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'sara-toth',
         name: 'Sara Toth',
-        age: 16,
         parents: 'Zoltan și Paraschiva',
         story: {
           at: 10212, // 2:50:12
@@ -256,7 +245,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'ester-zagrean',
         name: 'Ester Zăgrean',
-        age: 19,
         parents: 'Mihai și Emanuela',
         story: {
           at: 10322, // 2:52:02
@@ -272,7 +260,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'sara-gherasim',
         name: 'Sara Gherasim',
-        age: 16,
         parents: 'Bogdan și Adriana',
         story: {
           at: 10463, // 2:54:23
@@ -291,7 +278,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'maria-ciobanu',
         name: 'Maria Ciobanu',
-        age: 34,
         story: {
           at: 10569, // 2:56:09
           summary: 'El ne acceptă așa cum suntem noi și face din noi o făptură nouă.',
@@ -309,8 +295,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'maria-carp',
         name: 'Maria Carp',
-        age: 55,
-        origin: 'Moldova',
         story: {
           at: 10775, // 2:59:35
           summary: 'Când am auzit Cuvântul lui Dumnezeu, mi-a străpuns inima.',
@@ -323,7 +307,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'andres-sidor',
         name: 'Andres Sidor',
-        age: 20,
         parents: 'Ionel și Lavinia',
         story: {
           at: 10864, // 3:01:04
@@ -338,7 +321,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'natanael-filimon',
         name: 'Natanael Filimon',
-        age: 18,
         parents: 'Gabriel și Lenuța',
         story: {
           at: 10988, // 3:03:08
@@ -352,7 +334,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'gabriel-cetanas',
         name: 'Gabriel Cetanas',
-        age: 42,
         story: {
           at: 11069, // 3:04:29
           summary: 'Doresc ca Domnul să mă ajute să slujesc cât mai mult.',
@@ -383,7 +364,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'andrea-sidor',
         name: 'Andrea Sidor',
-        age: 20,
         parents: 'Ionel și Lavinia',
         story: {
           summary: 'Astăzi mărturisesc public că Isus Hristos este Domnul meu și aleg să-L urmez în fiecare zi.',
@@ -397,7 +377,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'noelia-valean',
         name: 'Noelia Vălean',
-        age: 19,
         parents: 'Vasile și Ana',
         story: {
           summary: 'În copilărie am crezut în Dumnezeu pentru că așa m-au învățat, dar cu trecerea timpului am înțeles că trebuie să-L caut eu însămi.',
@@ -412,7 +391,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'maria-florina-tomoiaga',
         name: 'Maria Florina Tomoiagă',
-        age: 19,
         parents: 'Gheorghe și Floarea',
         story: {
           summary: 'Schimbarea mea nu vine din meritul meu, ci din harul Lui.',
@@ -427,7 +405,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'dina-istratoaie',
         name: 'Dina Istrătoaie',
-        age: 20,
         parents: 'Petrică și Garofița',
         story: {
           summary: 'Am înțeles că viața fără El nu are niciun scop și că doar prezența Lui dă sens fiecărei zile.',
@@ -445,7 +422,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'alessia-toma',
         name: 'Alessia Toma',
-        age: 18,
         parents: 'Marius Viorel și Giorgeta',
         story: {
           summary: 'Cu timpul am înțeles că Hristos nu este doar o învățătură sau o tradiție de familie.',
@@ -460,7 +436,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'ana-costin',
         name: 'Ana Costin',
-        age: 55,
         parents: 'Gheorghe și Maria',
         // Su diapositiva sólo trae el versículo, sin testimonio.
         story: {
@@ -473,7 +448,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'denis-muresan',
         name: 'Denis Mureșan',
-        age: 18,
         parents: 'Iosif și Daniela',
         story: {
           summary: 'În ziua de azi voi încheia un legământ cu Domnul în fața martorilor văzuți și nevăzuți.',
@@ -491,7 +465,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'david-blejusca',
         name: 'David Blejușcă',
-        age: 15,
         parents: 'Constantin și Mirela',
         story: {
           summary: 'Am trecut prin multe încercări până în acest moment, dar harul și bunătatea Domnului m-au scăpat de fiecare dată.',
@@ -505,7 +478,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'andreas-bena',
         name: 'Andreas Bena',
-        age: 30,
         parents: 'Mircea și Maria',
         story: {
           summary: 'A venit ziua în care Dumnezeu m-a eliberat de aceste gânduri și mi-a dat puterea să fac acest pas și să urmez calea Lui.',
@@ -519,7 +491,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'alin-cristian-calini',
         name: 'Alin Cristian Călini',
-        age: 27,
         parents: 'Ilie și Alina',
         story: {
           summary: 'Am luat decizia să mă botez, să mă întorc pe calea Domnului.',
@@ -550,7 +521,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'damaris-halas',
         name: 'Damaris Halas',
-        age: 16,
         parents: 'Remus și Lavinia',
         story: {
           summary: 'Astăzi, o zi de mare bucurie pentru mine, am luat hotărârea să-L urmez pe Cel ce a murit pentru mine.',
@@ -564,7 +534,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'timotei-halas',
         name: 'Timotei Halaș',
-        age: 19,
         parents: 'Remus și Lavinia',
         story: {
           summary: 'Cred că botezul este cel mai important pas din viața mea și o mărturisire publică a credinței mele.',
@@ -578,7 +547,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'parasca-rad',
         name: 'Parasca Rad',
-        age: 74,
         parents: 'Gheorghe și Floarea',
         story: {
           summary: 'Mulțumesc Domnului că m-a așteptat atâția ani ca să fac legământul.',
@@ -593,7 +561,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'rebeca-sangeorzan-cotut',
         name: 'Rebeca Sângeorzan Cotuț',
-        age: 18,
         parents: 'Vasile și Cătălina',
         story: {
           summary: 'M-am hotărât să iau botezul pentru că Îl iubesc pe Domnul Isus.',
@@ -603,7 +570,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'miriam-mitoseriu',
         name: 'Miriam Mitoșeriu',
-        age: 16,
         parents: 'Ionuț și Aura',
         story: {
           summary: 'Azi vreau să mărturisesc întregii lumi că Iisus Hristos este Domnul meu și-L voi urma toată viața mea.',
@@ -617,7 +583,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'jessica-elisa-zagrean',
         name: 'Jessica Elisa Zăgrean',
-        age: 17,
         parents: 'Daniel și Semida',
         story: {
           summary: 'Știu că Isus Hristos este Domnul și Mântuitorul meu și vreau să-L urmez toată viața.',
@@ -631,7 +596,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'manuel-mic',
         name: 'Manuel Mic',
-        age: 19,
         parents: 'Dănuț și Mihaela',
         story: {
           summary: 'Cred în Isus Hristos ca Domn și Mântuitor și vreau să-L urmez și să-L slujesc toată viața.',
@@ -643,7 +607,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'lenuta-elena-calina',
         name: 'Lenuța Elena Călina',
-        age: 27,
         parents: 'Dănuț și Elena',
         story: {
           summary: 'Slăvit să fie Domnul, căci mi-a schimbat inima.',
@@ -656,7 +619,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'luigi-samuel-halas',
         name: 'Luigi Samuel Halas',
-        age: 20,
         parents: 'Petrică și Lidia',
         story: {
           summary: 'De astăzi înainte vreau să-L urmez și să-L slujesc pe Domnul cu toată inima mea până la moarte.',
@@ -692,7 +654,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'sara-suciu',
         name: 'Sara Suciu',
-        age: 16,
         parents: 'Aron și Sorina',
         story: {
           summary: 'Am devenit răspunsul unei rugăciuni, împlinirea unei făgăduințe și o minune prin care Dumnezeu a adus bucurie și binecuvântare în familia mea.',
@@ -711,7 +672,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'natalia-florina-marian',
         name: 'Natalia Florina Marian',
-        age: 19,
         // Los padres: en el audio sólo se entiende «Daniela și … Marian»;
         // falta confirmar el nombre del padre.
         story: {
@@ -731,7 +691,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'matias-zagrean',
         name: 'Matias Zăgrean',
-        age: 19,
         parents: 'Michael și Manuela',
         story: {
           summary: 'Dumnezeu mi-a dat putere și încredințare în El și am decis cu siguranță că trebuie să-L urmez pe El cu totul.',
@@ -750,7 +709,6 @@ export const BAPTISMS: readonly Baptism[] = [
         id: 'roland-filimon',
         // En su mărturie se presenta como «Roland Beniamin Filimon».
         name: 'Roland Filimon',
-        age: 23,
         parents: 'Gabriel și Lenuța',
         story: {
           summary: 'Decizia mea este să-L urmez pe El toată viața și îmi încredințez viața în mâna Lui, știind că El va lucra.',
@@ -768,7 +726,6 @@ export const BAPTISMS: readonly Baptism[] = [
       {
         id: 'darius-mihalca',
         name: 'Darius Mihalca',
-        age: 18,
         // Los padres no se entienden bien en el audio («Veniamin și …»):
         // falta confirmarlos.
         story: {

@@ -42,11 +42,19 @@
 
   <div class="plan-meta">
     <p class="plan-meta__summary">{{ 'impreuna.plan.summary' | translate: { days: 'impreuna.plan.days' | plural: days().length | translate: { n: days().length }, read: readInMonth() } }}</p>
-    <p class="plan-legend">
-      <span class="plan-legend__item"><span class="plan-legend__sw" aria-hidden="true"></span>{{ 'impreuna.plan.legend_nt' | translate }}</span>
-      <span class="plan-legend__item is-wisdom"><span class="plan-legend__sw" aria-hidden="true"></span>{{ 'impreuna.plan.legend_wisdom' | translate }}</span>
-    </p>
+    @if (hasWisdom()) {
+      <p class="plan-legend is-wisdom">
+        <span class="plan-legend__sw" aria-hidden="true"></span>{{ 'impreuna.day.kind_wisdom' | translate }}
+      </p>
+    }
   </div>
+
+  @if (!impreuna.complete()) {
+    <p class="plan-note">
+      <app-icon name="clock" />
+      {{ 'impreuna.plan.note' | translate }}
+    </p>
+  }
 
   <table class="plan-table">
     <caption class="u-sr-only">{{ 'impreuna.plan.title' | translate: { year } }} · {{ monthLabel() }}</caption>
@@ -86,11 +94,15 @@
                citit»), no bible.com: un enlace de tabla que saca del sitio
                sorprende. -->
           <td class="c-reading">
-            <a [routerLink]="dayLink(d.day)">
-              @for (ref of d.refs; track ref.code; let last = $last) {
-                {{ refLabel(ref) }}@if (!last) {<span class="plan-sep" aria-hidden="true"> · </span>}
-              }
-            </a>
+            @if (d.refs.length) {
+              <a [routerLink]="dayLink(d.day)">
+                @for (ref of d.refs; track ref.code; let last = $last) {
+                  {{ refLabel(ref) }}@if (!last) {<span class="plan-sep" aria-hidden="true"> · </span>}
+                }
+              </a>
+            } @else {
+              <span class="plan-none">{{ 'impreuna.plan.pending' | translate }}</span>
+            }
           </td>
           <td class="c-video">
             @if (d.media?.video) {
@@ -103,20 +115,23 @@
             }
           </td>
           <td class="c-read">
-            <button
-              type="button"
-              class="plan-check"
-              [attr.aria-pressed]="d.isRead"
-              [attr.aria-label]="'impreuna.day.mark_aria' | translate: { day: d.day }"
-              (click)="impreuna.toggleRead(d.day)"
-            >
-              <app-icon name="check" />
-            </button>
+            <!-- Sin lectura publicada no hay nada que marcar. -->
+            @if (d.state !== 'pending') {
+              <button
+                type="button"
+                class="plan-check"
+                [attr.aria-pressed]="d.isRead"
+                [attr.aria-label]="'impreuna.day.mark_aria' | translate: { day: d.day }"
+                (click)="impreuna.toggleRead(d.day)"
+              >
+                <app-icon name="check" />
+              </button>
+            }
           </td>
         </tr>
       } @empty {
         <tr>
-          <td class="plan-empty" colspan="5">{{ 'impreuna.plan.empty' | translate }}</td>
+          <td class="plan-empty" colspan="5">{{ emptyKey() | translate }}</td>
         </tr>
       }
     </tbody>

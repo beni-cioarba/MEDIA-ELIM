@@ -4,8 +4,7 @@
     "description": "Conectează-te cu biserica: Instagram, Facebook, YouTube și cod QR pentru acces rapid."
   },
   "brand": {
-    "name": "Biserica Elim",
-    "tagline": "Bine ați venit în casa Domnului"
+    "name": "Biserica Elim"
   },
   "verse": {
     "text": "Căci acolo unde sunt doi sau trei adunați în Numele Meu, sunt și Eu în mijlocul lor.",
@@ -60,7 +59,6 @@
     "live_now": "ÎN DIRECT",
     "live_label": "Transmitem în direct acum",
     "empty": "Vom adăuga curând noi transmisiuni.",
-    "parts": "{{n}} părți",
     "part": "Partea {{n}}",
     "notes": "Notițe"
   },
@@ -209,6 +207,7 @@
     },
     "rehearsals_title": "Repetiții",
     "rehearsals_last_week": "Ultima săptămână din lună",
+    "rehearsals_intensive": "săptămână intensivă",
     "this_week": "Săptămâna aceasta",
     "directions": "Cum ajungi",
     "unit_day": "zi",
@@ -271,7 +270,6 @@
     "plan_range_other": "{{range}} · {{weeks}} de săptămâni",
     "week_short": "Săpt.",
     "current": "În curs",
-    "progress": "Ziua {{day}} din {{total}}",
     "read": {
       "today": "Azi",
       "tomorrow": "Mâine",
@@ -337,9 +335,6 @@
     "verses_one": "{{count}} verset",
     "verses_few": "{{count}} versete",
     "verses_other": "{{count}} de versete",
-    "chapters_one": "{{count}} capitol",
-    "chapters_few": "{{count}} capitole",
-    "chapters_other": "{{count}} de capitole",
     "listen": "Ascultă",
     "listen_aria": "Ascultă {{passage}} în audio ({{version}})",
     "version": "Versiunea Bibliei",
@@ -369,7 +364,6 @@
     "empty": "Lista familiilor pentru această săptămână va fi publicată în curând.",
     "not_found": "Nu am găsit această săptămână de rugăciune.",
     "to_current": "Familiile de săptămâna aceasta",
-    "teaser_eyebrow": "În această săptămână",
     "teaser_title": "Ne rugăm pentru: {{names}}",
     "teaser_cta": "Vezi familiile și motivele lor de rugăciune",
     "upcoming_title": "Săptămânile următoare",
@@ -506,7 +500,8 @@
     "qr_title": "Pe telefonul tău",
     "qr": "Textul, meditația video și calendarul zilnic",
     "fast": "Post și rugăciune",
-    "fast_tag": "Post"
+    "fast_tag": "Post",
+    "pending": "apare în seara dinainte"
   },
   "website_slide": {
     "block": "Site-ul bisericii",
@@ -518,6 +513,8 @@
   },
   "location": {
     "title": "Cum ajungi la noi",
+    "open_maps": "Deschide în Google Maps",
+    "first_time": "Vii pentru prima dată?",
     "map_title": "Harta cu locația bisericii"
   },
   "map": {
@@ -732,7 +729,7 @@
     "credo_kicker": "Doctrină",
     "credo_value": "30 de articole, cu explicații",
     "leadership_kicker": "Structură",
-    "leadership_value": "{{offices}} slujiri de conducere · {{departments}} departamente",
+    "leadership_value": "{{offices}} slujiri de conducere · {{areas}} domenii de slujire",
     "faq_kicker": "Răspunsuri scurte",
     "faq_value": "{{count}} de întrebări",
     "announcements_none": "Niciun anunț în vigoare",
@@ -753,8 +750,7 @@
     "about_kicker": "Din {{year}}",
     "about_value": "{{years}} de ani în Arganda del Rey",
     "baptisms_next": "Următorul botez",
-    "baptisms_latest": "Ultimul botez",
-    "baptisms_count": "{{count}} botezați"
+    "baptisms_latest": "Ultimul botez"
   },
   "not_found": {
     "eyebrow": "Eroare 404",
@@ -834,11 +830,11 @@
     },
     "impreuna": {
       "title": "Proiectul Împreună · Citirea Bibliei de azi",
-      "description": "Textul zilei, meditația video și progresul tău: Noul Testament, Psalmii și Proverbele într-un an, cu Cultul Creștin Penticostal. Calendar pentru telefon și planul complet."
+      "description": "Textul zilei, meditația video și progresul tău: citim Biblia zi de zi, împreună cu Cultul Creștin Penticostal. Calendar pentru telefon și planul anului."
     },
     "impreuna_plan": {
-      "title": "Proiectul Împreună · Planul complet de citire",
-      "description": "Toate cele 365 de zile ale Proiectului Împreună, lună cu lună: textul fiecărei zile, meditația video și ce ai citit."
+      "title": "Proiectul Împreună · Planul de citire al anului",
+      "description": "Ce se citește în fiecare zi în Proiectul Împreună, lună cu lună: textul, meditația video și ce ai citit."
     },
     "impreuna_print": {
       "title": "Proiectul Împreună · Fișa lunii pentru tipar"
@@ -946,7 +942,6 @@
       "cta": "Vezi toată structura"
     },
     "impreuna": {
-      "aria": "Proiectul Împreună: citirea de azi",
       "eyebrow": "Cultul Penticostal · Ediția {{year}}",
       "lead": "Un text pe zi și o meditație video, împreună cu tot Cultul.",
       "day": "Ziua {{day}} din {{total}}",
@@ -961,7 +956,9 @@
       "streak_one": "Seria ta: o zi",
       "streak_few": "Seria ta: {{count}} zile",
       "streak_other": "Seria ta: {{count}} de zile",
-      "read_count": "Ai citit {{count}} din {{total}}"
+      "read_count": "Ai citit {{count}} din {{total}}",
+      "reading_loading": "Se încarcă citirea zilei…",
+      "reading_missing": "Citirea zilei nu a ajuns încă aici. Vezi pagina zilei."
     }
   },
   "about": {

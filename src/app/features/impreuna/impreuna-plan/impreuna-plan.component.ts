@@ -3,7 +3,6 @@ import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { TranslatePipe } from '@ngx-translate/core';
 import { map } from 'rxjs';
-import { PLAN_DAYS } from '../../../core/impreuna/impreuna-edition';
 import { isFastingDay, localDateOfDay, monthOfDay, monthRange } from '../../../core/impreuna/impreuna-plan';
 import { PassageRef, refLabel } from '../../../core/bible/bible-refs';
 import { ImpreunaService } from '../../../core/impreuna/impreuna.service';
@@ -11,6 +10,7 @@ import { APP_PATHS } from '../../../core/navigation/app-paths';
 import { IconComponent } from '../../../shared/icon/icon.component';
 import { ImpreunaHeaderComponent } from '../impreuna-header/impreuna-header.component';
 import { PluralPipe } from '../../../shared/plural.pipe';
+import { dateTimeFormat } from '../../../core/util/date-format';
 
 const LOCALES = { ro: 'ro-RO', es: 'es-ES' } as const;
 
@@ -67,8 +67,8 @@ export class ImpreunaPlanComponent implements OnInit {
   protected readonly onlyUnread = signal(false);
 
   protected readonly months = computed<readonly MonthTab[]>(() => {
-    const short = new Intl.DateTimeFormat(LOCALES[this.lang()], { month: 'short' });
-    const long = new Intl.DateTimeFormat(LOCALES[this.lang()], { month: 'long' });
+    const short = dateTimeFormat(LOCALES[this.lang()], { month: 'short' });
+    const long = dateTimeFormat(LOCALES[this.lang()], { month: 'long' });
     const read = this.impreuna.read();
     const { status, day: today } = this.impreuna.today();
     const reached = status === 'before' ? 0 : today;
@@ -92,9 +92,24 @@ export class ImpreunaPlanComponent implements OnInit {
 
   protected readonly days = computed(() => {
     const { first, last } = monthRange(this.year, this.month());
-    return PLAN_DAYS.slice(first - 1, last).map((d) => this.impreuna.view(d.day)!);
+    return this.impreuna.days().slice(first - 1, last).map((d) => this.impreuna.view(d.day)!);
   });
-  protected readonly rows = computed(() => (this.onlyUnread() ? this.days().filter((d) => !d.isRead) : this.days()));
+  /**
+   * Las filas de la tabla. De lo que aún no se ha publicado sale sólo el día
+   * siguiente (el que llega esta noche): un mes de filas vacías no dice nada.
+   */
+  protected readonly rows = computed(() => {
+    const { status, day } = this.impreuna.today();
+    const next = status === 'running' ? day + 1 : 1;
+    const unread = this.onlyUnread();
+    return this.days().filter((d) => (d.state === 'pending' ? !unread && d.day === next : !unread || !d.isRead));
+  });
+  /** Sin filas: todo leído, o un mes del que aún no hay lecturas. */
+  protected readonly emptyKey = computed(() =>
+    this.days().some((d) => d.state !== 'pending') ? 'impreuna.plan.empty' : 'impreuna.plan.empty_pending',
+  );
+  /** El oro sólo se explica en los meses que tienen días así. */
+  protected readonly hasWisdom = computed(() => this.days().some((d) => d.kind === 'wisdom'));
   protected readonly readInMonth = computed(() => this.days().filter((d) => d.isRead).length);
 
   protected readonly printPath = ['/', APP_PATHS.impreuna, APP_PATHS.impreunaPrint];
@@ -130,7 +145,7 @@ export class ImpreunaPlanComponent implements OnInit {
   }
 
   protected date(day: number): string {
-    return new Intl.DateTimeFormat(LOCALES[this.lang()], { weekday: 'short', day: 'numeric', month: 'short' })
+    return dateTimeFormat(LOCALES[this.lang()], { weekday: 'short', day: 'numeric', month: 'short' })
       .format(localDateOfDay(this.year, day))
       .replace(/\./g, '');
   }

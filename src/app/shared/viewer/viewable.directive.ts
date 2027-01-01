@@ -5,7 +5,6 @@ import {
   Directive,
   ElementRef,
   ViewContainerRef,
-  afterNextRender,
   computed,
   effect,
   inject,
@@ -145,7 +144,7 @@ export class ViewableDirective {
 
   constructor() {
     // El control flotante vive dentro del elemento (posicionado en su
-    // esquina); se crea y se quita según esté activo.
+    // esquina; `.viewable` en `_base.scss`); se crea y se quita según esté activo.
     effect(() => {
       if (this.enabled() && !this.badge) {
         this.badge = this.vcr.createComponent(ViewableBadgeComponent);
@@ -154,13 +153,6 @@ export class ViewableDirective {
         this.badge.destroy();
         this.badge = null;
       }
-    });
-
-    // El control se coloca respecto al elemento: si éste no está
-    // posicionado, se posiciona (sin tocar los que ya lo están).
-    afterNextRender(() => {
-      const el = this.host.nativeElement;
-      if (getComputedStyle(el).position === 'static') el.style.position = 'relative';
     });
   }
 

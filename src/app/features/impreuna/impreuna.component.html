@@ -51,11 +51,15 @@
         </nav>
       </div>
 
-      <h2 id="imp-day-title" class="imp-day__title">{{ day().reading }}</h2>
+      <h2 id="imp-day-title" class="imp-day__title">
+        {{ day().reading || ('impreuna.pending.title_' + day().state | translate) }}
+      </h2>
 
       <ul class="imp-day__meta">
         <li>{{ 'impreuna.day.of_total' | translate: { day: day().day, total } }}</li>
-        <li class="imp-kind">{{ 'impreuna.day.kind_' + day().kind | translate }}</li>
+        @if (day().kind; as kind) {
+          <li class="imp-kind">{{ 'impreuna.day.kind_' + kind | translate }}</li>
+        }
       </ul>
 
       <!-- Primer jueves: post și rugăciune, con su motivo (y el tema del mes si lo hay). -->
@@ -106,38 +110,51 @@
 
       <!-- Citirea zilei: leer (en la app Biblia si está) y escuchar, con versión,
            versículos y minutos; «Am citit» y «Trimite» van en su pie. -->
-      <app-impreuna-read
-        class="imp-day__read"
-        [refs]="day().refs"
-        [day]="day().day"
-        [youversionDay]="day().youversionDay"
-        [kind]="day().kind"
-      >
-        <div readTools class="imp-day__tools">
-          <button
-            type="button"
-            class="imp-btn"
-            [class.is-done]="day().isRead"
-            [attr.aria-pressed]="day().isRead"
-            (click)="impreuna.toggleRead(day().day)"
-          >
-            <app-icon [name]="day().isRead ? 'check' : 'add-box'" />
-            {{ (day().isRead ? 'impreuna.day.marked' : 'impreuna.day.mark') | translate }}
-          </button>
-          <button type="button" class="imp-btn" (click)="share()">
-            <app-icon [name]="copied() ? 'check' : 'share'" />
-            {{ (copied() ? 'impreuna.day.copied' : 'impreuna.day.share') | translate }}
-          </button>
-        </div>
-      </app-impreuna-read>
+      @if (day().kind; as kind) {
+        <app-impreuna-read
+          class="imp-day__read"
+          [refs]="day().refs"
+          [day]="day().day"
+          [youversionDay]="day().youversionDay"
+          [kind]="kind"
+        >
+          <div readTools class="imp-day__tools">
+            <button
+              type="button"
+              class="imp-btn"
+              [class.is-done]="day().isRead"
+              [attr.aria-pressed]="day().isRead"
+              (click)="impreuna.toggleRead(day().day)"
+            >
+              <app-icon [name]="day().isRead ? 'check' : 'add-box'" />
+              {{ (day().isRead ? 'impreuna.day.marked' : 'impreuna.day.mark') | translate }}
+            </button>
+            <button type="button" class="imp-btn" (click)="share()">
+              <app-icon [name]="copied() ? 'check' : 'share'" />
+              {{ (copied() ? 'impreuna.day.copied' : 'impreuna.day.share') | translate }}
+            </button>
+          </div>
+        </app-impreuna-read>
+      } @else {
+        <app-impreuna-pending
+          class="imp-day__read"
+          [state]="$any(day().state)"
+          [publishedOn]="publishedOn()"
+          [videoUrl]="watchUrl() ?? youtube.videos"
+          (retry)="impreuna.retry()"
+        />
+      }
 
-      <app-impreuna-video
-        id="video"
-        class="imp-day__video"
-        [video]="day().media?.video ?? null"
-        [speaker]="day().media?.speaker ?? null"
-        [reason]="day().isFuture ? 'pending' : 'missing'"
-      />
+      <!-- Sin publicar todavía, el aviso de arriba ya vale también para el vídeo. -->
+      @if (day().state !== 'pending' || day().media?.video) {
+        <app-impreuna-video
+          id="video"
+          class="imp-day__video"
+          [video]="day().media?.video ?? null"
+          [speaker]="day().media?.speaker ?? null"
+          [reason]="day().isFuture ? 'pending' : 'missing'"
+        />
+      }
       @if (day().media?.video) {
         <p class="imp-day__privacy">{{ 'impreuna.video.privacy' | translate }}</p>
       }
@@ -318,15 +335,17 @@
           </span>
         </a>
       </li>
-      <li>
-        <a class="imp-tile" [href]="youversionPlanUrl" target="_blank" rel="noopener">
-          <app-icon class="imp-tile__icon" name="book" />
-          <span class="imp-tile__text">
-            <strong>{{ 'impreuna.phone.youversion' | translate }} <app-icon class="imp-tile__ext" name="external" /></strong>
-            <span>{{ 'impreuna.phone.youversion_hint' | translate }}</span>
-          </span>
-        </a>
-      </li>
+      @if (youversionPlanUrl) {
+        <li>
+          <a class="imp-tile" [href]="youversionPlanUrl" target="_blank" rel="noopener">
+            <app-icon class="imp-tile__icon" name="book" />
+            <span class="imp-tile__text">
+              <strong>{{ 'impreuna.phone.youversion' | translate }} <app-icon class="imp-tile__ext" name="external" /></strong>
+              <span>{{ 'impreuna.phone.youversion_hint' | translate }}</span>
+            </span>
+          </a>
+        </li>
+      }
       <li>
         <a class="imp-tile" [href]="youtube.subscribe" target="_blank" rel="noopener">
           <app-icon class="imp-tile__icon" name="play" />
@@ -390,46 +409,38 @@
     </ol>
 
     <div class="imp-notes">
-      <div class="imp-note-card">
-        <h3>{{ 'impreuna.how.rhythm_title' | translate }}</h3>
-        <p>{{
-          'impreuna.how.rhythm_text'
-            | translate
-              : {
-                  nt: 'impreuna.plan.days' | plural: stats.ntDays | translate: { n: stats.ntDays },
-                  wisdom: 'impreuna.plan.days' | plural: stats.wisdomDays | translate: { n: stats.wisdomDays },
-                }
-        }}</p>
-        <p class="imp-legend">
-          <span class="imp-legend__item"><span class="imp-legend__sw" aria-hidden="true"></span>{{ 'impreuna.plan.legend_nt' | translate }}</span>
-          <span class="imp-legend__item is-wisdom"><span class="imp-legend__sw" aria-hidden="true"></span>{{ 'impreuna.plan.legend_wisdom' | translate }}</span>
-        </p>
-      </div>
+      @if (!impreuna.complete()) {
+        <div class="imp-note-card">
+          <h3>{{ 'impreuna.how.daily_title' | translate: { year } }}</h3>
+          <p>{{ 'impreuna.how.daily_text' | translate }}</p>
+        </div>
+      }
       <div class="imp-note-card">
         <h3>{{ 'impreuna.how.behind_title' | translate }}</h3>
         <p>{{ 'impreuna.how.behind_text' | translate }}</p>
       </div>
       <!-- Una vez y ya: cómo seguir el mismo plan en la app Biblia. Aquí, junto
-           a «ritmo» y «si te quedas atrás», y no en la tarjeta del día, que se
-           mira a diario. Enlaces: el plan y la lectura de hoy en la app. -->
-      <div class="imp-note-card imp-app" id="aplicatia-biblia">
-        <h3>{{ 'impreuna.how.youversion_title' | translate }}</h3>
-        <ol class="imp-app__steps">
-          <li>{{ 'impreuna.how.app_step1' | translate }}</li>
-          <li>{{ 'impreuna.how.app_step2' | translate }}</li>
-          <li>{{ 'impreuna.how.app_step3' | translate }}</li>
-        </ol>
-        <p class="imp-app__links">
-          <a [href]="youversionPlanUrl" target="_blank" rel="noopener">
-            {{ 'impreuna.how.app_open' | translate }} <app-icon name="external" />
-          </a>
-          @if (appToday(); as app) {
-            <a [href]="app.url" target="_blank" rel="noopener">
-              {{ 'impreuna.how.app_today' | translate: { day: app.day } }} <app-icon name="external" />
+           a «si te quedas atrás», y no en la tarjeta del día, que se mira a
+           diario. Enlaces: el plan y la lectura de hoy en la app. -->
+      @if (youversionPlanUrl) {
+        <div class="imp-note-card imp-app" id="aplicatia-biblia">
+          <h3>{{ 'impreuna.how.youversion_title' | translate }}</h3>
+          <ol class="imp-app__steps">
+            <li>{{ 'impreuna.how.app_step1' | translate }}</li>
+            <li>{{ 'impreuna.how.app_step2' | translate }}</li>
+          </ol>
+          <p class="imp-app__links">
+            <a [href]="youversionPlanUrl" target="_blank" rel="noopener">
+              {{ 'impreuna.how.app_open' | translate }} <app-icon name="external" />
             </a>
-          }
-        </p>
-      </div>
+            @if (appToday(); as app) {
+              <a [href]="app.url" target="_blank" rel="noopener">
+                {{ 'impreuna.how.app_today' | translate: { day: app.day } }} <app-icon name="external" />
+              </a>
+            }
+          </p>
+        </div>
+      }
     </div>
   </section>
 
@@ -439,25 +450,6 @@
       <h2 id="imp-about-title" class="imp-section-title">{{ 'impreuna.about.title' | translate }}</h2>
       <p>{{ 'impreuna.about.text' | translate: { since } }}</p>
       <p>{{ 'impreuna.about.edition' | translate: { year, count: editionCount } }}</p>
-
-      <dl class="imp-stats">
-        <div>
-          <dt>{{ 'impreuna.about.stat_days' | translate }}</dt>
-          <dd>{{ stats.days }}</dd>
-        </div>
-        <div>
-          <dt>{{ 'impreuna.about.stat_books' | translate }}</dt>
-          <dd>{{ stats.ntBooks }}</dd>
-        </div>
-        <div>
-          <dt>{{ 'impreuna.about.stat_psalms' | translate }}</dt>
-          <dd>{{ stats.psalms }}</dd>
-        </div>
-        <div>
-          <dt>{{ 'impreuna.about.stat_proverbs' | translate }}</dt>
-          <dd>{{ stats.proverbs }}</dd>
-        </div>
-      </dl>
 
       <div class="imp-elim">
         <h3>{{ 'impreuna.about.elim_title' | translate }}</h3>

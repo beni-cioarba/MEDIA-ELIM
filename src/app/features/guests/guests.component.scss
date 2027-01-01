@@ -114,12 +114,6 @@
   }
 }
 
-.gst-btn--sm {
-  --gst-btn-h: var(--gst-tap);
-  padding: 0 1rem;
-  font-size: 0.875rem;
-}
-
 .gst-link {
   display: inline-flex;
   align-items: center;
@@ -1165,6 +1159,12 @@
 }
 
 .gst-person__media {
+  // Abajo a la derecha: arriba tapaba la cara en las fotos pequeñas.
+  --viewable-badge-top: auto;
+  --viewable-badge-bottom: 0.35rem;
+  --viewable-badge-right: 0.35rem;
+  --viewable-badge-size: 1.6rem;
+
   position: relative;
   overflow: hidden;
   border-radius: var(--gst-radius);
@@ -1502,7 +1502,6 @@
   @include from('lg') {
     aspect-ratio: 16 / 11;
   }
-
 }
 
 // ---------------------------------------------------------------------

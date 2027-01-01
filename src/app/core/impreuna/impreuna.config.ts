@@ -5,6 +5,7 @@
  * lo escribe `npm run impreuna:sync`. Auditoría de las fuentes y receta para
  * una edición nueva: `docs/ai/32-impreuna.md`.
  */
+import { YoutubeThumbSize } from '../youtube-thumb';
 
 /** Web oficial del proyecto (WordPress: una entrada por día con vídeo y motivos de oración). */
 export const IMPREUNA_SITE = 'https://proiectulimpreuna.ro/';
@@ -18,14 +19,17 @@ export const impreunaPostUrl = (postId: number): string => `${IMPREUNA_SITE}?p=$
 /**
  * Lista de subidas del canal del Cult (`UU` + id del canal
  * `UCqKwJYXPbht3Oh0riWfT1bg`, verificado con la API el 12/11/2026). Es la
- * **fuente principal** del vídeo del día: lo suben a las 22:15 UTC (23:15 en
- * España) con el título «Ziua 316 Paul Răducanu», horas antes de que la web
- * del proyecto publique su entrada.
+ * **fuente principal** del vídeo y de la lectura del día: los suben a las
+ * 23:15 de España, en invierno y en verano, con el título «Ziua 316 Paul
+ * Răducanu», horas antes de que la web del proyecto publique su entrada.
  */
 export const IMPREUNA_YOUTUBE_UPLOADS = 'UUqKwJYXPbht3Oh0riWfT1bg';
 
 /** `playlistItems.list` de la YouTube Data API v3 (1 unidad de cuota por llamada). */
 export const YOUTUBE_PLAYLIST_ITEMS_API = 'https://www.googleapis.com/youtube/v3/playlistItems';
+
+/** Lo que se pide de cada subida (`fields`): la primera línea de la descripción es la lectura del día. */
+export const IMPREUNA_YOUTUBE_FIELDS = 'snippet(publishedAt,title,description,resourceId/videoId)';
 
 /** Canal de YouTube del Cultul Creștin Penticostal, donde se publica cada meditación. */
 export const IMPREUNA_YOUTUBE = {
@@ -43,11 +47,9 @@ export const IMPREUNA_YOUTUBE = {
    * año): este canal **no tiene** `hq720` ni `maxresdefault` (404), así que no
    * se piden. `sddefault` (640 × 480) sí: lleva franjas negras arriba y abajo
    * que el `object-fit: cover` del marco 16:9 recorta justas. `mqdefault`
-   * existe siempre. Ojo: el 404 de YouTube es una imagen gris de 120 × 90 y no
-   * dispara `error`; el componente mira el ancho al cargar.
+   * existe siempre.
    */
-  thumbs: (id: string): readonly string[] =>
-    ['sddefault', 'mqdefault'].map((size) => `https://i.ytimg.com/vi/${id}/${size}.jpg`),
+  thumbSizes: ['sddefault', 'mqdefault'] as readonly YoutubeThumbSize[],
 } as const;
 
 /** Plan de lectura en YouVersion (la app Biblia) que sigue el proyecto. */
@@ -110,9 +112,11 @@ export const IMPREUNA_REMINDER = {
   timeZone: 'Europe/Madrid',
 } as const;
 
-/** Año en que empezó el proyecto: 2026 es su cuarta edición. */
+/** Año en que empezó el proyecto: 2027 es su quinta edición. */
 export const IMPREUNA_SINCE = 2023;
 
-/** Calendario de la edición, por idioma (lo genera el script en `assets/calendars/`). */
-export const impreunaCalendarFile = (year: number, lang: 'ro' | 'es'): string =>
-  `impreuna-${year}-${lang}.ics`;
+/**
+ * Calendario por idioma (lo genera el script en `assets/calendars/`). Sin el
+ * año en el nombre: quien se suscribe una vez sigue recibiendo cada edición.
+ */
+export const impreunaCalendarFile = (lang: 'ro' | 'es'): string => `impreuna-${lang}.ics`;

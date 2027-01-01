@@ -33,7 +33,6 @@
       "special": "Culto especial"
     },
     "minutes": "{{n}} min",
-    "points": "{{n}} puntos",
     "play": "Reproducir",
     "play_at": "Reproducir desde {{time}}",
     "youtube": "YouTube",

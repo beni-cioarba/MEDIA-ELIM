@@ -3,6 +3,7 @@ import { provideHttpClientTesting } from '@angular/common/http/testing';
 import { signal } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { provideTranslateService } from '@ngx-translate/core';
+import { provideEdition2026 } from '../../../core/impreuna/impreuna.testing';
 import { CHURCH_CONFIG, DEFAULT_CHURCH_CONFIG } from '../../../core/church.config';
 import { ImpreunaService } from '../../../core/impreuna/impreuna.service';
 import { PUSH_PROVIDER } from '../../../core/push/push-client';
@@ -47,6 +48,7 @@ function render(options: Options = {}): {
       provideHttpClient(),
       provideHttpClientTesting(),
       provideTranslateService(),
+      provideEdition2026(),
       { provide: ClockService, useClass: FixedClock },
       { provide: CHURCH_CONFIG, useValue: { ...DEFAULT_CHURCH_CONFIG, oneSignalAppId: options.appId ?? 'app-test' } },
       { provide: PUSH_PROVIDER, useValue: provider },

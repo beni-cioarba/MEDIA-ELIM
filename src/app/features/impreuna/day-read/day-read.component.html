@@ -9,16 +9,18 @@
   <div class="rd__foot">
     <app-bible-options />
 
-    <a
-      class="rd__chip"
-      [href]="planDayUrl()"
-      target="_blank"
-      rel="noopener"
-      [title]="'impreuna.read.plan_day_aria' | translate: { day: youversionDay() }"
-    >
-      <app-icon name="calendar" />
-      {{ 'impreuna.read.plan_day' | translate: { day: youversionDay() } }}
-    </a>
+    @if (planDayUrl(); as url) {
+      <a
+        class="rd__chip"
+        [href]="url"
+        target="_blank"
+        rel="noopener"
+        [title]="'impreuna.read.plan_day_aria' | translate: { day: youversionDay() }"
+      >
+        <app-icon name="calendar" />
+        {{ 'impreuna.read.plan_day' | translate: { day: youversionDay() } }}
+      </a>
+    }
 
     <!-- «Am citit» y «Trimite», de la página: la lectura y su cierre, juntos. -->
     <ng-content select="[readTools]" />

@@ -1,6 +1,7 @@
 import { signal } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 import { provideTranslateService } from '@ngx-translate/core';
+import { provideDailyEdition, provideEdition2026 } from '../../../../core/impreuna/impreuna.testing';
 import { CHURCH_CONFIG, DEFAULT_CHURCH_CONFIG } from '../../../../core/church.config';
 import { ClockService } from '../../../../core/services/clock.service';
 import { ImpreunaBlockComponent } from './impreuna-block.component';
@@ -12,11 +13,12 @@ class FixedClock {
 }
 
 /** Pinta la diapositiva a una fecha dada (sin traducciones: el pipe deja las claves). */
-function render(date: Date): HTMLElement {
+function render(date: Date, edition = provideEdition2026()): HTMLElement {
   TestBed.configureTestingModule({
     imports: [ImpreunaBlockComponent],
     providers: [
       provideTranslateService(),
+      edition,
       { provide: ClockService, useClass: FixedClock },
       { provide: CHURCH_CONFIG, useValue: DEFAULT_CHURCH_CONFIG },
     ],
@@ -51,7 +53,7 @@ describe('ImpreunaBlockComponent (diapositiva)', () => {
     const week = rows(el);
     // Lunes 16 (día 320): Psalmi y Proverbe; el domingo 15 (hoy) era Iacov 5.
     expect(text(week[0].querySelector('.ib__num'))).toBe('16');
-    expect(text(week[0].querySelector('.ib__reading'))).toBe('Psalmii 126, 127; Proverbe 26:22–⁠28');
+    expect(text(week[0].querySelector('.ib__reading'))).toBe('Psalmii 126–⁠127; Proverbe 26:22–⁠28');
     expect(week[0].classList).toContain('is-wisdom');
     expect(week.some((r) => r.classList.contains('is-today'))).toBe(false);
     expect(text(el.querySelector('.ib__label'))).toBe('impreuna_slide.next_week');
@@ -68,8 +70,15 @@ describe('ImpreunaBlockComponent (diapositiva)', () => {
 
   it('las rayas entre cifras no se parten (WORD JOINER) y el QR va a /impreuna', () => {
     const el = render(new Date(2026, 10, 10, 10)); // martes, día 314
-    expect(text(rows(el)[0].querySelector('.ib__reading'))).toBe('Psalmii 122, 123; Proverbe 26:9–⁠16');
+    expect(text(rows(el)[0].querySelector('.ib__reading'))).toBe('Psalmii 122–⁠123; Proverbe 26:9–⁠16');
     expect(text(el.querySelector('.ib__qr-url'))).toBe('elimarganda.com/impreuna');
     expect(text(el.querySelector('.ib__fast-date'))).toContain('3');
+  });
+
+  it('edición día a día: lo publicado se lee y el resto dice que aún no está', () => {
+    const el = render(new Date(2027, 0, 5, 10), provideDailyEdition([null, null, null, 'GEN.10;MAT.4', 'GEN.13;MAT.5'])); // martes, día 5
+    const week = rows(el);
+    expect(text(week[1].querySelector('.ib__reading'))).toBe('Geneza 13; Matei 5');
+    expect(text(week[2].querySelector('.ib__reading'))).toBe('impreuna_slide.pending');
   });
 });

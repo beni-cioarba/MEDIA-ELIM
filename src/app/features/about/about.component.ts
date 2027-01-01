@@ -23,6 +23,7 @@ import {
 } from './public/about-story.data';
 import { yearsSince } from '../../core/util/iso-date';
 import { ClockService } from '../../core/services/clock.service';
+import { dateTimeFormat } from '../../core/util/date-format';
 
 /** Pilar de identidad (misión, visión, valores…). */
 interface Pillar {
@@ -91,8 +92,8 @@ export class AboutComponent {
    */
   protected readonly eras = computed<readonly EraView[]>(() => {
     const lang = this.language.current();
-    const month = new Intl.DateTimeFormat(lang, { month: 'short', year: 'numeric' });
-    const day = new Intl.DateTimeFormat(lang, { day: 'numeric', month: 'short', year: 'numeric' });
+    const month = dateTimeFormat(lang, { month: 'short', year: 'numeric' });
+    const day = dateTimeFormat(lang, { day: 'numeric', month: 'short', year: 'numeric' });
     const label = (date: string): string => {
       const [y, m, d] = date.split('-').map(Number);
       if (!m) return String(y);
@@ -125,7 +126,7 @@ export class AboutComponent {
   /** «2026-10» → «octombrie 2026» / «octubre de 2026», en el idioma activo. */
   protected readonly factsAsOf = computed(() => {
     const [year, month] = STORY_FACTS_AS_OF.split('-').map(Number);
-    return new Intl.DateTimeFormat(this.language.current(), { month: 'long', year: 'numeric' }).format(
+    return dateTimeFormat(this.language.current(), { month: 'long', year: 'numeric' }).format(
       new Date(year, month - 1, 1),
     );
   });

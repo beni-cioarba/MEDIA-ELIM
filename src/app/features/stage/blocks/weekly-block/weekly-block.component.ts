@@ -19,7 +19,7 @@ interface CountdownPart {
 /** Fila del bloque de repetiții, con lo que se deriva de la fecha de hoy. */
 interface RehearsalRow {
   readonly r: Rehearsal;
-  readonly link: string | null;
+  readonly link: string;
   /** Semana intensiva: «23 – 28 noiembrie 2026» (la en curso o la próxima). */
   readonly range: string | null;
   /** `true` si hoy cae dentro de esa semana. */
@@ -97,7 +97,7 @@ export class WeeklyBlockComponent {
         range = formatIsoRange(lang, toIsoDate(start), toIsoDate(end));
         active = today.getTime() >= start.getTime();
       }
-      return { r, link: r.department ? departmentPath(r.department) : null, range, active };
+      return { r, link: departmentPath(r.department), range, active };
     });
   });
 

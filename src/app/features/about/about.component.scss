@@ -674,6 +674,22 @@
  * ninguno de los dos decía que uno era una secuencia.
  * ===================================================================== */
 
+/* En escritorio, el recorrido a la izquierda y lo práctico (la Cena, cuándo,
+   dónde y los botones) al lado: seguido debajo dejaba vacía media pantalla y
+   obligaba a bajar mil píxeles para llegar a la hora. */
+.visit {
+  @include from('lg') {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: clamp(2.5rem, 6vw, 5rem);
+    align-items: start;
+  }
+}
+
+.visit__side {
+  max-width: 44rem;
+}
+
 .steps {
   display: grid;
   gap: 0;

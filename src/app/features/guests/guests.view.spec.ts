@@ -5,7 +5,6 @@ import {
   guestsDisplayUrl,
   guestsPath,
   guestsUrl,
-  initialsOf,
   nextServiceState,
   parseGuestLang,
   splitAddress,
@@ -171,14 +170,6 @@ describe('guests.view', () => {
       expect(nextServiceState({ minutesUntil: 45, daysAway: 0 })).toBe('today');
       expect(nextServiceState({ minutesUntil: 900, daysAway: 1 })).toBe('tomorrow');
       expect(nextServiceState({ minutesUntil: 4000, daysAway: 3 })).toBe('later');
-    });
-  });
-
-  describe('initialsOf', () => {
-    it('dos iniciales en mayúscula, ignorando espacios de más', () => {
-      expect(initialsOf('Ioan Lauran')).toBe('IL');
-      expect(initialsOf('  natanael  beniamin cioarba ')).toBe('NB');
-      expect(initialsOf('Ierasmina')).toBe('I');
     });
   });
 });

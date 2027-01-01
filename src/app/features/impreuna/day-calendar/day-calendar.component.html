@@ -55,13 +55,16 @@
                   [attr.aria-current]="cell.isToday ? 'date' : null"
                   [attr.aria-label]="
                     cell.dateLabel +
-                    ': ' +
-                    cell.reading +
+                    (cell.reading ? ': ' + cell.reading : '') +
                     (cell.isToday ? ' · ' + ('impreuna.calendar.state_today' | translate) : '') +
                     (cell.isRead ? ' · ' + ('impreuna.calendar.state_read' | translate) : '') +
                     (cell.isFasting ? ' · ' + ('impreuna.fast.badge' | translate) : '')
                   "
-                  [title]="cell.isFasting ? cell.reading + ' · ' + ('impreuna.fast.badge' | translate) : cell.reading"
+                  [title]="
+                    cell.isFasting
+                      ? (cell.reading ? cell.reading + ' · ' : '') + ('impreuna.fast.badge' | translate)
+                      : cell.reading
+                  "
                   (click)="choose(cell.day)"
                   (keydown)="onKey($event, cell.day)"
                 >

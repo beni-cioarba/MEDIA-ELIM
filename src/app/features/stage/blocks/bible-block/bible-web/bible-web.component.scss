@@ -71,6 +71,29 @@
   padding: 0.6rem 0.75rem;
 }
 
+// En el teléfono la semana va a todo el ancho, con las flechas en los extremos;
+// «Calendar» y lo leído, debajo. Los cuatro en una fila dejaban la fecha y el
+// tramo en una columna de cuatro líneas.
+@media (max-width: 559.98px) {
+  .cbw__bar {
+    grid-template-areas:
+      'nav nav'
+      'stats tools';
+  }
+
+  .cbw__nav {
+    justify-content: space-between;
+  }
+
+  .cbw__week {
+    text-align: center;
+  }
+
+  .cbw__week-top {
+    justify-content: center;
+  }
+}
+
 @media (min-width: 860px) {
   .cbw__bar {
     grid-template-columns: auto minmax(0, 1fr) auto;

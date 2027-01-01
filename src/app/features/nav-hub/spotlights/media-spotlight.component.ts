@@ -6,8 +6,9 @@ import { CHURCH_CONFIG } from '../../../core/church.config';
 import { blockPath } from '../../../core/navigation/app-paths';
 import { LanguageService } from '../../../core/services/language.service';
 import { YouTubeService } from '../../../core/youtube.service';
-import { youtubeThumb, youtubeThumbFallback } from '../../../core/youtube-thumb';
 import { HubSectionComponent } from '../hub-section/hub-section.component';
+import { dateTimeFormat } from '../../../core/util/date-format';
+import { YoutubeThumbDirective } from '../../../shared/youtube-thumb/youtube-thumb.directive';
 
 /** Emisiones recientes en la portada: una fila en escritorio, dos en tableta. */
 const STREAMS = 4;
@@ -24,7 +25,7 @@ const STREAMS = 4;
 @Component({
   selector: 'app-media-spotlight',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [RouterLink, TranslatePipe, HubSectionComponent, StreamExtrasComponent],
+  imports: [YoutubeThumbDirective, RouterLink, TranslatePipe, HubSectionComponent, StreamExtrasComponent],
   template: `
     @if (albums.length > 0) {
       <app-hub-section titleKey="nav.gallery" [link]="galleryPath">
@@ -61,14 +62,12 @@ const STREAMS = 4;
                 <span class="stream__frame">
                   <img
                     class="stream__img"
-                    [src]="thumb(video.thumbnail)"
-                    (error)="onThumbError($event)"
+                    [appYoutubeThumb]="video.thumbnail"
                     alt=""
                     loading="lazy"
                     decoding="async"
                   />
                   <span class="stream__play" aria-hidden="true"></span>
-
                 </span>
                 <span class="stream__title">{{ video.title }}</span>
                 <span class="stream__date">{{ formatDate(video.publishedAt) }}</span>
@@ -92,8 +91,6 @@ export class MediaSpotlightComponent {
 
   protected readonly galleryPath = blockPath('gallery');
   protected readonly streamsPath = blockPath('streams');
-  protected readonly thumb = youtubeThumb;
-  protected readonly onThumbError = youtubeThumbFallback;
 
   constructor() {
     this.youtube.start('ligero');
@@ -102,7 +99,7 @@ export class MediaSpotlightComponent {
   /** «28 sept. 2026», en el idioma activo. */
   protected formatDate(iso: string): string {
     try {
-      return new Intl.DateTimeFormat(this.language.current(), {
+      return dateTimeFormat(this.language.current(), {
         day: 'numeric',
         month: 'short',
         year: 'numeric',

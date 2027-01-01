@@ -8,6 +8,7 @@ import { driveFolderUrl } from '../util/drive-folder';
 import { parseIsoDate, startOfDay, toIsoDate } from '../util/iso-date';
 import { ClockService } from './clock.service';
 import { LanguageService } from './language.service';
+import { dateTimeFormat } from '../util/date-format';
 
 /** Un botez con lo que se deriva de su posición y de la fecha de hoy. */
 export interface BaptismView extends Baptism {
@@ -188,7 +189,7 @@ export class BaptismsService {
         : style === 'short'
           ? { day: 'numeric', month: 'short', year: 'numeric' }
           : { weekday: 'long' };
-    return new Intl.DateTimeFormat(this.language.current(), options).format(parseIsoDate(iso));
+    return dateTimeFormat(this.language.current(), options).format(parseIsoDate(iso));
   }
 
   /** Partes de la fecha para la columna del registro (día · mes · año). */
@@ -197,9 +198,9 @@ export class BaptismsService {
     const lang = this.language.current();
     return {
       day: String(date.getDate()).padStart(2, '0'),
-      month: new Intl.DateTimeFormat(lang, { month: 'short' }).format(date).replace('.', ''),
+      month: dateTimeFormat(lang, { month: 'short' }).format(date).replace('.', ''),
       year: String(date.getFullYear()),
-      weekday: new Intl.DateTimeFormat(lang, { weekday: 'long' }).format(date),
+      weekday: dateTimeFormat(lang, { weekday: 'long' }).format(date),
     };
   }
 

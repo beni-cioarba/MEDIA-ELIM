@@ -7,6 +7,7 @@ import { TalentContestService } from '../../../../core/services/talent-contest.s
 import { parseIsoDate } from '../../../../core/util/iso-date';
 import { IconComponent } from '../../../../shared/icon/icon.component';
 import { PluralPipe } from '../../../../shared/plural.pipe';
+import { dateTimeFormat } from '../../../../core/util/date-format';
 
 /**
  * Franja de la portada: que se sepa que el concurso existe y que tiene
@@ -245,7 +246,7 @@ export class ContestTeaserComponent {
   protected readonly date = computed(() => {
     const phase = this.focus();
     return phase
-      ? new Intl.DateTimeFormat(this.language.current(), { day: 'numeric', month: 'short' }).format(
+      ? dateTimeFormat(this.language.current(), { day: 'numeric', month: 'short' }).format(
           parseIsoDate(phase.start),
         )
       : '';

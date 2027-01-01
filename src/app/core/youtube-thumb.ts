@@ -10,34 +10,24 @@
  *
  * Estos dos formatos sí son 16:9 exactos, así que la miniatura se ve **entera**:
  *  - `hq720.jpg` (1280×720): nitidez para pantallas grandes y densidad 2×.
- *    No existe en vídeos antiguos o subidos en baja resolución → 404.
+ *    No existe en vídeos antiguos o subidos en baja resolución.
  *  - `mqdefault.jpg` (320×180): existe **siempre**. Es el respaldo.
  *
- * Por eso la plantilla pide `hq720` y, si falla, cambia a `mqdefault`
- * (`youtubeThumbFallback`). No se toca el dato que llega del cron: la
- * corrección es de presentación.
+ * Se pintan con `img[appYoutubeThumb]` (`shared/youtube-thumb`), que pasa de un
+ * tamaño al siguiente. No se toca el dato que llega del cron: la corrección es
+ * de presentación.
  */
 
-/** Id del vídeo a partir de una URL de `i.ytimg.com`, o `null` si no lo es. */
-function videoIdFrom(url: string): string | null {
-  const match = /i\.ytimg\.com\/vi\/([^/]+)\//.exec(url);
-  return match ? match[1] : null;
+export type YoutubeThumbSize = 'hq720' | 'sddefault' | 'mqdefault';
+
+/** Tamaños que se prueban, de mejor a peor. */
+export const YOUTUBE_THUMB_SIZES: readonly YoutubeThumbSize[] = ['hq720', 'mqdefault'];
+
+/** Id del vídeo a partir de él mismo o de una URL de `i.ytimg.com`; si no, `null`. */
+export function youtubeVideoId(video: string): string | null {
+  if (/^[\w-]{11}$/.test(video)) return video;
+  return /i\.ytimg\.com\/vi\/([^/]+)\//.exec(video)?.[1] ?? null;
 }
 
-/** URL 16:9 de máxima calidad para la miniatura de un vídeo. */
-export function youtubeThumb(url: string): string {
-  const id = videoIdFrom(url);
-  return id ? `https://i.ytimg.com/vi/${id}/hq720.jpg` : url;
-}
-
-/**
- * Respaldo cuando `hq720` no existe (404): `mqdefault`, que sigue siendo 16:9.
- * Se llama desde el `(error)` de la imagen; si ya era el respaldo, no hace nada
- * (evita un bucle de errores).
- */
-export function youtubeThumbFallback(event: Event): void {
-  const img = event.target as HTMLImageElement;
-  const id = videoIdFrom(img.src);
-  if (!id || img.src.includes('mqdefault')) return;
-  img.src = `https://i.ytimg.com/vi/${id}/mqdefault.jpg`;
-}
+/** Dirección de la miniatura de un vídeo en un tamaño concreto. */
+export const youtubeThumbUrl = (id: string, size: YoutubeThumbSize): string => `https://i.ytimg.com/vi/${id}/${size}.jpg`;

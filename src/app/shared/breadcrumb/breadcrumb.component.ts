@@ -103,6 +103,9 @@ export class BreadcrumbComponent {
 
   protected readonly crumbs = computed<readonly Crumb[]>(() => {
     const trail = this.trail() ?? this.activeTrail();
+    // Página fuera del menú que se presenta sola (la legal): portada › ella.
+    const own = this.trail() ? null : this.tail();
+    if (trail.length === 0 && own && HOME) return [toCrumb(HOME, false), detailCrumb(own)];
     // Portada o ruta desconocida: nada que migar.
     // Sin migaja en la portada ni en los grupos que la desactivan
     // (`NavItem.noBreadcrumb`: Departamente).
@@ -110,11 +113,14 @@ export class BreadcrumbComponent {
 
     // Eslabón de detalle (sólo en la página real, no en la vista previa del
     // arrastre): la sección pasa a ser enlace y el detalle es la página actual.
-    const tail = this.trail() ? null : this.tail();
-    const rest = trail.map((item, index) => toCrumb(item, !tail && index === trail.length - 1));
-    if (tail) rest.push({ id: 'detail', labelKey: '', label: tail, path: null, isHome: false });
+    const rest = trail.map((item, index) => toCrumb(item, !own && index === trail.length - 1));
+    if (own) rest.push(detailCrumb(own));
     return HOME ? [toCrumb(HOME, false), ...rest] : rest;
   });
+}
+
+function detailCrumb(label: string): Crumb {
+  return { id: 'detail', labelKey: '', label, path: null, isHome: false };
 }
 
 function toCrumb(item: NavItem, isCurrent: boolean): Crumb {

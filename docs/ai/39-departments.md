@@ -503,7 +503,7 @@ caché de la app. Se sirve directo de GitHub Pages.
 **Retransmisión completa** (`DepartmentStory.youtubeId`): ficha horizontal
 navy (`.watch`) que ocupa la fila, sobre «Toate fotografiile». A la izquierda,
 la miniatura de YouTube **entera** (`hq720`, 16:9 exacto, con respaldo a
-`mqdefault` vía `youtubeThumbFallback`); el «play» va en la esquina para no
+`mqdefault`, directiva `appYoutubeThumb`); el «play» va en la esquina para no
 tapar el rótulo. A la derecha, «YouTube · live», el título y «Deschide pe
 YouTube». Abre `youtube.com/live/<id>`. Es un enlace, no un iframe: son horas
 de directo. ANCORAT 2026 → `5_4N6Ja0OdU`.
@@ -625,6 +625,12 @@ teléfono), lateral 21 rem fijo con `sticky` desde `lg`, pilares en rejilla
 `auto-fit` (en teléfono una sola superficie con filetes: ~620 → ~430 px).
 El velo de la portada es más parejo por debajo de `md` (el titular competía
 con la pantalla luminosa de la foto de Tineret).
+
+**Las crónicas van debajo, a todo el ancho** (`.dept__stories`, 30/12/2026).
+Antes compartían la rejilla con el lateral: cuando éste terminaba quedaban
+21 rem vacíos durante miles de píxeles y los mosaicos se veían estrechos. En el
+teléfono, además, quién coordina y cómo participar quedaban detrás de todas las
+fotos; ahora van antes. Tineret a 1440 px: 11.557 → 9.844 px de alto.
 
 ## Verificado (09/10/2026)
 

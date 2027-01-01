@@ -207,7 +207,7 @@
             @if (coverFor(card) === 'poster') {
               <!-- El cartel entero sobre una copia desenfocada de sí mismo:
                    recortarlo le cortaría el texto. Si el fichero aún no está
-                   en `assets/posters/`, la tarjeta cae a su foto. -->
+                   en `assets/posters/`, queda la tarjeta de datos. -->
               <img class="promo__poster-bg" [src]="card.poster" alt="" aria-hidden="true"
                    loading="lazy" decoding="async" />
               <img class="promo__poster" [src]="card.poster" [alt]="card.headline"
@@ -231,16 +231,6 @@
                   </button>
                 </div>
               }
-            } @else if (coverFor(card) === 'photo') {
-              <img
-                class="promo__image"
-                [src]="card.thumb"
-                [srcset]="card.thumb + ' 480w, ' + card.image + ' 1600w'"
-                sizes="(max-width: 860px) 86vw, 30rem"
-                alt=""
-                loading="lazy"
-                decoding="async"
-              />
             } @else {
               <!-- Portada de datos: el icono de la sección de marca de agua y
                    la agenda de la semana comprimida. Informa más que una foto
@@ -338,7 +328,7 @@
      junta. `@defer`: el servicio, los vídeos y los versículos se cargan al
      llegar aquí, no con la portada. Docs: 32-impreuna.md → «En la portada».
      =================================================================== -->
-@defer (on viewport) {
+@defer (on viewport; prefetch on idle) {
   <app-impreuna-teaser />
 } @placeholder {
   <div class="impt-placeholder" aria-hidden="true"></div>
@@ -408,7 +398,10 @@
                   [fragment]="familia.anchor"
                   draggable="false"
                 >
-                  <app-family-photo class="fam-card__photo" [family]="familia" sizes="(min-width: 1024px) 22rem, 18rem" />
+                  <!-- En el teléfono se declara algo menos de lo que mide (13,5 rem):
+                       así elige la de 480, que ya son más de dos píxeles por punto,
+                       y no la de 960, que pesa el triple y se ve igual. -->
+                  <app-family-photo class="fam-card__photo" [family]="familia" sizes="(min-width: 1024px) 15rem, 9rem" />
                   <span class="fam-card__body">
                     <span class="fam-card__name">
                       @if (familia.single) {
@@ -460,8 +453,7 @@
               <span class="airing__frame">
                 <img
                   class="airing__thumb"
-                  [src]="emision.thumb"
-                  (error)="onThumbError($event)"
+                  [appYoutubeThumb]="emision.thumb"
                   alt=""
                   loading="lazy"
                   decoding="async"
@@ -590,7 +582,7 @@
      todas; la lista entera es una página (`docs/ai/80-faq.md`). `@defer`: ni
      el componente ni sus textos pesan en la carga inicial.
      =================================================================== -->
-@defer (on viewport) {
+@defer (on viewport; prefetch on idle) {
   <app-faq-teaser />
 } @placeholder {
   <div class="fqt-placeholder" aria-hidden="true"></div>

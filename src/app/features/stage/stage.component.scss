@@ -965,11 +965,9 @@ app-stage {
 // serena y editorial. El oro queda como acento (subrayados, metadatos).
 // =====================================================================
 .socials__title,
-.broadcasts__title,
 .upcoming__title,
 .live-now__title,
 .streams__title,
-.location__title,
 .announcements-empty__title {
   color: $color-primary;
 }
@@ -987,65 +985,6 @@ app-stage {
 .announcements-empty__text {
   margin: 0.5rem 0 0;
   color: $color-muted;
-}
-
-// =====================================================================
-// Slide "Ubicación / Cómo llegar" — mapa con el punto de la iglesia,
-// dirección y acciones (indicaciones, abrir en Maps, compartir).
-// =====================================================================
-.location {
-  display: flex;
-  flex-direction: column;
-  gap: clamp(0.85rem, 1.8vh, 1.4rem);
-  min-height: 0;
-
-  &__header {
-    display: flex;
-    flex-direction: column;
-    gap: 0.4rem;
-  }
-
-  &__title {
-    margin: 0;
-    font-size: clamp(1.1rem, 1.4vw, 1.35rem);
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.18em;
-  }
-
-  &__subtitle {
-    margin: 0;
-    color: $color-muted;
-    font-size: clamp(0.9rem, 1.1vw, 1.05rem);
-    line-height: 1.45;
-    max-width: 60ch;
-  }
-
-  &__layout {
-    display: flex;
-    flex-direction: column;
-    min-height: 0;
-  }
-
-  &__map {
-    position: relative;
-    border-radius: $radius-lg;
-    overflow: hidden;
-    border: 1px solid $color-border;
-    box-shadow: $shadow-card;
-    background: $color-card-2;
-    min-height: clamp(300px, 45vh, 500px);
-  }
-
-  &__map-frame {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    border: 0;
-    display: block;
-    filter: saturate(1.02);
-  }
 }
 
 // =====================================================================

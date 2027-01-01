@@ -46,7 +46,7 @@ export class BiblePassagesComponent implements OnInit {
   /** Página a la que vuelve Chrome en Android si no está la app (sin barra inicial: `impreuna/ziua/316`). */
   readonly returnPath = input.required<string>();
   /** Color: navy, u oro los días de Psalmi y Proverbe. */
-  readonly kind = input<'nt' | 'wisdom' | 'ot'>('nt');
+  readonly kind = input<'nt' | 'wisdom' | 'ot' | 'mixed'>('nt');
   /** Rótulo encima de las filas, con el total; sin él, una sola fila dice «Citește …». */
   readonly heading = input<string | null>(null);
 

@@ -53,6 +53,7 @@ import { BrandLogoComponent } from '../../shared/brand-logo/brand-logo.component
 import { IconComponent } from '../../shared/icon/icon.component';
 import { SlideProgressDirective } from '../../shared/slide-progress/slide-progress.directive';
 import { PluralPipe } from '../../shared/plural.pipe';
+import { dateTimeFormat } from '../../core/util/date-format';
 
 /** Un bloque con sus diapositivas, para la lista lateral del panel. */
 interface BlockGroup {
@@ -369,7 +370,7 @@ export class PresenterComponent implements OnInit {
     if (!iso) return '';
     const lang = this.translate.getCurrentLang() ?? 'ro';
     try {
-      return new Intl.DateTimeFormat(lang, { day: 'numeric', month: 'short' }).format(new Date(`${iso}T12:00:00`));
+      return dateTimeFormat(lang, { day: 'numeric', month: 'short' }).format(new Date(`${iso}T12:00:00`));
     } catch {
       return iso;
     }
@@ -570,7 +571,7 @@ export class PresenterComponent implements OnInit {
   protected weekShort(option: PastFamilyOption): string {
     const lang = this.translate.getCurrentLang() ?? 'ro';
     try {
-      return new Intl.DateTimeFormat(lang, { day: 'numeric', month: 'short' }).format(
+      return dateTimeFormat(lang, { day: 'numeric', month: 'short' }).format(
         new Date(`${option.week.presentedOn}T12:00:00`),
       );
     } catch {
@@ -607,7 +608,7 @@ export class PresenterComponent implements OnInit {
   protected baptismShort(date: string): string {
     const lang = this.translate.getCurrentLang() ?? 'ro';
     try {
-      return new Intl.DateTimeFormat(lang, { day: 'numeric', month: 'short', year: 'numeric' }).format(
+      return dateTimeFormat(lang, { day: 'numeric', month: 'short', year: 'numeric' }).format(
         new Date(`${date}T12:00:00`),
       );
     } catch {

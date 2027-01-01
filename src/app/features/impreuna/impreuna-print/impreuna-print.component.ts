@@ -6,12 +6,12 @@ import { TranslatePipe } from '@ngx-translate/core';
 import { QRCodeComponent } from 'angularx-qrcode';
 import { map } from 'rxjs';
 import { CHURCH_CONFIG } from '../../../core/church.config';
-import { PLAN_DAYS } from '../../../core/impreuna/impreuna-edition';
 import { isFastingDay, localDateOfDay, monthOfDay, monthRange } from '../../../core/impreuna/impreuna-plan';
 import { formatReading } from '../../../core/bible/bible-refs';
 import { ImpreunaService } from '../../../core/impreuna/impreuna.service';
 import { APP_PATHS } from '../../../core/navigation/app-paths';
 import { IconComponent } from '../../../shared/icon/icon.component';
+import { dateTimeFormat } from '../../../core/util/date-format';
 
 const LOCALES = { ro: 'ro-RO', es: 'es-ES' } as const;
 
@@ -48,14 +48,14 @@ export class ImpreunaPrintComponent {
   });
 
   protected readonly monthName = computed(() => {
-    const name = new Intl.DateTimeFormat(LOCALES[this.lang()], { month: 'long' }).format(new Date(this.year, this.month(), 1, 12));
+    const name = dateTimeFormat(LOCALES[this.lang()], { month: 'long' }).format(new Date(this.year, this.month(), 1, 12));
     return name.charAt(0).toUpperCase() + name.slice(1);
   });
 
   protected readonly rows = computed(() => {
     const { first, last } = monthRange(this.year, this.month());
-    const fmt = new Intl.DateTimeFormat(LOCALES[this.lang()], { weekday: 'short', day: 'numeric' });
-    return PLAN_DAYS.slice(first - 1, last).map((d) => ({
+    const fmt = dateTimeFormat(LOCALES[this.lang()], { weekday: 'short', day: 'numeric' });
+    return this.impreuna.days().slice(first - 1, last).map((d) => ({
       day: d.day,
       date: fmt.format(localDateOfDay(this.year, d.day)).replace('.', ''),
       reading: formatReading(d.refs, this.lang()),
@@ -63,6 +63,10 @@ export class ImpreunaPrintComponent {
       fasting: isFastingDay(this.year, d.day),
     }));
   });
+
+  protected readonly hasWisdom = computed(() => this.rows().some((r) => r.wisdom));
+  /** Días sin lectura todavía: se dejan en blanco para escribirla a mano. */
+  protected readonly hasBlanks = computed(() => this.rows().some((r) => !r.reading));
 
   /** Destino del QR: la página pública del proyecto (en español si la hoja lo está). */
   protected readonly pageUrl = computed(

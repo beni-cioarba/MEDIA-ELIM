@@ -118,7 +118,9 @@
             }
         </li>
         <li class="sd__time">
-            <app-icon name="clock" />{{ clock(m.startS) }}–{{ clock(m.endS) }} · {{ 'sermons.minutes' | translate: { n: minutes() } }}
+            <!-- De qué minuto a qué minuto ya lo dice el reproductor; en papel, que
+                 no lo lleva, va aquí. -->
+            <app-icon name="clock" /><span class="sd__range">{{ clock(m.startS) }}–{{ clock(m.endS) }} · </span>{{ 'sermons.minutes' | translate: { n: minutes() } }}
         </li>
       </ul>
 
@@ -309,6 +311,7 @@
                   <span class="sd__sibling-meta">
                     <span class="sd__kind" [class.sd__kind--indemn]="s.kind === 'indemn'">{{ 'sermons.kind.' + s.kind | translate }}</span>
                     {{ s.speaker.name }}
+                    <span class="sd__sibling-min--inline">· {{ 'sermons.minutes' | translate: { n: entryMinutes(s) } }}</span>
                   </span>
                   <strong>{{ l(s.title) }}</strong>
                 </span>

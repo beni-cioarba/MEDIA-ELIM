@@ -2,6 +2,7 @@ import { Injectable, inject } from '@angular/core';
 import { TranslateService } from '@ngx-translate/core';
 import { PRAYER_CAUSES, PrayerCause } from '../prayer-causes.config';
 import { parseIsoDate } from '../util/iso-date';
+import { dateTimeFormat } from '../util/date-format';
 
 /** Causa con personas, tal como viene de la lista. */
 type CauseWithPeople = PrayerCause & { readonly people: readonly string[] };
@@ -61,7 +62,7 @@ export class PrayerCausesService {
   /** «28 septembrie 2026», localizado. */
   formatUpdated(): string {
     try {
-      return new Intl.DateTimeFormat(this.lang(), { day: 'numeric', month: 'long', year: 'numeric' }).format(
+      return dateTimeFormat(this.lang(), { day: 'numeric', month: 'long', year: 'numeric' }).format(
         parseIsoDate(PRAYER_CAUSES.updatedOn),
       );
     } catch {

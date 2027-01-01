@@ -1,60 +1,17 @@
 // Pruebas de scripts/sync-impreuna.mjs (sin red): `npm run test:scripts`.
+// Cómo se lee un título, una descripción o un pasaje se prueba en la app
+// (`impreuna-plan.spec.ts`, `bible-refs.spec.ts`): el script usa ese código.
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
 import { test } from 'node:test';
 import {
   applySkips,
   buildIcs,
-  chaptersOfCode,
-  chaptersOfRomanianReading,
-  daysInYear,
-  decodeEntities,
   foldLine,
-  isFastingDay,
-  formatReading,
-  isoDateOfDay,
-  parseWpPost,
+  mergePublished,
+  missingReadings,
   parseYouVersionRefs,
-  parseYoutubeUpload,
   toJson,
 } from './sync-impreuna.mjs';
-
-const { books } = JSON.parse(await readFile(new URL('../src/app/core/bible/bible-books.json', import.meta.url), 'utf8'));
-
-const POST = {
-  id: 12449,
-  title: { rendered: 'Ziua 315 &#8211; Adi Ion &#8211; 11 Noiembrie 2026' },
-  content: {
-    rendered:
-      '<p class="wp-block-paragraph">Iacov 1</p>\n<figure><iframe title="Ziua 315 Adi Ion" src="https://www.youtube.com/embed/91WVKzPoQ-4?feature=oembed"></iframe></figure><p>Maturitatea…</p>',
-  },
-};
-
-test('parseWpPost: día, ponente, vídeo, id y lectura de una entrada diaria', () => {
-  assert.deepEqual(parseWpPost(POST), { day: 315, speaker: 'Adi Ion', video: '91WVKzPoQ-4', id: 12449, reading: 'Iacov 1' });
-});
-
-test('parseWpPost: títulos con cero a la izquierda, sin fecha o que no son de un día', () => {
-  assert.equal(parseWpPost({ ...POST, title: { rendered: 'Ziua 001 &#8211; Nelu Filip &#8211; 1 Ianuarie 2026' } }).day, 1);
-  assert.equal(parseWpPost({ ...POST, title: { rendered: 'Ziua 41 Radu Mariș' } }).speaker, 'Radu Mariș');
-  assert.equal(parseWpPost({ ...POST, title: { rendered: 'Anunț important' } }), null);
-  assert.equal(parseWpPost({ ...POST, content: { rendered: '<p>Iacov 1</p>' } }).video, null);
-});
-
-test('parseYoutubeUpload: «Ziua 316 Paul Răducanu» subido la víspera a las 22:15 UTC', () => {
-  const item = (title, publishedAt, videoId = 'IQjsyn26RTY') => ({ snippet: { title, publishedAt, resourceId: { videoId } } });
-  assert.deepEqual(parseYoutubeUpload(item('Ziua 316 Paul Răducanu', '2026-11-11T22:15:02Z'), 2026), {
-    day: 316,
-    speaker: 'Paul Răducanu',
-    video: 'IQjsyn26RTY',
-  });
-  assert.equal(parseYoutubeUpload(item('Gala Credo TV', '2026-11-11T22:15:02Z'), 2026), null);
-  assert.equal(parseYoutubeUpload(item('Ziua 2 Alguien', '2026-11-11T22:15:02Z'), 2026), null);
-});
-
-test('decodeEntities: numéricas, hexadecimales y con nombre', () => {
-  assert.equal(decodeEntities('a &#8211; b &#x219B; &amp; &nbsp;c'), 'a – b ↛ &  c');
-});
 
 test('parseYouVersionRefs: referencias en orden y sin repetir', () => {
   const html =
@@ -71,26 +28,49 @@ test('applySkips: el día 82 de YouVersion desaparece y el resto corre uno', () 
   assert.deepEqual(out[364], ['D366']);
 });
 
-test('formatReading: agrupa capítulos seguidos y usa el nombre de cada idioma', () => {
-  assert.equal(formatReading('PSA.124;PSA.125;PRO.26.17-21', 'ro', books), 'Psalmii 124, 125; Proverbe 26:17–21');
-  assert.equal(formatReading('PSA.36;PRO.8.32-36', 'es', books), 'Salmo 36; Proverbios 8:32–36');
-  assert.equal(formatReading('JAS.1', 'es', books), 'Santiago 1');
-  assert.equal(formatReading('PHM.1', 'ro', books), 'Filimon');
+const daily = (readings = []) => ({ year: 2027, source: null, readings });
+const up = (day, reading, video = 'aaaaaaaaaaa', speaker = 'De YouTube') => ({ day, video, speaker, postId: null, reading });
+const post = (day, reading, video = 'bbbbbbbbbbb', speaker = 'De la web') => ({ day, video, speaker, postId: day, reading });
+
+test('mergePublished: edición día a día, la lectura y el ponente de YouTube; la web completa lo que falte', () => {
+  const { readings, days, warnings } = mergePublished({
+    plan: daily(),
+    rows: [],
+    uploads: [up(1, 'Geneza 1-3; Matei 1'), up(3, null)],
+    posts: [post(1, 'Geneza 1-3, Matei 1'), post(3, 'Geneza 7-9, Matei 3')],
+  });
+  assert.deepEqual(readings, ['GEN.1;GEN.2;GEN.3;MAT.1', null, 'GEN.7;GEN.8;GEN.9;MAT.3']);
+  assert.deepEqual(days, [['aaaaaaaaaaa', 'De YouTube', 1], null, ['aaaaaaaaaaa', 'De YouTube', 3]]);
+  assert.deepEqual(warnings, []);
 });
 
-test('chaptersOfRomanianReading: lee lo que escribe la web del proyecto', () => {
-  assert.deepEqual(chaptersOfRomanianReading('Psalmul 120, Psalmul 121, Proverbe 26:1-8', books), ['PSA.120', 'PSA.121', 'PRO.26']);
-  assert.deepEqual(chaptersOfRomanianReading('Psalmul 64, Psalmul 65 și Proverbe 14:17-24', books), ['PSA.64', 'PSA.65', 'PRO.14']);
-  assert.deepEqual(chaptersOfRomanianReading('Faptele Apostolilor 14', books), ['ACT.14']);
-  assert.deepEqual(chaptersOfRomanianReading('Filimon', books), ['PHM.1']);
-  assert.deepEqual(chaptersOfRomanianReading('1 Tesaloniceni 3', books), ['1TH.3']);
-  assert.deepEqual(chaptersOfCode('PSA.124;PRO.26.17-21'), ['PSA.124', 'PRO.26']);
+test('mergePublished: lo que ya está en el fichero manda (así se corrige una errata) y la diferencia se avisa', () => {
+  const { readings, warnings } = mergePublished({
+    plan: daily(['GEN.1']),
+    rows: [],
+    uploads: [up(1, 'Geneza 11')],
+    posts: [],
+  });
+  assert.deepEqual(readings, ['GEN.1']);
+  assert.match(warnings[0], /ziua 1: YouTube dice «Geneza 11»/);
 });
 
-test('fechas: 2026 tiene 365 días y el 315 es el 11 de noviembre', () => {
-  assert.equal(daysInYear(2026), 365);
-  assert.equal(daysInYear(2028), 366);
-  assert.equal(isoDateOfDay(2026, 315), '2026-11-11');
+test('mergePublished: si no responde ninguna fuente, lo que había se queda como estaba', () => {
+  const rows = [['ccccccccccc', 'Ioan Filip', 12562]];
+  const merged = mergePublished({ plan: daily(['GEN.1']), rows, uploads: [], posts: [] });
+  assert.deepEqual(merged, { readings: ['GEN.1'], days: rows, warnings: [] });
+});
+
+test('mergePublished: una lectura que no se entiende entera no se guarda a medias', () => {
+  const { readings } = mergePublished({ plan: daily(), rows: [], uploads: [up(2, 'Geneza 4-6 și un gând')], posts: [] });
+  assert.equal(readings[1] ?? null, null);
+  assert.deepEqual(missingReadings(readings, 2), [1, 2]);
+});
+
+test('mergePublished: una edición con plan no toca sus lecturas', () => {
+  const plan = { year: 2026, source: { youversion: 43657, skipped: [82] }, readings: ['MAT.1'] };
+  const { readings } = mergePublished({ plan, rows: [], uploads: [up(2, 'Matei 2')], posts: [] });
+  assert.deepEqual(readings, ['MAT.1']);
 });
 
 test('foldLine: ninguna línea pasa de 75 octetos ni parte un carácter', () => {
@@ -100,21 +80,36 @@ test('foldLine: ninguna línea pasa de 75 octetos ni parte un carácter', () => 
   assert.equal(folded.map((p, i) => (i ? p.slice(1) : p)).join(''), line);
 });
 
-test('buildIcs: un evento de día completo por día, con aviso a las 07:00', () => {
-  const ics = buildIcs({ year: 2026, readings: ['MAT.1', 'PSA.1;PSA.2;PRO.1.1-7'], lang: 'ro', books });
+const eventOf = (ics, day) => ics.split('BEGIN:VEVENT')[day];
+
+test('buildIcs: un evento de día completo por cada día del año, con aviso a las 07:00', () => {
+  const ics = buildIcs({ year: 2026, readings: ['MAT.1', 'PSA.1;PSA.2;PRO.1.1-7'], lang: 'ro' });
   assert.match(ics, /^BEGIN:VCALENDAR\r\n/);
-  assert.equal(ics.match(/BEGIN:VEVENT/g).length, 2);
-  assert.match(ics, /DTSTART;VALUE=DATE:20260102\r\nDTEND;VALUE=DATE:20260103/);
-  assert.match(ics, /SUMMARY:Ziua 2 · Psalmii 1\\, 2\\; Proverbe 1:1–7/);
-  assert.match(ics, /TRIGGER:PT7H/);
+  assert.equal(ics.match(/BEGIN:VEVENT/g).length, 365);
+  assert.match(eventOf(ics, 2), /DTSTART;VALUE=DATE:20260102\r\nDTEND;VALUE=DATE:20260103/);
+  assert.match(eventOf(ics, 2), /SUMMARY:Ziua 2 · Psalmii 1–2\\; Proverbe 1:1–7/);
+  assert.match(eventOf(ics, 2), /TRIGGER:PT7H/);
   assert.ok(ics.endsWith('END:VCALENDAR\r\n'));
 });
 
+test('buildIcs: el día sin lectura lleva a su página, y el sello cambia cuando llega', () => {
+  const before = buildIcs({ year: 2027, readings: ['GEN.1'], lang: 'es' });
+  assert.match(eventOf(before, 2), /SUMMARY:Día 2 · Proiectul Împreună\r\n/);
+  assert.match(eventOf(before, 2).replace(/\r\n /g, ''), /DESCRIPTION:Lectura y meditación del día: https:\/\/elimarganda\.com\/impreuna\/ziua\/2/);
+  assert.match(eventOf(before, 2), /DTSTAMP:20270101T000000Z/);
+  assert.match(before, /REFRESH-INTERVAL;VALUE=DURATION:P1D/);
+
+  const after = buildIcs({ year: 2027, readings: ['GEN.1', 'GEN.4'], lang: 'es' });
+  assert.match(eventOf(after, 2), /DTSTAMP:20270101T221500Z/);
+  assert.equal(eventOf(after, 1), eventOf(before, 1));
+
+  const full = buildIcs({ year: 2027, readings: Array.from({ length: 365 }, () => 'GEN.1'), lang: 'es' });
+  assert.match(full, /REFRESH-INTERVAL;VALUE=DURATION:P1W/);
+});
+
 test('el primer jueves es día de post și rugăciune y el calendario lo dice', () => {
-  assert.equal(isFastingDay(2026, 309), true); // 5 de noviembre
-  assert.equal(isFastingDay(2026, 316), false); // 12 de noviembre
   const readings = Array.from({ length: 309 }, () => 'HEB.10');
-  const ics = buildIcs({ year: 2026, readings, lang: 'ro', books });
+  const ics = buildIcs({ year: 2026, readings, lang: 'ro' });
   assert.match(ics, /SUMMARY:Ziua 309 · Evrei 10 · Post și rugăciune/);
   assert.match(ics, /DESCRIPTION:Prima joi din lună: zi de post și rugăciune/);
   assert.doesNotMatch(ics, /SUMMARY:Ziua 308 · Evrei 10 · Post/);

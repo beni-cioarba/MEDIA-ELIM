@@ -14,6 +14,7 @@ import { TranslatePipe } from '@ngx-translate/core';
 import { isFastingDay, localDateOfDay, monthGrid, monthOfDay } from '../../../core/impreuna/impreuna-plan';
 import { ImpreunaService } from '../../../core/impreuna/impreuna.service';
 import { IconComponent } from '../../../shared/icon/icon.component';
+import { dateTimeFormat } from '../../../core/util/date-format';
 
 const LOCALES = { ro: 'ro-RO', es: 'es-ES' } as const;
 
@@ -27,7 +28,7 @@ interface CalendarCell {
   readonly isFasting: boolean;
   /** «marți, 6 octombrie»: con la lectura y el estado, el nombre accesible. */
   readonly dateLabel: string;
-  /** La lectura del día (también es el `title` al pasar el ratón). */
+  /** La lectura del día (también es el `title` al pasar el ratón); vacía si no se conoce. */
   readonly reading: string;
 }
 
@@ -77,7 +78,7 @@ export class DayCalendarComponent {
   private readonly locale = computed(() => LOCALES[this.impreuna.lang()]);
 
   protected readonly monthLabel = computed(() => {
-    const text = new Intl.DateTimeFormat(this.locale(), { month: 'long', year: 'numeric' }).format(
+    const text = dateTimeFormat(this.locale(), { month: 'long', year: 'numeric' }).format(
       new Date(this.year, this.viewMonth(), 1, 12),
     );
     return text.charAt(0).toLocaleUpperCase(this.locale()) + text.slice(1);
@@ -89,8 +90,8 @@ export class DayCalendarComponent {
    * marți de miercuri.
    */
   protected readonly weekdays = computed(() => {
-    const short = new Intl.DateTimeFormat(this.locale(), { weekday: 'short' });
-    const long = new Intl.DateTimeFormat(this.locale(), { weekday: 'long' });
+    const short = dateTimeFormat(this.locale(), { weekday: 'short' });
+    const long = dateTimeFormat(this.locale(), { weekday: 'long' });
     // 9/11/2026 es lunes: siete días seguidos dan la semana en orden.
     return Array.from({ length: 7 }, (_, i) => {
       const date = new Date(2026, 10, 9 + i, 12);
@@ -102,7 +103,7 @@ export class DayCalendarComponent {
     const today = this.impreuna.today();
     const selected = this.selected();
     const read = this.impreuna.read();
-    const dateFormat = new Intl.DateTimeFormat(this.locale(), { weekday: 'long', day: 'numeric', month: 'long' });
+    const dateFormat = dateTimeFormat(this.locale(), { weekday: 'long', day: 'numeric', month: 'long' });
     return monthGrid(this.year, this.viewMonth()).map((week) =>
       week.map((day): CalendarCell | null => {
         if (day === null) return null;

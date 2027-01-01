@@ -26,6 +26,11 @@ import { ICON_DIR } from './lib/brand-symbol.mjs';
 import { loadTsModule } from './lib/load-ts-module.mjs';
 
 const plan = loadTsModule('src/app/core/impreuna/impreuna-plan.ts');
+const { buildEdition } = loadTsModule('src/app/core/impreuna/impreuna-edition.ts');
+/** La edición de 2026: un plan completo que ya no cambia. */
+const edition2026 = buildEdition(
+  JSON.parse(await readFile(new URL('../src/app/core/impreuna/data/2026.plan.json', import.meta.url), 'utf8')),
+);
 const copy = (lang) =>
   readFile(new URL(`../src/assets/i18n/impreuna.${lang}.json`, import.meta.url), 'utf8').then((s) => JSON.parse(s).impreuna.push);
 
@@ -191,15 +196,20 @@ test('sendNotification: reintenta 503 / 429 / sin red y falla en seco con 400', 
 });
 
 const SNAPSHOT = { wpCategory: 41, days: Object.assign([], { 316: ['ZZZZZZZZZZZ', 'De la instantánea', null] }) };
-const upload = (title, video, publishedAt = '2026-11-12T22:15:00Z') => ({
-  snippet: { title, publishedAt, resourceId: { videoId: video } },
+const upload = (title, video, publishedAt = '2026-11-12T22:15:00Z', description = 'Ziua 317 – 13 noiembrie 2026 – Iacov 3\n\nMotive…') => ({
+  snippet: { title, publishedAt, description, resourceId: { videoId: video } },
 });
 const media = (fetchImpl) =>
   findMedia({ day: 317, date: '2026-11-13', year: 2026, plan, snapshot: SNAPSHOT, youtubeKey: 'k', fetchImpl, log: () => {} });
 
 test('findMedia: YouTube primero, con el Referer de la web', async () => {
   const f = fakeFetch({ body: { items: [upload('Ziua 317 Paul Răducanu', 'IQjsyn26RTY'), upload('Gala', 'aaaaaaaaaaa')] } });
-  assert.deepEqual(await media(f), { video: 'IQjsyn26RTY', speaker: 'Paul Răducanu', source: 'YouTube' });
+  assert.deepEqual(await media(f), {
+    video: 'IQjsyn26RTY',
+    speaker: 'Paul Răducanu',
+    reading: 'Iacov 3',
+    source: 'YouTube',
+  });
   assert.equal(f.calls[0].init.headers.Referer, 'https://elimarganda.com/');
 });
 
@@ -207,16 +217,18 @@ test('findMedia: si YouTube falla, la web del proyecto; si todo falla, la instan
   const post = {
     id: 9,
     title: { rendered: 'Ziua 317 &#8211; Ana Pop &#8211; 13 Noiembrie 2026' },
-    content: { rendered: '<iframe src="https://www.youtube.com/embed/bbbbbbbbbbb"></iframe>' },
+    content: { rendered: '<p>Iacov 3</p><iframe src="https://www.youtube.com/embed/bbbbbbbbbbb"></iframe>' },
   };
   assert.deepEqual(await media(fakeFetch({ status: 403 }, { body: [post] })), {
     video: 'bbbbbbbbbbb',
     speaker: 'Ana Pop',
+    reading: 'Iacov 3',
     source: 'proiectulimpreuna.ro',
   });
   assert.deepEqual(await media(fakeFetch({ body: { items: [] } }, new Error('caída'))), {
     video: 'ZZZZZZZZZZZ',
     speaker: 'De la instantánea',
+    reading: null,
     source: 'instantánea del repo',
   });
   const none = await findMedia({
@@ -229,7 +241,7 @@ test('findMedia: si YouTube falla, la web del proyecto; si todo falla, la instan
     fetchImpl: fakeFetch({ body: [] }),
     log: () => {},
   });
-  assert.deepEqual(none, { video: null, speaker: null, source: null });
+  assert.deepEqual(none, { video: null, speaker: null, reading: null, source: null });
 });
 
 test('chooseThumbnail: sddefault si existe; si no (404), mqdefault', async () => {
@@ -252,7 +264,7 @@ test('main: en seco compone los dos idiomas sin clave; sin clave no envía nada'
   try {
     const code = await main(['--dry-run', '--date', '2026-11-13', '--at', '2026-11-13T06:05:00Z'], {
       GITHUB_STEP_SUMMARY: summaryFile,
-    });
+    }, { edition: edition2026 });
     assert.equal(code, 0);
     const out = lines.join('\n');
     assert.match(out, /la Action: wait/);
@@ -268,6 +280,33 @@ test('main: en seco compone los dos idiomas sin clave; sin clave no envía nada'
     console.log = log;
     globalThis.fetch = realFetch;
   }
+});
+
+test('main: en una edición sin plan publicado, la lectura sale de la descripción del vídeo', async () => {
+  const daily = buildEdition({ year: 2027, source: null, readings: [] });
+  const run = async (...responses) => {
+    const realFetch = globalThis.fetch;
+    const log = console.log;
+    const lines = [];
+    globalThis.fetch = fakeFetch(...responses);
+    console.log = (...a) => lines.push(a.join(' '));
+    try {
+      assert.equal(await main(['--dry-run', '--date', '2027-03-10', '--at', '2027-03-10T06:05:00Z'], {}, { edition: daily }), 0);
+    } finally {
+      console.log = log;
+      globalThis.fetch = realFetch;
+    }
+    return lines.join('\n');
+  };
+  const video = upload('Ziua 69 Ion Pop', 'IQjsyn26RTY', '2027-03-09T22:15:00Z', 'Numerii 10-11; Marcu 5:1-20\n\nMotive…');
+  const published = await run({ body: { items: [video] } }, { status: 200 });
+  assert.match(published, /\[ro\] Ziua 69 · Proiectul Împreună — 📖 Numeri 10–11; Marcu 5:1–20 · ▶ Ion Pop/);
+  assert.match(published, /\[es\] Día 69 · Proiectul Împreună — 📖 Números 10–11; Marcos 5:1–20 · ▶ Ion Pop/);
+
+  // Aún sin publicar: el aviso sale igual y «leer» lleva al día.
+  const pending = await run({ body: { items: [] } }, { body: [] });
+  assert.match(pending, /\[ro\] Ziua 69 · Proiectul Împreună — 📖 Textul și meditația zilei/);
+  assert.match(pending, /elimarganda\.com\/impreuna\/ziua\/69/);
 });
 
 test('buildBibleMessage: Citirea Bibliei sola, con leer y escuchar y su propia clave', () => {
@@ -313,7 +352,7 @@ test('main: tres audiencias que no se solapan (sólo Împreună · las dos · s�
   const lines = [];
   console.log = (...a) => lines.push(a.join(' '));
   try {
-    assert.equal(await main(['--dry-run', '--date', '2026-11-13', '--at', '2026-11-13T06:05:00Z'], {}), 0);
+    assert.equal(await main(['--dry-run', '--date', '2026-11-13', '--at', '2026-11-13T06:05:00Z'], {}, { edition: edition2026 }), 0);
     const out = lines.join('\n');
     assert.equal(out.match(/^\[ro\] /gm)?.length, 3);
     assert.match(out, /\[ro\] Ziua 317 · Proiectul Împreună — 📖 Iacov 3.* \/ 📘 Citirea Bibliei: Ezechiel 40–41/);

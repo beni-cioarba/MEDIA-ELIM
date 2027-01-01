@@ -30,7 +30,6 @@ import {
   SermonMedia,
   durationMinutes,
   formatClock,
-  speakerInitials,
   youtubeAt,
 } from '../../../core/sermons/sermon.model';
 import { IconComponent } from '../../../shared/icon/icon.component';
@@ -46,6 +45,7 @@ import { SermonPlayerComponent } from '../sermon-player/sermon-player.component'
 import type { LoadedSermon } from '../sermons.data';
 import { formatSermonDate } from '../sermons.format';
 import { PluralPipe } from '../../../shared/plural.pipe';
+import { personInitials } from '../../../core/util/initials';
 
 /**
  * `/predici/:id` — un mensaje con sus notas.
@@ -124,7 +124,7 @@ export class SermonDetailComponent {
   protected readonly printUrl = computed(() => this.shareUrl().replace(/^https?:\/\//, ''));
 
   protected readonly clock = formatClock;
-  protected readonly initials = speakerInitials;
+  protected readonly initials = personInitials;
 
   // ── Enlace a un minuto (`?t=`) ────────────────────────────────────────
   private readonly queryT = toSignal(

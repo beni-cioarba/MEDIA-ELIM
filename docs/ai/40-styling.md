@@ -75,7 +75,7 @@ Aproximado, para no leer el fichero entero:
 | Bloque semanal                    | `.weekly*`                                                |
 | Bloque próximos eventos           | `.upcoming*` (cabecera + proyección). La web usa `.ev*` en la hoja del componente |
 | QR y pie                          | `.qr*`, `.bar*`                                           |
-| Ubicación                         | `.location*`                                              |
+| Ubicación                         | En la hoja de su componente desde el 30/12/2026 (sólo web) |
 | Cierre                            | `@include` de responsive y proyección (al final)          |
 
 Los **overrides de proyección** (`.stage.is-fullscreen { … }`) ya no viven en
@@ -250,18 +250,22 @@ con el recorte gobernado.
 
 Tres cosas, por orden de impacto:
 
-1. **Tres anchos y `sizes="100vw"`.** Las fotos existían a 1600 px y a 480, sin
+1. **Tres anchos y un `sizes` que los aproveche.** Las fotos existían a 1600 px y a 480, sin
    nada en medio, y el `<img>` sólo tenía `src`: **un teléfono se descargaba la
    imagen de escritorio entera** para pintar 390 px. Se generó la variante de
    960 px (`npm run images`) y ahora un móvil 2× coge 53 kB donde antes cogía
-   112.
+   112. En el teléfono `sizes` declara `74vw` y no `100vw` (30/12/2026): con el
+   ancho exacto, una pantalla de densidad 3 —casi todos los móviles de hoy—
+   volvía a la de 1600, cuando la de 960 ya da dos píxeles y medio por punto.
+   Lo mismo en las fotos de familia de la portada (`9rem` para un marco de 13,5).
 2. **La precarga también lleva `imagesrcset`.** Es la trampa: un
    `<link rel="preload" as="image">` con un solo `href` **gana siempre** al
    `srcset` de la etiqueta —el recurso ya está descargado y el navegador lo
    reutiliza—, así que el móvil seguía bajando los 1600 px por mucho `srcset`
    que tuviera el `<img>`. Con `imagesrcset`/`imagesizes` la precarga elige el
    mismo ancho que elegiría la etiqueta. Comprobado: una sola descarga, la
-   correcta.
+   correcta. **`imagesizes` y el `sizes` del carrusel tienen que decir lo
+   mismo**: si no, se bajan dos.
 3. **El escenario lleva el color medio de la foto activa** (medido con canvas,
    campo `tone` en `church.config.ts`). Mientras la imagen viaja por la red se
    ve su propio tono en vez del navy de marca, que no se parece a nada de lo

@@ -733,11 +733,24 @@
 
 // Título y pasajes en una línea (bajan a la siguiente sólo si no caben).
 .sd__sec-head {
+  position: relative;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: var(--sp-1) var(--sp-3);
   margin: 0.2rem 0 var(--sp-2);
+
+  // En el teléfono, el enlace del apartado va fijo en la esquina: detrás de los
+  // pasajes se quedaba solo en una línea vacía.
+  @include until('sm') {
+    padding-inline-end: 2.25rem;
+
+    .sd__sec-link {
+      position: absolute;
+      inset-block-start: 0;
+      inset-inline-end: 0;
+    }
+  }
 }
 
 .sd__h3 {
@@ -989,6 +1002,25 @@
   app-icon {
     color: var(--c-faint);
   }
+
+  // En el teléfono, la hora y la duración a los lados dejaban el nombre en una
+  // columna de tres letras: la duración baja a la línea del tipo.
+  @include until('sm') {
+    grid-template-columns: minmax(0, 1fr) auto;
+
+    > .sd__sibling-time,
+    > .sd__sibling-min {
+      display: none;
+    }
+  }
+}
+
+.sd__sibling-min--inline {
+  display: none;
+
+  @include until('sm') {
+    display: inline;
+  }
 }
 
 .sd__sibling-time,
@@ -1005,8 +1037,9 @@
 
 .sd__sibling-meta {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: var(--sp-2);
+  gap: 2px var(--sp-2);
   margin-bottom: 3px;
   font-size: var(--fs-xs);
   color: var(--c-muted);
@@ -1050,7 +1083,8 @@
 
 // ── Impresión: sólo las notas, en una columna ───────────────────────────
 
-.sd__print-url {
+.sd__print-url,
+.sd__range {
   display: none;
 }
 
@@ -1078,6 +1112,10 @@
     margin-block-start: 6pt;
     color: #555;
     font-size: 9pt;
+  }
+
+  .sd__range {
+    display: inline;
   }
 
   .sd__notes {

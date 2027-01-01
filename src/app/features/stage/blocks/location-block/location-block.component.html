@@ -1,11 +1,35 @@
 <section class="location" aria-labelledby="location-title">
-  <header class="location__header">
-    <h2 id="location-title" class="location__title">{{ 'location.title' | translate }}</h2>
-  </header>
+  <h2 id="location-title" class="location__title">{{ 'location.title' | translate }}</h2>
 
   <div class="location__layout">
+    <!-- Lo que se necesita para venir, sin tener que cargar el mapa. -->
+    <div class="location__info">
+      <p class="location__address">
+        <span>{{ location.address }}</span>
+        <app-copy-button [value]="location.mapsQuery" [label]="location.address" />
+      </p>
+      <p class="location__when">
+        <app-icon name="clock" />
+        <span><strong>{{ schedule.dayName(0) }}</strong> · {{ schedule.usualTime(0) }}</span>
+      </p>
+      <div class="location__actions">
+        <a class="btn btn--primary" [href]="location.mapsShareUrl" target="_blank" rel="noopener noreferrer">
+          <app-icon name="map-pin" />
+          {{ 'location.open_maps' | translate }}
+        </a>
+        <a class="btn btn--ghost-dark" [routerLink]="programPath">
+          <app-icon name="calendar" />
+          {{ 'nav.weekly' | translate }}
+        </a>
+      </div>
+      <a class="location__first" [routerLink]="guestsPath">
+        {{ 'location.first_time' | translate }}
+        <app-icon name="arrow-right" />
+      </a>
+    </div>
+
     <div class="location__map">
-      <app-map-embed class="location__map-frame" [title]="'location.map_title' | translate" />
+      <app-map-embed [title]="'location.map_title' | translate" />
     </div>
   </div>
 </section>

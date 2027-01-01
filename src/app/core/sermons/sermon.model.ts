@@ -151,9 +151,6 @@ export interface SermonEntry {
 /** `JAS.3.1-10` y `PSA.23` son válidos; el libro lo comprueba el script contra `bible-books.json`. */
 export const USFM_REF = /^[1-3A-Z][A-Z0-9]{2}\.\d+(\.\d+(-\d+)?)?$/;
 
-/** Id del mensaje en la URL. */
-export const sermonId = (date: string, slug: string): string => `${date}-${slug}`;
-
 /** `4954` → `1:22:34`; `386` → `6:26`. */
 export function formatClock(seconds: number): string {
   const s = Math.max(0, Math.floor(seconds));
@@ -161,15 +158,6 @@ export function formatClock(seconds: number): string {
   const m = Math.floor((s % 3600) / 60);
   const ss = String(s % 60).padStart(2, '0');
   return h ? `${h}:${String(m).padStart(2, '0')}:${ss}` : `${m}:${ss}`;
-}
-
-/** Iniciales de quien predica (nombre y último apellido): `Gabriel Daniel Cifor` → `GC`. */
-export function speakerInitials(name: string): string {
-  const words = name.trim().split(/\s+/).filter(Boolean);
-  if (!words.length) return '';
-  const first = words[0][0];
-  const last = words.length > 1 ? words[words.length - 1][0] : '';
-  return (first + last).toLocaleUpperCase('ro');
 }
 
 /** Duración legible: `1636` → `27 min`. */

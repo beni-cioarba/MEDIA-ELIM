@@ -31,7 +31,6 @@ import {
   youversionDayUrl,
   youversionPlanUrl,
 } from '../../core/impreuna/impreuna.config';
-import { EDITION_STATS, planDay } from '../../core/impreuna/impreuna-edition';
 import {
   isFastingDay,
   isoDateOfDay,
@@ -48,11 +47,13 @@ import { PwaInstallService } from '../../core/services/pwa-install.service';
 import { InstallLauncher } from '../../shared/install-app/install-launcher.service';
 import { IconComponent } from '../../shared/icon/icon.component';
 import { DayCalendarComponent } from './day-calendar/day-calendar.component';
+import { DayPendingComponent } from './day-pending/day-pending.component';
 import { DayReadComponent } from './day-read/day-read.component';
 import { DayVideoComponent } from './day-video/day-video.component';
 import { ImpreunaHeaderComponent } from './impreuna-header/impreuna-header.component';
 import { ImpreunaReminderComponent } from './reminder/impreuna-reminder.component';
 import { PluralPipe } from '../../shared/plural.pipe';
+import { dateTimeFormat } from '../../core/util/date-format';
 
 const LOCALES = { ro: 'ro-RO', es: 'es-ES' } as const;
 /** Cuánto se ve «Enlace copiado» tras compartir sin Web Share. */
@@ -93,6 +94,7 @@ interface FastView {
     IconComponent,
     QRCodeComponent,
     DayCalendarComponent,
+    DayPendingComponent,
     DayReadComponent,
     DayVideoComponent,
     ImpreunaHeaderComponent,
@@ -136,13 +138,18 @@ export class ImpreunaComponent {
   /** Día pedido en la URL que no existe en el plan (se avisa y se enseña hoy). */
   protected readonly notFound = computed(() => {
     const raw = this.param();
-    return raw !== null && !planDay(Number(raw)) ? raw : null;
+    return raw !== null && !this.exists(raw) ? raw : null;
   });
   protected readonly selected = computed(() => {
     const raw = this.param();
-    return raw !== null && planDay(Number(raw)) ? Number(raw) : this.impreuna.todayDay();
+    return raw !== null && this.exists(raw) ? Number(raw) : this.impreuna.todayDay();
   });
   protected readonly day = computed(() => this.impreuna.view(this.selected())!);
+
+  /** La víspera del día abierto, que es cuando el Cult publica su lectura: «luni, 4 ianuarie». */
+  protected readonly publishedOn = computed(() =>
+    this.formatDate(this.day().day - 1, { weekday: 'long', day: 'numeric', month: 'long' }),
+  );
 
   /** «Marți, 6 octombrie». */
   protected readonly dateLong = computed(() => {
@@ -199,14 +206,16 @@ export class ImpreunaComponent {
     const id = this.day().media?.video;
     return id ? IMPREUNA_YOUTUBE.watch(id) : null;
   });
-  protected readonly youversionPlanUrl = youversionPlanUrl(this.impreuna.edition.youversionPlan);
-  /** La lectura de hoy en el plan de la app Biblia (su número va un día por delante). */
+  /** El plan en la app Biblia, si la edición sigue uno de YouVersion (2026 sí; 2027 no consta). */
+  protected readonly youversionPlanUrl = this.impreuna.edition.youversionPlan
+    ? youversionPlanUrl(this.impreuna.edition.youversionPlan)
+    : null;
+  /** La lectura de hoy en ese plan (con su número de día, que puede no ser el mismo). */
   protected readonly appToday = computed(() => {
     const today = this.impreuna.today();
-    const view = today.status === 'running' ? this.impreuna.view(today.day) : null;
-    return view
-      ? { day: view.youversionDay, url: youversionDayUrl(this.impreuna.edition.youversionPlan, view.youversionDay) }
-      : null;
+    const plan = this.impreuna.edition.youversionPlan;
+    const day = today.status === 'running' ? this.impreuna.view(today.day)?.youversionDay : null;
+    return plan && day ? { day, url: youversionDayUrl(plan, day) } : null;
   });
   protected readonly youtube = IMPREUNA_YOUTUBE;
   protected readonly site = IMPREUNA_SITE;
@@ -215,7 +224,7 @@ export class ImpreunaComponent {
   protected readonly churchPlanPath = blockPath('bible');
   protected readonly planPath = ['/', APP_PATHS.impreuna, APP_PATHS.impreunaPlan];
 
-  private readonly calendarFile = computed(() => impreunaCalendarFile(this.year, this.lang()));
+  private readonly calendarFile = computed(() => impreunaCalendarFile(this.lang()));
   protected readonly webcalUrl = computed(() => this.calendar.webcalUrlFor(this.calendarFile()));
   protected readonly googleCalendarUrl = computed(() => this.calendar.googleSubscribeUrl(this.webcalUrl()));
   protected readonly icsUrl = computed(() => `assets/calendars/${this.calendarFile()}`);
@@ -237,7 +246,6 @@ export class ImpreunaComponent {
   });
 
   // ── Contenido fijo ───────────────────────────────────────────────────
-  protected readonly stats = EDITION_STATS;
   protected readonly since = IMPREUNA_SINCE;
   protected readonly editionCount = this.year - IMPREUNA_SINCE + 1;
 
@@ -271,7 +279,8 @@ export class ImpreunaComponent {
       const day = this.day();
       const when = day.isToday ? this.relative() : this.formatDate(day.day, { day: 'numeric', month: 'short' });
       const title = untracked(() => this.translate.instant('impreuna.title') as string);
-      this.seo.setOverride({ title: `${day.reading} · ${when} · ${title}` });
+      const what = day.reading || untracked(() => this.translate.instant('impreuna.day.of_total', { day: day.day, total: this.total }) as string);
+      this.seo.setOverride({ title: `${what} · ${when} · ${title}` });
     });
 
     const destroyRef = inject(DestroyRef);
@@ -357,7 +366,11 @@ export class ImpreunaComponent {
     void this.installer.start();
   }
 
+  private exists(raw: string): boolean {
+    return this.impreuna.view(Number(raw)) !== null;
+  }
+
   private formatDate(day: number, options: Intl.DateTimeFormatOptions): string {
-    return new Intl.DateTimeFormat(this.locale(), options).format(localDateOfDay(this.year, day));
+    return dateTimeFormat(this.locale(), options).format(localDateOfDay(this.year, day));
   }
 }

@@ -24,12 +24,34 @@
 // en el navegador). Discreta, alineada a la derecha; en el teléfono, a todo
 // el ancho y los botones repartidos.
 // ---------------------------------------------------------------------
+// Título de la sección y, a su derecha, cómo leerla (debajo si no cabe).
+.stories__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+}
+
+.stories__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--fs-section);
+  font-weight: 700;
+  letter-spacing: var(--ls-section);
+  color: var(--c-primary-deep);
+}
+
 .stories__bar {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: flex-end;
   gap: var(--sp-2) var(--sp-3);
+
+  @container (max-width: 559.98px) {
+    flex: 1 1 100%;
+  }
 }
 
 .stories__bar-label {

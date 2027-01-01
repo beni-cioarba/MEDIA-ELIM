@@ -56,7 +56,7 @@ import { HubSectionComponent } from '../hub-section/hub-section.component';
               @for (familia of semana.families; track familia.id) {
                 <li class="ui-carousel__item">
                   <a class="family" [routerLink]="familyPrayerPath" [fragment]="familia.anchor" draggable="false">
-                    <app-family-photo class="family__photo" [family]="familia" sizes="(min-width: 1024px) 20rem, 12rem" />
+                    <app-family-photo class="family__photo" [family]="familia" sizes="(min-width: 1024px) 20rem, 9rem" />
                     <span class="family__surname">{{ familia.surname }}</span>
                     <span class="family__given">{{ familia.names }}</span>
                   </a>

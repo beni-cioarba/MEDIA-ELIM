@@ -71,6 +71,8 @@ Derivado (nadie lo escribe a mano):
   y en `robots.txt`; ruta con parámetros → sus `expand` y las URL de datos
   (`dataPages`); `noindex` → fuera del sitemap.
 - **Precarga**: las herramientas llevan `data.preload: false` (lo pone `pageRoute`).
+  El resto se baja de una en una y sólo cuando la página ya está quieta
+  (`50-build-deploy.md`).
 
 Lo que **no** se deriva, a propósito: el menú (`MAIN_NAV`). Qué entra en el menú
 y en qué orden es una decisión editorial; un test comprueba que cada entrada
@@ -141,9 +143,11 @@ Rutas actuales:
 | `PresentationBlocksService`    | `states`, `activeBlockIds`, `activeSlides`, `expand()`, `announcementStates`, `setAnnouncementVisible()`, `setEnabled()`, `resetToAuto()`, `resetAll()` |
 | `CarouselService`              | `slides`, `currentIndex`, `currentSlide`, `currentDurationMs`, `isActive(key)`, `isBlockActive(id)`, `progress`, `isPaused`, `next/prev/setIndex/togglePause` |
 | `YouTubeService`               | `liveStream`, `recentStreams`, `start('ligero' \| 'completo')`            |
-| `youtube-thumb.ts`             | `youtubeThumb()` / `youtubeThumbFallback()`: miniatura en **16:9 real** (`hq720`, respaldo `mqdefault`). La API da `hqdefault`, que es 4:3 y ya viene recortada de lado |
+| `youtube-thumb.ts`             | Tamaños de miniatura en **16:9 real** (`hq720`, respaldo `mqdefault`; la API da `hqdefault`, que es 4:3 y ya viene recortada de lado). En una plantilla se usa **siempre** la directiva `img[appYoutubeThumb]` (`shared/youtube-thumb`), con el id o la URL |
+| `core/util/idle.ts`            | `whenIdle()` (un hueco libre) y `pageSettled()` (la página ya ha cargado y pintado). Para todo lo que pueda esperar: precarga, telemetría, recordatorios |
+| `core/util/initials.ts`        | `personInitials(nombre)`: el monograma de quien no tiene foto (predicadores, invitados, coordinadores) |
 | `CalendarService`              | `.ics`, `webcal://` (`webcalUrlFor(fichero)`, base = `<base href>`), URL de Google Calendar (`googleSubscribeUrl`), portapapeles |
-| `ImpreunaService` (`core/impreuna/`) | Proiectul Împreună: `today`, `view(día)`, vídeos (instantánea + API de WordPress), progreso en `localStorage` — `32-impreuna.md` |
+| `ImpreunaService` (`core/impreuna/`) | Proiectul Împreună: `today`, `view(día)`, lecturas y vídeos (instantánea + YouTube + API de WordPress), progreso en `localStorage` — `32-impreuna.md` |
 | `LanguageService`              | `current`, `use()`, `toggle()` + persistencia                            |
 | `LoggerService`                | `prefix('ámbito')` → `debug/info/warn/error`. **Nada de `console.*`**    |
 | `PwaUpdateService`             | Comprueba y aplica versiones nuevas del Service Worker                   |

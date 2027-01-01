@@ -270,62 +270,66 @@
        **lo que pasa, por orden**, desde que cruzas la puerta. Numerarlo lo
        dice sin una palabra más, y de paso distingue este bloque de la
        rejilla de pilares, que en la misma página se leía igual. -->
-  <ol class="steps">
-    @for (item of expectations; track item; let i = $index) {
-      <li class="step">
-        <span class="step__n" aria-hidden="true">{{ i + 1 }}</span>
-        <div class="step__body">
-          <h3 class="step__title">
-            <span class="u-sr-only">{{ 'about.visit_step' | translate: { n: i + 1 } }}. </span>
-            {{ 'about.visit.items.' + item + '.title' | translate }}
-          </h3>
-          <p class="step__text">{{ 'about.visit.items.' + item + '.body' | translate }}</p>
-        </div>
-      </li>
-    }
-  </ol>
+  <div class="visit">
+    <ol class="steps">
+      @for (item of expectations; track item; let i = $index) {
+        <li class="step">
+          <span class="step__n" aria-hidden="true">{{ i + 1 }}</span>
+          <div class="step__body">
+            <h3 class="step__title">
+              <span class="u-sr-only">{{ 'about.visit_step' | translate: { n: i + 1 } }}. </span>
+              {{ 'about.visit.items.' + item + '.title' | translate }}
+            </h3>
+            <p class="step__text">{{ 'about.visit.items.' + item + '.body' | translate }}</p>
+          </div>
+        </li>
+      }
+    </ol>
 
-  <!-- El dato que más descoloca a quien viene por primera vez, y que la
-       confesión responde con precisión (art. 19): cada cuánto se comparte la
-       Cena y quién participa. Sin esto, el visitante se entera en el momento
-       y tiene que decidir sobre la marcha. -->
-  <p class="visit-note">
-    <span class="visit-note__text">{{ 'about.visit.note' | translate }}</span>
-    <a
-      class="pillar__ref"
-      [routerLink]="links.credo"
-      fragment="art-lords_supper"
-      [attr.aria-label]="'about.pillars.ref_long' | translate: { n: 19 }"
-    >
-      {{ 'about.pillars.ref' | translate: { n: 19 } }}
-    </a>
-  </p>
+    <div class="visit__side">
+      <!-- El dato que más descoloca a quien viene por primera vez, y que la
+           confesión responde con precisión (art. 19): cada cuánto se comparte la
+           Cena y quién participa. Sin esto, el visitante se entera en el momento
+           y tiene que decidir sobre la marcha. -->
+      <p class="visit-note">
+        <span class="visit-note__text">{{ 'about.visit.note' | translate }}</span>
+        <a
+          class="pillar__ref"
+          [routerLink]="links.credo"
+          fragment="art-lords_supper"
+          [attr.aria-label]="'about.pillars.ref_long' | translate: { n: 19 }"
+        >
+          {{ 'about.pillars.ref' | translate: { n: 19 } }}
+        </a>
+      </p>
 
-  <!-- Cuándo y dónde. La sección explicaba qué esperar de una visita y no
-       decía ni la hora ni la calle: los dos datos que hacen falta para
-       decidirse. Salen de `CHURCH_CONFIG`, así que no hay nada que mantener
-       en dos sitios. -->
-  <ul class="visit-facts" role="list">
-    @if (schedule.featuredProgram(); as culto) {
-      <li class="visit-fact">
-        <span class="visit-fact__label">{{ 'about.visit_when' | translate }}</span>
-        <span class="visit-fact__value">{{ schedule.dayName(culto.day) }} · {{ culto.time }}</span>
-        <span class="visit-fact__extra">{{ culto.title }}</span>
-      </li>
-    }
-    <li class="visit-fact">
-      <span class="visit-fact__label">{{ 'about.visit_where' | translate }}</span>
-      <span class="visit-fact__value">{{ config.location.address }}</span>
-      <span class="visit-fact__extra">{{ config.location.city }}</span>
-    </li>
-  </ul>
+      <!-- Cuándo y dónde. La sección explicaba qué esperar de una visita y no
+           decía ni la hora ni la calle: los dos datos que hacen falta para
+           decidirse. Salen de `CHURCH_CONFIG`, así que no hay nada que mantener
+           en dos sitios. -->
+      <ul class="visit-facts" role="list">
+        <!-- El domingo, que es el día que cuenta el recorrido; no el próximo
+             culto, que entre semana o en fiestas es otro. -->
+        <li class="visit-fact">
+          <span class="visit-fact__label">{{ 'about.visit_when' | translate }}</span>
+          <span class="visit-fact__value">{{ schedule.dayName(0) }}</span>
+          <span class="visit-fact__extra">{{ schedule.usualTime(0) }}</span>
+        </li>
+        <li class="visit-fact">
+          <span class="visit-fact__label">{{ 'about.visit_where' | translate }}</span>
+          <span class="visit-fact__value">{{ config.location.address }}</span>
+          <span class="visit-fact__extra">{{ config.location.city }}</span>
+        </li>
+      </ul>
 
-  <p class="section-cta">
-    <a class="btn btn--primary" [routerLink]="links.weekly">
-      {{ 'about.visit.cta_program' | translate }}
-    </a>
-    <a class="btn btn--ghost-dark" [routerLink]="links.leadership">
-      {{ 'about.visit.cta_leadership' | translate }}
-    </a>
-  </p>
+      <p class="section-cta">
+        <a class="btn btn--primary" [routerLink]="links.weekly">
+          {{ 'about.visit.cta_program' | translate }}
+        </a>
+        <a class="btn btn--ghost-dark" [routerLink]="links.leadership">
+          {{ 'about.visit.cta_leadership' | translate }}
+        </a>
+      </p>
+    </div>
+  </div>
 </app-page-section>

@@ -2,7 +2,7 @@ import { Injectable, Signal, computed, inject } from '@angular/core';
 import { CHURCH_CONFIG } from '../church.config';
 import { departmentById } from '../departments.config';
 import { FAQ_INDEX } from '../faq.config';
-import { editionToday, planDay } from '../impreuna/impreuna-edition';
+import { ImpreunaPlanStore } from '../impreuna/impreuna-plan.store';
 import { formatReading } from '../bible/bible-refs';
 import { LEADERSHIP_OFFICES, SERVICE_AREAS } from '../leadership.config';
 import { AnnouncementsService } from '../services/announcements.service';
@@ -50,8 +50,6 @@ export interface NavSummary {
 
 /** Familias que se nombran antes de resumir el resto con «+N». */
 const FAMILIES_NAMED = 3;
-/** Departamentos de servicio (los de todas las áreas). */
-const DEPARTMENTS = SERVICE_AREAS.reduce((total, area) => total + area.departments.length, 0);
 
 /**
  * Resumen vivo de cada entrada de `MAIN_NAV`, por `id`.
@@ -82,6 +80,7 @@ export class NavSummaryService {
   private readonly causes = inject(PrayerCausesService);
   private readonly contest = inject(TalentContestService);
   private readonly baptisms = inject(BaptismsService);
+  private readonly impreuna = inject(ImpreunaPlanStore);
 
   /** Un `computed` por entrada, creado la primera vez que se pide. */
   private readonly cache = new Map<string, Signal<NavSummary | null>>();
@@ -123,7 +122,7 @@ export class NavSummaryService {
           kicker: { key: 'nav_hub.leadership_kicker' },
           valueText: {
             key: 'nav_hub.leadership_value',
-            params: { offices: LEADERSHIP_OFFICES.length, departments: DEPARTMENTS },
+            params: { offices: LEADERSHIP_OFFICES.length, areas: SERVICE_AREAS.length },
           },
         };
       case 'faq':
@@ -196,10 +195,10 @@ export class NavSummaryService {
         };
       }
       case 'impreuna': {
-        // Sólo el plan (~8 kB), no los vídeos: el resumen no arrastra el módulo.
-        const today = editionToday(new Date(this.clock.now()));
-        const day = planDay(today.day);
-        if (today.status !== 'running' || !day) return null;
+        // Sólo el plan, no los vídeos: el resumen no arrastra el módulo.
+        const today = this.impreuna.today();
+        const day = this.impreuna.day(today.day);
+        if (today.status !== 'running' || !day?.refs.length) return null;
         return {
           kicker: { key: 'nav_hub.impreuna_day', params: { day: day.day } },
           value: formatReading(day.refs, this.language.current()),

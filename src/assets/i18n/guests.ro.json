@@ -6,7 +6,6 @@
       "title_2": "acasă",
       "lead": "Ne bucurăm că ești aici. Suntem o familie care se închină, slujește și crește împreună — și aici ai un loc și tu.",
       "cta_next": "Când ne vedem",
-      "cta_directions": "Cum ajungi",
       "image_alt": "Biserica Elim adunată la serviciu, în sala de închinare",
       "lang_label": "Limba paginii"
     },
@@ -27,7 +26,7 @@
       "sunday_status": "Te așteptăm duminică · {{date}}",
       "now": "Acum",
       "live_short": "în desfășurare",
-      "ics": "iPhone sau Outlook? Descarcă fișierul .ics"
+      "ics": "iPhone sau Outlook? Descarcă fișierul .ics"
     },
     "toc": "Pe această pagină",
     "new_tab": "se deschide într-o filă nouă",

@@ -98,7 +98,7 @@
           </a>
         }
         @if (!hasMeal()) {
-          @if (hasStories()) {
+          @if (stories()) {
             <a class="btn btn--ghost" href="#stories" (click)="scrollTo($event, 'stories')">
               <app-icon name="image" />
               {{ 'departments.cta_stories' | translate }}
@@ -170,15 +170,6 @@
                 <app-meeting-block [department]="d.id" [meeting]="module" />
               </div>
             }
-            @case ('stories') {
-              <div class="block__anchor" id="stories">
-                @defer (on viewport) {
-                  <app-stories-block [department]="d.id" [stories]="module.stories" />
-                } @placeholder {
-                  <div class="block__ph block__ph--stories" aria-hidden="true"></div>
-                }
-              </div>
-            }
             @case ('prayer-chain') {
               <div class="block__anchor" id="prayer-chain">
                 <app-prayer-chain-block [department]="d.id" [module]="module" />
@@ -216,7 +207,6 @@
             }
           }
         }
-
       </div>
 
       <!-- ── Lateral ───────────────────────────────────────────────────── -->
@@ -281,6 +271,21 @@
           }
         </section>
       </aside>
+
+      <!-- ── Crónicas ────────────────────────────────────────────────────
+           Fuera de la columna: a todo el ancho caben texto y fotos lado a
+           lado. Dentro, el lateral (corto) dejaba un tercio de la página
+           vacío durante miles de píxeles; y en el teléfono quien coordina y
+           cómo unirse quedaban detrás de todas las crónicas. -->
+      @if (stories(); as list) {
+        <div class="dept__stories block__anchor" id="stories">
+          @defer (on viewport) {
+            <app-stories-block [department]="d.id" [stories]="list" />
+          } @placeholder {
+            <div class="block__ph block__ph--stories" aria-hidden="true"></div>
+          }
+        </div>
+      }
     </div>
   </article>
 }

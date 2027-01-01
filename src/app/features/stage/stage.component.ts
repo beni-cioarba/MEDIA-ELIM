@@ -42,6 +42,7 @@ import { GalleryBlockComponent } from './blocks/gallery-block/gallery-block.comp
 import { WeeklyBlockComponent } from './blocks/weekly-block/weekly-block.component';
 import { UpcomingBlockComponent } from './blocks/upcoming-block/upcoming-block.component';
 import { BibleBlockComponent } from './blocks/bible-block/bible-block.component';
+import { BreadcrumbTailService } from '../../core/navigation/breadcrumb-tail.service';
 import { LocationBlockComponent } from './blocks/location-block/location-block.component';
 import { BaptismBlockComponent } from './blocks/baptism-block/baptism-block.component';
 import { FamilyBlockComponent } from './blocks/family-block/family-block.component';
@@ -315,6 +316,12 @@ export class StageComponent implements OnInit {
   protected readonly liveNotice = computed<boolean>(() => this.fullscreen() && this.display.liveNotice());
 
   constructor() {
+    // «Cum ajungi» no está en el menú: sin esto la migaja la llamaba «Panou complet».
+    if (!this.pagePreview) {
+      inject(BreadcrumbTailService).follow(
+        computed(() => (!this.fullscreen() && this.selectedBlock() === 'location' ? 'location.title' : null)),
+      );
+    }
     effect((onCleanup) => {
       const at = this.sync.identifyAt();
       const numero = this.sync.outputNumber();
